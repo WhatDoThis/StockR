@@ -1,0 +1,60 @@
+{
+  "decision_id": "D-06",
+  "title": "추천 대상 시장",
+  "gate": "설계",
+  "decided_by": "main",
+  "criteria": [
+    {
+      "id": "fit",
+      "name": "사용자 적합(07시=국내 개장 전)",
+      "weight": 35
+    },
+    {
+      "id": "data",
+      "name": "데이터 접근성",
+      "weight": 25
+    },
+    {
+      "id": "cost",
+      "name": "비용",
+      "weight": 15
+    },
+    {
+      "id": "acc",
+      "name": "정확도",
+      "weight": 25
+    }
+  ],
+  "options": [
+    {
+      "id": "A",
+      "name": "국내(KOSPI·KOSDAQ) 추천 + 해외는 입력 신호",
+      "scores": {
+        "fit": 9,
+        "data": 8,
+        "cost": 8,
+        "acc": 8
+      }
+    },
+    {
+      "id": "B",
+      "name": "국내 + 미국 모두 추천",
+      "scores": {
+        "fit": 7,
+        "data": 6,
+        "cost": 5,
+        "acc": 6
+      }
+    },
+    {
+      "id": "C",
+      "name": "미국만 추천",
+      "scores": {
+        "fit": 3,
+        "data": 8,
+        "cost": 8,
+        "acc": 7
+      }
+    }
+  ]
+}

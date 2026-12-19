@@ -1,0 +1,261 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-19",
+  "note": "조직 정본. 팀 신설·폐지·에이전트 교체 시 이 파일과 docs/corp/01_에이전트배정현황.md 를 함께 수정",
+  "divisions": [
+    {
+      "id": "COL",
+      "name": "수집본부",
+      "stage": "collect",
+      "teams": [
+        {
+          "id": "COL-1",
+          "name": "정치·정책팀",
+          "agents": [
+            "col-politics"
+          ],
+          "secondary_of": "COL-3"
+        },
+        {
+          "id": "COL-2",
+          "name": "거시경제·금리팀",
+          "agents": [
+            "col-macro"
+          ],
+          "secondary_of": "COL-5"
+        },
+        {
+          "id": "COL-3",
+          "name": "속보·지정학팀",
+          "agents": [
+            "col-breaking"
+          ],
+          "secondary_of": "COL-1"
+        },
+        {
+          "id": "COL-4",
+          "name": "산업·기술팀",
+          "agents": [
+            "col-industry"
+          ],
+          "secondary_of": "COL-6"
+        },
+        {
+          "id": "COL-5",
+          "name": "글로벌시장팀",
+          "agents": [
+            "col-global"
+          ],
+          "secondary_of": "COL-2"
+        },
+        {
+          "id": "COL-6",
+          "name": "공시·수급팀",
+          "agents": [
+            "col-disclosure"
+          ],
+          "secondary_of": "COL-4"
+        }
+      ]
+    },
+    {
+      "id": "VER",
+      "name": "검증본부",
+      "stage": "verify",
+      "teams": [
+        {
+          "id": "VER-1",
+          "name": "출처신뢰팀",
+          "agents": [
+            "ver-source"
+          ]
+        },
+        {
+          "id": "VER-2",
+          "name": "교차사실팀",
+          "agents": [
+            "ver-crosscheck"
+          ]
+        },
+        {
+          "id": "VER-3",
+          "name": "시의성·반증팀",
+          "agents": [
+            "ver-counter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ANA",
+      "name": "분석본부",
+      "stage": "analyze",
+      "teams": [
+        {
+          "id": "ANA-1",
+          "name": "산업분류팀",
+          "agents": [
+            "ana-industry"
+          ]
+        },
+        {
+          "id": "ANA-2",
+          "name": "키워드·영향팀",
+          "agents": [
+            "ana-keyword",
+            "ana-impact"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LNK",
+      "name": "연결본부",
+      "stage": "link",
+      "teams": [
+        {
+          "id": "LNK-1",
+          "name": "반도체·IT팀",
+          "agents": [
+            "lnk-semi-it"
+          ]
+        },
+        {
+          "id": "LNK-2",
+          "name": "2차전지·모빌리티·에너지팀",
+          "agents": [
+            "lnk-battery-energy"
+          ]
+        },
+        {
+          "id": "LNK-3",
+          "name": "바이오·헬스케어팀",
+          "agents": [
+            "lnk-bio"
+          ]
+        },
+        {
+          "id": "LNK-4",
+          "name": "금융·소비·콘텐츠팀",
+          "agents": [
+            "lnk-finance-consumer"
+          ]
+        },
+        {
+          "id": "LNK-5",
+          "name": "산업재·조선·방산·건설팀",
+          "agents": [
+            "lnk-industrial"
+          ]
+        },
+        {
+          "id": "LNK-6",
+          "name": "종목교차검토팀",
+          "agents": [
+            "lnk-crossreview"
+          ]
+        },
+        {
+          "id": "LNK-7",
+          "name": "기업위험선별팀",
+          "agents": [
+            "lnk-screen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ED",
+      "name": "편집실",
+      "stage": "report",
+      "teams": [
+        {
+          "id": "ED-1",
+          "name": "보고서편집팀",
+          "agents": [
+            "ed-report"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GA",
+      "name": "총무부",
+      "stage": "all",
+      "teams": [
+        {
+          "id": "GA-1",
+          "name": "점검팀",
+          "agents": [
+            "ga-checklist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SP",
+      "name": "전략기획실",
+      "stage": "meta",
+      "teams": [
+        {
+          "id": "SP-1",
+          "name": "전략기획팀",
+          "agents": [
+            "sp-evaluator",
+            "sp-architect"
+          ]
+        }
+      ]
+    }
+  ],
+  "sector_map": {
+    "LNK-1": [
+      "반도체",
+      "IT하드웨어",
+      "소프트웨어",
+      "인터넷·플랫폼",
+      "통신",
+      "디스플레이",
+      "AI"
+    ],
+    "LNK-2": [
+      "2차전지",
+      "자동차·부품",
+      "에너지",
+      "정유",
+      "화학",
+      "신재생",
+      "원자력",
+      "전력설비"
+    ],
+    "LNK-3": [
+      "제약",
+      "바이오",
+      "의료기기",
+      "헬스케어서비스"
+    ],
+    "LNK-4": [
+      "은행",
+      "증권",
+      "보험",
+      "지주",
+      "유통",
+      "음식료",
+      "화장품",
+      "의류",
+      "엔터·미디어",
+      "게임",
+      "여행·레저"
+    ],
+    "LNK-5": [
+      "조선",
+      "방산",
+      "기계",
+      "건설",
+      "철강",
+      "운송·물류",
+      "항공",
+      "인프라"
+    ]
+  }
+}

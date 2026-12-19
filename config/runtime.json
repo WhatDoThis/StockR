@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-19",
+  "note": "운영 설정. 변경은 전략기획실 제안 → 사용자 승인",
+  "auto_commit": false,
+  "parallel_limit": 6,
+  "max_supplement_rounds": 2,
+  "time_limits_min": {"G0": 5, "G1": 12, "VERIFY": 10, "G2": 8, "G3": 5, "LINK": 7, "G4": 3, "G5": 7, "G6": 3},
+  "deadline": "08:00",
+  "gate_criteria": [
+    {"id": "complete", "name": "완결성", "weight": 35, "knockout_below": 5},
+    {"id": "quality", "name": "품질", "weight": 35, "knockout_below": 5},
+    {"id": "time", "name": "시간 여유", "weight": 15},
+    {"id": "risk", "name": "위험", "weight": 15}
+  ],
+  "gate_options": {
+    "pass": {"name": "통과", "board": "통과"},
+    "rework": {"name": "재작업", "board": "재작업"},
+    "partial": {"name": "부분 진행", "board": "통과"},
+    "stop": {"name": "중단", "board": "실패"}
+  }
+}

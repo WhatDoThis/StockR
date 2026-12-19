@@ -1,0 +1,4 @@
+{"ts": "2026-12-19T10:43:09+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "VER-1", "agent": "ver-source", "event": "start", "msg": "검증 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-19T10:44:11+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "VER-1", "agent": "ver-source", "event": "done", "msg": "VER-1 round1 완료", "metrics": {"verdicts": 77, "avg_score": 71, "flags": 22, "requests": 23}, "refs": []}
+{"ts": "2026-12-19T10:46:14+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "VER-1", "agent": "ver-source", "event": "start", "msg": "검증 시작 round 2", "metrics": {}, "refs": []}
+{"ts": "2026-12-19T10:47:06+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "VER-1", "agent": "ver-source", "event": "done", "msg": "round 2 검증 완료", "metrics": {"verdicts": 40, "avg_score": 58, "flags": 33, "requests": 25}, "refs": []}

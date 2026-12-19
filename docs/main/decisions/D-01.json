@@ -1,0 +1,79 @@
+{
+  "decision_id": "D-01",
+  "title": "수집본부 인력 구성",
+  "gate": "설계",
+  "decided_by": "main",
+  "criteria": [
+    {
+      "id": "comp",
+      "name": "상호보완",
+      "weight": 30
+    },
+    {
+      "id": "cost",
+      "name": "토큰 비용",
+      "weight": 20
+    },
+    {
+      "id": "time",
+      "name": "소요 시간",
+      "weight": 15
+    },
+    {
+      "id": "ops",
+      "name": "관리 복잡도",
+      "weight": 15
+    },
+    {
+      "id": "req",
+      "name": "요구 부합",
+      "weight": 20
+    }
+  ],
+  "options": [
+    {
+      "id": "A",
+      "name": "영역별 1인 단독 6명",
+      "scores": {
+        "comp": 3,
+        "cost": 9,
+        "time": 8,
+        "ops": 9,
+        "req": 5
+      }
+    },
+    {
+      "id": "B",
+      "name": "6명 + 주/부 교차 담당",
+      "scores": {
+        "comp": 8,
+        "cost": 8,
+        "time": 8,
+        "ops": 7,
+        "req": 8
+      }
+    },
+    {
+      "id": "C",
+      "name": "영역별 3인 렌즈 18명",
+      "scores": {
+        "comp": 10,
+        "cost": 2,
+        "time": 6,
+        "ops": 3,
+        "req": 9
+      }
+    },
+    {
+      "id": "D",
+      "name": "출처 렌즈별 3팀 전 영역",
+      "scores": {
+        "comp": 7,
+        "cost": 8,
+        "time": 5,
+        "ops": 8,
+        "req": 4
+      }
+    }
+  ]
+}

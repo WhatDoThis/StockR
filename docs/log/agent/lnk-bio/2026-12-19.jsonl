@@ -1,0 +1,2 @@
+{"ts": "2026-12-19T10:49:15+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "LNK-3", "agent": "lnk-bio", "event": "start", "msg": "연결 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-19T10:49:28+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "LNK-3", "agent": "lnk-bio", "event": "done", "msg": "바이오 연결 테마 없음, 후보 0", "metrics": {"candidates": 0, "themes_used": 0}, "refs": []}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T10:40:23+09:00",
+  "lookback_days": 10,
+  "summary": {
+    "evaluated": 0,
+    "hit_rate_pct": null,
+    "avg_ret_pct": null,
+    "avg_excess_pct": null
+  },
+  "rows": []
+}

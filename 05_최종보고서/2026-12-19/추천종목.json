@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-19",
+  "published_at": "2026-12-19T10:54:36+09:00",
+  "top": [
+    {
+      "ticker": "047040",
+      "name": "대우건설",
+      "market": "KOSPI",
+      "total": 77.94,
+      "verdict": "채택",
+      "scores": {
+        "impact": 9.0,
+        "directness": 10.0,
+        "timing": 7,
+        "market": 6,
+        "risk": 6.0,
+        "trust": 7.47
+      },
+      "teams": [
+        "LNK-5"
+      ],
+      "theme_ids": [
+        "T01"
+      ],
+      "item_ids": [
+        "COL-4-004",
+        "COL-6-003"
+      ],
+      "risks": [
+        "현대건설 2.1조 건과 동일 사업일 가능성(합산 금지)",
+        "주택 부문 부진·PF 우려",
+        "시장 데이터 미확인"
+      ],
+      "invalidation": [
+        "본계약 취소·금액 정정 / 공시 직후 급등 후 차익 매물 지속"
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "ticker": "000720",
+      "name": "현대건설",
+      "market": "KOSPI",
+      "total": 70.14,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 8.0,
+        "directness": 9.0,
+        "timing": 4,
+        "market": 6,
+        "risk": 7.0,
+        "trust": 7.32
+      },
+      "teams": [
+        "LNK-5"
+      ],
+      "theme_ids": [
+        "T01"
+      ],
+      "item_ids": [
+        "COL-6-002",
+        "COL-4-004"
+      ],
+      "risks": [
+        "대우건설 건과 중복·분담 구조 불명",
+        "해외원전 수주 기대 후퇴 보도",
+        "시장 데이터 미확인"
+      ],
+      "invalidation": [
+        "공시 정정·계약 해지 / 대우건설 건의 하위 공종으로 판명돼 신규성 약화"
+      ]
+    },
+    {
+      "ticker": "009150",
+      "name": "삼성전기",
+      "market": "KOSPI",
+      "total": 67.8,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 7.0,
+        "directness": 8.0,
+        "timing": 4,
+        "market": 7.0,
+        "risk": 7.0,
+        "trust": 7.4
+      },
+      "teams": [
+        "LNK-1"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "item_ids": [
+        "COL-4-001",
+        "COL-2-06",
+        "COL-5-05"
+      ],
+      "risks": [
+        "샘플 단계로 양산·매출 기여 시점 불확실",
+        "3일 연속 상승에 따른 차익실현"
+      ],
+      "invalidation": [
+        "AI 불안 재확산으로 나스닥 하락 또는 루빈 일정·공급 차질 보도"
+      ]
+    }
+  ],
+  "excluded_by_main": [],
+  "disclaimer": "본 자료는 공개 정보를 자동 분석한 투자 참고용 정보이며 투자 권유가 아닙니다. 매매 판단과 책임은 이용자 본인에게 있으며, 본 시스템은 매매를 실행하지 않습니다."
+}

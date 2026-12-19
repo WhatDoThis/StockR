@@ -1,0 +1,6 @@
+{"decision_id":"D-09","title":"연상(추론) 테마 생성 위치","gate":"설계","decided_by":"main",
+ "criteria":[{"id":"quality","name":"추론 품질·일관성","weight":30},{"id":"trust","name":"검증 근거 연결 유지","weight":25,"knockout_below":5},{"id":"time","name":"소요 시간","weight":20},{"id":"simple","name":"운영 단순성","weight":25}],
+ "options":[
+  {"id":"A","name":"ana-impact 에 연상 단계 + 선례 사전·대두 지표 도구","scores":{"quality":8,"trust":9,"time":8,"simple":8},"notes":"통합 단계에서 한 번에, 연상 테마도 검증 통과 항목에 근거 고정"},
+  {"id":"B","name":"분석본부에 연상 전담팀 ANA-4 신설","scores":{"quality":8,"trust":8,"time":5,"simple":5},"notes":"품질 비슷, 단계 하나 늘어 시간·조직 부담"},
+  {"id":"C","name":"연결팀 5개가 각자 연상","scores":{"quality":4,"trust":5,"time":8,"simple":6},"notes":"팀마다 기준 달라 일관성 낮고 섹터 밖 연상 누락"}]}

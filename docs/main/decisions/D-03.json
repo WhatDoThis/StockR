@@ -1,0 +1,69 @@
+{
+  "decision_id": "D-03",
+  "title": "07:00 실행 방식",
+  "gate": "설계",
+  "decided_by": "main",
+  "criteria": [
+    {
+      "id": "install",
+      "name": "설치 부담",
+      "weight": 20
+    },
+    {
+      "id": "local",
+      "name": "로컬 파일 접근",
+      "weight": 25,
+      "knockout_below": 5
+    },
+    {
+      "id": "stable",
+      "name": "무인 안정성",
+      "weight": 25
+    },
+    {
+      "id": "sec",
+      "name": "권한·보안",
+      "weight": 15
+    },
+    {
+      "id": "maint",
+      "name": "유지보수",
+      "weight": 15
+    }
+  ],
+  "options": [
+    {
+      "id": "A",
+      "name": "Claude 데스크톱 예약 작업",
+      "scores": {
+        "install": 9,
+        "local": 10,
+        "stable": 6,
+        "sec": 8,
+        "maint": 8
+      }
+    },
+    {
+      "id": "B",
+      "name": "윈도 작업 스케줄러 + CLI 헤드리스",
+      "scores": {
+        "install": 4,
+        "local": 10,
+        "stable": 8,
+        "sec": 6,
+        "maint": 6
+      }
+    },
+    {
+      "id": "C",
+      "name": "클라우드 예약(/schedule)",
+      "scores": {
+        "install": 7,
+        "local": 2,
+        "stable": 8,
+        "sec": 7,
+        "maint": 6
+      }
+    }
+  ]
+}

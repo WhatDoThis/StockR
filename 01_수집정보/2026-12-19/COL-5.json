@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "agent": "col-global",
+    "team": "COL-5",
+    "date": "2026-12-19",
+    "round": 2
+  },
+  "items": [
+    {
+      "id": "COL-5-01",
+      "title": "미 증시 사흘째 상승 마감, 나스닥 +1.92% S&P500 +1.46%",
+      "summary": "12/18 마감 S&P500 7,301.33(+1.46%), 나스닥 24,888.18(+1.92%), 나스닥 주간 약 +5.5%(출처별 3~5.5% 상이). AI·반도체·클라우드 주도 반등. VIX 17~18대.",
+      "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/",
+      "source": {
+        "name": "stockanalysis.com",
+        "type": "해외언론"
+      },
+      "published_at": "2026-12-19T06:00:00+09:00",
+      "category": "해외시장",
+      "keywords": [
+        "뉴욕증시",
+        "나스닥",
+        "AI",
+        "반도체",
+        "산타랠리"
+      ],
+      "collector_opinion": "월요일 국내 AI·반도체 대형주 투자심리에 우호적. 단 주간 상승률 출처 불일치로 수치 재확인 필요. [R2] AP·로이터 12/18 원문 검색 불가, 지표는 digest 기준만 확인.",
+      "self_confidence": 6,
+      "round": 2
+    },
+    {
+      "id": "COL-5-02",
+      "title": "마이크론 FQ1 사상 최대 실적에도 주가 6~8% 하락",
+      "summary": "12/17 발표 매출 636.1억달러(전년비 +366%), 조정 EPS 39.93달러, FQ2 가이던스 약 680억달러. 마진 폭 협소·증설 후 공급과잉 우려로 12/18 종가 약 -6.2%.",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000723125&type=8-K",
+      "source": {
+        "name": "SEC(마이크론 8-K)",
+        "type": "공공"
+      },
+      "published_at": "2026-12-18T05:30:00+09:00",
+      "category": "산업",
+      "keywords": [
+        "마이크론",
+        "HBM",
+        "메모리",
+        "가이던스",
+        "공급과잉"
+      ],
+      "collector_opinion": "실적 호조는 메모리 업황 지지, 주가 하락은 단기 차익실현 성격. 삼성전자·SK하이닉스는 월요일 방향 엇갈릴 수 있음. [R2] 기존 8-K 링크는 2025-12 공시(FQ1 FY2026, 매출 136.4억달러)로 연도 불일치 → EDGAR 8-K 목록으로 교체, 2026-12 공시 원문 미확인이라 수치는 2차 보도 기준.",
+      "self_confidence": 4,
+      "round": 2
+    },
+    {
+      "id": "COL-5-03",
+      "title": "일본은행 기준금리 1.25%→1.5% 인상, 7대2 표결",
+      "summary": "12/18 31년 만의 최고 수준, 올해 3번째 인상, 12/21 시행. 추가 인상 시사. 닛케이는 인상에도 상승 마감.",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/18/japan-Bank-of-Japan-interest-rates/1411797623571/",
+      "source": {
+        "name": "UPI",
+        "type": "해외언론"
+      },
+      "published_at": "2026-12-18T15:30:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "일본은행",
+        "금리인상",
+        "엔화",
+        "닛케이"
+      ],
+      "collector_opinion": "시장 예상 부합. 엔 강세 시 원/달러·수출주 영향 점검 필요, 일본 금융(은행) 강세 연관. [부담당] 포함",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-5-04",
+      "title": "닛케이225 60,482 마감(+1.20%), 주간 +5.07%",
+      "summary": "12/18 닛케이 60,482.35(+1.20%)(digest 정정 기준, 이전 충돌값은 폴러 버그), 어드반테스트 등 AI·반도체주 주도. 코스피는 -0.06% 약보합. 주간 +5.07%는 단일 출처.",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-1-20-prozent-higher-at-60-482-35-on-ai-rally/70686148",
+      "source": {
+        "name": "ad-hoc-news",
+        "type": "해외언론"
+      },
+      "published_at": "2026-12-18T16:00:00+09:00",
+      "category": "해외시장",
+      "keywords": [
+        "닛케이",
+        "어드반테스트",
+        "일본증시",
+        "반도체장비"
+      ],
+      "collector_opinion": "일본 반도체 장비주 강세는 국내 반도체 장비 업종 우호 신호. [R2] JPX·닛케이 원문은 검색에서 미확인, digest와 ad-hoc-news 수치 일치.",
+      "self_confidence": 6,
+      "round": 2
+    },
+    {
+      "id": "COL-5-05",
+      "title": "앤트로픽(ANT) 시총 2조달러 돌파, 12/21 나스닥100 편입",
+      "summary": "12/18 종가 155.07달러(+12.8%), 시총 약 2.07조달러(옵션·RSU 포함 기준). 나스닥100 편입 12/21, JPM 추정 패시브 매수 약 190억달러.",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "source": {
+        "name": "CNBC",
+        "type": "해외언론"
+      },
+      "published_at": "2026-12-19T05:00:00+09:00",
+      "category": "수급",
+      "keywords": [
+        "앤트로픽",
+        "나스닥100",
+        "지수편입",
+        "AI"
+      ],
+      "collector_opinion": "AI 낙관 심리 확산, 국내 AI 인프라(반도체·전력·서버) 관련주 동조 가능. 편입 후 차익실현 리스크.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-5-06",
+      "title": "퀄컴 글로벌 인력 감축 공식화, 알파웨이브 약 5% 감원",
+      "summary": "12/18 공시: 전사 감원 진행, 알파웨이브 약 5% 감축. FQ4 핸드셋 매출 -26%(51.4억달러), 메모리 가격 상승이 스마트폰 수요 압박. 데이터센터 매출 목표 FY27 50억달러.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/qualcomms-latest-layoffs-expose-bigger-132723689.html",
+      "source": {
+        "name": "Yahoo Finance",
+        "type": "해외언론"
+      },
+      "published_at": "2026-12-19T09:48:00+09:00",
+      "category": "산업",
+      "keywords": [
+        "퀄컴",
+        "감원",
+        "스마트폰",
+        "메모리가격",
+        "데이터센터"
+      ],
+      "collector_opinion": "메모리 가격 상승이 세트 수요를 누르는 신호. 스마트폰 부품주에 부담, 메모리는 가격 우호. [R2] 추가 독립 출처·원문 확인 못함, 1차 수집 상태 유지.",
+      "self_confidence": 5,
+      "round": 2
+    },
+    {
+      "id": "COL-5-07",
+      "title": "르네사스, 美 아라스 22.5억달러에 인수",
+      "summary": "12/18 르네사스가 GI파트너스로부터 PLM 소프트웨어 아라스를 22.5억달러(현금)에 인수 합의, 2027년 상반기 종료 예상. 아라스 2025년 매출 1.75억달러. 원화 환산액은 미확인.",
+      "url": "https://www.investing.com/news/company-news/renesas-to-buy-plm-software-firm-aras-for-225-billion-93CH-5094111",
+      "source": {
+        "name": "Investing.com",
+        "type": "해외언론"
+      },
+      "published_at": "2026-12-18T20:00:00+09:00",
+      "category": "산업",
+      "keywords": [
+        "르네사스",
+        "아라스",
+        "PLM",
+        "인수합병"
+      ],
+      "collector_opinion": "차량·산업용 반도체 업체의 소프트웨어 결합 흐름. 국내 직접 영향은 제한적. [R2] 추가 독립 출처·원문 확인 못함, 1차 수집 상태 유지.",
+      "self_confidence": 5,
+      "round": 2
+    },
+    {
+      "id": "COL-5-08",
+      "title": "트럼프, 미중 관세휴전 연장 시사, 엔비디아 추가 대중 수출 여지",
+      "summary": "휴전 시한 2027-01-10(알자지라·CP24/AP 12/10 보도로 재확인). 트럼프 12/10 연장 발언, 연장 기간·조건 미공개. 12/15 시진핑 회동·최첨단 제외 칩 수출 언급과 12/14 상원의원 4명 서한은 이번 재검색에서 미확인.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+      "source": {
+        "name": "Al Jazeera",
+        "type": "해외언론"
+      },
+      "published_at": "2026-12-19T10:24:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "미중무역",
+        "관세휴전",
+        "엔비디아",
+        "수출통제"
+      ],
+      "collector_opinion": "휴전 연장은 반도체·수출주에 중립~우호, 의회 압박은 불확실성. 방향성은 후속 발표 필요. [R2] 12/15 이후 로이터·AP 기사 미확보.",
+      "self_confidence": 5,
+      "round": 2
+    },
+    {
+      "id": "COL-5-09",
+      "title": "트럼프 \"무역적자 해결 못하면 주한미군 철수\" 발언",
+      "summary": "12/19 한미 정상회담 앞두고 무역적자·방위비 압박, 김정은과 내년 회동 가능성 언급. 한국 핵잠 질문엔 명확한 답변 회피. 백악관은 삼성·한화·현대차 투자 강조.",
+      "url": "https://www.yna.co.kr/view/AKR20261219014452071",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-19T10:16:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "주한미군",
+        "한미회담",
+        "무역적자",
+        "방산",
+        "조선"
+      ],
+      "collector_opinion": "국내 방산·조선·원전 관련 협력 기대와 정치 리스크 공존. 월요일 방산주 변동성 확대 가능.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-5-10",
+      "title": "뉴욕연은 총재 \"AI 붐 탓 인플레\", 추가 긴축 가능성 시사",
+      "summary": "12/19 보도. 미 10년물 4.98%(+0.16%p 내부지표). 11월 PCE는 12/23 발표 예정으로 시장 방향 변수.",
+      "url": "https://www.yna.co.kr/view/AKR20261219018400009",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-19T08:01:00+09:00",
+      "category": "거시",
+      "keywords": [
+        "연준",
+        "인플레이션",
+        "PCE",
+        "미국채",
+        "금리"
+      ],
+      "collector_opinion": "[부담당] 고금리 지속 우려는 성장주 밸류에이션 부담. PCE 발표 전까지 변동성 유의. [R2] 발언자는 윌리엄스 뉴욕연은 총재로 12/15 AI 인플레 발언 보도(roic.ai)와 부합. 10년물 4.98%는 외부 출처 미확인(digest 내부지표).",
+      "self_confidence": 5,
+      "round": 2
+    },
+    {
+      "id": "COL-5-11",
+      "title": "JP모건 내년 7월 PQC 전환 목표, 사이버보안주 급등",
+      "summary": "팔로알토 +4.59%, 클라우드플레어 등 사이버보안주 강세. AI 해킹 공포가 보안 투자 확대 기대로 연결.",
+      "url": "https://www.yna.co.kr/view/AKR20261219014800009",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-19T07:13:00+09:00",
+      "category": "산업",
+      "keywords": [
+        "사이버보안",
+        "PQC",
+        "팔로알토",
+        "JP모건"
+      ],
+      "collector_opinion": "국내 보안·양자암호 관련주 테마성 반응 가능, 지속성은 낮음. [R2] 추가 독립 출처·원문 확인 못함, 1차 수집 상태 유지.",
+      "self_confidence": 4,
+      "round": 2
+    },
+    {
+      "id": "COL-5-12",
+      "title": "국제유가 이틀 급등 후 혼조, 이란 호르무즈 제재 해제 시사",
+      "summary": "12/19 보도 브렌트유 90달러 선, 내부지표 WTI 81.05달러(-0.56%). 이란이 새해 맞아 호르무즈 불법 통항 선박 제재 해제 시사.",
+      "url": "https://www.yna.co.kr/view/AKR20261219007200072",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-19T05:51:00+09:00",
+      "category": "거시",
+      "keywords": [
+        "국제유가",
+        "브렌트유",
+        "호르무즈",
+        "이란"
+      ],
+      "collector_opinion": "[부담당] 유가 하락 전환 시 정유·항공 영향 엇갈림. 방향성 단정 어려움.",
+      "self_confidence": 4,
+      "round": 1
+    }
+  ]
+}

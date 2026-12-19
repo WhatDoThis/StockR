@@ -1,0 +1,1520 @@
+{
+  "team": "COL-6",
+  "window": [
+    "2026-12-18T10:40:20+09:00",
+    "2026-12-19T10:40:20+09:00"
+  ],
+  "count": 151,
+  "items": [
+    {
+      "title": "토스증권, 굿윌스토어에 2000만원·사무용품 기부",
+      "url": "https://www.hankyung.com/article/2026121883766",
+      "summary": "",
+      "published_at": "2026-12-18T10:52:02+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R001"
+    },
+    {
+      "title": "NH선물, 기업 고객 대상 '2027 연간전망 세미나' 열어",
+      "url": "https://www.hankyung.com/article/2026121883756",
+      "summary": "",
+      "published_at": "2026-12-18T10:52:23+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R002"
+    },
+    {
+      "title": "오른 반도체 팔고, 내린 로봇·화장품 샀다…초고수의 역발상 투자",
+      "url": "https://www.hankyung.com/article/202612188355i",
+      "summary": "",
+      "published_at": "2026-12-18T10:53:53+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R003"
+    },
+    {
+      "title": "현대건설, 업계 최초 도시정비 수주 15조 돌파…부천 중동역 사업 확보 - 데이터투자",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zcXQ1V2hGRlJkZjFWY0x3WGNyR1E5NUk5RDY2Ui1sSnB1aUdDbUl6STdjVDhrM1FhN3dOQmdNdDlZNzhTa2JRSlZxZVpDWTJEODBDQmZvc3ZoNWdqTGhFMm9xNG0tMkZ0bGs0ck9UN0dRcmM?oc=5",
+      "summary": "현대건설, 업계 최초 도시정비 수주 15조 돌파…부천 중동역 사업 확보  데이터투자",
+      "published_at": "2026-12-18T11:00:09+09:00",
+      "source_name": "데이터투자",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R004"
+    },
+    {
+      "title": "금요일만 되면 불안했던 개미들…코스피 '급락 징크스' 깨나",
+      "url": "https://www.hankyung.com/article/2026121884536",
+      "summary": "",
+      "published_at": "2026-12-18T11:03:28+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R005"
+    },
+    {
+      "title": "삼호개발, 계룡시 하수처리시설 설치사업 88억 원 수주…공사기간 2030년 1월까지 - 파이낸스투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FYldNQ1dxZXY1RzZNalNBUXFJRks5ajU0Q3g4ejRSQmxoZndjdWhGckwtQTdMczAyVU96Z0d3UUxlSW9lSlEwZ2xNci1RbThRSHQ3aTFyQmZONlpJZC1FYzEzZEdaMzJkLVIyRg?oc=5",
+      "summary": "삼호개발, 계룡시 하수처리시설 설치사업 88억 원 수주…공사기간 2030년 1월까지  파이낸스투데이",
+      "published_at": "2026-12-18T11:18:29+09:00",
+      "source_name": "파이낸스투데이",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R006"
+    },
+    {
+      "title": "대우건설, 파푸아뉴기니 LNG 생산설비 1조9702억원 공사 수주 - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKOW1VZFUyblZvVE05OUxXX29SWWQwX1lnWTdRZmdTazBMOS1zczE2N0RFa3FIbXI1U2s2Q2VSNXprVkN0WlpDcEstbkJlMlVYcDZhTTRYY242eHRYc0tlOWpuOUc3cDVPUTg4ZS15RXBGWnZURG11dnQxWQ?oc=5",
+      "summary": "대우건설, 파푸아뉴기니 LNG 생산설비 1조9702억원 공사 수주  디지털투데이",
+      "published_at": "2026-12-18T11:32:06+09:00",
+      "source_name": "디지털투데이",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R007"
+    },
+    {
+      "title": "세보엠이씨, 매출 5.27% 규모 기흥 배관공사 수주 - 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vSE01Zl91N2FHN2h4NnRPUTA2QW9ybXpzX05UZzFMVFk5YURpY01QcjZrN1ludHZuNVhuMkF3T1dmOWw4UG53M25Mdmw4QmxRUmppYXJrZTNSNmxOTEVXUy05bmdNWnFKZDVOV0c1YkZYUQ?oc=5",
+      "summary": "세보엠이씨, 매출 5.27% 규모 기흥 배관공사 수주  톱스타뉴스",
+      "published_at": "2026-12-18T11:33:23+09:00",
+      "source_name": "톱스타뉴스",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R008"
+    },
+    {
+      "title": "\"기본설계부터 본공사까지\"…대우건설, 파푸아뉴기니 LNG 핵심설비 수주 - 조세일보",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tN1pXMUpTTEV5M3M5WnBvVEtfWTZITUxZSXAtX2VKZGJJQS1hb1VRdWczYjc0UWhrR2VYMkd1VlFTb2pRaGN0ZDZmcXJ2MklmYTVldGVPakhDOU0zSHlB?oc=5",
+      "summary": "\"기본설계부터 본공사까지\"…대우건설, 파푸아뉴기니 LNG 핵심설비 수주  조세일보",
+      "published_at": "2026-12-18T11:35:30+09:00",
+      "source_name": "조세일보",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R009"
+    },
+    {
+      "title": "대우건설, 3조2천억원 규모 파푸아뉴기니 LNG 플랜트 수주 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XYVFyZWhZV3o0di1zQW5nbXluN2x2c3B0QlZadUhtVHhQSy1xbTdaTmY5WUNCR2J0V25LRmh1dm9lcWFIN01kZEp3Vk5oanVkczh4U2FJeFRXZUxRYUlteNIBeEFVX3lxTE9iZGFZWFVlNXRLb2c2Z2pCSHZzc21IbjBiLTlEZVVzRVVfS0pGR2NGc2RHMGFqVlczZFFJSklVTFA1MVlfcGgwaDJOZEZKcGptVHpfME15aXZNamkyTHV1djVDc1hNQWRFc1p2Z3dFdzBXNFNqUnhGdA?oc=5",
+      "summary": "대우건설, 3조2천억원 규모 파푸아뉴기니 LNG 플랜트 수주  뉴시스",
+      "published_at": "2026-12-18T11:39:32+09:00",
+      "source_name": "뉴시스",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R010"
+    },
+    {
+      "title": "대우건설, 3.2조원 규모 파푸아뉴기니 LNG 플랜트 수주 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdmpnTlM2X0E4Tlp1eW5JVjFYZXJYUk02VExqVEFzeURTckFIMDZoVnJYYWFJa0M3Z1JnVDhuVUFaUG9neEVvbG9lU1Q3X0Ewby1RT2x0V0JabHE2aHVOOFdmRkt4VFNXUU1hRzZPQl9lSWRidlJycDVRTHEyLWtkWnExVS1LVlp4?oc=5",
+      "summary": "대우건설, 3.2조원 규모 파푸아뉴기니 LNG 플랜트 수주  조선일보",
+      "published_at": "2026-12-18T11:44:23+09:00",
+      "source_name": "조선일보",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R011"
+    },
+    {
+      "title": "대우건설, 파푸아뉴기니서 3.2조 ‘잭팟’…LNG 플랜트 수주 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRUh5UWhta3hOWF81Ukk0NWNVdmFVQVpnNDV0Q2gzVGtFWVpBcGdRQkx3aHhWRDJTXzJIV2d3MnFVejFlTURlNEZ4OVFvUFJ5NFVvYjVoT01CNURxa29WLUJNaGhzQjh3QmRiSzRVUkhvY2Uyc0xjUXpkSFVJUV9YdA?oc=5",
+      "summary": "대우건설, 파푸아뉴기니서 3.2조 ‘잭팟’…LNG 플랜트 수주  이데일리",
+      "published_at": "2026-12-18T11:46:11+09:00",
+      "source_name": "이데일리",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R012"
+    },
+    {
+      "title": "“브이엠, 단기차입 99%·부채비율 5년래 최고…하반기 수주 ‘0건’ 절벽에 갇혔다” - 뉴스퀘스트",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3aUwyd3ZyWlFkVUFQNXlmMXVwX0Q1RldsUXBrN3hnRWFBSDlJMXNPYk51ZVRWUUlIVTNTOWN5MFVGVkQwTnJJczZwYTh3Rml2b015a2RDcGVBWWNjdGtOVFRsbXhKTTdrTU5DNkpFdw?oc=5",
+      "summary": "“브이엠, 단기차입 99%·부채비율 5년래 최고…하반기 수주 ‘0건’ 절벽에 갇혔다”  뉴스퀘스트",
+      "published_at": "2026-12-18T11:53:38+09:00",
+      "source_name": "뉴스퀘스트",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R013"
+    },
+    {
+      "title": "삼성물산, 싱가포르 1조8770억 가스발전소 수주…1GW급 단독 시공 - 뉴스웍스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TMnhWVEwzdVlUbnVscmtDU0xfN3lXdU5jU3JOcFRNQ0NhSHpBbm9PVHNGUi1KdFE4LXpoVHM0aG8xOXBKYm1TMVNKb1dyaGd2YUpQVWVybTJvSDZPcnNSRnhmSUdGbHFQTzhwU3JVY9IBc0FVX3lxTFBzZm9ZV0VNdjVmdlVXanZjMUZkQXBCTVN3NlpqQzJZZkZLN0NjV3BsSXFhX291QU90U2xoOURYckxKYWRmUGJDcnFLY0RHQ3lyd2FGT2VjNTlxSkNHZHBqdksxM3EwckthNlFpalB0bkVlLU0?oc=5",
+      "summary": "삼성물산, 싱가포르 1조8770억 가스발전소 수주…1GW급 단독 시공  뉴스웍스",
+      "published_at": "2026-12-18T12:17:15+09:00",
+      "source_name": "뉴스웍스",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R014"
+    },
+    {
+      "title": "대우건설, 파푸아뉴기니 LNG 플랜트 수주…3조2000억 원 규모 - 민주신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54VE1xaU1EbllzUTMyWlludW9mZ1k1UjVMTlhvR2VqSk5nRDViTlBhV19uai14NE5DdE54Vjh3U0dIMnJvazVOYkhSdGZfMWFEQl9YdlZLZUFBbUxQUkRRVFdmMzJaeEHSAWtBVV95cUxNNlNVbWdJb0pJcmQ2SlFuYVpQMDFqbi00R0RwZWEwNnZ5VmpXUDN1bllLb0xUSWRwVnhNWi1WRDFoOWFZT25GTjRnVlVDem42U3ZOTWIzMmZkWWpxektsSWhNa0hCUlA2aVlXOA?oc=5",
+      "summary": "대우건설, 파푸아뉴기니 LNG 플랜트 수주…3조2000억 원 규모  민주신문",
+      "published_at": "2026-12-18T12:51:51+09:00",
+      "source_name": "민주신문",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R015"
+    },
+    {
+      "title": "대우건설, 파푸아뉴기니서 3.2조원 규모 LNG 가스처리시설 수주 - 시사포커스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81RExGTnlUWVRPVUdDSTNmaE5hN1FiOG5YODNtVmxJdlZmX1FZNmRIOUJ3VmRLRXdtWkRmNnlHb3NTaU55Y1pJM0ZIaUJmQ25OOWw3a1JTX3dhX1R4WmRPRzVEaWZpaHJDMGZYUzV2RQ?oc=5",
+      "summary": "대우건설, 파푸아뉴기니서 3.2조원 규모 LNG 가스처리시설 수주  시사포커스",
+      "published_at": "2026-12-18T12:58:21+09:00",
+      "source_name": "시사포커스",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R016"
+    },
+    {
+      "title": "삼성물산, 싱가포르서 1.9조 가스복합화력발전소 단독 수주 [공시pick] - 조세일보",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FUUdlTnl3czF2UW1TejVnZXFRQUpjYVozOU96dDI0UXZlSllvTDZzbFV5SGswNDdSM1lkUE1qT3B3WWhaVjQ4TVpYOWQ1Zm93MHdFX0ZvcmNfejdfNkdB?oc=5",
+      "summary": "삼성물산, 싱가포르서 1.9조 가스복합화력발전소 단독 수주 [공시pick]  조세일보",
+      "published_at": "2026-12-18T13:03:15+09:00",
+      "source_name": "조세일보",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R017"
+    },
+    {
+      "title": "한화에어로스페이스, 63만 원대 거래 중 - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ESTB2Z002ZjJwOEVPOUdMQ3MxNGZFUks4S0VzTUhOcFdvb0JCUzZ2VF9YVXEtVGNkLUdmSHZZak9EZzI1WERGeS0wZw?oc=5",
+      "summary": "한화에어로스페이스, 63만 원대 거래 중  재경일보",
+      "published_at": "2026-12-18T13:13:05+09:00",
+      "source_name": "재경일보",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R018"
+    },
+    {
+      "title": "DL이앤씨, 7595억 중동역 사업 확보…올해 정비사업 수주 역대 최대 [공시pick] - 조세일보",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51aDB5dEdpYjcyYnBfaGNSc09VenVfd05RRmtJWGFOcXZIcU0xbk9ZcmNZOVZFZTd0WWNtVV9BYlRPVXdidG53ODFsUkhIaV9fakpNbExWNW9FUjZQNl84?oc=5",
+      "summary": "DL이앤씨, 7595억 중동역 사업 확보…올해 정비사업 수주 역대 최대 [공시pick]  조세일보",
+      "published_at": "2026-12-18T13:15:06+09:00",
+      "source_name": "조세일보",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R019"
+    },
+    {
+      "title": "M83, 드라마 VFX 추가 수주…계약액 69억원으로 확대 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nam04RDVLakNaTXlZTVN3dzZjWGVNYV9GRUk0SXQ3UHJtSHB1bmtBSTNhSTd6WTRidXNUNFJLekFmOG9FdDhNTHFPMkxGcy1OaTJnOTk5WC10dw?oc=5",
+      "summary": "M83, 드라마 VFX 추가 수주…계약액 69억원으로 확대  파이낸셜뉴스",
+      "published_at": "2026-12-18T13:36:49+09:00",
+      "source_name": "파이낸셜뉴스",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R020"
+    },
+    {
+      "title": "SBTi 넷제로 표준 2.0, 감축목표 미달해도 대응 조치 인정…장벽·조치는 매년 공시해야 - 임팩트온",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1obHRJYVhDNXU2U1dMRVlNdGRhTm1GYU84enVHZWxvVEU0UHk2ZmdIV2lSdnpqS3lMcUQ0SXZzM2o2NWlBNHdOOW1GX3VUSnFCRVZFQi1EUGgzam15TXBadzBIak91VUlLcVE?oc=5",
+      "summary": "SBTi 넷제로 표준 2.0, 감축목표 미달해도 대응 조치 인정…장벽·조치는 매년 공시해야  임팩트온",
+      "published_at": "2026-12-18T13:39:06+09:00",
+      "source_name": "임팩트온",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R021"
+    },
+    {
+      "title": "현대건설, 도시정비 수주 15조 돌파 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sX3BHVTNHRm9mMXNrVjVjZmhkaTRWV05INEF3UWdEbFUycW50ZkN4MzR4eDBlQUlKSldOTE5pWW45aUVCeGxsVGFyMHdnOW9HM0VmZnNoX3FSQjZMT3dEWDhFaGRjQmRHdmlN0gFvQVVfeXFMUGczRGx3Wmk4QXJKQlNkczVaRlQ0TGpyaHVUMUx4dDh2NC1zWnQzeE1UeE10YmdDRXFlZVByS2xGY2JKQmRpTjgzcWktQVFxd2JueUJKWEduQzZqOEVubl9waFJVdFZQcUhQbkRnVjc0?oc=5",
+      "summary": "현대건설, 도시정비 수주 15조 돌파  한스경제",
+      "published_at": "2026-12-18T13:46:07+09:00",
+      "source_name": "한스경제",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R022"
+    },
+    {
+      "title": "[뉴스후] 로이터가 철회한 KLM 보도…항공사 기후공시, 고객제도와 감축 실적을 구분해야 - 데일리연합",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6STFXekNLS2FmMjJKNFFXQWk1UWI3aTAxVjE1dF9UUGh6bWk0OHV5MlduaF9Fb3piSTBfb1E0NF9LZVJOV3pvZzZmcXFRQUdSWHh1Uk5HVkZUNnc?oc=5",
+      "summary": "[뉴스후] 로이터가 철회한 KLM 보도…항공사 기후공시, 고객제도와 감축 실적을 구분해야  데일리연합",
+      "published_at": "2026-12-18T13:50:02+09:00",
+      "source_name": "데일리연합",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R023"
+    },
+    {
+      "title": "DL이앤씨, 부천서 7595억 수주…연간 정비사업 5조 육박 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tdWVzRnVJcFMwV09QMlhCcWN3bjQ4cTVVcE9ROHdEYUVtMVFTUU9OTHFudHduUW95TDlUZDZCNldQRERMRk9UeC1ORUVvR3N0NkNMcExMdnlmZWJ4Zzk3czFXLTVmZTAtbF9Z0gFvQVVfeXFMTkRIRW1wZXZ3Z01UaUNlcmdLaWhIOHpuYUs1b2UyMF93djNiY09hbmtVVWxPVTluaTdxMENqOFYwM0d6VldSQmVlZzRNdUU5MUw4YndmT1dOZXFWemNtYXplVVk1RnJpYjUtOGc5MnQw?oc=5",
+      "summary": "DL이앤씨, 부천서 7595억 수주…연간 정비사업 5조 육박  한스경제",
+      "published_at": "2026-12-18T13:55:27+09:00",
+      "source_name": "한스경제",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R024"
+    },
+    {
+      "title": "대우건설, 파푸아서 LNG 플랜트 3조2169억 수주…4년 만에 본계약 - 뉴스웍스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YY1RLdnBxRm5ubHp2dWtzRHZIZ1JZUklKamJqTUtUUDNMT2dKUV9iWTBhN3l3a0s1SE1uZXBTSWhLWU1NSkxXcTczRmx3d1Fkbk9TaFU3RXVIV3k3b3JsTDF2SmxUWUdLckozaTdra9IBc0FVX3lxTE1ZZ1M0aGhlYTVVMjBUSjRtRkhTTUZYbDJwcEVzZGp2aExpQ25YYUxFQ2VQQ3VLSVVFOV9WQlRfT1NBdlMwRFE3bjFNZVVLVV9ocXhMWmFmdU9zVVpOX0ZPZlAxTkRPTEhjcXNPM21zUkhnZnc?oc=5",
+      "summary": "대우건설, 파푸아서 LNG 플랜트 3조2169억 수주…4년 만에 본계약  뉴스웍스",
+      "published_at": "2026-12-18T14:05:13+09:00",
+      "source_name": "뉴스웍스",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R025"
+    },
+    {
+      "title": "계룡건설산업, 남양주왕숙 아파트 공사 959억 원 수주… LH와 계약 - 파이낸스투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CMXVWVVpTRDZyeUZSSVhsRGtiTlpiYTN0MDExVVJPU2dTdWhoOVI5OXJ5dDRSVDZ6Q2R1eGhRWFd3UzBZLWpVMjNzeDJJbVVBcWNCd2hIU2tHblBzbWplc1ZfTkVqaGtZY2c2RQ?oc=5",
+      "summary": "계룡건설산업, 남양주왕숙 아파트 공사 959억 원 수주… LH와 계약  파이낸스투데이",
+      "published_at": "2026-12-18T14:09:51+09:00",
+      "source_name": "파이낸스투데이",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R026"
+    },
+    {
+      "title": "토큰증권(STO)으로 누가 돈을 벌까? [조윤남의 사이클투자]",
+      "url": "https://www.hankyung.com/article/202612176823i",
+      "summary": "",
+      "published_at": "2026-12-18T14:10:10+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R027"
+    },
+    {
+      "title": "대우건설, 1.97조 파푸아 LNG 공급 계약 체결 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tR3daNGo3QTR1UXRtdG9VUGFndnZENDd0VEV4NnViR2VEUkpLemM2Qk0wVzRtcWxTd1NrbVE2eUY2SldxRy1wYmoycEtJZHJfQkZaaWc1X29EcUh4ZEdzOXNtaklYVzluX1IyLdIBb0FVX3lxTE4tRUNjTlBJSWgwZDZ6TjZVazBpNDdTVG9YUmVkSU1IYk04dGk5dEFiX2prM0FYOHpsTVZCVGhhX0V2aVpUYndSdGw0Y1VMZEpKUXFlWE0wVURLNG54Y0tMb280ZkFXNm9nTTFKdUlNOA?oc=5",
+      "summary": "대우건설, 1.97조 파푸아 LNG 공급 계약 체결  한스경제",
+      "published_at": "2026-12-18T14:12:29+09:00",
+      "source_name": "한스경제",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R028"
+    },
+    {
+      "title": "삼성물산, 세노코 2.6조 발전 투자 중 1.9조 단독 수주 - 센트럴경제",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LZjlBR0pUbTUwcUdfMlBXRzRYb2VHc3B0aVlZODJKakpDbXVneU01bFlvU1NoZHMzLTRJMHBZV0lKbzNFY2hlb2REbkhyZGVVakVKZmpEY1ZldDJ3NVkyQXVxSF9ib2fSAWpBVV95cUxPTlh4U3JyckxyMzFvd25mSzBiZm5HWHhkUlJSYzNxdllKOFFzVGpJZWNEMW1sX2h1R1RuX0h4YndvTDJ5dlo4UlFSU2k0eUtidkdMUnFOMkFKNUxsalBMdjdxU1F2MERONHBR?oc=5",
+      "summary": "삼성물산, 세노코 2.6조 발전 투자 중 1.9조 단독 수주  센트럴경제",
+      "published_at": "2026-12-18T14:12:41+09:00",
+      "source_name": "센트럴경제",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R029"
+    },
+    {
+      "title": "\"알투스, 캔톤 재단 회원사 합류…기관용 블록체인 논의 참여\"",
+      "url": "https://www.hankyung.com/article/2026121888436",
+      "summary": "",
+      "published_at": "2026-12-18T14:14:07+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R030"
+    },
+    {
+      "title": "바로팜 자회사 비알피랩스, 영업사원 신입 채용",
+      "url": "https://www.hankyung.com/article/2026121888787",
+      "summary": "",
+      "published_at": "2026-12-18T14:21:14+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R031"
+    },
+    {
+      "title": "타이거리서치 \"금융사 블록체인 도입, 협력 기관·규제 검토부터\"",
+      "url": "https://www.hankyung.com/article/2026121888636",
+      "summary": "",
+      "published_at": "2026-12-18T14:24:01+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R032"
+    },
+    {
+      "title": "계룡건설산업, LH 남양주왕숙 S-8BL 아파트 건설공사 959억7079만원 수주 - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4V0QwQXUtUlZNdzdNdDluOVNoQ0tzVDM2MW5hektMZDFMWVpWdVdVaWN6V1R4d3ZpYndyaDBmMUhOZHhLLVU3bFRtMWw2WlkxRXpIYVl5SHRMQno0cXNEN0g2amdvTGt5SG0zSzBYUTRyQ2ZGSFZLWjBtaw?oc=5",
+      "summary": "계룡건설산업, LH 남양주왕숙 S-8BL 아파트 건설공사 959억7079만원 수주  디지털투데이",
+      "published_at": "2026-12-18T14:32:02+09:00",
+      "source_name": "디지털투데이",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R033"
+    },
+    {
+      "title": "삼성바이오로직스, 연말 수주 낭보…795억 추가 계약 확보 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lZXFJZWhYbjE2UlY2WHF3Yl9NZTJRbXRBbWxjcUVDMVBqSjlXaldhQm5RV1dzRHl2ZjNFUDhONVUwUTBaUFQzWEdnR29wel9TWmtma1V0WWpWMG1WODdIb0hZSWlyRVBUTElj0gFvQVVfeXFMT2o1ajVidzJlb1JIckdwQl9WT2cwaHJpMXFtNFR3QmdwN2ZFNU1ld3ZxUU9DUjR0Mm5DNnFob24wd25Cck1tdFk2djdrMnJrQXRveGhOQWdBMEg5X3BQSUVhZU44UjFUZ1k3VnNOaHRn?oc=5",
+      "summary": "삼성바이오로직스, 연말 수주 낭보…795억 추가 계약 확보  한스경제",
+      "published_at": "2026-12-18T14:33:47+09:00",
+      "source_name": "한스경제",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R034"
+    },
+    {
+      "title": "美 반도체 랠리 못 따라가는 코스피…오늘밤 역대 최대 옵션만기 [오후시황]",
+      "url": "https://www.hankyung.com/article/202612188899i",
+      "summary": "",
+      "published_at": "2026-12-18T14:44:34+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R035"
+    },
+    {
+      "title": "한 달 새 46% 뛴 노타…국산 AI 확산에 내년 매출 두 배 전망",
+      "url": "https://www.hankyung.com/article/202612188942i",
+      "summary": "",
+      "published_at": "2026-12-18T14:45:17+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R036"
+    },
+    {
+      "title": "HS화성, 안산장상 아파트 공사 760억 원 수주…매출액 대비 11.5% - 파이낸스투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kRnBiYVg1cnpjZE9STkRiUVFTdnljYWlZUGJHQUZsMUFwbDBSZ3V6S3dwM08xdTNocFdRRl9tMmFGQURuWm1JNHJvZXRsUmk5OElVcjF1cUd1aDdRNUF0VTVvVF9PR091enhLXw?oc=5",
+      "summary": "HS화성, 안산장상 아파트 공사 760억 원 수주…매출액 대비 11.5%  파이낸스투데이",
+      "published_at": "2026-12-18T14:55:42+09:00",
+      "source_name": "파이낸스투데이",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R037"
+    },
+    {
+      "title": "마이크론, 예상 웃도는 실적에도 시간외거래 6%대 급락 - 데이터투자",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OSVRTQXUxVlgtczVCRkFuNV94ZUJ4WkFlVHZWOE11ck5CcnppWnVCcjZBellWUXhaTjEwOE9kc09tZ1V1WDczdjhrWWxQb0tnb1lPYnBUVFZadlAySDV4cmlpWjBZNVZTS1UxSEtSeFF0eHc?oc=5",
+      "summary": "마이크론, 예상 웃도는 실적에도 시간외거래 6%대 급락  데이터투자",
+      "published_at": "2026-12-18T14:56:30+09:00",
+      "source_name": "데이터투자",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R038"
+    },
+    {
+      "title": "계룡건설, 960억 규모 남양주왕숙 아파트 건설공사 수주 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hR2Q3WExPdHg0X2dWbE11UzgtbTA3bW94d3Y3Y212bGQza3U3T3JwTmJKaW1SaUUzeHFNOS1nOFlTeGJWTHc4ODFYbC1ZWDlua0FXaEprbWFPUmFYNFJWcEx2T1dpMlhfUTZ30gFvQVVfeXFMTWpnVzVfRF9PNlhYaVByS2YtbU9CMVRESXk2Ym4zNHlJam1OSElHaGVfQzVrb3lXNWJwSWtQREVIY29jY2RJeWozR1FfYjlXOHdEdXdmNUNQaHgzU3NhRVFMNlozVVZ4RkJ6eThtTGJ3?oc=5",
+      "summary": "계룡건설, 960억 규모 남양주왕숙 아파트 건설공사 수주  한스경제",
+      "published_at": "2026-12-18T15:06:59+09:00",
+      "source_name": "한스경제",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R039"
+    },
+    {
+      "title": "HS화성, 760억7742만원 규모 안산장상 아파트 건설공사 수주 - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92RE1PUF95cTFRenc4SnRNdkdjWENMS1owZ0tqOVFFY0pNejVja3daakVlZUR2RzRraVVtNGhhN2lLRng3aE1TYkZIVk9oVDBiYkl4WFg0WW1wSTVrQmtMaWJDVGJ0d0FVMkFKRFhPXzZyMjJPNkFBaXlDbw?oc=5",
+      "summary": "HS화성, 760억7742만원 규모 안산장상 아파트 건설공사 수주  디지털투데이",
+      "published_at": "2026-12-18T15:11:03+09:00",
+      "source_name": "디지털투데이",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R040"
+    },
+    {
+      "title": "삼호개발, 계룡시와 88억 규모 하수처리시설 공사 수주 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SVlVJUGZGaXhsZFVHQkxjR1ViVWdkNjNQYmMyeEo2QUNSdGJOWEEtR0xfMm5LZ1Vvaktuak12TlpjTFl1bzA0NkNRakJLN20yU1BsWXhYOTE4VldiVUhPZ3B2ZGpkQWRsbmdIc0tmSdIBb0FVX3lxTE9SVlVJUGZGaXhsZFVHQkxjR1ViVWdkNjNQYmMyeEo2QUNSdGJOWEEtR0xfMm5LZ1Vvaktuak12TlpjTFl1bzA0NkNRakJLN20yU1BsWXhYOTE4VldiVUhPZ3B2ZGpkQWRsbmdIc0tmSQ?oc=5",
+      "summary": "삼호개발, 계룡시와 88억 규모 하수처리시설 공사 수주  한스경제",
+      "published_at": "2026-12-18T15:18:54+09:00",
+      "source_name": "한스경제",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R041"
+    },
+    {
+      "title": "현대건설, Papua LNG Downstream Project 공사수주 계약 체결 - 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mV3MzY204dUN2cUpkRTB1clhNN0ttdmpzUFY2TEtjMWY1WXlkX1RnbXFaNThwTXQ0Q0FZZ2JKaWU3X1dSREtlRFkzeGdnQzlmSXRhNDRpZ0lnRkxEZlNuQTNhQURqeEFCVm9nS3lLOGdvQQ?oc=5",
+      "summary": "현대건설, Papua LNG Downstream Project 공사수주 계약 체결  톱스타뉴스",
+      "published_at": "2026-12-18T15:29:44+09:00",
+      "source_name": "톱스타뉴스",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R042"
+    },
+    {
+      "title": "[표] 투자자별 매매동향(18일)",
+      "url": "https://www.yna.co.kr/view/AKR20261218124600008",
+      "summary": "(단위:억원)",
+      "published_at": "2026-12-18T15:37:26+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R043"
+    },
+    {
+      "title": "[특징주] 다비오, 코스닥 신규 상장일 180% 급등(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261218038651008",
+      "summary": "(서울=연합뉴스) 임은진 기자 = 다비오[0012G0]가 코스닥 시장 신규 상장일인 18일 주가가 공모가 대비 3배 가까이 상승했다.",
+      "published_at": "2026-12-18T15:39:44+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R044"
+    },
+    {
+      "title": "SK네트웍스 \"에프에스케이엘앤에스 주식 1천280억원에 취득\"",
+      "url": "https://www.yna.co.kr/view/AKR20261218125800008",
+      "summary": "(서울=연합뉴스) 코스피 상장사 SK네트웍스[001740]는 화물운송 주선업 및 물류 컨설팅사업 계열사 에프에스케이엘앤에스의 주식 402만6천2...",
+      "published_at": "2026-12-18T15:41:38+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R045"
+    },
+    {
+      "title": "2027~2028년, 저평가 주식의 시대가 온다",
+      "url": "https://www.hankyung.com/article/202612176901i",
+      "summary": "",
+      "published_at": "2026-12-18T15:44:29+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R046"
+    },
+    {
+      "title": "[특징주] 현대모비스, 대규모 주식매수청구에도 분할결정에 5.6%↑(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261218106951008",
+      "summary": "(서울=연합뉴스) 임은진 기자 = 현대모비스[012330]가 18일 램프 사업부를 예정대로 분할하기로 했다는 소식에 5% 넘게 올랐다.",
+      "published_at": "2026-12-18T15:45:17+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R047"
+    },
+    {
+      "title": "[이 공시 왜 떴을까] ‘공시 번복’ 휴림에이텍, 벌점은 피했다 - 시사위크",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hcXY1bUlzNFpCR0FfN19yYkZnUFdUMDlIaFNoUWdwNzE5ZXA5Y1RxN21qTUVidnc2b21zbkhLT2dHWjVCUHRCOXYzSlpNbXp3ODJVd0I4UFBLSExNOFhyVl9qVEpCMmRpSllN0gFvQVVfeXFMTWtKN2tTMDJzNnlDd3RPVjhFWGFPSU42dmNuY0l5VGZuRnhYalZxZVhyUnpVTG5QaVZjVmJkeTVrY0VjMUFITm5kUld2VFpfSGpqM0FsOEl6dVZEX2lwMFYzVy1qX29IUHJ4MjNsaFJz?oc=5",
+      "summary": "[이 공시 왜 떴을까] ‘공시 번복’ 휴림에이텍, 벌점은 피했다  시사위크",
+      "published_at": "2026-12-18T15:45:26+09:00",
+      "source_name": "시사위크",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R048"
+    },
+    {
+      "title": "[특징주] 페루 잠수함 건조·한미정상회담 기대…조선주, 강세 마감(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261218045951008",
+      "summary": "(서울=연합뉴스) 김유아 기자 = HD현대중공업[329180]이 페루에서의 2조원대 잠수함 공동 건조 사업에 나선다는 소식 등에 힘입어 18일 ...",
+      "published_at": "2026-12-18T15:46:36+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R049"
+    },
+    {
+      "title": "[표] 거래소 기관 순매수도 상위종목(18일)",
+      "url": "https://www.yna.co.kr/view/AKR20261218127000008",
+      "summary": "(단위:억원, 만주)",
+      "published_at": "2026-12-18T15:46:51+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R050"
+    },
+    {
+      "title": "[표] 거래소 외국인 순매수도 상위종목(18일)",
+      "url": "https://www.yna.co.kr/view/AKR20261218127300008",
+      "summary": "(단위:억원, 만주)",
+      "published_at": "2026-12-18T15:47:06+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R051"
+    },
+    {
+      "title": "[표] 코스닥 기관 순매수도 상위종목(18일)",
+      "url": "https://www.yna.co.kr/view/AKR20261218127200008",
+      "summary": "(단위:만원, 주)",
+      "published_at": "2026-12-18T15:47:16+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R052"
+    },
+    {
+      "title": "[표] 코스닥 외국인 순매수도 상위종목(18일)",
+      "url": "https://www.yna.co.kr/view/AKR20261218127100008",
+      "summary": "(단위:만원, 주)",
+      "published_at": "2026-12-18T15:47:26+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R053"
+    },
+    {
+      "title": "엠오티, 37억원 배터리 부품 자동화 설비 수주 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vRkRKLWhUNUdVY2xTaU1UT1dlSms4SDM3UldBM3RTLWZLNW1aNjQ0SkhZZjFjX2dSb04zS2otd09EMnZHZXZvOUoyR3lRdG56R25ZSnk4dktVVkZmNHgzMHZGbUZXLU5fUEQyc9IBb0FVX3lxTFBTS1J0d0lwSUdfdDE3QUdlRXNWVElYVWtfS19DX3FST0xoLVpscHBaREpTQXVDZldsenhnVUxRa0ZwMUJ1X2NKOEhSalIyeTI5LWJSMmFrVzRoSHBDZlpHLWxMZTJjMzZzRjlRUDNSSQ?oc=5",
+      "summary": "엠오티, 37억원 배터리 부품 자동화 설비 수주  한스경제",
+      "published_at": "2026-12-18T15:49:43+09:00",
+      "source_name": "한스경제",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R054"
+    },
+    {
+      "title": "마이크론發 악재에…'롤러코스터' 탄 코스피 약보합 마감",
+      "url": "https://www.hankyung.com/article/2026121891926",
+      "summary": "",
+      "published_at": "2026-12-18T15:51:01+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R055"
+    },
+    {
+      "title": "페루와 손잡고 美 마스가 기대까지… 조선주 '불기둥'",
+      "url": "https://www.hankyung.com/article/202612188886i",
+      "summary": "",
+      "published_at": "2026-12-18T15:51:28+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R056"
+    },
+    {
+      "title": "삼전, 마이크론 '셀온' 영향속 소폭 하락…SK하이닉스는 강보합(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261218044051008",
+      "summary": "(서울=연합뉴스) 황철환 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 18일 보합권에서 등락을 거듭하다 정규장 거래를 마무리했...",
+      "published_at": "2026-12-18T15:53:03+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R057"
+    },
+    {
+      "title": "[특징주] 비만치료제 기술이전 기대감?…관련 제약·바이오주 강세 마감(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261218074951008",
+      "summary": "(서울=연합뉴스) 조현영 기자 = 비만치료제 후보물질에 대한 기술이전 기대감이 높아지면서 18일 관련 주식이 강세 마감했다.",
+      "published_at": "2026-12-18T16:00:43+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R058"
+    },
+    {
+      "title": "미 증시 반등에도 힘 못받은 코스피…마이크론 '셀 온'에 상승 탄력 꺾였다",
+      "url": "https://www.hankyung.com/article/202612189199i",
+      "summary": "",
+      "published_at": "2026-12-18T16:03:55+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R059"
+    },
+    {
+      "title": "원/달러 환율, 달러 약세에 이틀째 하락…1,338.1원",
+      "url": "https://www.yna.co.kr/view/AKR20261218132100002",
+      "summary": "(서울=연합뉴스) 이도흔 기자 = 원/달러 환율이 18일 유럽과 일본의 금리 인상에 따른 달러화 약세 영향으로 이틀 연속 하락해 1,330원대로...",
+      "published_at": "2026-12-18T16:06:54+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R060"
+    },
+    {
+      "title": "코스피, 보합권 등락하다 0.06%↓…사흘만에 하락 마감(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261218124951008",
+      "summary": "(서울=연합뉴스) 곽윤아 기자 = 코스피가 18일 소폭 하락해 5,150선에서 마감했다.",
+      "published_at": "2026-12-18T16:09:40+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R061"
+    },
+    {
+      "title": "'국내 AI 데이터센터 투자' 등 ETF 8종, 오는 22일 신규 상장",
+      "url": "https://www.yna.co.kr/view/AKR20261218134400008",
+      "summary": "(서울=연합뉴스) 임은진 기자 = 한국거래소는 KB, 삼성, IBK, 흥국[010240], 한화, 미래에셋, 삼성액티브, 유리자산운용의 상장지수...",
+      "published_at": "2026-12-18T16:10:59+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R062"
+    },
+    {
+      "title": "[마감 시황] 코스피, 마이크론 실적 경계에 '롤러코스터'…0.06% 내린 5,150.48 - 데이터투자",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tc1hhNV9wVjF2NVpKWjRlYVBxMjlkMFhpeE1WVlcxZVhacFJlaHhWYWVzYW5HN1dhNjlUYktvbEVtYVdKRFhxUVItRXQwb3VkNTctc1RhNFZCWjh3ZGxkZ3VzZThzUmJsR3RaQUxBS1pPa2s?oc=5",
+      "summary": "[마감 시황] 코스피, 마이크론 실적 경계에 '롤러코스터'…0.06% 내린 5,150.48  데이터투자",
+      "published_at": "2026-12-18T16:17:22+09:00",
+      "source_name": "데이터투자",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R063"
+    },
+    {
+      "title": "KCC건설, 하계5단지 재정비사업 3,479억 원 수주…최근 매출의 18.98% - 파이낸스투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWTDRWWHVpZU9XR0lEZnBlR3JCTjFYc0RCUVhNMFo2OHAtSjZfaFQ2QWt6cG1MazhWTXB5OTlDSEpDd2tkS21PZ3NpNFRLN0pfeXMzZjFCblBzNTFqNUZHUDZBRmJUU0ZDRHhuUA?oc=5",
+      "summary": "KCC건설, 하계5단지 재정비사업 3,479억 원 수주…최근 매출의 18.98%  파이낸스투데이",
+      "published_at": "2026-12-18T16:17:31+09:00",
+      "source_name": "파이낸스투데이",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R064"
+    },
+    {
+      "title": "삼성E&A 50% 뛸 때 대우건설 40% 뚝…건설株 희비 가른 반도체",
+      "url": "https://www.hankyung.com/article/202612189086i",
+      "summary": "",
+      "published_at": "2026-12-18T16:17:43+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R065"
+    },
+    {
+      "title": "대신증권 \"코스피 산타랠리, 수출·미 물가에 달렸다\" - 세이프머니",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10TmNaZ3IzV2tWeHNDZUI5TlhYU3hDVkdYZTZ5cUU2dWx2U3RHZTZDNm01c3NlWlZGTDI5US1SYU8yNHRfSTFUTlJTR1lpV0pkczlUVXMtZjZXNG5aM2lOOEg0Vm5IclFQUjNqWDNR?oc=5",
+      "summary": "대신증권 \"코스피 산타랠리, 수출·미 물가에 달렸다\"  세이프머니",
+      "published_at": "2026-12-18T16:20:10+09:00",
+      "source_name": "세이프머니",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R066"
+    },
+    {
+      "title": "KCC건설, 매출 18.98% 규모 하계5단지 재정비 아파트 공사 수주 - 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42WE9ISl9nYVhERjRCV3Y0OUtoY0hrTWticElyckZTa2R1bzN4eGItcFNnQ2U0YW1pMlpoMEgwS1Y5ajh0UlVkbFNQU0Vid01HNEZ4X3lOMkJRQ1RoNy1HVXBzcWtYdWkyMjItSTlIVnVLZw?oc=5",
+      "summary": "KCC건설, 매출 18.98% 규모 하계5단지 재정비 아파트 공사 수주  톱스타뉴스",
+      "published_at": "2026-12-18T16:20:59+09:00",
+      "source_name": "톱스타뉴스",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R067"
+    },
+    {
+      "title": "[12월 18일 주요공시] DL이앤씨, 7595억원 복합사업 추진 - 데이터포커스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXLU1KSnNQUGphd2hGX0NXd01MNDJZM0tKTjlLLVhYcXQ3UzVwX3JvX3VRZTBrMDRMckVxdUgwcWtucEplanh4OVlEMGhRbHFoZERvZ25xN0Itb0p6ZThKcFpkd08tdWdWbmx2aA?oc=5",
+      "summary": "[12월 18일 주요공시] DL이앤씨, 7595억원 복합사업 추진  데이터포커스",
+      "published_at": "2026-12-18T16:23:08+09:00",
+      "source_name": "데이터포커스",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R068"
+    },
+    {
+      "title": "SK스퀘어, FSK L&S 지분 768억원에 SK네트웍스 매각",
+      "url": "https://www.yna.co.kr/view/AKR20261218135400017",
+      "summary": "(서울=연합뉴스) 오지은 기자 = SK스퀘어[402340]가 보유 중인 계열사 FSK L&S 지분 전량을 SK네트웍스[001740]에 매...",
+      "published_at": "2026-12-18T16:24:31+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R069"
+    },
+    {
+      "title": "한국항공우주, 2339억원 규모 B787 엔진 장착 구조물 추가 수주 계약 - 데이터투자",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WcEFSTlp3cWlmMy0yQnVodVRKZncxbVFESzBJSkZJSE80RFZHaHd0YWZ5QlpXelVRMWVqSGhWb1lQOTRMUnBxdGk2bUtDanB0SHZORWdTOUM2VlZLZU56dEJ3cVZRSzN4bDhGRzFQUXI0a1E?oc=5",
+      "summary": "한국항공우주, 2339억원 규모 B787 엔진 장착 구조물 추가 수주 계약  데이터투자",
+      "published_at": "2026-12-18T16:27:49+09:00",
+      "source_name": "데이터투자",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R070"
+    },
+    {
+      "title": "로봇주로 변신한 현대모비스, 기아 시총 추격…현대차그룹 2위 다지나",
+      "url": "https://www.hankyung.com/article/202612189251i",
+      "summary": "",
+      "published_at": "2026-12-18T16:29:01+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R071"
+    },
+    {
+      "title": "[표] 코스피 지수선물·옵션 시세표(18일)-1",
+      "url": "https://www.yna.co.kr/view/AKR20261218139000008",
+      "summary": "◇주가지수선물 \n(단위:포인트,계약)",
+      "published_at": "2026-12-18T16:30:40+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R072"
+    },
+    {
+      "title": "[표] 코스피 지수선물·옵션 시세표(18일)-2",
+      "url": "https://www.yna.co.kr/view/AKR20261218138900008",
+      "summary": "◇개별주식선물(기초자산 기준 시총 상위 100개) \n(단위:원,계약)",
+      "published_at": "2026-12-18T16:31:19+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R073"
+    },
+    {
+      "title": "[표] 코스피 지수선물·옵션 시세표(18일)-3",
+      "url": "https://www.yna.co.kr/view/AKR20261218138800008",
+      "summary": "◇주가지수옵션 \n(C:콜옵션,P:풋옵션) \n(단위:포인트,계약)",
+      "published_at": "2026-12-18T16:31:40+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R074"
+    },
+    {
+      "title": "[마감시황] 힘빠진 반도체에 코스피 약보합...조선·건설·바이오 강세 마감",
+      "url": "https://www.hankyung.com/article/202612189220i",
+      "summary": "",
+      "published_at": "2026-12-18T16:32:02+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R075"
+    },
+    {
+      "title": "반등장 주도주, 7번 중 6번 바뀌었다…삼전·하닉 대신 주목할 업종은",
+      "url": "https://www.hankyung.com/article/202612188957i",
+      "summary": "",
+      "published_at": "2026-12-18T16:34:26+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R076"
+    },
+    {
+      "title": "F&F, 테일러메이드 우선매수권 행사 않기로…1조원대 회수 전망(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261218117551030",
+      "summary": "(서울=연합뉴스) 박예나 기자 = 패션기업 F&F[383220]는 글로벌 골프용품 브랜드 테일러메이드 인수와 관련해 우선매수권을 행사하지...",
+      "published_at": "2026-12-18T16:36:31+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R077"
+    },
+    {
+      "title": "현대건설, 2.1兆 파푸아뉴기니 LNG 플랜트 공사 수주 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb2FJbVhFWWo3SUhXLTNGbVNPUTNkMDB6WXlzQV80NVVSOXM4cXhaeV9leG45U09qQWxqOWNMeFBtRTU4a0tfT0hZUEUxX1hrRXBZaEw1ODlrdm9yNk92NjNwT1JPSWhzb0hoS3RuWkFkQXBBMHBXc1VtOG9qOFhUZg?oc=5",
+      "summary": "현대건설, 2.1兆 파푸아뉴기니 LNG 플랜트 공사 수주  이데일리",
+      "published_at": "2026-12-18T16:38:02+09:00",
+      "source_name": "이데일리",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R078"
+    },
+    {
+      "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 18일)",
+      "url": "https://www.hankyung.com/article/202612189298i",
+      "summary": "",
+      "published_at": "2026-12-18T16:39:48+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R079"
+    },
+    {
+      "title": "국고채 금리 일제히 상승…3년물 연 3.543%",
+      "url": "https://www.yna.co.kr/view/AKR20261218142500008",
+      "summary": "(서울=연합뉴스) 18일 국고채 금리가 일제히 상승했다.",
+      "published_at": "2026-12-18T16:40:34+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R080"
+    },
+    {
+      "title": "동진쎄미켐 \"종속회사 혜주동진쎄미켐전자재료에 766억원 출자\"",
+      "url": "https://www.yna.co.kr/view/AKR20261218142700008",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 동진쎄미켐[005290]은 디스플레이 전자재료 해외종속회사 혜주동진쎄미켐전자재료에 약 766억원을 출자한다고 1...",
+      "published_at": "2026-12-18T16:40:57+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R081"
+    },
+    {
+      "title": "국고채 금리 일제히 상승…외인 국채선물 매도 지속(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261218142551008",
+      "summary": "(서울=연합뉴스) 강수지 기자 = 18일 국고채 금리는 일제히 상승했다.",
+      "published_at": "2026-12-18T16:45:16+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R082"
+    },
+    {
+      "title": "[인사] LS증권",
+      "url": "https://www.yna.co.kr/view/AKR20261218144000008",
+      "summary": "□ 승진",
+      "published_at": "2026-12-18T16:46:30+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R083"
+    },
+    {
+      "title": "\"中, 후티에 홍해 안전 보장받고 무기부품 유입 묵인\"",
+      "url": "https://www.yna.co.kr/view/AKR20261218130800009",
+      "summary": "(서울=연합뉴스) 설원태 기자 = 중국이 유조선의 홍해 안전 통항을 보장받는 대가로 예멘의 친이란 반군 후티에 무기부품 공급을 묵인했다는 의혹이...",
+      "published_at": "2026-12-18T16:48:54+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R084"
+    },
+    {
+      "title": "효성중공업, 청담동 오피스 신축공사 2,553억 원 수주…계열사와 계약 - 파이낸스투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iVC0tdWZkUjVJSHo1MnMyci1rclAyQzJwTVZyUWpTSWQxYmVJMFBjRHZ6cHhqVVMxUEN4Z1RLRlNpT2l6U2pZSFNVVzE0QXpsZEdHcVJNNzNoTm1iUDczemNXM1BkM2U0dnFUUA?oc=5",
+      "summary": "효성중공업, 청담동 오피스 신축공사 2,553억 원 수주…계열사와 계약  파이낸스투데이",
+      "published_at": "2026-12-18T16:49:31+09:00",
+      "source_name": "파이낸스투데이",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R085"
+    },
+    {
+      "title": "효성중공업, 매출 4.28% 규모 청담동 오피스 신축 공사 수주 - 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKdVpncFM3UElNd3VZNXVtaHdSQ3ZJSUxmTmZtaTBCZzVNcEQwQUpzME80ZFZTWW1oc0I5Qm5kckxBV1J4dGQ1X2x4ekpjdlM5dVVWa29OeDJ5c2w4djhudkNWdmZmTFRLSjFKWmpzTS1RQQ?oc=5",
+      "summary": "효성중공업, 매출 4.28% 규모 청담동 오피스 신축 공사 수주  톱스타뉴스",
+      "published_at": "2026-12-18T16:50:56+09:00",
+      "source_name": "톱스타뉴스",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R086"
+    },
+    {
+      "title": "제너셈, SK하이닉스에 80억원 규모 후공정 장비 공급…내년 추가 수주 전망 - 디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tY21SQmpjSk5XcHhuRjNaaGZQVWw3Q0FZZExRZEYwR0ZCdVdxYjBIZXRVN05keV9mQXp5V3hrRUxDcDNIZEhXM1lTZ3haOHBoUmxnNmp4aGdIcnU5a2FhV0dQNTlZZw?oc=5",
+      "summary": "제너셈, SK하이닉스에 80억원 규모 후공정 장비 공급…내년 추가 수주 전망  디일렉",
+      "published_at": "2026-12-18T16:51:35+09:00",
+      "source_name": "디일렉",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R087"
+    },
+    {
+      "title": "KS인더스트리, 30억원 제3자배정 유상증자",
+      "url": "https://www.yna.co.kr/view/AKR20261218145800008",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 KS인더스트리[101000]는 운영자금 등 약 30억원을 조달하고자 제3자배정 유상증자를 결정했다고 18일 공시...",
+      "published_at": "2026-12-18T16:53:47+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R088"
+    },
+    {
+      "title": "하림산업, 120억원 주주배정 유상증자 결정",
+      "url": "https://www.yna.co.kr/view/AKR20261218146300008",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 하림지주[003380]는 자회사 하림산업이 운영자금 등 120억원을 조달하고자 주주배정 유상증자를 결정했다고 1...",
+      "published_at": "2026-12-18T16:57:13+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R089"
+    },
+    {
+      "title": "하림식품, 200억원 주주배정 유상증자 결정",
+      "url": "https://www.yna.co.kr/view/AKR20261218146800008",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 하림지주[003380]는 자회사 하림식품이 운영자금 등 200억원을 조달하고자 주주배정 유상증자를 결정했다고 1...",
+      "published_at": "2026-12-18T16:58:31+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R090"
+    },
+    {
+      "title": "[산업 Pick] 대우건설·고려아연·한화엔진, 해외 플랜트 수주·공급망 확보·준법경영 - 라이센스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKUzJlSmhXX0VqRkQ4djQ1cGtacTRXd3dQVXVuOC0xN0xVcnRLZkEwTDJkSUdRMnpwelZfQ25LaXVhSXV6YnRkYnMyNkI0RzQxUlcxaU8zTzFoZEh6S2MzVS15d2NyVFhTdkFR?oc=5",
+      "summary": "[산업 Pick] 대우건설·고려아연·한화엔진, 해외 플랜트 수주·공급망 확보·준법경영  라이센스뉴스",
+      "published_at": "2026-12-18T17:00:00+09:00",
+      "source_name": "라이센스뉴스",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R091"
+    },
+    {
+      "title": "[오늘의 주요 공시·18일] 대동, 법원에 회생절차 개시 신청 - 세이프머니",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTlJ1YngxVGJOa25OUi1IQVprOEJ3SHlnTUhzbzJVQWxpY2dTbUVVNWUtd2VQMmJ4ckRjbW92UWQ0clBKU0xRWmdpVGlaR21VWlZzRzU2dTVhb3U0RWJPNnU4aTNPM19ReEtLRTdn?oc=5",
+      "summary": "[오늘의 주요 공시·18일] 대동, 법원에 회생절차 개시 신청  세이프머니",
+      "published_at": "2026-12-18T17:00:00+09:00",
+      "source_name": "세이프머니",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R092"
+    },
+    {
+      "title": "토스, 자회사 토스플레이스 유상증자에 600억원 출자",
+      "url": "https://www.yna.co.kr/view/AKR20261218146700017",
+      "summary": "(서울=연합뉴스) 김미정 기자 = 토스 운영사 비바리퍼블리카가 자회사 토스플레이스 유상증자에 참여해 600억원을 출자하기로 했다.",
+      "published_at": "2026-12-18T17:00:53+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R093"
+    },
+    {
+      "title": "실적 전망 빗나가도 불성실공시 아닌 이유 - IB토마토",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KZkwwWHBsekJrMVNYaGRiXzRXSVlpTzIzQjJYXy0yT3dxMVNpWkxwc3RPUUhjVGZIdjFoVnk2eXJLOEpiREMyMlFHUjJNN29XOHJYMURoVVA2dFA2RnN0SlBYYXp0TEI2cmc?oc=5",
+      "summary": "실적 전망 빗나가도 불성실공시 아닌 이유  IB토마토",
+      "published_at": "2026-12-18T17:04:57+09:00",
+      "source_name": "IB토마토",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R094"
+    },
+    {
+      "title": "LIG D&A, 5천억 신종자본증권 발행…\"적극투자로 성장동력 확보\"",
+      "url": "https://www.yna.co.kr/view/AKR20261218149300003",
+      "summary": "(서울=연합뉴스) 임성호 기자 = LIG 디펜스앤에어로스페이스(이하 LIG D&A)는 5천억원 규모의 신종자본증권을 발행한다고 18일 공...",
+      "published_at": "2026-12-18T17:08:54+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R095"
+    },
+    {
+      "title": "일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261218084753073",
+      "summary": "(도쿄·서울=연합뉴스) 조성미 특파원 김병규 기자 = 일본은행이 18일 금융정책결정회의를 열어 기준금리인 정책금리를 현재의 '1.25% 수준'에...",
+      "published_at": "2026-12-18T17:12:09+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R096"
+    },
+    {
+      "title": "LIG D&A, 5000억원 신종자본증권 발행 결정 - 데일리바이트",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaEZGYW5nSHRyRlFURXgzeW4yaVY0NzZTcVpWWEktVEllRnFWQXVWTHdKUGxIem5BTTdlY1VHdU9vZVE3X3Y2dW1HanhWNGozdTh3VFBpVUdpQU9DTkRSYjk4T1luRW9DLXRmVV9jdm5UMUZ4VjNvZ2lLcm5HVTZtX05zYm14WU9UZ3cyR241ZFBsZ2xTdnc?oc=5",
+      "summary": "LIG D&A, 5000억원 신종자본증권 발행 결정  데일리바이트",
+      "published_at": "2026-12-18T17:18:43+09:00",
+      "source_name": "데일리바이트",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R097"
+    },
+    {
+      "title": "\"AI 장착 사이버공격에 美기업들 보험금 청구 사상 최대\"",
+      "url": "https://www.yna.co.kr/view/AKR20261218153200009",
+      "summary": "(서울=연합뉴스) 설원태 기자 = 인공지능(AI)을 활용한 사이버 공격이 급증해 미국 기업들의 사이버 보험금 청구가 사상 최대 수준이라고 파이낸...",
+      "published_at": "2026-12-18T17:24:25+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R098"
+    },
+    {
+      "title": "데스틴파워, 코스닥 신규 상장…22일 거래 개시",
+      "url": "https://www.yna.co.kr/view/AKR20261218154300008",
+      "summary": "(서울=연합뉴스) 이지헌 기자 = 한국거래소는 전력변환장치 제조기업 데스틴파워의 코스닥시장 신규 상장을 승인했다고 18일 밝혔다.",
+      "published_at": "2026-12-18T17:27:10+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R099"
+    },
+    {
+      "title": "'모두의 AI' 수혜 노타, 한달 새 45% 쑥",
+      "url": "https://www.hankyung.com/article/2026121894731",
+      "summary": "",
+      "published_at": "2026-12-18T17:27:25+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R100"
+    },
+    {
+      "title": "로봇주 된 현대모비스, 기아 시총 턱밑 추격",
+      "url": "https://www.hankyung.com/article/2026121894701",
+      "summary": "",
+      "published_at": "2026-12-18T17:28:42+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R101"
+    },
+    {
+      "title": "'반토막 난 삼전닉스 살까?' 개미들 노리는데…'뜻밖의 조언'",
+      "url": "https://www.hankyung.com/article/2026121894681",
+      "summary": "",
+      "published_at": "2026-12-18T17:30:44+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R102"
+    },
+    {
+      "title": "\"삼전닉스 내년 1분기 반등할 것\" [한경 프리미엄9 TODAY]",
+      "url": "https://www.hankyung.com/article/2026121894931",
+      "summary": "",
+      "published_at": "2026-12-18T17:36:33+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R103"
+    },
+    {
+      "title": "대우건설 파푸아뉴기니 LNG 사업 3조2169억 수주 : 현지 자회사와 공동 수행 - 허프포스트코리아",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rMHB4SjEwXzVHanFOeHVGcl93aXNnLXY2YnY3dVByS0JEZFFVZHM5bF9kNV9JdGFhcjBnczNJOW9GWmlvRlZQRGpTMGJtYTY4N05Bazdrcw?oc=5",
+      "summary": "대우건설 파푸아뉴기니 LNG 사업 3조2169억 수주 : 현지 자회사와 공동 수행  허프포스트코리아",
+      "published_at": "2026-12-18T17:41:43+09:00",
+      "source_name": "허프포스트코리아",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R104"
+    },
+    {
+      "title": "현대건설 이한우 도시정비 수주 사상 첫 15조 돌파 : 해외 원전 4조3천억 수주는 '공염불' - 허프포스트코리아",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1WTZweHl6VHJnUmVPeTUwR3g4d1RvRGxWejFJbmJ3RE81T2t3dUMtdUpQWncxeWhlVGZzeXZfZFJLQmNSYzBDemI3MkJwVUlFQzBYOE1pWQ?oc=5",
+      "summary": "현대건설 이한우 도시정비 수주 사상 첫 15조 돌파 : 해외 원전 4조3천억 수주는 '공염불'  허프포스트코리아",
+      "published_at": "2026-12-18T17:43:42+09:00",
+      "source_name": "허프포스트코리아",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R105"
+    },
+    {
+      "title": "SK스퀘어, 비핵심 계열사 정리 속도…AI·반도체 투자에 집중",
+      "url": "https://www.hankyung.com/article/2026121895736",
+      "summary": "",
+      "published_at": "2026-12-18T17:45:11+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R106"
+    },
+    {
+      "title": "대우건설, 파푸아뉴기니 LNG 가스처리시설 3조 2169억 원 규모 수주 - 열린뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qajVPRUR1djFpRWVTckJSdmpKM2s0aFYtejhZTU5GNm93QVp0a2I1bVUyYW1aVkpvUTlXWGtxbkg1ejR4Uzk1UVJkMnJkWVlKbE1RWHZhZEJfekhMR1FNRlRTR0hCUQ?oc=5",
+      "summary": "대우건설, 파푸아뉴기니 LNG 가스처리시설 3조 2169억 원 규모 수주  열린뉴스통신",
+      "published_at": "2026-12-18T17:46:53+09:00",
+      "source_name": "열린뉴스통신",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R107"
+    },
+    {
+      "title": "앤트로픽 아모데이, 美 자수성가 여성 최고 부자",
+      "url": "https://www.hankyung.com/article/2026121895351",
+      "summary": "",
+      "published_at": "2026-12-18T17:50:47+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R108"
+    },
+    {
+      "title": "우리금융, 정보보호센터 신설…포용금융·AI 전환 강화",
+      "url": "https://www.yna.co.kr/view/AKR20261218159400002",
+      "summary": "(서울=연합뉴스) 이도흔 기자 = 우리금융그룹이 정보보호센터를 신설하고 포용금융과 인공지능(AI) 전환 기능을 강화하는 방향으로 조직을 개편했다...",
+      "published_at": "2026-12-18T18:02:41+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R109"
+    },
+    {
+      "title": "아이텍, 900억원 주주배정 유상증자 결정",
+      "url": "https://www.yna.co.kr/view/AKR20261218158300008",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 아이텍[119830]은 운영자금 등 약 900억원을 조달하고자 주주배정후 실권주 일반공모 유상증자를 결정했다고 ...",
+      "published_at": "2026-12-18T18:05:42+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R110"
+    },
+    {
+      "title": "[표] 주간 거래소 기관 순매수도 상위종목",
+      "url": "https://www.yna.co.kr/view/AKR20261218161500008",
+      "summary": "(2026-12-14~2026-12-18)(단위:억원, 만주)",
+      "published_at": "2026-12-18T18:15:53+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R111"
+    },
+    {
+      "title": "[표] 주간 거래소 외국인 순매수도 상위종목",
+      "url": "https://www.yna.co.kr/view/AKR20261218161400008",
+      "summary": "(2026-12-14~2026-12-18)(단위:억원, 만주)",
+      "published_at": "2026-12-18T18:16:03+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R112"
+    },
+    {
+      "title": "[표] 주간 코스닥 기관 순매수도 상위종목",
+      "url": "https://www.yna.co.kr/view/AKR20261218161300008",
+      "summary": "(2026-12-14~2026-12-18)(단위:만원, 주)",
+      "published_at": "2026-12-18T18:16:19+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R113"
+    },
+    {
+      "title": "[표] 주간 코스닥 외국인 순매수도 상위종목",
+      "url": "https://www.yna.co.kr/view/AKR20261218161600008",
+      "summary": "(2026-12-14~2026-12-18)(단위:만원, 주)",
+      "published_at": "2026-12-18T18:16:28+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R114"
+    },
+    {
+      "title": "(공시) 효성중공업, 청담동 공사 약 2,553억원 수주 - 한국투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhY2lILXk4OTExSll5N2JKLXlDZURrMW52a0NtMzY4R2x3MVVTNVZreDgxWjBiZVp2SDBRcjNlTFhOanFfZ3AxOG1neFd1NjUxd1ZMT1pNYXYxSW15RHc4SUdZRVJFaWpiZVE?oc=5",
+      "summary": "(공시) 효성중공업, 청담동 공사 약 2,553억원 수주  한국투데이",
+      "published_at": "2026-12-18T19:27:00+09:00",
+      "source_name": "한국투데이",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R115"
+    },
+    {
+      "title": "DI동일, 100억원 제3자배정 유상증자",
+      "url": "https://www.yna.co.kr/view/AKR20261218162800008",
+      "summary": "(서울=연합뉴스) 코스피 상장사 DI동일[001530]은 타법인증권취득자금 등 약 100억원을 조달하고자 제3자배정 유상증자를 결정했다고 18일...",
+      "published_at": "2026-12-18T19:38:08+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R116"
+    },
+    {
+      "title": "DI동일 \"계열사 디아이로보틱스 주식 27억원에 추가취득\"",
+      "url": "https://www.yna.co.kr/view/AKR20261218164800008",
+      "summary": "(서울=연합뉴스) 코스피 상장사 DI동일[001530]은 피지컬 AI·휴머노이드 로봇 위탁생산(EMS/ODM) 계열사 디아이로보틱스의 주식 53...",
+      "published_at": "2026-12-18T19:38:18+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R117"
+    },
+    {
+      "title": "DI동일 \"미국 법인 주식 162억원어치 취득…지분율 9.7%\"",
+      "url": "https://www.yna.co.kr/view/AKR20261218164200008",
+      "summary": "(서울=연합뉴스) 코스피 상장사 DI동일[001530]은 미국의 피지컬 AI 로봇(자동 조리로봇) 개발 및 판매 업체(Aniai)의 주식 82만...",
+      "published_at": "2026-12-18T19:38:28+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R118"
+    },
+    {
+      "title": "VIP운용 \"법원, 대원산업 장부 열람 가처분 일부 인용\"",
+      "url": "https://www.yna.co.kr/view/AKR20261218171000008",
+      "summary": "(서울=연합뉴스) 강수지 기자 = VIP자산운용은 18일 대원산업[005710]을 상대로 낸 회계장부 등 열람·등사 가처분 신청을 수원지방법원 ...",
+      "published_at": "2026-12-18T19:54:28+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R119"
+    },
+    {
+      "title": "(공시) 효성, 청담동 공사 약 2천553억원 수주 - 한국투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BVWx1X1JmSXo1V3FIWlBVa2Rfc0RhQ0dTeTRUUTN5RVZEQ0ptLUxMYUtMM0JMa2VlQkp0MzdMS0lkVmRLQ00tbWZYemlsa0dfMWtmYjlHWU9zM3hSNUxHclRqUUE3T3BlaUE?oc=5",
+      "summary": "(공시) 효성, 청담동 공사 약 2천553억원 수주  한국투데이",
+      "published_at": "2026-12-18T20:06:00+09:00",
+      "source_name": "한국투데이",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R120"
+    },
+    {
+      "title": "BNK경남은행장에 김태한 연임…BNK시스템 대표에 배진호",
+      "url": "https://www.yna.co.kr/view/AKR20261218173400051",
+      "summary": "(부산=연합뉴스) = BNK금융지주가 BNK경남은행과 BNK시스템의 차기 대표이사 최종 후보를 확정했다.",
+      "published_at": "2026-12-18T20:25:53+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R121"
+    },
+    {
+      "title": "시그넷 주얼러스, 조앤 힐슨 최고운영재무책임자 사임 예정…연간 실적 가이던스는 재확인 - 데이터투자",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UMVoxcmllR0hab3dGTXRRYWRzMnpiZWRQRTBSWVZ2MXZDLXFqYkt6a3FSSS1SZHJTcWNBbXNUemtCNWczbjRwbElkVTY0SDRMN3NNU0V1UWZhbGhWVmw5SUQ0UG9HbWR2Y3dhUFNIOURsTEU?oc=5",
+      "summary": "시그넷 주얼러스, 조앤 힐슨 최고운영재무책임자 사임 예정…연간 실적 가이던스는 재확인  데이터투자",
+      "published_at": "2026-12-18T21:05:01+09:00",
+      "source_name": "데이터투자",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R122"
+    },
+    {
+      "title": "위니바고 인더스트리, 1분기 영업손실 240만 달러로 적자 전환…소매 수요 둔화 여파 - 데이터투자",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DZkNBRC1sdDE5ZG1SSXl1WVp3S1hxOGdnVDVLRHMtLTQ1VjRBRlJ6RDBhemtLUjV2aW5VaUNJLS1JdFFwZkZzazQ0YXhXaENFaElsX0EwZUFVLXgtam0taUxWZUZvdHVrNnZDblJOSE9FQTQ?oc=5",
+      "summary": "위니바고 인더스트리, 1분기 영업손실 240만 달러로 적자 전환…소매 수요 둔화 여파  데이터투자",
+      "published_at": "2026-12-18T21:50:56+09:00",
+      "source_name": "데이터투자",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R123"
+    },
+    {
+      "title": "오픈베이스(049480) 3분기 영업이익 123% 증가, 부채비율은 311%로 급등 - 시사매거진",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBONElaemxrNTVaak9wMHJQNEVxU2QwQ3hMeDFKOWMyeC1KVmZYVklmX29LZm0xS09oT0U2ZUVSbEF3U0FEX0dKMHloMFhWWGdyQnFOWHVDYlpXN2tIZ1E3UUpR?oc=5",
+      "summary": "오픈베이스(049480) 3분기 영업이익 123% 증가, 부채비율은 311%로 급등  시사매거진",
+      "published_at": "2026-12-18T23:08:31+09:00",
+      "source_name": "시사매거진",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R124"
+    },
+    {
+      "title": "뉴욕증시, 마이크론 가이던스 실망감에도 상승 출발",
+      "url": "https://www.yna.co.kr/view/AKR20261219000200009",
+      "summary": "·",
+      "published_at": "2026-12-19T00:01:39+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R125"
+    },
+    {
+      "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
+      "url": "https://www.yna.co.kr/view/AKR20261218153700003",
+      "summary": "(서울=연합뉴스) 송정은 기자 = 전국 주유소 기름값이 31주 연속 하락했다. 서울 휘발유 평균 가격은 5주 연속 1천800원대를 기록했다.",
+      "published_at": "2026-12-19T06:00:00+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R126"
+    },
+    {
+      "title": "뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑",
+      "url": "https://www.yna.co.kr/view/AKR20261219008900072",
+      "summary": "(뉴욕=연합뉴스) 임수정 특파원 = 뉴욕증시 3대 지수가 18일(현지시간) 미중 관계를 둘러싼 불확실성 완화와 기술주 강세에 힘입어 사흘 연속 ...",
+      "published_at": "2026-12-19T06:14:37+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R127"
+    },
+    {
+      "title": "마이크론, 사상 최대 실적에도 장중 11%↓…메모리주 약세",
+      "url": "https://www.yna.co.kr/view/AKR20261219010300009",
+      "summary": "(서울=연합뉴스) 정주호 기자 = 마이크론이 사상 최대 분기 실적에도 데이터센터 규제와 소비자 시장 부진 경고가 부각되며 18일(현지시간) 장중...",
+      "published_at": "2026-12-19T06:25:36+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R128"
+    },
+    {
+      "title": "톨 브라더스, 멀티패밀리 사업 매각으로 순현금 3억 3000만 달러 확보…임대 합작법인 이익 1억 7700만 달러 - 데이터투자",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11ajlNNEsxRTJ4aWRxM2pSRHA2TS1XWDFTbVk2UUZfX0lWOHNZZF9faGxmN0J0dnNVSjRoT1ZPQXlnYmMtVXNYTXJkVkJZNFdqRkM5bDh5S21GdUJ0eXpWMFBBUnlBTkJhb0RGR0VfWUZGZTA?oc=5",
+      "summary": "톨 브라더스, 멀티패밀리 사업 매각으로 순현금 3억 3000만 달러 확보…임대 합작법인 이익 1억 7700만 달러  데이터투자",
+      "published_at": "2026-12-19T06:37:16+09:00",
+      "source_name": "데이터투자",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R129"
+    },
+    {
+      "title": "데스티네이션 XL 그룹 주총, 최대 1대 30 주식병합 정관 변경 승인 - 데이터투자",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKR1diMXZ2a0VXQ0wtUFB6OEFoQWZKSHBUUzVibE4wSy1lUTRHekg4cnphVFZILVRweS0ydTRiZzZuQkRjcFFsSEJxcmxmTzVwUGVHUmRHY3o2RDZDRWUxMUt4QlFDSUR1THZpcTEzbzNEcmc?oc=5",
+      "summary": "데스티네이션 XL 그룹 주총, 최대 1대 30 주식병합 정관 변경 승인  데이터투자",
+      "published_at": "2026-12-19T06:43:45+09:00",
+      "source_name": "데이터투자",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R130"
+    },
+    {
+      "title": "최고 90% 넘는 반도체 이익률…대형 5사 비교해보니",
+      "url": "https://www.hankyung.com/article/202612189231i",
+      "summary": "",
+      "published_at": "2026-12-19T07:00:01+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R131"
+    },
+    {
+      "title": "[인터뷰] \"반도체 초호황 '28년까지\"…'韓르네상스' 모간스탠리 보고서 공동저자",
+      "url": "https://www.yna.co.kr/view/AKR20261218085900008",
+      "summary": "(서울=연합뉴스) 정회인 기자 = \"한국 경제에 대해 낙관적이라기보다 오히려 보수적으로 보고 있습니다. 낙관적으로 본다면 내년 경제성장률은 4%...",
+      "published_at": "2026-12-19T07:00:07+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R132"
+    },
+    {
+      "title": "\"JP모건 내년 7월 PQC 전환 목표\"…사이버보안주 줄상승",
+      "url": "https://www.yna.co.kr/view/AKR20261219014800009",
+      "summary": "(서울=연합뉴스) 정주호 기자 = 미국 최대 은행 JP모건 체이스가 내년 7월 1일까지 양자컴퓨터 공격에도 견디도록 설계된 양자내성암호(PQC)...",
+      "published_at": "2026-12-19T07:13:52+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R133"
+    },
+    {
+      "title": "뉴욕증시, AI 불안 완화에 사흘째 상승…나스닥 1.9%↑(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261219008951072",
+      "summary": "(뉴욕=연합뉴스) 임수정 특파원 = 미국과 중국 간 반도체 갈등 완화 기대 속에 기술주가 반등세를 이어가면서 뉴욕증시 3대 지수가 18일(현지시...",
+      "published_at": "2026-12-19T07:25:09+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R134"
+    },
+    {
+      "title": "바이낸스 8.5조원 해킹 뒤엔 北위장회사…가짜 블록체인스타트업",
+      "url": "https://www.yna.co.kr/view/AKR20261219017200091",
+      "summary": "(샌프란시스코=연합뉴스) 권영전 특파원 = 북한이 가상화폐 거래소 바이낸스에서 63억 달러(약 8조5천억원)를 탈취하기 위해 유령 회사를 차리고...",
+      "published_at": "2026-12-19T07:45:11+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R135"
+    },
+    {
+      "title": "\"코스피 5000 밑이면 안 살 이유 없다...내년엔 홈런보다 안타 노려야\"",
+      "url": "https://www.hankyung.com/article/202612176918i",
+      "summary": "",
+      "published_at": "2026-12-19T07:45:33+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R136"
+    },
+    {
+      "title": "경남·부산은행 합병 추진에 들끓는 경남…연일 반대 목소리",
+      "url": "https://www.yna.co.kr/view/AKR20261218074300052",
+      "summary": "(창원=연합뉴스) 김선경 기자 = BNK금융지주가 경남은행과 부산은행 통합 추진을 공식화하면서 경남 각계가 연일 반대 목소리를 높인다.",
+      "published_at": "2026-12-19T07:55:00+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R137"
+    },
+    {
+      "title": "비트코인 미실현손실 538조원…4년 전 약세장의 두배",
+      "url": "https://www.yna.co.kr/view/AKR20261219018200009",
+      "summary": "(서울=연합뉴스) 정주호 기자 = 비트코인 가격이 급락하면서 투자자들의 평가손실 규모가 4천억달러(약 538조원)를 넘어섰다고 블룸버그통신이 1...",
+      "published_at": "2026-12-19T07:58:11+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R138"
+    },
+    {
+      "title": "[머니플로우] 서학개미, 이달도 美증시 3조 순매수…1위 '속슬→엔비디아'",
+      "url": "https://www.yna.co.kr/view/AKR20261218137400008",
+      "summary": "(서울=연합뉴스) 김태종 기자 = 해외 증시에 투자하는 개인 투자자(서학 개미)들이 12월 들어서도 미국 기업들의 주식을 대거 매집하면서 순매수...",
+      "published_at": "2026-12-19T08:00:03+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R139"
+    },
+    {
+      "title": "로보틱스 프리미엄 사라진 현대차그룹… \"상반기 방어, 하반기 피지컬 AI 공략\"",
+      "url": "https://www.hankyung.com/article/202612189145i",
+      "summary": "",
+      "published_at": "2026-12-19T08:00:04+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R140"
+    },
+    {
+      "title": "뉴욕연은 총재 \"AI 붐 탓 인플레\"…추가긴축 가능성 시사",
+      "url": "https://www.yna.co.kr/view/AKR20261219018400009",
+      "summary": "(서울=연합뉴스) 장재은 기자 = 존 윌리엄스 뉴욕 연방준비은행(연은) 총재가 인공지능(AI) 붐이 고물가를 자극한다며 추가 긴축 가능성을 시사...",
+      "published_at": "2026-12-19T08:01:06+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R141"
+    },
+    {
+      "title": "뉴욕증시 사흘 연속 상승…기술주 반등에 나스닥 1.9%↑[뉴욕증시 브리핑]",
+      "url": "https://www.hankyung.com/article/2026121999507",
+      "summary": "",
+      "published_at": "2026-12-19T08:05:04+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R142"
+    },
+    {
+      "title": "야데니 \"바닥 찾았다\"…산타 랠리에 'FOMO' 가세 [김현석의 월스트리트나우]",
+      "url": "https://www.hankyung.com/article/202612199903i",
+      "summary": "",
+      "published_at": "2026-12-19T08:39:03+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R143"
+    },
+    {
+      "title": "日르네사스, 美 소프트웨어업체 아라스 3조원 인수",
+      "url": "https://www.yna.co.kr/view/AKR20261219023600009",
+      "summary": "(서울=연합뉴스) 정주호 기자 = 일본 반도체 업체 르네사스 일렉트로닉스가 미국 제품개발 소프트웨어 업체 아라스(Aras)를 22억5천만달러(약...",
+      "published_at": "2026-12-19T08:46:11+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R144"
+    },
+    {
+      "title": "산일전기, 유럽서 395억 규모 BESS·신재생용 변압기 수주 - FA저널",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ObUVyVUd4bk9DYUZ4NC0tNGFQQmkxQ2tYSFZmM3VQU0FlSFhJbE45Unk3SllVbDdwLUdtZGpIRloxWGI5ZnZ6MTFpNVpGMlpZWHhQak9ocnpvMjRwb3c5bmVTamdzZk5VSUpN?oc=5",
+      "summary": "산일전기, 유럽서 395억 규모 BESS·신재생용 변압기 수주  FA저널",
+      "published_at": "2026-12-19T08:46:14+09:00",
+      "source_name": "FA저널",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R145"
+    },
+    {
+      "title": "[IPO챗] 내주 인터엑스 등 4개사 코스닥 입성",
+      "url": "https://www.yna.co.kr/view/AKR20261216153100008",
+      "summary": "(서울=연합뉴스) 정회인 기자 = 다음 주(21∼24일) 기업공개(IPO) 시장에서는 인터엑스와 데스틴파워, 엠디에스코리아, 제논 등 4개 기업...",
+      "published_at": "2026-12-19T09:00:05+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R146"
+    },
+    {
+      "title": "美정부, 중소 수입업체에도 '트럼프 불법관세' 환급 합의",
+      "url": "https://www.yna.co.kr/view/AKR20261219024600009",
+      "summary": "(서울=연합뉴스) 장재은 기자 = 미국 정부가 불법으로 확정된 이른바 '상호관세'의 환급 대상을 중소 수입업체들로 확대한다고 로이터 통신이 18...",
+      "published_at": "2026-12-19T09:00:54+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R147"
+    },
+    {
+      "title": "\"저력 믿는다\"…내년 580조 최대 영업익 딛고 53만전자 갈까 [강경주의 테크X]",
+      "url": "https://www.hankyung.com/article/2026121885806",
+      "summary": "",
+      "published_at": "2026-12-19T09:30:02+09:00",
+      "source_name": "",
+      "feed_id": "hk-finance",
+      "feed_name": "한국경제 증권",
+      "raw_id": "COL-6-R148"
+    },
+    {
+      "title": "앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑",
+      "url": "https://www.yna.co.kr/view/AKR20261219027300009",
+      "summary": "(서울=연합뉴스) 정주호 기자 = 뉴욕증시가 인공지능(AI) 낙관론에 힘입어 18일(현지시간) 사흘 연속 오르며 한 주간 나스닥종합지수는 5.5...",
+      "published_at": "2026-12-19T09:43:51+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R149"
+    },
+    {
+      "title": "AI 투자 붐에 유탄…퀄컴, 글로벌 인력감축 공식화",
+      "url": "https://www.yna.co.kr/view/AKR20261219027500009",
+      "summary": "(서울=연합뉴스) 장재은 기자 = 미국의 반도체 기업 퀄컴이 전 세계 인력 감축을 공식화했다.",
+      "published_at": "2026-12-19T09:48:46+09:00",
+      "source_name": "",
+      "feed_id": "yna-market",
+      "feed_name": "연합뉴스 마켓",
+      "raw_id": "COL-6-R150"
+    },
+    {
+      "title": "[12월 셋째주 주요공시] 미래산업 투자 확대하는 상장기업들 - 데이터포커스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTUN3QVYwZlh0b1UwZEhWaFdxN0o5MTdJanZVeVBnbU1QX3FkaGVwTFluNk9LaGVRanFjTks3SlVTQUxuLUlCNGhsQnZENHBnaUJPUWdybmRDcmgxbFU2dDllOUN6aUdzYWNJSw?oc=5",
+      "summary": "[12월 셋째주 주요공시] 미래산업 투자 확대하는 상장기업들  데이터포커스",
+      "published_at": "2026-12-19T10:23:18+09:00",
+      "source_name": "데이터포커스",
+      "feed_id": "gn-disclosure",
+      "feed_name": "Google 뉴스 검색: 공시 수주 실적",
+      "raw_id": "COL-6-R151"
+    }
+  ]
+}

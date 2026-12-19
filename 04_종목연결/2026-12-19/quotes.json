@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-19",
+  "quotes": {
+    "009150.KS": {
+      "name": "삼성전기",
+      "date": "2026-12-18",
+      "close": 977000.0,
+      "turnover_eok": 6035.04,
+      "chg_1d": 0.1,
+      "chg_5d": 6.89,
+      "vol_ratio": 1.09,
+      "yahoo_name": "Samsung Electro-Mechanics Co., Ltd."
+    },
+    "000660.KS": {
+      "name": "SK하이닉스",
+      "date": "2026-12-18",
+      "close": 1225000.0,
+      "turnover_eok": 46381.38,
+      "chg_1d": 0.08,
+      "chg_5d": 2.85,
+      "vol_ratio": 1.27,
+      "yahoo_name": "SK hynix Inc."
+    },
+    "005930.KS": {
+      "name": "삼성전자",
+      "date": "2026-12-18",
+      "close": 178100.0,
+      "turnover_eok": 34031.38,
+      "chg_1d": -0.5,
+      "chg_5d": 1.48,
+      "vol_ratio": 1.14,
+      "yahoo_name": "Samsung Electronics Co., Ltd."
+    },
+    "005290.KQ": {
+      "name": "동진쎄미켐",
+      "date": "2026-12-18",
+      "close": 35350.0,
+      "turnover_eok": 66.2,
+      "chg_1d": -0.14,
+      "chg_5d": 4.28,
+      "vol_ratio": 0.82,
+      "yahoo_name": "Dongjin Semichem Co., Ltd."
+    },
+    "035420.KS": {
+      "name": "NAVER",
+      "date": "2026-12-18",
+      "close": 150900.0,
+      "turnover_eok": 1962.18,
+      "chg_1d": 1.14,
+      "chg_5d": -5.45,
+      "vol_ratio": 1.79,
+      "yahoo_name": "NAVER Corporation"
+    },
+    "010950.KS": {
+      "name": "S-Oil",
+      "date": "2026-12-18",
+      "close": 93200.0,
+      "turnover_eok": 218.32,
+      "chg_1d": 1.97,
+      "chg_5d": -3.12,
+      "vol_ratio": 0.66,
+      "yahoo_name": "S-Oil Corporation"
+    },
+    "096770.KS": {
+      "name": "SK이노베이션",
+      "date": "2026-12-18",
+      "close": 92000.0,
+      "turnover_eok": 409.21,
+      "chg_1d": 0.44,
+      "chg_5d": -2.34,
+      "vol_ratio": 1.02,
+      "yahoo_name": "SK Innovation Co., Ltd."
+    },
+    "005380.KS": {
+      "name": "현대차",
+      "date": "2026-12-18",
+      "close": 272500.0,
+      "turnover_eok": 1769.93,
+      "chg_1d": 2.83,
+      "chg_5d": 0.55,
+      "vol_ratio": 1.57,
+      "yahoo_name": "Hyundai Motor Company"
+    },
+    "000270.KS": {
+      "name": "기아",
+      "date": "2026-12-18",
+      "close": 96300.0,
+      "turnover_eok": 1015.92,
+      "chg_1d": 1.16,
+      "chg_5d": -3.12,
+      "vol_ratio": 1.36,
+      "yahoo_name": "Kia Corporation"
+    },
+    "012330.KS": {
+      "name": "현대모비스",
+      "date": "2026-12-18",
+      "close": 412000.0,
+      "turnover_eok": 3216.22,
+      "chg_1d": 5.64,
+      "chg_5d": 5.78,
+      "vol_ratio": 1.86,
+      "yahoo_name": "Hyundai Mobis Co.,Ltd"
+    },
+    "402340.KS": {
+      "name": "SK스퀘어",
+      "date": "2026-12-18",
+      "close": 712000.0,
+      "turnover_eok": 3661.82,
+      "chg_1d": -1.39,
+      "chg_5d": 3.64,
+      "vol_ratio": 0.92,
+      "yahoo_name": "SK Square Co., Ltd."
+    },
+    "006800.KS": {
+      "name": "미래에셋증권",
+      "date": "2026-12-18",
+      "close": 23950.0,
+      "turnover_eok": 328.51,
+      "chg_1d": -3.04,
+      "chg_5d": -2.24,
+      "vol_ratio": 1.01,
+      "yahoo_name": "Mirae Asset Securities Co., Ltd."
+    },
+    "032830.KS": {
+      "name": "삼성생명",
+      "date": "2026-12-18",
+      "close": 264500.0,
+      "turnover_eok": 727.25,
+      "chg_1d": 0.95,
+      "chg_5d": 2.92,
+      "vol_ratio": 0.99,
+      "yahoo_name": "Samsung Life Insurance Co., Ltd."
+    },
+    "105560.KS": {
+      "name": "KB금융",
+      "date": "2026-12-18",
+      "close": 137500.0,
+      "turnover_eok": 1479.95,
+      "chg_1d": 0.15,
+      "chg_5d": -4.71,
+      "vol_ratio": 1.07,
+      "yahoo_name": "KB Financial Group Inc."
+    },
+    "139480.KS": {
+      "name": "이마트",
+      "date": "2026-12-18",
+      "close": 68600.0,
+      "turnover_eok": 50.92,
+      "chg_1d": -0.29,
+      "chg_5d": -7.92,
+      "vol_ratio": 0.48,
+      "yahoo_name": "E-MART Inc."
+    },
+    "282330.KS": {
+      "name": "BGF리테일",
+      "date": "2026-12-18",
+      "close": 135400.0,
+      "turnover_eok": 87.1,
+      "chg_1d": -2.66,
+      "chg_5d": -2.87,
+      "vol_ratio": 1.42,
+      "yahoo_name": "BGF Retail Co., Ltd."
+    },
+    "047040.KS": {
+      "name": "대우건설",
+      "date": "2026-12-18",
+      "close": 11340.0,
+      "turnover_eok": 385.48,
+      "chg_1d": 0.89,
+      "chg_5d": -2.24,
+      "vol_ratio": 1.59,
+      "yahoo_name": "Daewoo Engineering & Construction Co., Ltd."
+    },
+    "000720.KS": {
+      "name": "현대건설",
+      "date": "2026-12-18",
+      "close": 80900.0,
+      "turnover_eok": 429.4,
+      "chg_1d": 5.48,
+      "chg_5d": 0.87,
+      "vol_ratio": 1.69,
+      "yahoo_name": "Hyundai Engineering & Construction Co.,Ltd."
+    },
+    "028050.KS": {
+      "name": "삼성E&A",
+      "date": "2026-12-18",
+      "close": 71800.0,
+      "turnover_eok": 2248.12,
+      "chg_1d": 4.97,
+      "chg_5d": 10.8,
+      "vol_ratio": 1.98,
+      "yahoo_name": "Samsung E&A Co., Ltd."
+    },
+    "329180.KS": {
+      "name": "HD현대중공업",
+      "date": "2026-12-18",
+      "close": 275000.0,
+      "turnover_eok": 1334.23,
+      "chg_1d": 6.18,
+      "chg_5d": 2.8,
+      "vol_ratio": 2.61,
+      "yahoo_name": "HD Hyundai Heavy Industries Co., Ltd."
+    },
+    "042660.KS": {
+      "name": "한화오션",
+      "date": "2026-12-18",
+      "close": 53000.0,
+      "turnover_eok": 665.06,
+      "chg_1d": 2.71,
+      "chg_5d": 2.91,
+      "vol_ratio": 1.55,
+      "yahoo_name": "Hanwha Ocean Co., Ltd."
+    },
+    "012450.KS": {
+      "name": "한화에어로스페이스",
+      "date": "2026-12-18",
+      "close": 627000.0,
+      "turnover_eok": 1537.38,
+      "chg_1d": -1.1,
+      "chg_5d": -10.17,
+      "vol_ratio": 2.1,
+      "yahoo_name": "Hanwha Aerospace Co., Ltd."
+    },
+    "079550.KS": {
+      "name": "LIG넥스원",
+      "date": "2026-12-18",
+      "close": 390000.0,
+      "turnover_eok": 270.64,
+      "chg_1d": -0.76,
+      "chg_5d": -7.36,
+      "vol_ratio": 0.71,
+      "yahoo_name": "LIG Defense&Aerospace Co., Ltd."
+    }
+  },
+  "themes": {
+    "T02": {
+      "n": 7,
+      "avg_1d": -0.54,
+      "avg_5d": 1.64,
+      "breadth_1d": 0.43
+    },
+    "T10": {
+      "n": 2,
+      "avg_1d": -0.76,
+      "avg_5d": 3.96,
+      "breadth_1d": 0.0
+    },
+    "T06": {
+      "n": 2,
+      "avg_1d": 1.21,
+      "avg_5d": -2.73,
+      "breadth_1d": 1.0
+    },
+    "T03": {
+      "n": 7,
+      "avg_1d": 2.38,
+      "avg_5d": -1.23,
+      "breadth_1d": 0.71
+    },
+    "T07": {
+      "n": 4,
+      "avg_1d": 2.33,
+      "avg_5d": -1.18,
+      "breadth_1d": 0.75
+    },
+    "T11": {
+      "n": 1,
+      "avg_1d": -3.04,
+      "avg_5d": -2.24,
+      "breadth_1d": 0.0
+    },
+    "T05": {
+      "n": 3,
+      "avg_1d": -0.65,
+      "avg_5d": -1.34,
+      "breadth_1d": 0.67
+    },
+    "T08": {
+      "n": 1,
+      "avg_1d": 0.15,
+      "avg_5d": -4.71,
+      "breadth_1d": 1.0
+    },
+    "T09": {
+      "n": 2,
+      "avg_1d": -1.48,
+      "avg_5d": -5.39,
+      "breadth_1d": 0.0
+    },
+    "T01": {
+      "n": 3,
+      "avg_1d": 3.78,
+      "avg_5d": 3.14,
+      "breadth_1d": 1.0
+    },
+    "T04": {
+      "n": 2,
+      "avg_1d": 4.45,
+      "avg_5d": 2.85,
+      "breadth_1d": 1.0
+    }
+  },
+  "members": {
+    "T02": [
+      "009150.KS",
+      "000660.KS",
+      "005930.KS",
+      "005290.KQ",
+      "035420.KS",
+      "402340.KS",
+      "006800.KS"
+    ],
+    "T10": [
+      "005290.KQ",
+      "402340.KS"
+    ],
+    "T06": [
+      "010950.KS",
+      "096770.KS"
+    ],
+    "T03": [
+      "005380.KS",
+      "000270.KS",
+      "012330.KS",
+      "329180.KS",
+      "042660.KS",
+      "012450.KS",
+      "079550.KS"
+    ],
+    "T07": [
+      "005380.KS",
+      "000270.KS",
+      "012330.KS",
+      "139480.KS"
+    ],
+    "T11": [
+      "006800.KS"
+    ],
+    "T05": [
+      "006800.KS",
+      "032830.KS",
+      "105560.KS"
+    ],
+    "T08": [
+      "105560.KS"
+    ],
+    "T09": [
+      "139480.KS",
+      "282330.KS"
+    ],
+    "T01": [
+      "047040.KS",
+      "000720.KS",
+      "028050.KS"
+    ],
+    "T04": [
+      "329180.KS",
+      "042660.KS"
+    ]
+  },
+  "failed": []
+}

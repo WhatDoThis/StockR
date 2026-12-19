@@ -1,0 +1,230 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-19",
+  "note": "폴러 수집 소스. team = 1차 소비 수집팀. grade A = 공공·기업·거래소 1차 출처(미지정 = B). enabled=false 는 점검 실패 소스. 추가·삭제는 전략기획실 제안 → 사용자 승인",
+  "user_agent": "StockR-Poller/1.0 (+local research tool)",
+  "timeout_s": 15,
+  "max_items_per_feed": 60,
+  "rss": [
+    {
+      "id": "yna-politics",
+      "team": "COL-1",
+      "name": "연합뉴스 정치",
+      "url": "https://www.yna.co.kr/rss/politics.xml",
+      "enabled": true
+    },
+    {
+      "id": "gn-nation",
+      "team": "COL-1",
+      "name": "Google 뉴스 국내",
+      "url": "https://news.google.com/rss/headlines/section/topic/NATION?hl=ko&gl=KR&ceid=KR:ko",
+      "enabled": true
+    },
+    {
+      "id": "gn-policy",
+      "team": "COL-1",
+      "name": "Google 뉴스 검색: 정부 정책 발표",
+      "url": "https://news.google.com/rss/search?q=%EC%A0%95%EB%B6%80+%EC%A0%95%EC%B1%85+%EB%B0%9C%ED%91%9C+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "enabled": true
+    },
+    {
+      "id": "yna-economy",
+      "team": "COL-2",
+      "name": "연합뉴스 경제",
+      "url": "https://www.yna.co.kr/rss/economy.xml",
+      "enabled": true
+    },
+    {
+      "id": "hk-economy",
+      "team": "COL-2",
+      "name": "한국경제 경제",
+      "url": "https://www.hankyung.com/feed/economy",
+      "enabled": true
+    },
+    {
+      "id": "fed-press",
+      "team": "COL-2",
+      "name": "Federal Reserve 보도자료",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "enabled": true
+    },
+    {
+      "id": "yna-all",
+      "team": "COL-3",
+      "name": "연합뉴스 전체(속보)",
+      "url": "https://www.yna.co.kr/rss/news.xml",
+      "enabled": true
+    },
+    {
+      "id": "gn-breaking",
+      "team": "COL-3",
+      "name": "Google 뉴스 검색: 속보",
+      "url": "https://news.google.com/rss/search?q=%EC%86%8D%EB%B3%B4+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "enabled": true
+    },
+    {
+      "id": "gn-world",
+      "team": "COL-3",
+      "name": "Google 뉴스 세계",
+      "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=ko&gl=KR&ceid=KR:ko",
+      "enabled": true
+    },
+    {
+      "id": "yna-industry",
+      "team": "COL-4",
+      "name": "연합뉴스 산업",
+      "url": "https://www.yna.co.kr/rss/industry.xml",
+      "enabled": true
+    },
+    {
+      "id": "hk-it",
+      "team": "COL-4",
+      "name": "한국경제 IT",
+      "url": "https://www.hankyung.com/feed/it",
+      "enabled": true
+    },
+    {
+      "id": "gn-tech",
+      "team": "COL-4",
+      "name": "Google 뉴스 기술",
+      "url": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=ko&gl=KR&ceid=KR:ko",
+      "enabled": true
+    },
+    {
+      "id": "yna-intl",
+      "team": "COL-5",
+      "name": "연합뉴스 국제",
+      "url": "https://www.yna.co.kr/rss/international.xml",
+      "enabled": true
+    },
+    {
+      "id": "hk-intl",
+      "team": "COL-5",
+      "name": "한국경제 국제",
+      "url": "https://www.hankyung.com/feed/international",
+      "enabled": true
+    },
+    {
+      "id": "gn-us-market",
+      "team": "COL-5",
+      "name": "Google 뉴스 검색: 뉴욕증시 마감",
+      "url": "https://news.google.com/rss/search?q=%EB%89%B4%EC%9A%95%EC%A6%9D%EC%8B%9C+%EB%A7%88%EA%B0%90+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "enabled": true
+    },
+    {
+      "id": "yna-market",
+      "team": "COL-6",
+      "name": "연합뉴스 마켓",
+      "url": "https://www.yna.co.kr/rss/market.xml",
+      "enabled": true
+    },
+    {
+      "id": "hk-finance",
+      "team": "COL-6",
+      "name": "한국경제 증권",
+      "url": "https://www.hankyung.com/feed/finance",
+      "enabled": true
+    },
+    {
+      "id": "gn-disclosure",
+      "team": "COL-6",
+      "name": "Google 뉴스 검색: 공시 수주 실적",
+      "url": "https://news.google.com/rss/search?q=%EA%B3%B5%EC%8B%9C+%EC%88%98%EC%A3%BC+OR+%EC%8B%A4%EC%A0%81+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+      "enabled": true
+    },
+    {
+      "id": "gov-korea-1",
+      "team": "COL-1",
+      "name": "정책브리핑(korea.kr) 1차",
+      "url": "https://news.google.com/rss/search?q=site%3Akorea.kr%20when%3A1d&hl=ko&gl=KR&ceid=KR:ko",
+      "grade": "A",
+      "enabled": true
+    },
+    {
+      "id": "gov-bok",
+      "team": "COL-2",
+      "name": "한국은행(bok.or.kr) 1차",
+      "url": "https://news.google.com/rss/search?q=site%3Abok.or.kr%20when%3A2d&hl=ko&gl=KR&ceid=KR:ko",
+      "grade": "A",
+      "enabled": true
+    },
+    {
+      "id": "gov-fsc",
+      "team": "COL-6",
+      "name": "금융위원회(fsc.go.kr) 1차",
+      "url": "https://news.google.com/rss/search?q=site%3Afsc.go.kr%20when%3A2d&hl=ko&gl=KR&ceid=KR:ko",
+      "grade": "A",
+      "enabled": true
+    },
+    {
+      "id": "gov-motie",
+      "team": "COL-4",
+      "name": "산업통상부(motie.go.kr) 1차",
+      "url": "https://news.google.com/rss/search?q=site%3Amotie.go.kr%20when%3A2d&hl=ko&gl=KR&ceid=KR:ko",
+      "grade": "A",
+      "enabled": true
+    },
+    {
+      "id": "sec-8k",
+      "team": "COL-5",
+      "name": "SEC EDGAR 8-K 1차",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&count=40&output=atom",
+      "grade": "A",
+      "enabled": true
+    }
+  ],
+  "market": {
+    "provider": "yahoo-chart",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=10d&interval=1d",
+    "symbols": [
+      {
+        "symbol": "^KS11",
+        "name": "KOSPI"
+      },
+      {
+        "symbol": "^KQ11",
+        "name": "KOSDAQ"
+      },
+      {
+        "symbol": "^GSPC",
+        "name": "S&P 500"
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "NASDAQ"
+      },
+      {
+        "symbol": "^SOX",
+        "name": "필라델피아 반도체"
+      },
+      {
+        "symbol": "^N225",
+        "name": "닛케이 225"
+      },
+      {
+        "symbol": "000001.SS",
+        "name": "상해종합"
+      },
+      {
+        "symbol": "KRW=X",
+        "name": "원/달러"
+      },
+      {
+        "symbol": "^TNX",
+        "name": "미 10년물 금리"
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI 유가"
+      },
+      {
+        "symbol": "GC=F",
+        "name": "금"
+      },
+      {
+        "symbol": "^VIX",
+        "name": "VIX"
+      }
+    ]
+  }
+}

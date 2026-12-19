@@ -1,0 +1,6 @@
+{"decision_id":"D-12","title":"테마 기대 수익률 계산 방식 (과거 패턴)","gate":"설계","decided_by":"main",
+ "criteria":[{"id":"valid","name":"통계 타당성","weight":30},{"id":"repro","name":"재현성·사실 근거","weight":30,"knockout_below":5},{"id":"cover","name":"테마 적용 범위","weight":20},{"id":"cost","name":"시간·비용","weight":20}],
+ "options":[
+  {"id":"A","name":"가격 이벤트 조건부: 테마 바스켓 당일 등락 구간이 같았던 과거 날 → 이후 1·5·20거래일 수익률 분포 (5년)","scores":{"valid":7,"repro":10,"cover":9,"cost":8},"notes":"뉴스 날짜 불필요, 도구가 시세로 계산해 재현 가능. 뉴스 원인은 구분 못함"},
+  {"id":"B","name":"뉴스 이벤트 날짜 목록(선례 사전에 수기 기재) → 이벤트 후 수익률","scores":{"valid":8,"repro":4,"cover":4,"cost":5},"notes":"날짜를 기억으로 쓰면 조작 위험, 테마당 표본 수 적음"},
+  {"id":"C","name":"테마 바스켓 전체 기간 평균 수익률 (조건 없음)","scores":{"valid":3,"repro":10,"cover":10,"cost":10},"notes":"오늘 등락 상황을 반영 못해 의미 약함"}]}

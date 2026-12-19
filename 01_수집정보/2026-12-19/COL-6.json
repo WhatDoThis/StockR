@@ -1,0 +1,318 @@
+{
+  "meta": {
+    "agent": "col-disclosure",
+    "team": "COL-6",
+    "date": "2026-12-19",
+    "round": 1
+  },
+  "items": [
+    {
+      "id": "COL-6-001",
+      "title": "효성중공업, 청담동 오피스 신축공사 2,553억원 수주 공시",
+      "summary": "효성중공업이 계열사와 청담동 오피스 신축공사 도급계약(약 2,553억원, 최근 매출 대비 4.28%)을 12/18 공시. 보도 2건(파이낸스투데이·톱스타뉴스) 교차 일치, DART 원문 직접 확인은 못함(웹검색 미검색).",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iVC0tdWZkUjVJSHo1MnMyci1rclAyQzJwTVZyUWpTSWQxYmVJMFBjRHZ6cHhqVVMxUEN4Z1RLRlNpT2l6U2pZSFNVVzE0QXpsZEdHcVJNNzNoTm1iUDczemNXM1BkM2U0dnFUUA?oc=5",
+      "source": {
+        "name": "파이낸스투데이",
+        "type": "언론"
+      },
+      "published_at": "2026-12-18T16:49:00+09:00",
+      "category": "공시",
+      "keywords": [
+        "효성중공업",
+        "단일판매공급계약",
+        "청담동",
+        "오피스",
+        "건설"
+      ],
+      "collector_opinion": "계열사 내부거래 성격, 매출비중 4.28%로 영향 제한적. 전력기기 본업과 무관한 건설부문 수주. 월요일 반응 중립~소폭 긍정.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-6-002",
+      "title": "현대건설, 파푸아뉴기니 LNG 플랜트 2.1조원 공사 수주 계약",
+      "summary": "현대건설이 Papua LNG 하류(Downstream) 프로젝트 공사수주 계약을 체결(이데일리 약 2.1조원). 톱스타뉴스도 공시 보도. 대우건설도 같은 사업 가스처리시설 3.2조원 수주 보도(별도 항목).",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb2FJbVhFWWo3SUhXLTNGbVNPUTNkMDB6WXlzQV80NVVSOXM4cXhaeV9leG45U09qQWxqOWNMeFBtRTU4a0tfT0hZUEUxX1hrRXBZaEw1ODlrdm9yNk92NjNwT1JPSWhzb0hoS3RuWkFkQXBBMHBXc1VtOG9qOFhUZg?oc=5",
+      "source": {
+        "name": "이데일리",
+        "type": "언론"
+      },
+      "published_at": "2026-12-18T16:38:02+09:00",
+      "category": "공시",
+      "keywords": [
+        "현대건설",
+        "파푸아뉴기니",
+        "LNG",
+        "플랜트",
+        "해외수주"
+      ],
+      "collector_opinion": "해외 플랜트 대형 수주로 건설·플랜트 EPC 심리 긍정. 대우건설·현대건설 동반 수혜, 삼성E&A 등 플랜트 업종 확산 여부 관찰.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-6-003",
+      "title": "대우건설, 파푸아뉴기니 LNG 가스처리시설 3조2,169억원 수주",
+      "summary": "대우건설이 파푸아 LNG 가스처리시설(CPF) EPC 3조2,169억원 계약을 공시했다고 보도(열린뉴스통신, 허프포스트코리아 동일 금액). 8월 우선협상대상자 선정 보도(웹검색 확인)의 본계약 단계.",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qajVPRUR1djFpRWVTckJSdmpKM2s0aFYtejhZTU5GNm93QVp0a2I1bVUyYW1aVkpvUTlXWGtxbkg1ejR4Uzk1UVJkMnJkWVlKbE1RWHZhZEJfekhMR1FNRlRTR0hCUQ?oc=5",
+      "source": {
+        "name": "열린뉴스통신",
+        "type": "언론"
+      },
+      "published_at": "2026-12-18T17:46:53+09:00",
+      "category": "공시",
+      "keywords": [
+        "대우건설",
+        "파푸아LNG",
+        "가스처리시설",
+        "EPC",
+        "해외수주"
+      ],
+      "collector_opinion": "우협 선정(8월)에서 본계약 확정으로 불확실성 해소. 수주잔고 증가 긍정, 단 우협 소식은 일부 선반영. 18일 건설주 강세와 연계.",
+      "self_confidence": 7,
+      "round": 1
+    },
+    {
+      "id": "COL-6-004",
+      "title": "한국항공우주, 2,339억원 규모 B787 엔진 장착 구조물 추가 수주",
+      "summary": "KAI가 보잉 B787 엔진 장착 구조물 추가 수주 계약 2,339억원을 12/18 공시했다는 보도(데이터투자 단일). 웹검색으로 해당 공시 원문은 확인 못함(과거 2021년 1,200억원 계약만 확인) -> 단일출처.",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WcEFSTlp3cWlmMy0yQnVodVRKZncxbVFESzBJSkZJSE80RFZHaHd0YWZ5QlpXelVRMWVqSGhWb1lQOTRMUnBxdGk2bUtDanB0SHZORWdTOUM2VlZLZU56dEJ3cVZRSzN4bDhGRzFQUXI0a1E?oc=5",
+      "source": {
+        "name": "데이터투자",
+        "type": "언론"
+      },
+      "published_at": "2026-12-18T16:27:49+09:00",
+      "category": "공시",
+      "keywords": [
+        "한국항공우주",
+        "B787",
+        "항공부품",
+        "추가수주",
+        "보잉"
+      ],
+      "collector_opinion": "항공 부품 수출 수주 긍정. 단일출처라 DART 확인 필요(검증팀 확인 요망). 항공우주 부품주 소폭 관심. [R2] DART 원문·2번째 출처 재검색 2회 실패(2,339억 건 미확인; 유사건은 2021 1,200억, 2025 KHI FTE 1,103억뿐). 단일출처 유지, 수치 미확정.",
+      "self_confidence": 3,
+      "round": 2
+    },
+    {
+      "id": "COL-6-005",
+      "title": "현대모비스, 램프 사업부 분할 예정대로 진행 결정... 주가 5% 상승",
+      "summary": "12/18 현대모비스[012330]가 램프 사업부 분할을 예정대로 하기로 해 5% 넘게 상승 마감(연합뉴스). 주총 통과 후 매수청구 한도(2,300억원) 초과 시 철회 가능 구조였으나 철회 없이 진행(웹검색: 매수예정가 408,394원, 청구기한 12/14). 청구 최종 규모는 확인 불가.",
+      "url": "https://www.yna.co.kr/view/AKR20261218106951008",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-18T15:45:17+09:00",
+      "category": "공시",
+      "keywords": [
+        "현대모비스",
+        "물적분할",
+        "램프",
+        "주식매수청구",
+        "현대차그룹"
+      ],
+      "collector_opinion": "분할 불확실성 해소와 로봇 모멘텀 결합해 단기 긍정. 2027-04-01 분할 예정. 청구 규모 미확인이라 현금유출 리스크 잔존. [R2] 매수청구 최종 규모·철회 여부 공시 원문 확인 불가(검색 1회). 한도 2,300억·매수가 408,394원·분할예정 2027-04-01은 즈닥/뉴시스 11/24 보도로 교차 확인.",
+      "self_confidence": 6,
+      "round": 2
+    },
+    {
+      "id": "COL-6-006",
+      "title": "SK스퀘어, FSK L&S 지분 전량 768억원에 SK네트웍스에 매각",
+      "summary": "SK스퀘어[402340]가 FSK L&S 지분 전량을 SK네트웍스[001740]에 768억원에 매각, SK네트웍스는 에프에스케이엘앤에스 주식 1,280억원 취득 공시(연합 2건). 금액 표기 차이(768억 vs 1,280억)는 전체 지분 vs 취득 대가 차이 가능성, 원문 미확인.",
+      "url": "https://www.yna.co.kr/view/AKR20261218135400017",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-18T16:24:31+09:00",
+      "category": "공시",
+      "keywords": [
+        "SK스퀘어",
+        "SK네트웍스",
+        "FSK L&S",
+        "비핵심자산정리",
+        "지분매각"
+      ],
+      "collector_opinion": "SK스퀘어 비핵심 정리·AI반도체 집중 기조 부합, 소폭 긍정. 금액 불일치는 검증 요청.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-6-007",
+      "title": "DI동일, 100억원 제3자배정 유상증자 및 로봇 계열사·미국 Aniai 지분 취득",
+      "summary": "코스피 DI동일[001530]이 약 100억원 제3자배정 유증을 결정하고 피지컬AI·휴머노이드 EMS 계열사 디아이로보틱스 지분 추가취득(27억원), 미국 자동조리로봇 Aniai 지분 취득(162억원, 지분 9.7%)을 공시(연합 3건).",
+      "url": "https://www.yna.co.kr/view/AKR20261218162800008",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-18T19:38:08+09:00",
+      "category": "공시",
+      "keywords": [
+        "DI동일",
+        "유상증자",
+        "디아이로보틱스",
+        "피지컬AI",
+        "휴머노이드"
+      ],
+      "collector_opinion": "로봇 테마 편승 투자지만 유증 희석 동반. 테마성 단기 변동 가능, 지속성은 불확실.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-6-008",
+      "title": "대규모 유상증자 결정 잇따라: 아이텍 900억, 하림식품 200억 등",
+      "summary": "코스닥 아이텍[119830] 900억원 주주배정후 실권주 일반공모 유증, 하림지주 자회사 하림식품 200억·하림산업 120억 주주배정 유증, KS인더스트리 30억 제3자배정(연합 각 건).",
+      "url": "https://www.yna.co.kr/view/AKR20261218158300008",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-18T18:05:42+09:00",
+      "category": "공시",
+      "keywords": [
+        "유상증자",
+        "아이텍",
+        "하림지주",
+        "주주배정",
+        "희석"
+      ],
+      "collector_opinion": "아이텍 900억 유증은 주주가치 희석 악재, 월요일 하락 압력. 하림지주는 자회사 건이라 영향 제한.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-6-009",
+      "title": "LIG D&A, 5,000억원 신종자본증권 발행 결정",
+      "summary": "LIG 디펜스앤에어로스페이스가 5천억원 신종자본증권을 발행한다고 18일 공시(연합). 성장동력 확보 목적 적극 투자 언급.",
+      "url": "https://www.yna.co.kr/view/AKR20261218149300003",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-18T17:08:54+09:00",
+      "category": "공시",
+      "keywords": [
+        "LIG D&A",
+        "신종자본증권",
+        "방산",
+        "자금조달",
+        "투자"
+      ],
+      "collector_opinion": "지분 희석 없는 자금조달로 방산 증설 투자 신호, 중립~긍정. 용도 상세 미확인.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-6-010",
+      "title": "12/18 거래소 외국인·기관 순매수 상위 종목 집계 (KRX 집계 연합 게재)",
+      "summary": "연합뉴스가 18일 거래소·코스닥 외국인·기관 순매수도 상위 종목표를 게재(표 4건). 수치 세부는 본문 접근 불가(yna 페이지 WebFetch 차단), 집계표 존재와 주간표(12/14~18)까지만 확인. 구체 종목 해석은 확인 불가.",
+      "url": "https://www.yna.co.kr/view/AKR20261218127300008",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-18T15:47:06+09:00",
+      "category": "수급",
+      "keywords": [
+        "외국인순매수",
+        "기관순매수",
+        "수급",
+        "코스피",
+        "코스닥"
+      ],
+      "collector_opinion": "세부 수치 확인 불가라 방향 판단 보류. 검증팀·연결팀은 KRX 원본으로 재확인 필요. [R2] KRX 원본 순매수 상위표 확보 실패(검색 결과에 2026-12-18 자료 없음). 종목 해석 불가 유지, 검증팀·연결팀은 KRX 정보데이터시스템 직접 조회 필요.",
+      "self_confidence": 3,
+      "round": 2
+    },
+    {
+      "id": "COL-6-011",
+      "title": "동진쎄미켐, 중국 종속회사 혜주동진쎄미켐전자재료에 766억원 출자",
+      "summary": "코스닥 동진쎄미켐[005290]이 디스플레이 전자재료 해외종속회사 혜주동진쎄미켐전자재료에 약 766억원 출자 공시(연합).",
+      "url": "https://www.yna.co.kr/view/AKR20261218142700008",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-18T16:40:57+09:00",
+      "category": "공시",
+      "keywords": [
+        "동진쎄미켐",
+        "해외출자",
+        "디스플레이소재",
+        "혜주",
+        "종속회사"
+      ],
+      "collector_opinion": "디스플레이 소재 해외 생산 확대, 중립~소폭 긍정.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-6-012",
+      "title": "제너셈, SK하이닉스에 80억원 후공정 장비 공급 (내년 추가 수주 전망)",
+      "summary": "제너셈이 SK하이닉스에 80억원 규모 후공정 장비 공급(디일렉), 내년 추가 수주 전망. 단일 보도.",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tY21SQmpjSk5XcHhuRjNaaGZQVWw3Q0FZZExRZEYwR0ZCdVdxYjBIZXRVN05keV9mQXp5V3hrRUxDcDNIZEhXM1lTZ3haOHBoUmxnNmp4aGdIcnU5a2FhV0dQNTlZZw?oc=5",
+      "source": {
+        "name": "디일렉",
+        "type": "언론"
+      },
+      "published_at": "2026-12-18T16:51:35+09:00",
+      "category": "공시",
+      "keywords": [
+        "제너셈",
+        "SK하이닉스",
+        "후공정장비",
+        "HBM",
+        "수주"
+      ],
+      "collector_opinion": "소형주 단발 수주(80억). 반도체 후공정 장비 심리 소폭 긍정, 지속성 낮음. [R2] 검색상 제너셈-SK하이닉스 계약은 2026-06-16 공시 73.7억원(매출대비 12.98%)이 확인되며 80억 수치와 불일치. 12/18 건 별건인지 재보도인지 확인 불가, 수치 신뢰 낮음.",
+      "self_confidence": 2,
+      "round": 2
+    },
+    {
+      "id": "COL-6-013",
+      "title": "대동, 법원에 회생절차 개시 신청",
+      "summary": "12/18 주요공시로 대동이 법원에 회생절차 개시 신청(세이프머니). 단일 보도, 공시 원문 미확인.",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTlJ1YngxVGJOa25OUi1IQVprOEJ3SHlnTUhzbzJVQWxpY2dTbUVVNWUtd2VQMmJ4ckRjbW92UWQ0clBKU0xRWmdpVGlaR21VWlZzRzU2dTVhb3U0RWJPNnU4aTNPM19ReEtLRTdn?oc=5",
+      "source": {
+        "name": "세이프머니",
+        "type": "언론"
+      },
+      "published_at": "2026-12-18T17:00:00+09:00",
+      "category": "공시",
+      "keywords": [
+        "대동",
+        "회생절차",
+        "농기계",
+        "거래정지",
+        "부실"
+      ],
+      "collector_opinion": "대동 거래정지·급락 가능성 큰 부정 이벤트. 농기계 업종 심리 위축은 제한적. [R2] 회생 신청 보도를 2차 출처에서 확인 못함. 11/30 563억원 유증 결정, 12/10 비상경영 보도만 확인되며 회생은 미확인. 정정 가능성 있어 연결팀은 반영 보류 권고.",
+      "self_confidence": 2,
+      "round": 2
+    },
+    {
+      "id": "COL-6-014",
+      "title": "DL이앤씨 7,595억원 복합사업 추진 외 18일 주요공시",
+      "summary": "데이터포커스 12/18 주요공시 정리: DL이앤씨 7,595억원 복합사업 추진. KCC건설 하계5단지 3,479억(매출 18.98%), HS화성 안산장상 760억(11.5%), 계룡건설 남양주왕숙 960억 등 건설 수주 다수(복수 매체).",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXLU1KSnNQUGphd2hGX0NXd01MNDJZM0tKTjlLLVhYcXQ3UzVwX3JvX3VRZTBrMDRMckVxdUgwcWtucEplanh4OVlEMGhRbHFoZERvZ25xN0Itb0p6ZThKcFpkd08tdWdWbmx2aA?oc=5",
+      "source": {
+        "name": "데이터포커스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-18T16:23:08+09:00",
+      "category": "공시",
+      "keywords": [
+        "DL이앤씨",
+        "KCC건설",
+        "HS화성",
+        "계룡건설",
+        "건설수주"
+      ],
+      "collector_opinion": "연말 건설사 수주 공시 집중, 건설업종 긍정. KCC건설(매출 19%)·HS화성(11.5%) 비중 높아 상대적 부각. [R2] 건설 수주 개별 수치는 단일 집계 기사 기준, DART 원문 미확인(이번 라운드 추가 검색 없음).",
+      "self_confidence": 5,
+      "round": 2
+    }
+  ]
+}

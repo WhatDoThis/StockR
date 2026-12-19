@@ -1,0 +1,6 @@
+{"decision_id":"D-11","title":"종목 점수 항목 재설계 (연상 테마·기업 위험 반영)","gate":"설계","decided_by":"main",
+ "criteria":[{"id":"capture","name":"연상 수혜·대장주 포착","weight":30},{"id":"safety","name":"기업 자체 위험 차단","weight":30,"knockout_below":5},{"id":"consist","name":"기존 체계와 일관","weight":20},{"id":"explain","name":"설명 가능성","weight":20}],
+ "options":[
+  {"id":"A","name":"직접성 → 사업연결 10 + 시장인식 10, 위험 20(KO<4), 연상 테마는 재료강도 ≤ 개연성 상한","scores":{"capture":8,"safety":9,"consist":7,"explain":8}},
+  {"id":"B","name":"직접성 유지 + 시장인식 10 추가 (위험 10 유지)","scores":{"capture":7,"safety":5,"consist":8,"explain":7}},
+  {"id":"C","name":"연상 종목 별도 밴드(관심 전용)로만 노출","scores":{"capture":4,"safety":8,"consist":6,"explain":6}}]}

@@ -1,0 +1,61 @@
+{
+  "decision_id": "D-05",
+  "title": "최종 보고서 작성 주체",
+  "gate": "설계",
+  "decided_by": "main",
+  "criteria": [
+    {
+      "id": "sep",
+      "name": "생성·평가 분리",
+      "weight": 30
+    },
+    {
+      "id": "ceo",
+      "name": "메인 역할 원칙",
+      "weight": 25,
+      "knockout_below": 5
+    },
+    {
+      "id": "cost",
+      "name": "비용",
+      "weight": 15
+    },
+    {
+      "id": "quality",
+      "name": "품질",
+      "weight": 30
+    }
+  ],
+  "options": [
+    {
+      "id": "A",
+      "name": "메인 직접 작성",
+      "scores": {
+        "sep": 6,
+        "ceo": 2,
+        "cost": 9,
+        "quality": 7
+      }
+    },
+    {
+      "id": "B",
+      "name": "편집실 신설(1인)",
+      "scores": {
+        "sep": 10,
+        "ceo": 10,
+        "cost": 7,
+        "quality": 8
+      }
+    },
+    {
+      "id": "C",
+      "name": "총무부 겸임",
+      "scores": {
+        "sep": 3,
+        "ceo": 9,
+        "cost": 9,
+        "quality": 6
+      }
+    }
+  ]
+}

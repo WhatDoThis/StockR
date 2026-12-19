@@ -1,0 +1,4 @@
+{"ts": "2026-12-19T10:41:07+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "COL-2", "agent": "col-macro", "event": "start", "msg": "수집 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-19T10:42:04+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "COL-2", "agent": "col-macro", "event": "done", "msg": "COL-2 수집 완료(웹검증 제한)", "metrics": {"items": 11, "sources": 1, "primary_ratio": 0.0, "secondary_items": 3}, "refs": []}
+{"ts": "2026-12-19T10:45:07+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "COL-2", "agent": "col-macro", "event": "start", "msg": "보완 티켓 처리 시작 round 2", "metrics": {}, "refs": []}
+{"ts": "2026-12-19T10:45:49+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "COL-2", "agent": "col-macro", "event": "done", "msg": "TKT-002 처리", "metrics": {"items": 12, "sources": 10, "primary_ratio": 0.3, "secondary_items": 3}, "refs": []}

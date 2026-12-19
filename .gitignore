@@ -1,0 +1,17 @@
+# 비밀정보
+.env
+.env.*
+*.pem
+*.key
+
+# 파이썬
+__pycache__/
+*.pyc
+*.tmp
+
+# 개인 설정
+.claude/settings.local.json
+
+# 대용량 원자료 (재생성 가능, 필요 시 주석 해제)
+# 01_수집정보/*/raw/
+state/history/

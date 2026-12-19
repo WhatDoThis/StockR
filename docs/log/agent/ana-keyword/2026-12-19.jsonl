@@ -1,0 +1,2 @@
+{"ts": "2026-12-19T10:47:42+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "ANA-2", "agent": "ana-keyword", "event": "start", "msg": "키워드 분류 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-19T10:48:15+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "ANA-2", "agent": "ana-keyword", "event": "done", "msg": "키워드 12테마", "metrics": {"themes": 12, "covered_items": 37}, "refs": []}

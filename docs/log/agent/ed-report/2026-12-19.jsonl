@@ -1,0 +1,6 @@
+{"ts": "2026-12-19T10:51:57+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "start", "msg": "보고서 작성 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-19T10:52:48+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "done", "msg": "추천보고서 작성", "metrics": {"top": 1, "watch": 2, "links": 7}, "refs": []}
+{"ts": "2026-12-19T10:54:11+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "start", "msg": "시정 TKT-007 round 2", "metrics": {}, "refs": []}
+{"ts": "2026-12-19T10:54:20+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "done", "msg": "시정 완료", "metrics": {"top": 1, "watch": 2, "links": 7}, "refs": []}
+{"ts": "2026-12-19T13:15:00+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "start", "msg": "보고서 갱신 시작 round 3", "metrics": {}, "refs": []}
+{"ts": "2026-12-19T13:15:17+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "done", "msg": "12/19 보고서 갱신(과거패턴·9절)", "metrics": {"top": 1, "watch": 2, "links": 7}, "refs": []}

@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "agent": "lnk-semi-it",
+    "team": "LNK-1",
+    "date": "2026-12-19",
+    "round": 1
+  },
+  "candidates": [
+    {
+      "ticker": "009150",
+      "name": "삼성전기",
+      "market": "KOSPI",
+      "theme_ids": [
+        "T02"
+      ],
+      "item_ids": [
+        "COL-4-001",
+        "COL-2-06",
+        "COL-5-05"
+      ],
+      "link_type": "직접",
+      "scores": {
+        "impact": 7,
+        "directness": 8,
+        "timing": 5,
+        "market": 7,
+        "risk": 7
+      },
+      "rationale": "impact: 엔비디아 루빈 GPU용 FC-BGA 샘플 투입식(수주 규모 미공개), directness: 공급 당사자, timing: 전일 +0.1%이나 3일 +7.5% 상승분 일부 반영, market: Yahoo 종가 977,000원 상승 추세·거래량 61.8만주, risk: 대형주·특이 악재 미확인",
+      "risks": [
+        "샘플 단계로 양산·매출 기여 시점 불확실",
+        "3일 연속 상승에 따른 차익실현"
+      ],
+      "invalidation": "AI 불안 재확산으로 나스닥 하락 또는 루빈 일정·공급 차질 보도"
+    },
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "market": "KOSPI",
+      "theme_ids": [
+        "T02"
+      ],
+      "item_ids": [
+        "COL-2-06",
+        "COL-2-04"
+      ],
+      "link_type": "공급망",
+      "scores": {
+        "impact": 6,
+        "directness": 5,
+        "timing": 5,
+        "market": 6,
+        "risk": 8
+      },
+      "rationale": "impact: 나스닥 +1.9%·AI 불안 완화 업종 우호, directness: AI 메모리 대표주(개별 공시 아님), timing: 전일 +0.1%, market: 종가 1,225,000원 3일 +6% 추세, risk: 대형 우량",
+      "risks": [
+        "필라델피아반도체 +0.14%로 반도체 직접 모멘텀 제한적",
+        "개별 재료 없음"
+      ],
+      "invalidation": "미 기술주 재차 하락 또는 반도체지수 약세 전환"
+    },
+    {
+      "ticker": "005930",
+      "name": "삼성전자",
+      "market": "KOSPI",
+      "theme_ids": [
+        "T02"
+      ],
+      "item_ids": [
+        "COL-2-06",
+        "COL-2-04"
+      ],
+      "link_type": "간접",
+      "scores": {
+        "impact": 5,
+        "directness": 4,
+        "timing": 5,
+        "market": 5,
+        "risk": 9
+      },
+      "rationale": "impact: 업종 전반 우호, directness: 반도체 대형주(막연한 업종 연동), timing: 전일 -0.5%, market: 종가 178,100원 상승 추세·거래량 1,911만주, risk: 최상위 대형주",
+      "risks": [
+        "코스피 -0.06% 약세 장",
+        "개별 재료 부재"
+      ],
+      "invalidation": "외국인 순매도 지속·미 기술주 조정"
+    },
+    {
+      "ticker": "005290",
+      "name": "동진쎄미켐",
+      "market": "KOSDAQ",
+      "theme_ids": [
+        "T10",
+        "T02"
+      ],
+      "item_ids": [
+        "COL-6-011",
+        "COL-2-06"
+      ],
+      "link_type": "간접",
+      "scores": {
+        "impact": 4,
+        "directness": 4,
+        "timing": 6,
+        "market": 4,
+        "risk": 6
+      },
+      "rationale": "impact: 중국 종속회사 766억원 출자(성장 투자, 규모 대비 영향 보통), directness: 반도체·디스플레이 소재 당사자이나 AI 연결은 간접, timing: 전일 -0.1%·미반응, market: 종가 35,350원 횡보·거래량 18.7만주, risk: 중견 코스닥, 중국 투자 리스크",
+      "risks": [
+        "중국 사업 지정학·수익성 불확실",
+        "출자 효과 가시화까지 장기",
+        "AI 연결 근거 약함"
+      ],
+      "invalidation": "출자 철회·중국 규제 강화 또는 실적 부진 공시"
+    },
+    {
+      "ticker": "035420",
+      "name": "NAVER",
+      "market": "KOSPI",
+      "theme_ids": [
+        "T02"
+      ],
+      "item_ids": [
+        "COL-5-05",
+        "COL-2-06"
+      ],
+      "link_type": "간접",
+      "scores": {
+        "impact": 5,
+        "directness": 4,
+        "timing": 6,
+        "market": 6,
+        "risk": 8
+      },
+      "rationale": "impact: 앤트로픽 나스닥100 편입(12/21) 등 AI SW 심리 개선, directness: 국내 AI 플랫폼이나 앤트로픽과 직접 관계 확인 불가, timing: 전일 +1.1%·일부 반영, market: 종가 150,900원 거래량 130만주 증가, risk: 대형 우량",
+      "risks": [
+        "앤트로픽과 사업 연결 확인 불가(막연한 테마)",
+        "12/16 하락 후 반등 구간, 추세 불안"
+      ],
+      "invalidation": "AI 소프트웨어주 약세 또는 AI 불안 재부각"
+    }
+  ]
+}

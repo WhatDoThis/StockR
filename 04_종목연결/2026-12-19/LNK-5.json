@@ -1,0 +1,202 @@
+{
+ "meta": {
+  "agent": "lnk-industrial",
+  "team": "LNK-5",
+  "date": "2026-12-19",
+  "round": 1,
+  "basis": "다음 거래일 2026-12-21(월)"
+ },
+ "candidates": [
+  {
+   "ticker": "047040",
+   "name": "대우건설",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T01"
+   ],
+   "item_ids": [
+    "COL-4-004",
+    "COL-6-003"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 9,
+    "directness": 10,
+    "timing": 6,
+    "market": 5,
+    "risk": 6
+   },
+   "rationale": "impact: 파푸아뉴기니 LNG 가스처리시설 3조2,169억 수주 공시, directness: 계약 당사자, timing: 12/18 장중 공시·전일 등락 확인 불가로 중립, market: 전일 등락·수급 확인 불가(웹 미확인), risk: 대형 건설주 보통(현대건설 건과 동일 사업 가능성, 합산 안 함)",
+   "risks": [
+    "현대건설 2.1조 건과 동일 사업일 가능성(합산 금지)",
+    "주택 부문 부진·PF 우려",
+    "시장 데이터 미확인"
+   ],
+   "invalidation": "본계약 취소·금액 정정 / 공시 직후 급등 후 차익 매물 지속"
+  },
+  {
+   "ticker": "000720",
+   "name": "현대건설",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T01"
+   ],
+   "item_ids": [
+    "COL-6-002",
+    "COL-4-004"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 8,
+    "directness": 9,
+    "timing": 6,
+    "market": 5,
+    "risk": 7
+   },
+   "rationale": "impact: 파푸아뉴기니 LNG 플랜트 2.1조 수주 계약 공시, directness: 계약 당사자(대우건설 3.2조와 같은 사업일 수 있어 합산 안 함), timing: 전일 등락 확인 불가, market: 전일 등락·수급 확인 불가(웹 미확인), risk: 대형주 재무 보통 이상",
+   "risks": [
+    "대우건설 건과 중복·분담 구조 불명",
+    "해외원전 수주 기대 후퇴 보도",
+    "시장 데이터 미확인"
+   ],
+   "invalidation": "공시 정정·계약 해지 / 대우건설 건의 하위 공종으로 판명돼 신규성 약화"
+  },
+  {
+   "ticker": "028050",
+   "name": "삼성E&A",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T01"
+   ],
+   "item_ids": [
+    "COL-6-002",
+    "COL-6-003"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "directness": 4,
+    "timing": 7,
+    "market": 5,
+    "risk": 7
+   },
+   "rationale": "impact: 국내 건설사 LNG 플랜트 수주 확산 기대 업종 우호, directness: 당사자 아님(동종 플랜트 EPC), timing: 직접 공시 없어 미반영 여지, market: 전일 등락·수급 확인 불가(웹 미확인), risk: 대형주 보통",
+   "risks": [
+    "해당 사업 직접 계약 없음",
+    "테마주 성격 약화 시 이탈"
+   ],
+   "invalidation": "LNG 수주 열기 소멸 / 자체 프로젝트 손실 공시"
+  },
+  {
+   "ticker": "329180",
+   "name": "HD현대중공업",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04",
+    "T03"
+   ],
+   "item_ids": [
+    "COL-1-003",
+    "COL-4-003"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 6,
+    "directness": 7,
+    "timing": 6,
+    "market": 5,
+    "risk": 7
+   },
+   "rationale": "impact: 페루 시마조선소 잠수함 2척 공동건조 협력 연장(약 2조 보도), 핵잠 질문에 확답 없음, directness: 잠수함 건조 당사자, timing: 12/18 보도·반영도 확인 불가, market: 전일 등락·수급 확인 불가(웹 미확인), risk: 대형주",
+   "risks": [
+    "페루 본계약은 내년 상반기 전망으로 미확정",
+    "핵잠 확답 없음",
+    "캐나다 잠수함 탈락"
+   ],
+   "invalidation": "페루 예산·계약 지연 / 핵잠 협력 후퇴 발언"
+  },
+  {
+   "ticker": "042660",
+   "name": "한화오션",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04",
+    "T03"
+   ],
+   "item_ids": [
+    "COL-1-003",
+    "COL-4-003"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 5,
+    "directness": 7,
+    "timing": 6,
+    "market": 5,
+    "risk": 6
+   },
+   "rationale": "impact: 핵잠·잠수함 협력 기대(근거는 업종 단위 보도), directness: 국내 핵잠 수주전 참여 보도, timing: 중기 재료로 선반영 여지 중립, market: 전일 등락·수급 확인 불가(웹 미확인), risk: 방산 부진·미국 필리조선소 등 불확실",
+   "risks": [
+    "핵잠 구체화 시점 불명",
+    "캐나다 사업 탈락",
+    "COL-4-003은 HD현대중공업 건이라 직접 근거 약함"
+   ],
+   "invalidation": "핵잠 건조 배분에서 제외 / 대미 협력 후퇴"
+  },
+  {
+   "ticker": "012450",
+   "name": "한화에어로스페이스",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T03"
+   ],
+   "item_ids": [
+    "COL-1-001",
+    "COL-1-002",
+    "COL-3-001"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 6,
+    "directness": 5,
+    "timing": 6,
+    "market": 5,
+    "risk": 6
+   },
+   "rationale": "impact: 주한미군 철수 압박→자주국방 수요 기대, directness: 방산 대표주(테마 간접), timing: 12/18 속보 후 반영도 확인 불가, market: 전일 등락·수급 확인 불가(웹 미확인), risk: 유상증자 등 자본조달 이력 확인 필요",
+   "risks": [
+    "트럼프 발언 번복 가능",
+    "방산 부진 보도",
+    "증자 가능성 미확인"
+   ],
+   "invalidation": "미군 철수 이슈 진화 / 방위비 협상 타결"
+  },
+  {
+   "ticker": "079550",
+   "name": "LIG넥스원",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T03"
+   ],
+   "item_ids": [
+    "COL-1-001",
+    "COL-1-002",
+    "COL-3-001"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 6,
+    "directness": 5,
+    "timing": 6,
+    "market": 5,
+    "risk": 6
+   },
+   "rationale": "impact: 자주국방·전작권 논의로 유도무기 수요 기대, directness: 방산 테마 간접, timing: 반영도 확인 불가, market: 전일 등락·수급 확인 불가(웹 미확인), risk: 변동성 큼",
+   "risks": [
+    "정책 발언 단계로 계약 연결 불명",
+    "시장 데이터 미확인"
+   ],
+   "invalidation": "미군 철수 발언 철회 / 남북·대북 완화"
+  }
+ ]
+}

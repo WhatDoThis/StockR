@@ -1,0 +1,4 @@
+{"ts": "2026-12-19T10:53:00+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "GA-1", "agent": "ga-checklist", "event": "start", "msg": "G5 보고서 점검 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-19T10:53:52+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "GA-1", "agent": "ga-checklist", "event": "done", "msg": "G5 보고서 점검 완료 score 90, R-6 fail, 시정 티켓 발행", "metrics": {"score": 90, "fails": 1}, "refs": []}
+{"ts": "2026-12-19T13:17:30+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "GA-1", "agent": "ga-checklist", "event": "start", "msg": "G5 보고서 점검 시작 round 2", "metrics": {}, "refs": []}
+{"ts": "2026-12-19T13:18:10+09:00", "date": "2026-12-19", "run_id": "2026-12-19", "level": "info", "team": "GA-1", "agent": "ga-checklist", "event": "done", "msg": "G5 보고서 점검 round 2 완료 (100점)", "metrics": {"score": 100, "fails": 0}, "refs": []}

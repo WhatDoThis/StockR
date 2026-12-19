@@ -1,0 +1,60 @@
+{
+  "decision_id": "D-02",
+  "title": "에이전트 간 통신 방식",
+  "gate": "설계",
+  "decided_by": "main",
+  "criteria": [
+    {
+      "id": "trace",
+      "name": "추적성·로그",
+      "weight": 30
+    },
+    {
+      "id": "stable",
+      "name": "안정성",
+      "weight": 25
+    },
+    {
+      "id": "token",
+      "name": "토큰 효율",
+      "weight": 20
+    },
+    {
+      "id": "unattended",
+      "name": "무인 실행 적합",
+      "weight": 25
+    }
+  ],
+  "options": [
+    {
+      "id": "A",
+      "name": "파일 티켓(comms) + 메인 배차",
+      "scores": {
+        "trace": 10,
+        "stable": 9,
+        "token": 8,
+        "unattended": 9
+      }
+    },
+    {
+      "id": "B",
+      "name": "Agent Teams 직접 메시지(실험 기능)",
+      "scores": {
+        "trace": 6,
+        "stable": 4,
+        "token": 6,
+        "unattended": 5
+      }
+    },
+    {
+      "id": "C",
+      "name": "메인 대화 내 직접 전달",
+      "scores": {
+        "trace": 3,
+        "stable": 7,
+        "token": 4,
+        "unattended": 7
+      }
+    }
+  ]
+}

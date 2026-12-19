@@ -1,0 +1,74 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-19",
+  "note": "판정식 가중치 정본. 변경은 전략기획실 제안 → 사용자 승인 후에만. 근거: docs/main/03_의사결정판정식.md",
+  "verification": {
+    "weights": {
+      "VER-1": 40,
+      "VER-2": 35,
+      "VER-3": 25
+    },
+    "pass": 70,
+    "supplement": 50,
+    "max_rounds": 2,
+    "knockout_flags": [
+      "contradicted",
+      "fabricated"
+    ],
+    "breaking_bonus_round": true
+  },
+  "stock": {
+    "criteria": [
+      {
+        "id": "impact",
+        "name": "재료 강도",
+        "weight": 20
+      },
+      {
+        "id": "trust",
+        "name": "근거 신뢰도",
+        "weight": 15,
+        "knockout_below": 7
+      },
+      {
+        "id": "biz_link",
+        "name": "사업 연결",
+        "weight": 10
+      },
+      {
+        "id": "recognition",
+        "name": "시장 인식(테마 대표성)",
+        "weight": 10
+      },
+      {
+        "id": "timing",
+        "name": "시의성·선반영 여지",
+        "weight": 15
+      },
+      {
+        "id": "market",
+        "name": "시장 데이터(수급·추세·동반 상승)",
+        "weight": 10
+      },
+      {
+        "id": "risk",
+        "name": "기업 위험 안전도(LNK-7 선별)",
+        "weight": 20,
+        "knockout_below": 4
+      }
+    ],
+    "bands": {
+      "adopt": 75,
+      "conditional": 65
+    },
+    "top_n": 5,
+    "watch_n": 5,
+    "min_sources": 2,
+    "note": "D-11: 직접성 → 사업 연결 + 시장 인식, 위험 20(KO<4, LNK-7 점수 사용). 연상 테마만으로 연결된 종목은 재료 강도 ≤ 테마 개연성"
+  },
+  "agent_quality": {
+    "rule_threshold": 60,
+    "replace_after_failed_rules": 1,
+    "systemic_review_if_agents": 3
+  }
+}

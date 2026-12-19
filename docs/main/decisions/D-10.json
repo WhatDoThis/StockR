@@ -1,0 +1,6 @@
+{"decision_id":"D-10","title":"후보 정밀 선별(기업 자체 위험) 담당","gate":"설계","decided_by":"main",
+ "criteria":[{"id":"quality","name":"선별 품질","weight":35},{"id":"separation","name":"생성·평가 분리","weight":20,"knockout_below":5},{"id":"time","name":"소요 시간","weight":20},{"id":"load","name":"팀 부하 균형","weight":25}],
+ "options":[
+  {"id":"A","name":"연결본부 LNK-7 기업위험선별팀 신설 (LNK-6 와 병렬)","scores":{"quality":9,"separation":9,"time":8,"load":8},"notes":"연결 타당성(LNK-6)과 기업 자체 위험(LNK-7)을 나눠 병렬, 체크리스트 전담"},
+  {"id":"B","name":"LNK-6 교차검토에 체크리스트 추가","scores":{"quality":6,"separation":9,"time":6,"load":3},"notes":"23종목×8항목을 한 팀이 순차 처리, 이번 실행도 증자 확인 누락"},
+  {"id":"C","name":"검증본부 VER-3 에 위임","scores":{"quality":7,"separation":7,"time":5,"load":5},"notes":"뉴스 검증과 기업 실사 성격이 달라 단계 역행"}]}

@@ -1,0 +1,6 @@
+{"decision_id":"X-2026-12-19-01","title":"동일 사건 판정 충돌: 대동 회생신청 COL-4-005(72 pass) vs COL-6-013(rumor drop)","gate":"G2",
+ "criteria":[{"id":"q","name":"결과 품질","weight":40},{"id":"t","name":"시간","weight":30},{"id":"r","name":"위험","weight":30,"knockout_below":4}],
+ "options":[
+  {"id":"drop","name":"COL-4-005 탈락 처리","scores":{"q":8,"t":10,"r":9},"notes":"보완 단계 3개 팀이 회생 보도 미확인, 유증·비상경영만 확인"},
+  {"id":"keep","name":"통과 유지","scores":{"q":3,"t":10,"r":2},"notes":"미확인 악재로 피해주 연결 위험"},
+  {"id":"recheck","name":"VER 3팀 재검증","scores":{"q":8,"t":3,"r":8},"notes":"보완 라운드 최대 2회 소진"}]}

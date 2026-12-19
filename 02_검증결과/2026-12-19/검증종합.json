@@ -1,0 +1,1795 @@
+{
+  "date": null,
+  "round": 2,
+  "generated_at": "2026-12-19T10:47:33+09:00",
+  "weights": {
+    "VER-1": 40,
+    "VER-2": 35,
+    "VER-3": 25
+  },
+  "summary": {
+    "pass": 37,
+    "supplement": 0,
+    "drop": 40,
+    "pending": 0,
+    "missing": {},
+    "tickets": []
+  },
+  "items": [
+    {
+      "item_id": "COL-1-001",
+      "team": "COL-1",
+      "title": "트럼프 \"무역적자 미해결시 주한미군 철수\"",
+      "url": "https://www.yna.co.kr/view/AKR20261219014452071",
+      "category": "속보",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 68,
+        "VER-3": 78
+      },
+      "trust": 75.3,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 트럼프 주한미군 철수 발언: 연합 계열 동일 기사 다수, 동일 통신사(연합뉴스) 기사 재인용은 독립 출처 아님; 본문 미확인",
+        "[VER-3] 18일 현지 발언, 한국 마감 후 보도라 미반영. 3팀 중복, 원문 본문 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-002",
+      "team": "COL-1",
+      "title": "李대통령 전작권 \"스스로 방어\"…트럼프 \"적자 지속되면 미군철수\"",
+      "url": "https://www.yna.co.kr/view/AKR20261219012252001",
+      "category": "속보",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 68,
+        "VER-3": 80
+      },
+      "trust": 75.8,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 트럼프 주한미군 철수 발언: 연합 계열 동일 기사 다수, 동일 통신사(연합뉴스) 기사 재인용은 독립 출처 아님; 본문 미확인",
+        "[VER-3] 마감 후 신규 보도, 미반영"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-003",
+      "team": "COL-1",
+      "title": "트럼프, 韓핵잠에 명확한 답변 없이 \"많은 일 해내고 있어\"",
+      "url": "https://www.yna.co.kr/view/AKR20261219015400071",
+      "category": "정책",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 60,
+        "VER-3": 78
+      },
+      "trust": 72.5,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] MBC 보도 인용 언급뿐, 독립 원문 미확인; 연합 단일",
+        "[VER-3] 마감 후 신규, 발언 수위 낮음"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-004",
+      "team": "COL-1",
+      "title": "李대통령, 한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"",
+      "url": "https://www.yna.co.kr/view/AKR20261219005200001",
+      "category": "정책",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 72,
+        "VER-3": 80
+      },
+      "trust": 77.2,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 + M이코노미 집회 보도 일치(COL-2-07 동일 사안)",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-005",
+      "team": "COL-1",
+      "title": "정부 2027년 경제정책방향 발표…한은 금융안정 점검",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nUFdYOVk4QnBDRDE5OGNleU5md2p6TFRCME1OTXRpdGZVWElPVVl4VGh2bWdSM2hOWExlcF92WUtRM1dFN0hiWDFvNA?oc=5",
+      "category": "거시",
+      "scores": {
+        "VER-1": 62,
+        "VER-2": 68,
+        "VER-3": 66
+      },
+      "trust": 65.1,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 재경일보 구글RSS 경유, 정확한 발표일 보완 확인 실패",
+        "[VER-2] 정책방향 발표 일정 단일 보도, 발표일 미확인(11/24 국무회의 골자 보고는 정합)",
+        "[VER-3] 정확한 발표일 미확인, 예정 보도 수준"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-006",
+      "team": "COL-1",
+      "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
+      "url": "https://www.yna.co.kr/view/AKR20261219029700530",
+      "category": "정책",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 62,
+        "VER-3": 80
+      },
+      "trust": 73.7,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 단일(COL-3-014 동일 기사); 본회의·시행시기 미확인",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-007",
+      "team": "COL-1",
+      "title": "[특징주] 해킹 사고에 정부 보안대책까지…페스카로·다우데이타 상한가",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VdjZQdEIwamNDSDNOU19mbEZKUlVBTmhZZS0yN2hieFp0YnFvQ2hYdmlOdTZ2aU14UFpZRzE1bnU5aHRYYkpPRm1EYm1OYzdfTVB0T3g5QVpNVXN6clNqbEM5Z3VuV0owbUE?oc=5",
+      "category": "수급",
+      "scores": {
+        "VER-1": 55,
+        "VER-2": 68,
+        "VER-3": 58
+      },
+      "trust": 60.3,
+      "action": "drop",
+      "flags": [
+        "outdated",
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] moneystorm 단일, 18일 상한가 거래소·경제지 재확인 실패",
+        "[VER-2] 18일 상한가 보도, 정부대책(COL-1-008)과 상호 정합이나 독립 확인 1곳",
+        "[VER-3] 18일 상한가로 이미 주가 선반영, 테마성"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-008",
+      "team": "COL-1",
+      "title": "해킹 위험 미리 포착한다…정부, 보안 특파모 내년 1월 현장 투입",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Xd0cxRnFYdkpzOW9yaDFCSjdwXzJJU2NYYTFjdGxXRzVEeHVMQmVIUXhIVzRzZ0VYajZ2TWZ1NkRRWlpQM2NkM3V2UFF3OS1YenFyVHFSM1UzU0pvMlhzYWEyMEVTemJy?oc=5",
+      "category": "정책",
+      "scores": {
+        "VER-1": 58,
+        "VER-2": 58,
+        "VER-3": 72
+      },
+      "trust": 61.5,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 아이티데일리 단일, 독립 출처·원문 확보 실패",
+        "[VER-2] 보안 특파모 1월 투입 단일 매체, 10/22 종합대책과의 연결은 추정",
+        "[VER-3] 10월 대책 후속, 신규성 낮음"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-009",
+      "team": "COL-1",
+      "title": "\"AI 안경, 저장 안 해도 표시등 켜야\"…정부 가이드라인 발표",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUEVVTmI3Q05wZmNraTkzV0Y2ZGJSbmF2X1ZQdG03R1VGS2VBYVVUVFJkdU9Hb3NGSnRYSkZnSldtaG8tTTV4TVBvUHVuUFk3Ty10RkI3Y0ladXdsMlFObE5yZjEtR1F1Sm1TYTRRSDlhb1ExQzN6djFKZDB1MGhiLQ?oc=5",
+      "category": "정책",
+      "scores": {
+        "VER-1": 65,
+        "VER-2": 55,
+        "VER-3": 74
+      },
+      "trust": 63.75,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 이데일리 주요매체이나 가이드라인 원문·2번째 매체 미확보",
+        "[VER-2] AI안경 가이드라인 단일 매체, 확인 실패",
+        "[VER-3] 가이드라인 최신, 시장 영향 미약"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-010",
+      "team": "COL-1",
+      "title": "호남·3040 돌아섰다…지지율 최저 '한준호 임명·조희대 탄핵'",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tYl9PMUo5WmZyZTFYS0hQMUQ3ZGpDQTdwWnFjVFVHaDhlQ1ZfQXVwVHRBdlF6RnoyZmpaSUVfWWFrOHprNHdzQVpzRWtydVBuekZCNlhfMV9pVERCT0lMekxYZ29vYnJjRFBjTXpkOERURTZa?oc=5",
+      "category": "속보",
+      "scores": {
+        "VER-1": 66,
+        "VER-2": 70,
+        "VER-3": 80
+      },
+      "trust": 70.9,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 한겨레, 갤럽 방향 일치하나 12/19 조사 원 링크 미확보",
+        "[VER-2] 한겨레·조선 양측 보도로 2곳, 수치 갤럽 미확인",
+        "[VER-3] 정치 지지율 보도, 종목 직접성 낮음"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-011",
+      "team": "COL-1",
+      "title": "曺탄핵 현실화에 다시 모이는 판사들…입장수위·사직규모 촉각",
+      "url": "https://www.yna.co.kr/view/AKR20261218171900004",
+      "category": "속보",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 62,
+        "VER-3": 68
+      },
+      "trust": 70.7,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 단일",
+        "[VER-3] 신규이나 주가 연결 약하고 세부 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-012",
+      "team": "COL-1",
+      "title": "일, 핵잠 도입 검토 공식화…방위 지출 GDP 3%로",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYeHhvYW9sb1hIT1JQVDdTVDV0QjBjRWpQT3dXaFoySUt2UG9ZLU5pNnRjYnluMzFwQXlmZDk1bDIxb000aW43SFlka1pWVWo1cXRIc2YxQV9NU0RjNmJkSlBvdkVpY28?oc=5",
+      "category": "속보",
+      "scores": {
+        "VER-1": 45,
+        "VER-2": 60,
+        "VER-3": 82
+      },
+      "trust": 59.5,
+      "action": "drop",
+      "flags": [
+        "contradicted",
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 일 안보문서 내용 불일치(핵잠 명기 제외 보도 존재), 수치 상충 보도",
+        "[VER-1] 보완 확인 실패",
+        "[VER-2] 일 안보문서 개정 단일 보도, 확인 실패",
+        "[VER-3] 최신, 이견 경미"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-013",
+      "team": "COL-1",
+      "title": "방미 통상본부장 \"美와 디지털 등 비관세장벽 합의이행 논의\"",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2czJHOUlmNUJQWkRlSWFiOHhVR004YmxjSFJVb0VVWGVkSUZXSnpoZk9qTXZNa0tpUk5vWUZqSEJOeVg2MnBKUmpCU180LVJScVd0b0VMSlpJM0h5Z2ZNbktQMW03elk?oc=5",
+      "category": "정책",
+      "scores": {
+        "VER-1": 60,
+        "VER-2": 55,
+        "VER-3": 70
+      },
+      "trust": 60.75,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스TV 단일, 12월 방미 일정·결과 원문 미확인",
+        "[VER-2] 12월 방미 일정 원문 미확인",
+        "[VER-3] 세부 미공개, 단순 협의"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-014",
+      "team": "COL-1",
+      "title": "도수치료 초과분 비급여 '불허'에 국민 반발",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Qa2F4bFNpQ3VJaWR1VlVIUjFTcDdyUWM1US0wT3EtdFJUdmE0ZHdrNGJRVVcyQ0F2NTNHcUJZbG5OeUxqQVM1NkZlYmM2UldJaVJqdERHOA?oc=5",
+      "category": "정책",
+      "scores": {
+        "VER-1": 62,
+        "VER-2": 52,
+        "VER-3": 75
+      },
+      "trust": 61.75,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] MEDI:GATE 전문지, 복지부 원문 확인 실패",
+        "[VER-2] 비급여 불허 시행시기 미확인, 단일 매체",
+        "[VER-3] 시행시기 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-01",
+      "team": "COL-2",
+      "title": "일본은행, 기준금리 1.5%로 인상…37년 만에 연 3회 인상",
+      "url": "https://www.yna.co.kr/view/AKR20261218084753073",
+      "category": "거시",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 78,
+        "VER-3": 62
+      },
+      "trust": 74.8,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 + UPI(COL-5-03) 인상 1.25->1.5 일치; 단 '37년 만 연3회'(연합) vs '31년 만 최고 수준'(UPI)은 서로 다른 기준 주장, 미해소",
+        "[VER-3] BOJ 인상은 사전 통보 보도(Kyodo)로 예상된 재료, 닛케이도 상승 마감으로 선반영 성격"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-02",
+      "team": "COL-2",
+      "title": "원/달러 환율 이틀째 하락 1,338.1원",
+      "url": "https://www.yna.co.kr/view/AKR20261218132100002",
+      "category": "거시",
+      "scores": {
+        "VER-1": 70,
+        "VER-2": 62,
+        "VER-3": 72
+      },
+      "trust": 67.7,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합 직접 URL이나 폴러 market 1344.02와 상이, 보완 중 수치 단정 보류",
+        "[VER-2] 연합 1,338.1원 vs 폴러 1,344.02 불일치(기준시점 차이 가능), 독립 재확인 실패",
+        "[VER-3] 단일 출처, 독립 재확인 실패"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-03",
+      "team": "COL-2",
+      "title": "국고채 금리 일제히 상승, 3년물 연 3.543%, 외인 국채선물 매도 지속",
+      "url": "https://www.yna.co.kr/view/AKR20261218142551008",
+      "category": "거시",
+      "scores": {
+        "VER-1": 75,
+        "VER-2": 62,
+        "VER-3": 72
+      },
+      "trust": 69.7,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합 단일 출처, 직전 확인치와 정합",
+        "[VER-2] 3.543% 연합 단일, 직전 수준과 정합",
+        "[VER-3] 단일 출처, 본문 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-04",
+      "team": "COL-2",
+      "title": "코스피 0.06% 하락, 5,150선 마감…사흘 만에 하락",
+      "url": "https://www.yna.co.kr/view/AKR20261218124951008",
+      "category": "수급",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 78,
+        "VER-3": 60
+      },
+      "trust": 74.3,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 -0.06%가 COL-5-04 ad-hoc-news 코스피 -0.06%와 일치",
+        "[VER-3] 18일 시장 종가 지표로 이미 가격에 반영된 결과값"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-05",
+      "team": "COL-2",
+      "title": "국제유가 혼조, 브렌트유 90달러",
+      "url": "https://www.yna.co.kr/view/AKR20261219007200072",
+      "category": "거시",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 68,
+        "VER-3": 68
+      },
+      "trust": 72.8,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 브렌트 90달러 연합; COL-5-12와 동일 기사라 독립성 낮음",
+        "[VER-3] 유가 혼조, 이란 제재 해제 시사는 해석성, 수치 일부 내부지표"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-06",
+      "team": "COL-2",
+      "title": "뉴욕증시 사흘째 상승, 나스닥 1.9%↑ (AI 불안 완화)",
+      "url": "https://www.yna.co.kr/view/AKR20261219008951072",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 78,
+        "VER-2": 75,
+        "VER-3": 90
+      },
+      "trust": 79.95,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합 직접 URL, 나스닥 수치 확정, 반도체 혼조 서술",
+        "[VER-2] 연합 +1.9%와 폴러 +1.92% 일치(폴러 지표는 내부), 4%/12% 폐기는 적절",
+        "[VER-3] 폴러 지표 교차 확인, 반도체 혼조만 이견"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-07",
+      "team": "COL-2",
+      "title": "한은 본점 지방이전 논란: 직원 절반 거리 집회, 李대통령 '협조해야'",
+      "url": "https://www.yna.co.kr/view/AKR20261219005200001",
+      "category": "정책",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 70,
+        "VER-3": 80
+      },
+      "trust": 76.5,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 및 COL-1-004 M이코노미 보도와 방향 일치; 일정·수치 미확인",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-08",
+      "team": "COL-2",
+      "title": "[다음주 경제] 정부 내년 경제전망, 한은 금융안정 점검",
+      "url": "https://www.yna.co.kr/view/AKR20261218177800002",
+      "category": "정책",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 70,
+        "VER-3": 80
+      },
+      "trust": 76.5,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] COL-1-005와 일치하나 일정 미확인(추정 포함)",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-09",
+      "team": "COL-2",
+      "title": "금융연 '은행 건전성 4년 넘게 악화, 중기 연체율 3.5배'",
+      "url": "https://www.yna.co.kr/view/AKR20261218173600002",
+      "category": "산업",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 58,
+        "VER-3": 80
+      },
+      "trust": 72.3,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 단일, 금융연 원문 미확인",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-10",
+      "team": "COL-2",
+      "title": "트럼프 '무역적자 해결 못하면 주한미군 철수', 韓 공짜 군지원 주장",
+      "url": "https://www.yna.co.kr/view/AKR20261219014451071",
+      "category": "정책",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 68,
+        "VER-3": 78
+      },
+      "trust": 75.3,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 트럼프 주한미군 철수 발언: 연합 계열 동일 기사 다수, 동일 통신사(연합뉴스) 기사 재인용은 독립 출처 아님; 본문 미확인",
+        "[VER-3] 18일 현지 발언, 한국 마감 후 보도라 미반영. 3팀 중복, 원문 본문 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-11",
+      "team": "COL-2",
+      "title": "美, 트럼프 관세 환급 중소 수입업체에도 합의",
+      "url": "https://www.yna.co.kr/view/AKR20261219024600009",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 60,
+        "VER-3": 80
+      },
+      "trust": 73.0,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 단일(COL-3-007 동일 기사)",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-001",
+      "team": "COL-3",
+      "title": "트럼프 \"무역적자 미해결시 주한미군 철수…韓에 공짜 軍지원\"(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261219014452071",
+      "category": "속보",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 68,
+        "VER-3": 78
+      },
+      "trust": 75.3,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 트럼프 주한미군 철수 발언: 연합 계열 동일 기사 다수, 동일 통신사(연합뉴스) 기사 재인용은 독립 출처 아님; 본문 미확인",
+        "[VER-3] 18일 현지 발언, 한국 마감 후 보도라 미반영. 3팀 중복, 원문 본문 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-002",
+      "team": "COL-3",
+      "title": "트럼프, 미중 무역휴전 연장 여부에 \"中에 몇가지 요구한 상태\"",
+      "url": "https://www.yna.co.kr/view/AKR20261219028100071",
+      "category": "속보",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 68,
+        "VER-3": 80
+      },
+      "trust": 75.8,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 + 한겨레(R010) 발언 뉘앙스 상이('요구한 상태' vs '올바른 합의 시 연장'), 만료일 미확인",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-003",
+      "team": "COL-3",
+      "title": "日기상청, 홋카이도 규모 7.4 지진에 \"향후 일주일 주의\"",
+      "url": "https://www.yna.co.kr/view/AKR20261219026500073",
+      "category": "속보",
+      "scores": {
+        "VER-1": 55,
+        "VER-2": 40,
+        "VER-3": 58
+      },
+      "trust": 50.5,
+      "action": "drop",
+      "flags": [
+        "rumor",
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합 단일, JMA·NHK 교차 확인 실패(보완 확인 실패)",
+        "[VER-2] 연합 단독, 웹검색(본 팀 재시도 포함)에서 12/18 홋카이도 M7.4 미확인(4월 산리쿠 M7.4, 2025-12 아오모리만 검색)",
+        "[VER-3] 웹 검색으로 12/18 홋카이도 M7.4 확인 불가(4월·2025년 12월 지진만 검색), 제목 단일 보도"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-004",
+      "team": "COL-3",
+      "title": "중국서 11년 만에 메르스 확진…3명 감염·1명 사망",
+      "url": "https://www.yna.co.kr/view/AKR20261219026400083",
+      "category": "속보",
+      "scores": {
+        "VER-1": 52,
+        "VER-2": 52,
+        "VER-3": 68
+      },
+      "trust": 56.0,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합 단일, 질병청·WHO·NHC 미확인(보완 확인 실패)",
+        "[VER-1] 11년 만 메르스 주장 비중 큼",
+        "[VER-2] 중국 메르스 단일, 질병청·WHO 확인 실패",
+        "[VER-3] 중국 메르스 단일 보도, 확산 근거 부족"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-005",
+      "team": "COL-3",
+      "title": "이란전 발발 후 호르무즈 일대 상선 피격 최소 200건…선원 27명 사망 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yT1EwcTdXZjgtTS1SR0oxdGRxemNFWjZtTnhFTHFROFRfV09BYk9nSTA2QzB5WTVERFdaZHlqTDdiZzB0QWt1eWZBTVZEcWR0cGVFYWRQdkdYRndaa2xLd2Nn?oc=5",
+      "category": "속보",
+      "scores": {
+        "VER-1": 52,
+        "VER-2": 55,
+        "VER-3": 66
+      },
+      "trust": 56.55,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 뉴스1 구글RSS, 사망 27명 수치 불일치 가능(대피 인원 사례), 집계 주체 미확인",
+        "[VER-2] 뉴스1 단일, 집계 주체 불명",
+        "[VER-3] 집계 주체·기간 미확인, 단일"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-006",
+      "team": "COL-3",
+      "title": "‘중국차 15년 빗장’ 미 의회 통과…현대차·기아에 ‘반사이익’일까, ‘중국 부품’ 숙제일까 - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoZmpENlpmY0JhVVhmN1I0dWxxeXhuTWN5bHdReUZPOU9BMVRUNzkzZzdZdTBXQXBscE1pUUpCaEI3ZE1YTVFqbGJlbGw2VmRReGN2RVdsNEtFZ9IBX0FVX3lxTE04TzRJbVhGc1lwam9kT0w1U056ZWxmNV9ndlIzQUEzQWVjN0J0emtVV2lWWmEyaHNaQmhZU29waGx2bXpnTHlXX29mcmMyQWJ6RDhGZE9aQkV6ZmtIQkhJ?oc=5",
+      "category": "정책",
+      "scores": {
+        "VER-1": 65,
+        "VER-2": 60,
+        "VER-3": 70
+      },
+      "trust": 64.5,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 경향 + 헤럴드·로이터 인용 보완, 상원 통과·시행 미확인, 의회 통과 표현 과대",
+        "[VER-2] 경향 1곳, 의회 통과 사실 독립 확인 필요",
+        "[VER-3] 입법 최종 통과 여부·효력 시점 확인 필요"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-007",
+      "team": "COL-3",
+      "title": "美정부, 중소 수입업체에도 '트럼프 불법관세' 환급 합의",
+      "url": "https://www.yna.co.kr/view/AKR20261219024600009",
+      "category": "정책",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 60,
+        "VER-3": 80
+      },
+      "trust": 73.0,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] COL-2-11과 동일 연합 기사",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-008",
+      "team": "COL-3",
+      "title": "아이젠코트 \"가자 옐로라인서 軍 철수 안 해\"‥트럼프 구상과 엇박자 - MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1U01XT0g3TlpxNzBUWEN1NWpZVVJaTGpkZU9wUTJmbzlVSmlOOHBScHZqWTdXakJpazZUOGc5ckhfc3Jtd0tnNV9zOUNVcllKTkc0UUtVUXZXdDVvOUtoOVBMOHpMZ2MteEF1cGFUNGNXSDR4MnfSAXZBVV95cUxOT1Roc3R6NXozTjRveEtkZTYxR0FpSFJFV3dQazU2dXRFUjVwYkRrSWJ0WTEtTG40eFhCeHdHQ1VmV3hRYVRCb2VIY3drdWVKNlZobVBTbHhuNzlyMmVnQkdLQ2JZdTQwWmJaaWhzTTc3RVAtN3Jn?oc=5",
+      "category": "속보",
+      "scores": {
+        "VER-1": 62,
+        "VER-2": 60,
+        "VER-3": 78
+      },
+      "trust": 65.3,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] MBC 단일, 추가 교차확인 미실시(보완 확인 실패)",
+        "[VER-2] MBC 보도, 트럼프 회동 보도(R003)와 부분 정합",
+        "[VER-3] 최신, 경미한 이견"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-009",
+      "team": "COL-3",
+      "title": "우크라 공습에 ‘크림대교 철도 운행’ 일시 중단 - VOA 한국어 홈페이지",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42TW1DeGJxaG5BUjNGaldOVzVuSko4T1Q5cGlPNjRmVW5zYnE4elRHS2FHZGpQWDY4UzZFTG1McHQtT1FPbjVjdTFwTEhoQi1v0gFTQVVfeXFMTkxGVjdNaTV4bmE3QkFBdVJYOTlKbWphZ2dRT0xHOHBRaTc5RjZjQ2k4aWgtMXZFelFzQmhjQ0t5SU84a25nc2F0dlIwbXViSnFOaHc?oc=5",
+      "category": "속보",
+      "scores": {
+        "VER-1": 62,
+        "VER-2": 55,
+        "VER-3": 72
+      },
+      "trust": 62.05,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] VOA 단일, 교차확인 미실시(보완 확인 실패)",
+        "[VER-2] VOA 단일",
+        "[VER-3] 피해·재개 시점 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-010",
+      "team": "COL-3",
+      "title": "美공화도 거부권에 반기… 트럼프 레임덕 가속 조짐 - 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wNXhtZzRRRlUwU2c4STNFSjNkcEQzQmswQmpZSWg5LW1Qb19qLW9GTVY0VmtSNUVob0ZSQ2hyZ1lqYnRFQ2JTRlotUjlMUWE4eXpyVTFFX2huZ082cXpIaWJEVWpZUE9LR3pQZllWejl4OFnSAWZBVV95cUxQVFVvalFaM1ZIeDFwSERlVkhOOUlpc2Y3N3QxUFBtb1ZObC1yZmpfQW5LZTRMRm9XaEdjOXpfckh1eXFsb3lOYUdGbWtxcFhTVFlGWG1Tejlqa0dNc0JXTHdZbVYxZ0E?oc=5",
+      "category": "정책",
+      "scores": {
+        "VER-1": 60,
+        "VER-2": 52,
+        "VER-3": 70
+      },
+      "trust": 59.7,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 동아일보 단일, 교차확인 미실시(보완 확인 실패)",
+        "[VER-2] 동아 단일, 법안명·수치 없음",
+        "[VER-3] 구체 법안·표결 미확인, 해석성 보도"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-011",
+      "team": "COL-3",
+      "title": "인도 탄광 폭발 사망자 42명으로 늘어…매몰자 16명 수색 난항 - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83Mjd6ZU1BU2sxaG40Nlk3QVpZangzRnJQNTJYWFIzM1hPZDFoSFM5a3NvbmR1dW9YNFd4V0Y4WHJrS3FEQUFhQTB0T0JSNjBOTHFaVElNUTJoRXh4MW1xaUdNREo2Zkk?oc=5",
+      "category": "속보",
+      "scores": {
+        "VER-1": 62,
+        "VER-2": 58,
+        "VER-3": 82
+      },
+      "trust": 65.6,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스TV 단일, 교차확인 미실시(보완 확인 실패)",
+        "[VER-2] 연합TV 단일, 영향 미미",
+        "[VER-3] 사고 보도, 종목 연결성 낮음"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-012",
+      "team": "COL-3",
+      "title": "北, 노동당 전원회의 확대회의 어제 소집…새해 국정방향 토의(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261219011551504",
+      "category": "정책",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 66,
+        "VER-3": 68
+      },
+      "trust": 72.1,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 + 트럼프-김정은 회담 언급이 COL-5-09와 부분 일치",
+        "[VER-3] 신규이나 주가 연결 약하고 세부 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-013",
+      "team": "COL-3",
+      "title": "李대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+      "url": "https://www.yna.co.kr/view/AKR20261219029900001",
+      "category": "정책",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 55,
+        "VER-3": 80
+      },
+      "trust": 71.25,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 단일, 인사 재가 공식 발표 미확인",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-014",
+      "team": "COL-3",
+      "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
+      "url": "https://www.yna.co.kr/view/AKR20261219029700530",
+      "category": "정책",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 62,
+        "VER-3": 80
+      },
+      "trust": 73.7,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] COL-1-006과 동일 연합 기사, 독립 출처 아님",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-001",
+      "team": "COL-4",
+      "title": "삼성전기, 엔비디아 루빈 GPU용 FC-BGA 샘플 투입식 개최",
+      "url": "https://www.etnews.com/20261218000443",
+      "category": "산업",
+      "scores": {
+        "VER-1": 75,
+        "VER-2": 68,
+        "VER-3": 72
+      },
+      "trust": 71.8,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 주요 매체, 1차 인용 불명확",
+        "[VER-2] 전자신문 구체적 일정; 양산시점 2027H2 vs 2029 매체간 불일치",
+        "[VER-3] 마감 후 보도이나 FC-BGA·루빈 기대는 이미 올해 주가에 상당 반영, 양산 2027 하반기라 단기 신규성 제한"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-002",
+      "team": "COL-4",
+      "title": "포스코퓨처엠, 글로벌 배터리사와 4,200억원 음극재 공급계약",
+      "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7199663",
+      "category": "공시",
+      "scores": {
+        "VER-1": 55,
+        "VER-2": 55,
+        "VER-3": 64
+      },
+      "trust": 57.25,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 주간한국 단일, 정정공시 원문·2번째 매체 미확인(R2 확인실패)",
+        "[VER-2] 정정공시 4,209억 원문 확인 실패, 주간한국 단일",
+        "[VER-3] 단일 출처, 정정 건(2024 계약 금액 축소)이라 신규 호재 아님, DART 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-003",
+      "team": "COL-4",
+      "title": "HD현대중공업, 페루 시마조선소와 잠수함 2척 공동건조 협력 연장",
+      "url": "https://biz.heraldcorp.com/article/10973874",
+      "category": "산업",
+      "scores": {
+        "VER-1": 75,
+        "VER-2": 65,
+        "VER-3": 80
+      },
+      "trust": 72.75,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 주요 매체, 1차 인용 불명확",
+        "[VER-2] 헤럴드경제 단일, 본계약 미체결·2조원은 업계 추산",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-004",
+      "team": "COL-4",
+      "title": "대우건설, 엑슨모빌 파푸아뉴기니 LNG 중앙가스처리시설 3.2조원 수주",
+      "url": "https://www.hankyung.com/article/2026121895271",
+      "category": "공시",
+      "scores": {
+        "VER-1": 62,
+        "VER-2": 88,
+        "VER-3": 80
+      },
+      "trust": 75.6,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 공시 인용이나 한국경제 2차 보도. 검색으로 3.2조 계약 독립 확인 못함(발주처 엑슨모빌 여부 불명)",
+        "[VER-2] 대우건설 공시 인용 + 열린뉴스통신·허프포스트(COL-6-003) 금액 3조2,169억 일치, 한국경제 본사분 1.97조와도 정합",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-005",
+      "team": "COL-4",
+      "title": "대동, 서울회생법원에 회생절차 개시 신청, 유상증자 철회",
+      "url": "https://m.inews24.com/v/2039147",
+      "category": "공시",
+      "scores": {
+        "VER-1": 60,
+        "VER-2": 80,
+        "VER-3": 80
+      },
+      "trust": 72.0,
+      "action": "drop",
+      "flags": [
+        "main_override",
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 공시 인용이나 아이뉴스24 2차 보도. 웹 검색으로 독립 확인 못함",
+        "[VER-2] 공시 인용 상세(사건번호, 563억 유증 철회) 구체적; 아이뉴스24 + COL-6-013 세이프머니 일치",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)",
+        "[메인] X-2026-12-19-01: 동일 사건 COL-6-013 rumor 판정, 보완 3팀 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-006",
+      "team": "COL-4",
+      "title": "효성티앤에스, 영국 2위 ATM 운영사 노트머신 2,514억원 인수",
+      "url": "https://zdnet.co.kr/view/?no=20261218182723",
+      "category": "공시",
+      "scores": {
+        "VER-1": 75,
+        "VER-2": 62,
+        "VER-3": 80
+      },
+      "trust": 71.7,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 주요 매체, 1차 인용 불명확",
+        "[VER-2] ZDNet Korea 단일, 2,514억=2,439+75 산술 일치",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-007",
+      "team": "COL-4",
+      "title": "삼성전자, 올해 D램 점유율 38%로 1위 탈환 전망",
+      "url": "https://m.sedaily.com/article/20128720",
+      "category": "산업",
+      "scores": {
+        "VER-1": 58,
+        "VER-2": 60,
+        "VER-3": 78
+      },
+      "trust": 63.7,
+      "action": "drop",
+      "flags": [
+        "outdated",
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 서울경제, 카운터포인트 수치 시점이 2026 1Q·3Q로 불일치, 올해 탈환 전망 표현 부정확",
+        "[VER-2] 카운터포인트 수치 기간 기준 혼재, '올해 1위 탈환' 표현과 불일치 소지",
+        "[VER-3] 전망치, 분기·연간 기준 혼재"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-008",
+      "team": "COL-4",
+      "title": "미 의회 바이오시밀러 규제완화 법안 상·하원 통과, 최종 법제화는 미정",
+      "url": "https://news.bizwatch.co.kr/article/healthcare/2026/12/15/0029",
+      "category": "정책",
+      "scores": {
+        "VER-1": 42,
+        "VER-2": 50,
+        "VER-3": 66
+      },
+      "trust": 50.8,
+      "action": "drop",
+      "flags": [
+        "contradicted",
+        "outdated",
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 상·하원 본회의 통과 근거 없음, 위원회 통과 수준 보도만 존재",
+        "[VER-1] congress.gov 확인 실패",
+        "[VER-2] 상·하원 통과 근거 확인 실패, 기사 날짜 상이",
+        "[VER-3] 최종 법제화 불확실, 119대 의회 종료 전 처리 미정, 기사 날짜 상이"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-009",
+      "team": "COL-4",
+      "title": "엔비디아 가격 부담에 빅테크 자체 칩 확대, 한국 NPU 부각",
+      "url": "https://www.hankyung.com/article/2026121895561",
+      "category": "산업",
+      "scores": {
+        "VER-1": 60,
+        "VER-2": 58,
+        "VER-3": 68
+      },
+      "trust": 61.3,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 한국경제, 원문 미확인 상태 유지",
+        "[VER-2] 한경 연재 원문 미확인, 트렌드포스 전망은 별도 근거",
+        "[VER-3] 본문 미확인, 엔비디아 우위 반론 존재"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-010",
+      "team": "COL-4",
+      "title": "[부담당] 제너셈, SK하이닉스에 80억원 후공정 장비 공급",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tY21SQmpjSk5XcHhuRjNaaGZQVWw3Q0FZZExRZEYwR0",
+      "category": "공시",
+      "scores": {
+        "VER-1": 45,
+        "VER-2": 45,
+        "VER-3": 66
+      },
+      "trust": 50.25,
+      "action": "drop",
+      "flags": [
+        "contradicted",
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 계약금액 불일치(73.7억 vs 80억), 공시일 불일치, 구글RSS 경유",
+        "[VER-2] 80억(디일렉) vs 73.7억(2026-06-16 공시 보도, 매출 12.98%) 충돌, 본 검증 검색에서도 73.7억만 확인, 12/18 공시 미확인",
+        "[VER-3] 단일 보도, 공시 원문 미확인, 소액"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-011",
+      "team": "COL-4",
+      "title": "[부담당] 한국항공우주, 2,339억원 B787 엔진 장착 구조물 추가 수주",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WcEFSTlp3cWlmMy0yQnVodVRKZncxbVFESzBJSkZJSE",
+      "category": "공시",
+      "scores": {
+        "VER-1": 48,
+        "VER-2": 52,
+        "VER-3": 66
+      },
+      "trust": 53.9,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] DART·2번째 출처 모두 미확인, 본 검증 웹검색에서도 2,339억 건 미확인",
+        "[VER-1] COL-6-004와 동일 건 단일 출처",
+        "[VER-2] 2,339억 공시 확인 실패, 데이터투자 단일",
+        "[VER-3] 단일 보도, 공시 원문 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-012",
+      "team": "COL-4",
+      "title": "[부담당] 삼성바이오로직스 795억원 추가 계약, 효성중공업 청담동 2,553억원 수주",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iVC0tdWZkUjVJSHo1MnMyci1rclAyQzJwTVZyUWpTSWQxYmVJMFBjRHZ6cHhqVVMxUEN4Z1RLRlNpT2l6U2pZSFNVVzE0QXpsZEdHcVJNNzNoTm1iUDczemNXM1BkM2U0dnFUUA?oc=5",
+      "category": "공시",
+      "scores": {
+        "VER-1": 48,
+        "VER-2": 60,
+        "VER-3": 65
+      },
+      "trust": 56.45,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 삼성바이오 795억·효성중공업 2,553억 공시 미확인, 구글RSS 경유",
+        "[VER-2] 효성중공업은 매출 4.28% 구체 수치, 삼성바이오 795억은 단일",
+        "[VER-3] 효성 계열사 내부거래, 삼바 795억 단일"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-01",
+      "team": "COL-5",
+      "title": "미 증시 사흘째 상승 마감, 나스닥 +1.92% S&P500 +1.46%",
+      "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 48,
+        "VER-2": 75,
+        "VER-3": 84
+      },
+      "trust": 66.45,
+      "action": "drop",
+      "flags": [
+        "contradicted"
+      ],
+      "reasons": [
+        "[VER-1] URL 제목이 앤트로픽 시총 기사로 주장 내용과 불일치 의심",
+        "[VER-1] AP·로이터 원문 검색 불가",
+        "[VER-2] 디제스트 수치와 연합 정합, 주간 상승률은 출처별 3~5.5% 상이",
+        "[VER-3] 교차 확인, 주간 수치 출처별 상이"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-02",
+      "team": "COL-5",
+      "title": "마이크론 FQ1 사상 최대 실적에도 주가 6~8% 하락",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000723125&type=8-K",
+      "category": "산업",
+      "scores": {
+        "VER-1": 62,
+        "VER-2": 50,
+        "VER-3": 76
+      },
+      "trust": 61.3,
+      "action": "drop",
+      "flags": [
+        "outdated",
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] SEC EDGAR 목록 링크로 1차 방향이나 2026-12 공시 개별 원문 미특정",
+        "[VER-2] 링크가 2025-12 공시(136.4억달러)로 연도 불일치, 636.1억 수치 원문 미확인",
+        "[VER-3] 실적 발표 후 -6% 이미 선반영, 링크 SEC 목록"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-03",
+      "team": "COL-5",
+      "title": "일본은행 기준금리 1.25%→1.5% 인상, 7대2 표결",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/18/japan-Bank-of-Japan-interest-rates/1411797623571/",
+      "category": "정책",
+      "scores": {
+        "VER-1": 75,
+        "VER-2": 80,
+        "VER-3": 62
+      },
+      "trust": 73.5,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] 주요 매체, 1차 인용 불명확",
+        "[VER-2] 연합 및 UPI 인상폭 일치, 7대2 표결·12/21 시행은 UPI 단일; 31년/37년 표현 차이",
+        "[VER-3] BOJ 인상은 사전 통보 보도(Kyodo)로 예상된 재료, 닛케이도 상승 마감으로 선반영 성격"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-04",
+      "team": "COL-5",
+      "title": "닛케이225 60,482 마감(+1.20%), 주간 +5.07%",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-1-20-prozent-higher-at-60-482-35-on-ai-rally/70686148",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 55,
+        "VER-2": 62,
+        "VER-3": 66
+      },
+      "trust": 60.2,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] ad-hoc-news 독일 자동생성형 매체, JPX·닛케이 원문 미확인",
+        "[VER-2] 폴러 정정값 60,482 +1.20%와 ad-hoc-news 일치(2곳, 폴러는 내부), 주간 5.07% 단일",
+        "[VER-3] 주간 수치 단일, 수치 정정 이력(폴러 버그)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-05",
+      "team": "COL-5",
+      "title": "앤트로픽(ANT) 시총 2조달러 돌파, 12/21 나스닥100 편입",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "category": "수급",
+      "scores": {
+        "VER-1": 74,
+        "VER-2": 68,
+        "VER-3": 68
+      },
+      "trust": 70.4,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] CNBC 직접 인용이나 검색으로 12/21 편입 일정은 독립 확인 못함(상장일은 11/19로 보도됨, 항목은 지수 편입일이라 모순은 아님)",
+        "[VER-2] CNBC 및 stockanalysis 제목(COL-5-01 URL)이 2조달러 돌파 시사; 시총 기준(옵션·RSU 포함) 차이, 패시브 매수 190억달러는 JPM 추정 단일",
+        "[VER-3] 나스닥100 편입은 사전 공지된 이벤트로 패시브 수급 선반영 가능, 시총 기준 불일치 여지"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-06",
+      "team": "COL-5",
+      "title": "퀄컴 글로벌 인력 감축 공식화, 알파웨이브 약 5% 감원",
+      "url": "https://finance.yahoo.com/technology/ai/articles/qualcomms-latest-layoffs-expose-bigger-132723689.html",
+      "category": "산업",
+      "scores": {
+        "VER-1": 62,
+        "VER-2": 55,
+        "VER-3": 76
+      },
+      "trust": 63.05,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] Yahoo Finance 단일, 독립 출처·원문 미확보",
+        "[VER-2] 퀄컴 감원 Yahoo 단일",
+        "[VER-3] 최신, 경미한 이견"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-07",
+      "team": "COL-5",
+      "title": "르네사스, 美 아라스 22.5억달러에 인수",
+      "url": "https://www.investing.com/news/company-news/renesas-to-buy-plm-software-firm-aras-for-225-billion-93CH-5094111",
+      "category": "산업",
+      "scores": {
+        "VER-1": 65,
+        "VER-2": 55,
+        "VER-3": 80
+      },
+      "trust": 65.25,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] Investing.com 단일, 르네사스 IR 원문 미확보",
+        "[VER-2] 르네사스 인수 Investing 단일",
+        "[VER-3] 최신, 반대 증거 없음"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-08",
+      "team": "COL-5",
+      "title": "트럼프, 미중 관세휴전 연장 시사, 엔비디아 추가 대중 수출 여지",
+      "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+      "category": "정책",
+      "scores": {
+        "VER-1": 62,
+        "VER-2": 58,
+        "VER-3": 60
+      },
+      "trust": 60.1,
+      "action": "drop",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] Al Jazeera 12/10 기사로 최신성 부족, 12/15 이후 후속 미확보",
+        "[VER-2] 휴전 시한 2027-01-10 알자지라·AP 2곳, 12/15 시진핑 회동은 미확인",
+        "[VER-3] 휴전 시한 근거는 12/10 보도로 재보도, 12/15 회동 등 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-09",
+      "team": "COL-5",
+      "title": "트럼프 \"무역적자 해결 못하면 주한미군 철수\" 발언",
+      "url": "https://www.yna.co.kr/view/AKR20261219014452071",
+      "category": "정책",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 64,
+        "VER-3": 58
+      },
+      "trust": 68.9,
+      "action": "drop",
+      "flags": [
+        "contradicted",
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 동일 연합 기사 재인용; 발언일 12/19 표기가 COL-1/3의 18일(현지)과 불일치",
+        "[VER-3] '12/19 정상회담 앞두고'로 서술돼 다른 보도(18일 현지 회담 중 발언)와 시점 불일치"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-10",
+      "team": "COL-5",
+      "title": "뉴욕연은 총재 \"AI 붐 탓 인플레\", 추가 긴축 가능성 시사",
+      "url": "https://www.yna.co.kr/view/AKR20261219018400009",
+      "category": "거시",
+      "scores": {
+        "VER-1": 72,
+        "VER-2": 55,
+        "VER-3": 72
+      },
+      "trust": 66.05,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합, 윌리엄스 발언 12/15 보도와 부합, 10년물 4.98% 외부 미확인",
+        "[VER-2] 윌리엄스 발언은 12/15 보도와 부합, 10년물 4.98% 외부 미확인",
+        "[VER-3] PCE 12/23 발표 대기, 금리 수치 내부 지표"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-11",
+      "team": "COL-5",
+      "title": "JP모건 내년 7월 PQC 전환 목표, 사이버보안주 급등",
+      "url": "https://www.yna.co.kr/view/AKR20261219014800009",
+      "category": "산업",
+      "scores": {
+        "VER-1": 62,
+        "VER-2": 55,
+        "VER-3": 70
+      },
+      "trust": 61.55,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합 단일, JP모건 원문·독립 출처 미확보",
+        "[VER-2] 사이버보안주 급등 연합 단일",
+        "[VER-3] 미국 선반영 가능성, 독립 출처 추가 필요"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-12",
+      "team": "COL-5",
+      "title": "국제유가 이틀 급등 후 혼조, 이란 호르무즈 제재 해제 시사",
+      "url": "https://www.yna.co.kr/view/AKR20261219007200072",
+      "category": "거시",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 62,
+        "VER-3": 68
+      },
+      "trust": 70.7,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 동일 연합 기사 재인용; WTI 81.05는 내부지표, 이란 제재해제 시사는 단일",
+        "[VER-3] 유가 혼조, 이란 제재 해제 시사는 해석성, 수치 일부 내부지표"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-001",
+      "team": "COL-6",
+      "title": "효성중공업, 청담동 오피스 신축공사 2,553억원 수주 공시",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iVC0tdWZkUjVJSHo1MnMyci1rclAyQzJwTVZyUWpTSWQxYmVJMFBjRHZ6cHhqVVMxUEN4Z1RLRlNpT2l6U2pZSFNVVzE0QXpsZEdHcVJNNzNoTm1iUDczemNXM1BkM2U0dnFUUA?oc=5",
+      "category": "공시",
+      "scores": {
+        "VER-1": 58,
+        "VER-2": 78,
+        "VER-3": 80
+      },
+      "trust": 70.5,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 소규모·전문 매체, 1차 인용 불명",
+        "[VER-1] COL-4 부담당 항목과 중복",
+        "[VER-2] 파이낸스투데이·톱스타뉴스 2건 일치, DART 원문 미확인",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-002",
+      "team": "COL-6",
+      "title": "현대건설, 파푸아뉴기니 LNG 플랜트 2.1조원 공사 수주 계약",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb2FJbVhFWWo3SUhXLTNGbVNPUTNkMDB6WXlzQV80NVVSOXM4cXhaeV9leG45U09qQWxqOWNMeFBtRTU4a0tfT0hZUEUxX1hrRXBZaEw1ODlrdm9yNk92NjNwT1JPSWhzb0hoS3RuWkFkQXBBMHBXc1VtOG9qOFhUZg?oc=5",
+      "category": "공시",
+      "scores": {
+        "VER-1": 70,
+        "VER-2": 72,
+        "VER-3": 70
+      },
+      "trust": 70.7,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 주요 매체, 1차 인용 불명확 (구글 RSS 경유)",
+        "[VER-2] 이데일리 + 톱스타뉴스, 약 2.1조원은 단일 금액 보도; 대우건설과 같은 사업 병행 수주로 정합",
+        "[VER-3] 현대건설 2.1조는 이데일리 인용이며 대우건설 사업과 범위 구분 필요, 마감 후라 미반영"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-003",
+      "team": "COL-6",
+      "title": "대우건설, 파푸아뉴기니 LNG 가스처리시설 3조2,169억원 수주",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qajVPRUR1djFpRWVTckJSdmpKM2s0aFYtejhZTU5GNm93QVp0a2I1bVUyYW1aVkpvUTlXWGtxbkg1ejR4Uzk1UVJkMnJkWVlKbE1RWHZhZEJfekhMR1FNRlRTR0hCUQ?oc=5",
+      "category": "공시",
+      "scores": {
+        "VER-1": 60,
+        "VER-2": 85,
+        "VER-3": 80
+      },
+      "trust": 73.75,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 소규모 매체(열린뉴스통신) 단독, 3.2조 계약 독립 확인 못함",
+        "[VER-2] COL-4-004와 금액 일치, 다수 매체 동일 금액",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-004",
+      "team": "COL-6",
+      "title": "한국항공우주, 2,339억원 규모 B787 엔진 장착 구조물 추가 수주",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WcEFSTlp3cWlmMy0yQnVodVRKZncxbVFESzBJSkZJSE80RFZHaHd0YWZ5QlpXelVRMWVqSGhWb1lQOTRMUnBxdGk2bUtDanB0SHZORWdTOUM2VlZLZU56dEJ3cVZRSzN4bDhGRzFQUXI0a1E?oc=5",
+      "category": "공시",
+      "scores": {
+        "VER-1": 45,
+        "VER-2": 50,
+        "VER-3": 62
+      },
+      "trust": 51.0,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] DART 원문·2번째 출처 재검색 실패, 본 검증도 미확인",
+        "[VER-1] 단일 출처",
+        "[VER-2] KAI 2,339억 단일, 공시 원문 미확인(COL-4-011과 동일 출처 재인용)",
+        "[VER-3] 웹으로 공시 확인 못함, 단일"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-005",
+      "team": "COL-6",
+      "title": "현대모비스, 램프 사업부 분할 예정대로 진행 결정... 주가 5% 상승",
+      "url": "https://www.yna.co.kr/view/AKR20261218106951008",
+      "category": "공시",
+      "scores": {
+        "VER-1": 72,
+        "VER-2": 68,
+        "VER-3": 60
+      },
+      "trust": 67.6,
+      "action": "drop",
+      "flags": [
+        "outdated",
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합 직접 URL, 분할일·한도 수치 일치, 매수청구 최종 규모 원문 미확인",
+        "[VER-2] 연합 보도와 청구 절차 일정 정합, 청구 최종 규모 미확인",
+        "[VER-3] 18일 5% 상승으로 선반영"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-006",
+      "team": "COL-6",
+      "title": "SK스퀘어, FSK L&S 지분 전량 768억원에 SK네트웍스에 매각",
+      "url": "https://www.yna.co.kr/view/AKR20261218135400017",
+      "category": "공시",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 62,
+        "VER-3": 80
+      },
+      "trust": 73.7,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 단일. 768억/1,280억 불일치 점검: 768/1,280=0.6, SK증권 자료상 FSK L&S 지분 60%와 정합 -> 매각(60%) vs 100% 가치로 보이나 웹 검색에서 거래 자체 미확인",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-007",
+      "team": "COL-6",
+      "title": "DI동일, 100억원 제3자배정 유상증자 및 로봇 계열사·미국 Aniai 지분 취득",
+      "url": "https://www.yna.co.kr/view/AKR20261218162800008",
+      "category": "공시",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 60,
+        "VER-3": 80
+      },
+      "trust": 73.0,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 단일, 금액 원문 미확인",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-008",
+      "team": "COL-6",
+      "title": "대규모 유상증자 결정 잇따라: 아이텍 900억, 하림식품 200억 등",
+      "url": "https://www.yna.co.kr/view/AKR20261218158300008",
+      "category": "공시",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 60,
+        "VER-3": 80
+      },
+      "trust": 73.0,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 단일",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-009",
+      "team": "COL-6",
+      "title": "LIG D&A, 5,000억원 신종자본증권 발행 결정",
+      "url": "https://www.yna.co.kr/view/AKR20261218149300003",
+      "category": "공시",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 60,
+        "VER-3": 80
+      },
+      "trust": 73.0,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 단일",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-010",
+      "team": "COL-6",
+      "title": "12/18 거래소 외국인·기관 순매수 상위 종목 집계 (KRX 집계 연합 게재)",
+      "url": "https://www.yna.co.kr/view/AKR20261218127300008",
+      "category": "수급",
+      "scores": {
+        "VER-1": 45,
+        "VER-2": 42,
+        "VER-3": 66
+      },
+      "trust": 49.2,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] KRX 원본 확보 실패, 세부 수치 없음(보완 확인 실패)",
+        "[VER-2] 본문 수치 접근 불가, 판단 불가",
+        "[VER-3] 수치 세부 접근 불가, 해석 불가"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-011",
+      "team": "COL-6",
+      "title": "동진쎄미켐, 중국 종속회사 혜주동진쎄미켐전자재료에 766억원 출자",
+      "url": "https://www.yna.co.kr/view/AKR20261218142700008",
+      "category": "공시",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 60,
+        "VER-3": 80
+      },
+      "trust": 73.0,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+        "[VER-2] 연합 단일",
+        "[VER-3] 18일 장 마감 후 발표·보도라 금요일 종가 미반영, 반대 증거 확인 안 됨(검색 확인 제한)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-012",
+      "team": "COL-6",
+      "title": "제너셈, SK하이닉스에 80억원 후공정 장비 공급 (내년 추가 수주 전망)",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tY21SQmpjSk5XcHhuRjNaaGZQVWw3Q0FZZExRZEYwR0ZCdVdxYjBIZXRVN05keV9mQXp5V3hrRUxDcDNIZEhXM1lTZ3haOHBoUmxnNmp4aGdIcnU5a2FhV0dQNTlZZw?oc=5",
+      "category": "공시",
+      "scores": {
+        "VER-1": 42,
+        "VER-2": 45,
+        "VER-3": 66
+      },
+      "trust": 49.05,
+      "action": "drop",
+      "flags": [
+        "contradicted",
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 계약금액 73.7억과 불일치, 별건 여부 확인 불가",
+        "[VER-2] COL-4-010과 동일 건, 80억 vs 73.7억 충돌(독립 불일치 보고 2건과 본 검증 일치), 동일 디일렉 출처이므로 독립 아님",
+        "[VER-3] 단일 보도, 소액"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-013",
+      "team": "COL-6",
+      "title": "대동, 법원에 회생절차 개시 신청",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTlJ1YngxVGJOa25OUi1IQVprOEJ3SHlnTUhzbzJVQWxpY2dTbUVVNWUtd2VQMmJ4ckRjbW92UWQ0clBKU0xRWmdpVGlaR21VWlZzRzU2dTVhb3U0RWJPNnU4aTNPM19ReEtLRTdn?oc=5",
+      "category": "공시",
+      "scores": {
+        "VER-1": 38,
+        "VER-2": 65,
+        "VER-3": 38
+      },
+      "trust": 47.45,
+      "action": "drop",
+      "flags": [
+        "rumor",
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 회생 신청 2차 출처 미확인, 본 검증 검색에서도 확인 불가",
+        "[VER-1] 정정 가능성",
+        "[VER-2] 회생 신청 2차 출처 확인 실패, 중대 사안으로 원문 필요",
+        "[VER-3] 웹 검색에서 12/18 대동 회생신청 확인 실패, 단일 매체, 수집팀 보완에서도 비상경영·유증만 확인. 반증 불충분하나 사실 인정 불가, 연결 보류"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-014",
+      "team": "COL-6",
+      "title": "DL이앤씨 7,595억원 복합사업 추진 외 18일 주요공시",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXLU1KSnNQUGphd2hGX0NXd01MNDJZM0tKTjlLLVhYcXQ3UzVwX3JvX3VRZTBrMDRMckVxdUgwcWtucEplanh4OVlEMGhRbHFoZERvZ25xN0Itb0p6ZThKcFpkd08tdWdWbmx2aA?oc=5",
+      "category": "공시",
+      "scores": {
+        "VER-1": 55,
+        "VER-2": 70,
+        "VER-3": 76
+      },
+      "trust": 65.5,
+      "action": "drop",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 데이터포커스 집계 기사, DART 원문 미확인",
+        "[VER-2] 다수 매체 복수 건설수주 공시, 일부 확인",
+        "[VER-3] 복수 매체 확인, 건설 수주"
+      ],
+      "round": 2
+    }
+  ]
+}

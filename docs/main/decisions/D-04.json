@@ -1,0 +1,68 @@
+{
+  "decision_id": "D-04",
+  "title": "산출물 폴더 구조",
+  "gate": "설계",
+  "decided_by": "main",
+  "criteria": [
+    {
+      "id": "daily",
+      "name": "일자별 열람성",
+      "weight": 30
+    },
+    {
+      "id": "stage",
+      "name": "단계별 비교·분석",
+      "weight": 25
+    },
+    {
+      "id": "req",
+      "name": "사용자 예시 부합",
+      "weight": 20
+    },
+    {
+      "id": "auto",
+      "name": "자동화 단순성",
+      "weight": 15
+    },
+    {
+      "id": "keep",
+      "name": "보관·정리",
+      "weight": 10
+    }
+  ],
+  "options": [
+    {
+      "id": "A",
+      "name": "단계 우선(01_수집정보/날짜)",
+      "scores": {
+        "daily": 7,
+        "stage": 9,
+        "req": 10,
+        "auto": 9,
+        "keep": 8
+      }
+    },
+    {
+      "id": "B",
+      "name": "날짜 우선(날짜/01_수집정보)",
+      "scores": {
+        "daily": 10,
+        "stage": 5,
+        "req": 5,
+        "auto": 9,
+        "keep": 8
+      }
+    },
+    {
+      "id": "C",
+      "name": "혼합(보고서만 날짜 우선)",
+      "scores": {
+        "daily": 8,
+        "stage": 7,
+        "req": 6,
+        "auto": 5,
+        "keep": 6
+      }
+    }
+  ]
+}
