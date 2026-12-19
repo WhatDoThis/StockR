@@ -16,7 +16,6 @@
       "Read(./.env.*)",
       "Read(./**/*.pem)",
       "Read(./**/*.key)",
-      "Bash(git push*)",
       "Bash(rm -rf *)",
       "Bash(pip install *)",
       "Bash(npm install -g *)"
