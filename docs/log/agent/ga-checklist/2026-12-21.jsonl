@@ -1,0 +1,2 @@
+{"ts": "2026-12-21T07:06:11+09:00", "date": "2026-12-21", "run_id": "2026-12-21", "level": "info", "team": "GA-1", "agent": "ga-checklist", "event": "start", "msg": "G5 보고서 점검 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-21T07:08:09+09:00", "date": "2026-12-21", "run_id": "2026-12-21", "level": "info", "team": "GA-1", "agent": "ga-checklist", "event": "done", "msg": "G5 보고서 점검 완료: 100점, fail 0, G5 가능", "metrics": {"score": 100, "fails": 0}, "refs": []}

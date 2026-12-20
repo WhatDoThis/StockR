@@ -1,0 +1,174 @@
+{
+ "meta": {
+  "agent": "lnk-crossreview",
+  "team": "LNK-6",
+  "date": "2026-12-21",
+  "round": 1
+ },
+ "reviews": [
+  {
+   "ticker": "000660",
+   "verdict": "유지",
+   "comment": "메모리 직접 당사자, 5일 +2.85% 선반영 낮고 거래대금 4.6조. T02 패턴 중립(5일 중앙값 0.44 vs 평소 0.51). 마이크론 차익실현·수출통제 만료는 위험으로 병기",
+   "adjusted_scores": {}
+  },
+  {
+   "ticker": "005930",
+   "verdict": "유지",
+   "comment": "메모리 직접 당사자. 패턴 5일 중앙값 -0.14·상승확률 0.47로 timing 5 유지가 타당. HBM 비중 낮음 주의",
+   "adjusted_scores": {}
+  },
+  {
+   "ticker": "042700",
+   "verdict": "수정",
+   "comment": "5일 +7.82% 일부 선반영, 거래량 0.6배로 추가 매수세 약함. HBM 후공정 연결은 유효",
+   "adjusted_scores": {
+    "timing": 4
+   }
+  },
+  {
+   "ticker": "240810",
+   "verdict": "수정",
+   "comment": "5일 +11.82%·T11 5일 평균 +5.86%로 선반영 징후. 근거(미 상원 AI칩 수출통제법)는 단일출처이고 국산장비 수혜 사슬 개연성 낮음",
+   "adjusted_scores": {
+    "timing": 3,
+    "impact": 5,
+    "recognition": 6
+   }
+  },
+  {
+   "ticker": "357780",
+   "verdict": "기각",
+   "comment": "연상 사슬(AI칩 수출통제법 → 국산 소재 대체) 약하고 근거 단일출처. 거래대금 45억·거래량 0.48배로 시장 관심 없음. 재료 부재",
+   "adjusted_scores": {}
+  },
+  {
+   "ticker": "005290",
+   "verdict": "기각",
+   "comment": "수출통제법 단일출처 근거와 소재 국산 대체의 연결 약함(디스플레이 소재 비중 병존). 거래대금 66억 저조, 대표성 낮음",
+   "adjusted_scores": {}
+  },
+  {
+   "ticker": "034020",
+   "verdict": "수정",
+   "comment": "LNK-2·LNK-5 중복 후보, 단일 종목으로 합산 금지. 1일 +3.28%·거래량 2.03배로 이미 반응, Project Star 수혜 업체 미특정. T04 평균 1일 +2.38%로 테마 선반영",
+   "adjusted_scores": {
+    "timing": 4,
+    "impact": 5
+   }
+  },
+  {
+   "ticker": "267260",
+   "verdict": "수정",
+   "comment": "Project Star 발주업체 미특정이라 biz_link 과대. 5일 +7.44%, 12/3 +20% 급등 이력",
+   "adjusted_scores": {
+    "biz_link": 4,
+    "timing": 5
+   }
+  },
+  {
+   "ticker": "298040",
+   "verdict": "수정",
+   "comment": "수주 미확인, 5일 +6.57%. 간접 수혜 수준",
+   "adjusted_scores": {
+    "biz_link": 4,
+    "timing": 5
+   }
+  },
+  {
+   "ticker": "128940",
+   "verdict": "수정",
+   "comment": "에페 매출 기여 미확인. T09 패턴 5일 중앙값 -0.26·상승확률 0.46으로 평소 이하, 거래량 0.59배",
+   "adjusted_scores": {
+    "timing": 5
+   }
+  },
+  {
+   "ticker": "372320",
+   "verdict": "기각",
+   "comment": "기사 언급 수준이고 상용 제품 없음. 거래대금 5억 극소로 유동성 부족, 근거 1건",
+   "adjusted_scores": {}
+  },
+  {
+   "ticker": "174900",
+   "verdict": "기각",
+   "comment": "근거 1건에 기사 언급 수준 연결. 이미 1일 +5.91%·5일 +19.27%·거래량 1.86배로 선반영·과열",
+   "adjusted_scores": {}
+  },
+  {
+   "ticker": "024850",
+   "verdict": "기각",
+   "comment": "근거 1건에 기사 언급 수준. 5일 -10.14%, 1일 -3.27%로 하락 추세, 거래량 0.47배로 관심 없음",
+   "adjusted_scores": {}
+  },
+  {
+   "ticker": "105560",
+   "verdict": "수정",
+   "comment": "금리 우호와 자영업 연체 부담이 상충하는 간접 연결. 5일 -4.71%는 눌림이나 T07 패턴 5일 중앙값 0.23이 평소 0.40보다 낮고 T06은 음(-0.22)",
+   "adjusted_scores": {
+    "timing": 5,
+    "impact": 4
+   }
+  },
+  {
+   "ticker": "055550",
+   "verdict": "수정",
+   "comment": "간접 연결, 거래량 0.72배로 수급 약함. T07 패턴 평소 이하",
+   "adjusted_scores": {
+    "timing": 5,
+    "impact": 4
+   }
+  },
+  {
+   "ticker": "086790",
+   "verdict": "수정",
+   "comment": "1일 +2.53%·거래량 1.7배로 반등 일부 진행. 간접 연결",
+   "adjusted_scores": {
+    "timing": 4,
+    "impact": 4
+   }
+  },
+  {
+   "ticker": "032830",
+   "verdict": "수정",
+   "comment": "금리 상승 수혜의 직접 수치 근거 부족. T07 패턴 평소 이하",
+   "adjusted_scores": {
+    "timing": 4,
+    "impact": 4
+   }
+  },
+  {
+   "ticker": "000810",
+   "verdict": "수정",
+   "comment": "5일 +7.55%·1일 +1.42%로 선반영. 금리 효과 수치 근거 부족",
+   "adjusted_scores": {
+    "timing": 3,
+    "impact": 3
+   }
+  },
+  {
+   "ticker": "047040",
+   "verdict": "수정",
+   "comment": "PNG LNG 본계약 3.2조 직접 공시. 1일 +0.89%·5일 -2.24%로 선반영 약하고 거래량 1.59배로 수급 유입 시작. 금액 매체별 상이(1.97조/3.2조) 주의",
+   "adjusted_scores": {
+    "timing": 7,
+    "market": 6
+   }
+  },
+  {
+   "ticker": "028050",
+   "verdict": "수정",
+   "comment": "직접 수주 재료 없는 연상 후보. 1일 +4.97%·5일 +10.8%·거래량 1.98배로 선반영·과열",
+   "adjusted_scores": {
+    "timing": 3,
+    "impact": 4
+   }
+  },
+  {
+   "ticker": "000720",
+   "verdict": "기각",
+   "comment": "직접 재료 약한 간접 후보. 1일 +5.48%·거래량 1.69배로 이미 급등, 근거 대비 선반영 큼. T05 건설 기대 혼재",
+   "adjusted_scores": {}
+  }
+ ]
+}

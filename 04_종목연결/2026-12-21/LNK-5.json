@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "agent": "lnk-industrial",
+  "team": "LNK-5",
+  "date": "2026-12-21",
+  "round": 1
+ },
+ "candidates": [
+  {
+   "ticker": "047040",
+   "name": "대우건설",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04"
+   ],
+   "item_ids": [
+    "COL-6-001",
+    "COL-4-05",
+    "COL-5-08"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 7,
+    "biz_link": 9,
+    "recognition": 8,
+    "timing": 6,
+    "market": 5,
+    "risk": 5
+   },
+   "rationale": "impact: PNG LNG CPF 본계약 약 3.2조(12/18 공시, 공시 본사분 1.97조=25년 매출 24.5%), biz_link: 엑슨모빌 EPSCC 단독 수행, recognition: LNG 플랜트 해외수주 대표 건설주, timing: 12/18 공시 후 전일 등락률 확인 불가(시세 사이트 접근 불가) 중립 6, market: 거래대금 확인 불가 5, risk: 임시 5",
+   "risks": [
+    "이미 선반영 가능성(12/18 공시)",
+    "금액 매체별 상이(1.97조/3.2조)",
+    "주가·거래대금 미확인"
+   ],
+   "invalidation": "공시 금액 정정·계약 해지 또는 공시일 대비 급등 후 하락 전환"
+  },
+  {
+   "ticker": "028050",
+   "name": "삼성E&A",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04"
+   ],
+   "item_ids": [
+    "COL-5-08",
+    "COL-4-04",
+    "COL-4-05"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 7,
+    "recognition": 7,
+    "timing": 7,
+    "market": 5,
+    "risk": 5
+   },
+   "rationale": "impact: EU 2027.1 러 LNG 금지로 LNG 공급 재편 중기 수혜 기대, biz_link: 가스·LNG 플랜트 EPC 및 LNG 모듈 사업(2026.9 Gastech 공개 보도), recognition: 대우건설과 함께 LNG 플랜트 동반 거론, timing: 직접 공시 없어 미반영 7, market: 확인 불가 5, risk: 임시 5",
+   "risks": [
+    "직접 수주 재료 없음(연상 성격)",
+    "주가·거래대금 미확인"
+   ],
+   "invalidation": "EU·한미 가스발전 정책 후퇴 또는 LNG 발주 지연"
+  },
+  {
+   "ticker": "000720",
+   "name": "현대건설",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04"
+   ],
+   "item_ids": [
+    "COL-4-04",
+    "COL-5-08"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 4,
+    "biz_link": 6,
+    "recognition": 6,
+    "timing": 7,
+    "market": 5,
+    "risk": 5
+   },
+   "rationale": "impact: 한미 가스발전·LNG 수요 확대에 따른 EPC 기대, biz_link: 대형 해외 플랜트·발전 EPC 보유(사업 비중 개별 확인 미흡), recognition: 건설 대형주 동반 상승 후보, timing: 미반영 7, market: 확인 불가 5, risk: 임시 5",
+   "risks": [
+    "직접 재료 약함",
+    "T05 지방이전 건설 기대는 ± 혼재",
+    "시세 미확인"
+   ],
+   "invalidation": "건설업 전반 약세 지속 또는 LNG 테마 소멸"
+  },
+  {
+   "ticker": "034020",
+   "name": "두산에너빌리티",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04"
+   ],
+   "item_ids": [
+    "COL-4-04",
+    "COL-5-08"
+   ],
+   "link_type": "공급망",
+   "scores": {
+    "impact": 5,
+    "biz_link": 6,
+    "recognition": 7,
+    "timing": 6,
+    "market": 5,
+    "risk": 5
+   },
+   "rationale": "impact: 美 텍사스 6.5GW 가스발전 'Project Star' 한미 전략투자 2차 승인, biz_link: 가스터빈 등 발전설비 제조(Project Star 직접 납품 여부는 확인 불가), recognition: 국내 발전설비 대표주, timing: 선반영 정도 확인 불가 6, market: 확인 불가 5, risk: 임시 5",
+   "risks": [
+    "Project Star 직접 수혜 미확인",
+    "전력설비 섹터와 중첩(LNK 타팀 중복 가능)",
+    "시세 미확인"
+   ],
+   "invalidation": "Project Star 납품사에서 제외 확인 또는 발전설비 수주 둔화"
+  }
+ ],
+ "note": "T04 중심 4종목. T05(지방이전)는 ±로 구체 수혜 건설사 근거 부족해 단독 연결 생략. T12 방산은 방향 -(자주국방 상쇄 제한적)이라 연결 생략, T06·T07·T10 산업재 구체 근거 부족. 개별 종목 전일 등락률·거래대금은 시세 사이트 접근 불가로 확인 불가(timing·market 중립 처리)."
+}

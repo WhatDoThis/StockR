@@ -1,0 +1,4 @@
+{"ts": "2026-12-21T06:54:45+09:00", "date": "2026-12-21", "run_id": "2026-12-21", "level": "info", "team": "VER-2", "agent": "ver-crosscheck", "event": "start", "msg": "검증 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-21T06:56:14+09:00", "date": "2026-12-21", "run_id": "2026-12-21", "level": "info", "team": "VER-2", "agent": "ver-crosscheck", "event": "done", "msg": "VER-2 round1 79건 판정", "metrics": {"verdicts": 79, "avg_score": 72, "flags": 40, "requests": 38}, "refs": []}
+{"ts": "2026-12-21T06:58:22+09:00", "date": "2026-12-21", "run_id": "2026-12-21", "level": "info", "team": "VER-2", "agent": "ver-crosscheck", "event": "start", "msg": "검증 시작 round 2", "metrics": {}, "refs": []}
+{"ts": "2026-12-21T06:59:19+09:00", "date": "2026-12-21", "run_id": "2026-12-21", "level": "info", "team": "VER-2", "agent": "ver-crosscheck", "event": "done", "msg": "round 2 검증 완료", "metrics": {"verdicts": 24, "avg_score": 68, "flags": 14, "requests": 12}, "refs": []}

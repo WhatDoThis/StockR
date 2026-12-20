@@ -1,0 +1,394 @@
+{
+ "meta": {
+  "agent": "lnk-screen",
+  "team": "LNK-7",
+  "date": "2026-12-21",
+  "round": 1
+ },
+ "screens": [
+  {
+   "ticker": "000660",
+   "verdict": "통과",
+   "risk_score": 9.5,
+   "flags": [
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "소송·지배구조 확인 불가 (웹 검색에서 관련 사실 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "대형 우량, 거래대금 4.6조, 시장조치·증자 사실 미발견"
+  },
+  {
+   "ticker": "005930",
+   "verdict": "통과",
+   "risk_score": 9.5,
+   "flags": [
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "소송·지배구조 확인 불가 (웹 검색에서 관련 사실 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "대형 우량, 시장조치·증자 사실 미발견"
+  },
+  {
+   "ticker": "042700",
+   "verdict": "통과",
+   "risk_score": 9.5,
+   "flags": [
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "최근 분기 실적·소송 확인 불가 (웹 검색에서 관련 사실 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "거래대금 758억, 5일 +7.8%, 플래그 사실 미발견"
+  },
+  {
+   "ticker": "240810",
+   "verdict": "통과",
+   "risk_score": 9.0,
+   "flags": [
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "3분기 영업이익 666억원(+142%) 잠정, 영업외손익으로 세전·순이익은 전분기 대비 감소",
+     "url": "https://quartr.com/events/wonik-ips-co-ltd-240810-q3-2026_F5s4Xhws"
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "소송·지배구조 확인 불가 (웹 검색에서 관련 사실 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "실적 양호, 5일 +11.8% 과열 미만"
+  },
+  {
+   "ticker": "357780",
+   "verdict": "통과",
+   "risk_score": 9.0,
+   "flags": [
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "3분기 실적 미확인, 증권사 추정 영업이익 563억(실적 아님), 수익성 악화 보도",
+     "url": "https://newstomato.com/ReadNews.aspx?no=1289076"
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "소송·지배구조 확인 불가 (웹 검색에서 관련 사실 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "거래대금 45억 (30억 이상), 증자·시장조치 미발견"
+  },
+  {
+   "ticker": "005290",
+   "verdict": "통과",
+   "risk_score": 9.0,
+   "flags": [
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "3분기 영업이익 611억원 증가 보도",
+     "url": "https://quartr.com/events/dongjin-semichem-co-ltd-005290-q3-2026_F1ytsUC7"
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "소송·지배구조 확인 불가 (웹 검색에서 관련 사실 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "거래대금 66억, 실적 양호"
+  },
+  {
+   "ticker": "034020",
+   "verdict": "통과",
+   "risk_score": 9.0,
+   "flags": [
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "LNG 발주처 업체명 미공개, 수혜 기업 미특정 (회사 해명 아님)",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "소송·지배구조 확인 불가 (웹 검색에서 관련 사실 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "1일 +3.3% 5일 +3.7%, 거래대금 1826억, high/mid 없음"
+  },
+  {
+   "ticker": "267260",
+   "verdict": "통과",
+   "risk_score": 9.5,
+   "flags": [
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "최근 분기 실적·소송 확인 불가 (웹 검색에서 관련 사실 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "거래대금 864억, 5일 +7.4%"
+  },
+  {
+   "ticker": "298040",
+   "verdict": "통과",
+   "risk_score": 9.5,
+   "flags": [
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "최근 분기 실적·소송 확인 불가 (웹 검색에서 관련 사실 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "거래대금 675억, 5일 +6.6%"
+  },
+  {
+   "ticker": "128940",
+   "verdict": "통과",
+   "risk_score": 9.0,
+   "flags": [
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "3분기 영업이익 378억원(-31.3%), 회사는 기술이전 계약금 일시 인식 기저효과로 설명, 3분기 누적 매출 1.2조",
+     "url": "https://dailypharm.com/user/news/343888"
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "소송·지배구조 확인 불가 (웹 검색에서 관련 사실 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "실적 쇼크로 보기 어려움(기저효과), 거래대금 217억"
+  },
+  {
+   "ticker": "372320",
+   "verdict": "제외",
+   "risk_score": 1,
+   "flags": [
+    {
+     "id": "S7",
+     "severity": "high",
+     "note": "일 거래대금 5.18억원 (10억 미만)",
+     "url": ""
+    },
+    {
+     "id": "S1",
+     "severity": "mid",
+     "note": "법차손 비율 -921%·유예 만료 해, 자본잠식 회피 위한 자산재평가 보도(자본잠식 확정은 확인 불가), 매출 0·적자 지속",
+     "url": "https://newstomato.com/ReadNews.aspx?no=1267962"
+    },
+    {
+     "id": "S2",
+     "severity": "mid",
+     "note": "2026년 4월 유증 363억+CB 363억(총 727억) 및 2026-12 CB 전환가액 최저 조정한도 도달 보도 (시총 대비 비율 확인 불가)",
+     "url": "https://dailypharm.com/user/news/337681"
+    }
+   ],
+   "comment": "거래대금 10억 미만 high, 재무·희석 부담 mid 2건"
+  },
+  {
+   "ticker": "174900",
+   "verdict": "주의",
+   "risk_score": 5.0,
+   "flags": [
+    {
+     "id": "S7",
+     "severity": "mid",
+     "note": "5일 +19.27% (15% 이상), 1일 +5.91%",
+     "url": ""
+    },
+    {
+     "id": "S1",
+     "severity": "mid",
+     "note": "영업손실로 현금 감소 지속 보도 (2년 연속 적자 여부 확인 불가)",
+     "url": "https://www.ibtomato.com/ExternalView.aspx?no=13464&type=1"
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "2025년 매출 요건 미달 관리종목 지정 보도, 현재 지정 여부 확인 불가",
+     "url": "https://www.hankyung.com/article/202510011411i"
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "2024~2025 증자·CB·영구CB 반복 조달 (최근 6개월 내 여부 확인 불가)",
+     "url": "https://www.hankyung.com/article/202510011411i"
+    }
+   ],
+   "comment": "과열 mid + 적자 mid 2건, 관리종목 현재 상태 확인 필요"
+  },
+  {
+   "ticker": "024850",
+   "verdict": "주의",
+   "risk_score": 4,
+   "flags": [
+    {
+     "id": "S7",
+     "severity": "mid",
+     "note": "거래대금 20.5억원 (30억 미만), 5일 -10.1%",
+     "url": ""
+    },
+    {
+     "id": "S2",
+     "severity": "mid",
+     "note": "2026-05 CB 약 405억, 2026-08 제3자배정 유증 360억 (시총 대비 비율 확인 불가)",
+     "url": "https://biz.sbs.co.kr/amp/article/20000331439"
+    },
+    {
+     "id": "S1",
+     "severity": "mid",
+     "note": "적자 상태에서 적자 자회사(HLB셀) 인수 보도, 영업적자 연속 여부 확인 불가",
+     "url": "https://newstomato.com/ReadNews.aspx?no=1311736"
+    }
+   ],
+   "comment": "유동성·조달·적자 mid 3건"
+  },
+  {
+   "ticker": "105560",
+   "verdict": "통과",
+   "risk_score": 9.5,
+   "flags": [
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "소송·지배구조·건전성 확인 불가 (웹 검색에서 관련 사실 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "대형 금융주, 거래대금 충분, 5일 등락 과열 아님"
+  },
+  {
+   "ticker": "055550",
+   "verdict": "통과",
+   "risk_score": 9.5,
+   "flags": [
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "소송·지배구조·건전성 확인 불가 (웹 검색에서 관련 사실 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "대형 금융주, 거래대금 충분, 5일 등락 과열 아님"
+  },
+  {
+   "ticker": "086790",
+   "verdict": "통과",
+   "risk_score": 9.5,
+   "flags": [
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "소송·지배구조·건전성 확인 불가 (웹 검색에서 관련 사실 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "대형 금융주, 거래대금 충분, 5일 등락 과열 아님"
+  },
+  {
+   "ticker": "032830",
+   "verdict": "통과",
+   "risk_score": 9.5,
+   "flags": [
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "소송·지배구조·건전성 확인 불가 (웹 검색에서 관련 사실 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "대형 금융주, 거래대금 충분, 5일 등락 과열 아님"
+  },
+  {
+   "ticker": "000810",
+   "verdict": "통과",
+   "risk_score": 9.5,
+   "flags": [
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "소송·지배구조·건전성 확인 불가 (웹 검색에서 관련 사실 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "대형 금융주, 거래대금 충분, 5일 등락 과열 아님"
+  },
+  {
+   "ticker": "047040",
+   "verdict": "통과",
+   "risk_score": 9.0,
+   "flags": [
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "3분기 영업이익 1832억원(+223.7%) 잠정",
+     "url": "https://economist.co.kr/article/view/ecn202610270020"
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "수주 금액 매체별 상이(1.97조/3.2조), 관련성 부인 아님",
+     "url": ""
+    }
+   ],
+   "comment": "실적 양호, 거래대금 385억"
+  },
+  {
+   "ticker": "028050",
+   "verdict": "통과",
+   "risk_score": 9.0,
+   "flags": [
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "3분기 영업이익 5006억원(+183.6%), 영업외 순손실 2019억원 동반",
+     "url": "https://news.mtn.co.kr/article/2026102817414472823"
+    },
+    {
+     "id": "S7",
+     "severity": "low",
+     "note": "1일 +4.97%, 5일 +10.8% (15% 미만)",
+     "url": ""
+    }
+   ],
+   "comment": "과열 기준 미달"
+  },
+  {
+   "ticker": "000720",
+   "verdict": "통과",
+   "risk_score": 9.0,
+   "flags": [
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "3분기 실적 확인 불가 (검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S7",
+     "severity": "low",
+     "note": "1일 +5.48%, 5일 +0.87%",
+     "url": ""
+    }
+   ],
+   "comment": "거래대금 429억"
+  }
+ ]
+}

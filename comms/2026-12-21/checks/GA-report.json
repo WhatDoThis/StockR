@@ -1,0 +1,24 @@
+{
+  "meta": {"agent": "ga-checklist", "team": "GA-1", "date": "2026-12-21", "round": 1},
+  "stage": "report",
+  "score": 100,
+  "checks": [
+    {"id": "CM-1", "item": "구조 검사 (validate)", "result": "pass", "note": "검사 38건, 실패 0건"},
+    {"id": "CM-2", "item": "로그 start·done", "result": "pass", "note": "12-21 배차 에이전트 전원 start·done 확인 (ga-checklist는 done 기록 대기, main은 대상 외)"},
+    {"id": "CM-3", "item": "날짜·시각 KST", "result": "pass", "note": "보고서 수집 기간·시각 KST 표기"},
+    {"id": "CM-4", "item": "용어 (용어집 대조)", "result": "na", "note": "용어집 대조 미실시 (이번 점검 범위 밖)"},
+    {"id": "CM-5", "item": "티켓 open 0건", "result": "pass", "note": "TKT-001~006 전부 done, open 0건"},
+    {"id": "CM-6", "item": "준법 (면책·단정·매수가·비중)", "result": "pass", "note": "면책 원문 일치, 단정 표현 없음, 매수가·비중 지시 없음"},
+    {"id": "CM-7", "item": "근거 추적 (종목 → item_ids → URL)", "result": "pass", "note": "보고서 URL 9건 전부 01_수집정보에서 확인, 인용 item_id 11건 전부 pass"},
+    {"id": "CM-8", "item": "문서 포맷 (doclint)", "result": "na", "note": "신규·수정 문서 없음 (보고서 산출물만 점검)"},
+    {"id": "R-1", "item": "면책 문구 상단·원문 일치", "result": "pass", "note": "1행 아래 주의 블록, tools/publish.py DISCLAIMER 와 문구 동일"},
+    {"id": "R-2", "item": "점수·순위가 종목순위.json 과 일치", "result": "pass", "note": "추천 SK하이닉스 80.93·대우건설 76.81, 관심 삼성전자 74.57·한미반도체 66.26·한미약품 65.04, 4절 breakdown 합산 일치, 채택·조건부 판정 일치"},
+    {"id": "R-3", "item": "종목당 검증 통과 근거 2건 이상·링크", "result": "pass", "note": "5종목 모두 2건 이상, 전 건 verified pass"},
+    {"id": "R-4", "item": "리스크·무효화 조건 전 종목", "result": "pass", "note": "5종목 모두 리스크·무효화 기재"},
+    {"id": "R-5", "item": "단정·권유 표현 0건", "result": "pass", "note": "단정 표현 없음. 권고: 4절 소제목 '과거 패턴 (기대 수익률)' 의 '기대 수익률' 은 '과거 수익률 분포' 등 중립 명칭으로 정정 권장 (fail 아님)"},
+    {"id": "R-6", "item": "목업 구조 1~9절", "result": "pass", "note": "추천보고서템플릿 제목 순서와 동일"},
+    {"id": "R-7", "item": "시장 지표·사후검증 수치 일치", "result": "pass", "note": "6절 12개 지표 raw/market.json 과 일치, 7절 06_사후검증 성과.md 3건 일치"},
+    {"id": "R-8", "item": "운영 메모 (공백·루프·결정)", "result": "pass", "note": "8절에 수집 공백, 보완 루프, 메인 결정 기재"},
+    {"id": "R-9", "item": "9절 요약표·4절 과거 패턴 수치 일치, 과거 통계 단서", "result": "pass", "note": "4절 5종목 15개 구간 수치, 9절 요약표 5행 수치 모두 pattern.json·요약표.md 와 일치. 단서 문구 포함"}
+  ]
+}

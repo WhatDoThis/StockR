@@ -1,0 +1,332 @@
+{
+  "meta": {
+    "agent": "col-breaking",
+    "team": "COL-3",
+    "date": "2026-12-21",
+    "round": 1
+  },
+  "items": [
+    {
+      "id": "COL-3-01",
+      "title": "美상원, 中 첨단 AI칩 접근 저지 수출통제 강화법 통과",
+      "summary": "미 연방상원이 중국의 첨단 AI 장비·기술 접근을 막는 수출통제법안을 통과시켰다(20일 현지, 21일 04시 보도). 하원 처리·시행 시점은 미확인. 웹 검색으로는 최종 입법 확정 여부를 독립 확인하지 못함.",
+      "url": "https://www.yna.co.kr/view/AKR20261221001900071",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T04:10:03+09:00",
+      "category": "속보",
+      "keywords": [
+        "수출통제",
+        "AI칩",
+        "상원",
+        "반도체장비",
+        "대중제재"
+      ],
+      "collector_opinion": "반도체 장비·AI 칩 대중 수출 규제 강화로 국내 반도체 장비·소부장에 불확실성(±). 하원·시행 후속 확인 필요.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-3-02",
+      "title": "美국방수권법 65년 만에 연내 처리 사실상 무산",
+      "summary": "미 의회가 1961년 이래 매년 처리해온 NDAA가 연내 처리 사실상 무산(21일 00시대 보도). 뉴시스는 20일 상원이 법안을 저지했다고 보도. 주한미군 감축 견제 조항 공백이 쟁점.",
+      "url": "https://www.yna.co.kr/view/AKR20261221000300071",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T00:46:27+09:00",
+      "category": "속보",
+      "keywords": [
+        "NDAA",
+        "국방수권법",
+        "주한미군",
+        "미의회"
+      ],
+      "collector_opinion": "주한미군·방산 정책 불확실성. 국내 방산주 영향은 제한적이나 심리 요인. 단정 어려움.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-3-03",
+      "title": "美정치권, 러트닉 상무장관 '엔비디아 사태' 초당적 비판",
+      "summary": "러트닉 미 상무장관이 엔비디아 칩 대중 유출 문제로 여야 양측 비판을 받고 사임 요구까지 나옴(20일 현지). 상원 청문회 등 관련 보도는 확인되나 날짜는 상이.",
+      "url": "https://www.yna.co.kr/view/AKR20261221003000071",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T04:57:03+09:00",
+      "category": "속보",
+      "keywords": [
+        "러트닉",
+        "엔비디아",
+        "수출통제",
+        "상무부",
+        "대중규제"
+      ],
+      "collector_opinion": "대중 AI칩 규제 강경화 가능성. 국내 반도체·HBM 밸류체인에 방향 혼재(±).",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-3-04",
+      "title": "미·유럽의 2042년 중국차 차단…2027년 세계 자동차 시장 권역별 재편 예고",
+      "summary": "미 연방 하원이 12/10경(일부 매체 12/17) 중국 등 4개국 연계 커넥티드카 금지 법안(2042년까지)을 통과. 상원·대통령 서명 등 최종 확정은 확인 불가. EU 차단 일정은 검색에서 확인 못함. 현대차·기아 반사이익 vs 중국산 부품 의존 엇갈린 분석.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbEctY2w0LUg0QXNHYXFNZzFlaV9wYm5mb2U1SlE0cTJXM1J5QjlnUlByNlRGOUQ3NS1WODJBYnJPVVVXN3ZBdE9uSjVURUE1OXgtWl9CYWJnQzFZa0Z4eDRuRFhjT1V0Z3YtUlUwVVdhOG5tbjhLd09yeUlUTkNzeXVR?oc=5",
+      "source": {
+        "name": "글로벌이코노믹",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T06:23:21+09:00",
+      "category": "속보",
+      "keywords": [
+        "중국차",
+        "커넥티드카",
+        "현대차",
+        "기아",
+        "자동차부품"
+      ],
+      "collector_opinion": "electrive 2026-12-10, insideevs, motor1 교차 확인. 하원 통과 수준, 최종 입법 확정 전 단정 금물. EU 부분 근거 없음.",
+      "self_confidence": 4,
+      "round": 2
+    },
+    {
+      "id": "COL-3-05",
+      "title": "\"대만산은 대만산\"…트럼프 '메이드 인 차이나' 발언에 대만 반박",
+      "summary": "트럼프가 대만 반도체를 중국산으로 언급한 발언에 대만 외교부가 20일 공개 반박. MBC·YTN 등도 보도. 관세·원산지 정책 영향은 확인 불가.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83TjlIelNrYjM1WGNpSzJ2NjJubnZRQk5qVlRLM011Wl92Tm1SYVhwVV9iblh3R2hiam5wUmJOSGN2d2ZfWS1FZ1RzZXFzbTVEUGJFcGMxTkRHN2lVR1E?oc=5",
+      "source": {
+        "name": "뉴스1",
+        "type": "언론"
+      },
+      "published_at": "2026-12-20T22:03:31+09:00",
+      "category": "속보",
+      "keywords": [
+        "트럼프",
+        "대만",
+        "반도체",
+        "원산지",
+        "관세"
+      ],
+      "collector_opinion": "대만 반도체 원산지·관세 발언 변동성. 한국 반도체에 직접 영향 불분명, 단기 센티먼트 요인.",
+      "self_confidence": 4,
+      "round": 1
+    },
+    {
+      "id": "COL-3-06",
+      "title": "사우디 연합군 \"후티 드론, 제다 LPG 회사 공격\"",
+      "summary": "사우디 연합군이 후티 드론의 제다 LPG 업체 공격을 발표했다는 연합뉴스TV 보도. 알자지라·사우디가제트 등에서 11월 말 제다항 인근 드론 요격, 12/14 리야드 드론 저지 등 후티-사우디 확전 흐름은 확인. 12월 제다 LPG 공격 건 자체는 로이터·AP 등으로 확인 못함, 피해 규모 확인 불가.",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZVTJqWGFNa0w4Y1FfLUdTZXExN1MzdFhJcER0NHBhTEZCUkNsRzhYaGdwYlhjNVRSOXR2SlMycE9XRjJwT0Z4MFhab1JiTmhNY0RfRG1HLUVZTEtua1pzcV9waWJEV1k?oc=5",
+      "source": {
+        "name": "연합뉴스TV",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T01:12:00+09:00",
+      "category": "속보",
+      "keywords": [
+        "후티",
+        "사우디",
+        "제다",
+        "LPG",
+        "홍해"
+      ],
+      "collector_opinion": "확전 배경은 확인, 개별 LPG 공격은 단일 매체. 중동 에너지·해운 변동성(정유·해운·방산) 요인이나 사실 확인 우선.",
+      "self_confidence": 3,
+      "round": 2
+    },
+    {
+      "id": "COL-3-07",
+      "title": "\"세르비아 공장 폭발-루마니아 상선 공격 러 배후\" 지목 잇달아",
+      "summary": "미 정보당국의 세르비아 폭발 배후 지목은 별도 확인 못함. 세르비아 Prva Iskra 바리치 폭발(12월 중순)은 알자지라·애틀랜틱카운슬 등이 확인했으나 애틀랜틱카운슬은 러시아 소행 여부 불명, 사고 가능성도 언급. 루마니아는 러 연계 사보타주망을 10월 발표. 루마니아 상선 공격 러 배후 건은 미확인.",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RNDVrTkNESEJkTjRGMnN1VnpZWVNEb3c3RnlXRzJxUXd4Y0I2U2ZGVElrRnRLcWFlUV9nZTIwalhlRTZsWEVrQlBCdksxenFmRGdFUGRpQUhtd3A3ZzE4Z3FLX1c0U2JaNExFelJmbUYtZWvSAWZBVV95cUxNRU5yOWRfSXJjbXZlczZ5SUxsY0czRlBqTzBDdkhPWW1OenR5REM5NkZ1Z1FodGJHUl9KdU1VY1MtM2ZMNl9mMHFPb0MtS1dhd2hQR3NGZ1o0ZTVFalB4V0lSTGhRNUE?oc=5",
+      "source": {
+        "name": "동아일보",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T04:30:00+09:00",
+      "category": "속보",
+      "keywords": [
+        "러시아",
+        "세르비아",
+        "루마니아",
+        "유럽안보",
+        "하이브리드전"
+      ],
+      "collector_opinion": "폭발 사건 자체는 확인, 러 배후는 의혹 단계(미 정부 공식 발표 미확인). 유럽 방산·에너지 간접 영향.",
+      "self_confidence": 3,
+      "round": 2
+    },
+    {
+      "id": "COL-3-08",
+      "title": "'무장해제' 반발 헤즈볼라 반정부 시위 중 총격…최소 2명 사망",
+      "summary": "20일 베이루트에서 헤즈볼라 주최 집회 종료 무렵 총격으로 최소 2명 사망. 프랑스 외무장관은 이스라엘 새 정부에 레바논 철군 촉구.",
+      "url": "https://www.yna.co.kr/view/AKR20261221001600079",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T02:12:03+09:00",
+      "category": "속보",
+      "keywords": [
+        "헤즈볼라",
+        "레바논",
+        "이스라엘",
+        "중동"
+      ],
+      "collector_opinion": "중동 불안 재확대 시 유가·안전자산 선호. 국내 영향은 정유·방산 소폭 변동 수준.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-3-09",
+      "title": "北, 노동당 전원회의 3일차…\"오늘 결정서 초안 최종 심의·채택\"",
+      "summary": "북한 노동당 중앙위 전원회의 3일차 보도(연합 인용, 뉴스핌). 12/21 결정서 채택 보도는 조선중앙통신 원문을 검색으로 확인 못함(채택 후 보도 대기). 내용·대외 메시지 확인 불가.",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBra1ZGRjNHaU56WDJVWl9jWnRvLUJIWkduUnQ5RlgxMXJ4NnpRc2U5LVE1UnNOV1I0NF9VZnN2VjJidjV5ZUNUUW1FN3NpdGktVW5lVG9Tc2dXVWh3?oc=5",
+      "source": {
+        "name": "뉴스핌",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T06:08:00+09:00",
+      "category": "속보",
+      "keywords": [
+        "북한",
+        "전원회의",
+        "정치국",
+        "결정서"
+      ],
+      "collector_opinion": "조선중앙통신 원문 미확인. 통상 시장 영향 제한, 방산·남북경협 테마 단기 반응 가능.",
+      "self_confidence": 5,
+      "round": 2
+    },
+    {
+      "id": "COL-3-10",
+      "title": "한수원도 뚫렸다…1만7000명 개인정보 유출",
+      "summary": "한수원 1만7천명 개인정보 유출은 아이뉴스24 단일 보도. 한수원·개인정보위 공식 발표와 1.7만 수치는 검색으로 확인 못함. 별건인 한전 유출(올해 3만5천여명 등)과 혼동 소지, 한수원은 2025 개인정보 보호수준 평가 100점 보도 있음.",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPWWJVQk56Zk1GRHBPc3VQLUYwcElSemhob1VCNER5QTM1LW9IRGYxWHFnMmI3dnZnZlZPaFRnUlU3M2JObElkdWxJUQ?oc=5",
+      "source": {
+        "name": "아이뉴스24",
+        "type": "언론"
+      },
+      "published_at": "2026-12-20T20:00:15+09:00",
+      "category": "속보",
+      "keywords": [
+        "한수원",
+        "개인정보",
+        "해킹",
+        "원전",
+        "사이버보안"
+      ],
+      "collector_opinion": "공식 근거 확인 불가, 단일 출처. 정보보안 업종 관심 가능하나 사실 확인 전 비중 낮게.",
+      "self_confidence": 2,
+      "round": 2
+    },
+    {
+      "id": "COL-3-11",
+      "title": "경기 용인 돼지농장도 구제역 확진…26번째",
+      "summary": "용인 돼지농장 구제역 확진은 돼지와사람 보도. 농식품부 자료상 12/10 기준 올해 23건, 12/18 기사에 청주·충주 추가 발생 보도. '26번째' 및 용인 발생은 공식 자료로 확인 못함. 중수본 후속 발표 필요.",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KOFNMZ0ZkMUEta1lyNm9tMmFRbDNBakIxZDZoblhoMjlWbnlFUG9HX0o1TWtDeEZWekU2Zkw5U2FDclI0WFFlaEVWcC1sOGhISUk0end2UklQM0NUemR6UTFB?oc=5",
+      "source": {
+        "name": "돼지와사람",
+        "type": "언론"
+      },
+      "published_at": "2026-12-20T21:19:37+09:00",
+      "category": "속보",
+      "keywords": [
+        "구제역",
+        "용인",
+        "양돈",
+        "방역"
+      ],
+      "collector_opinion": "건수·지역 미검증. 양돈·사료·동물약품 단기 변동 요인, 육가공 공급 우려.",
+      "self_confidence": 3,
+      "round": 2
+    },
+    {
+      "id": "COL-3-12",
+      "title": "상임이사국 거부권에 막힌 유엔 수장 선출…1961년 이후 첫 임시 대행 체제",
+      "summary": "유엔 안보리는 12/17 11차 비공식 투표에서도 구테흐스 후임에 합의 못함(알자지라·유로뉴스). 10월 비공식 투표에서 후보 7명 전원이 거부권 받음. 구테흐스 임기 12/31 종료. '1961년 이후 첫 임시 대행 체제' 표현은 UN 공식 기록으로 확인 못함. 시장 직접 영향 제한.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81M3pHdWUyRjcwN1Zia3RzQ2I3SksteDVzLThlZVZSa1hvWlppNWVHNG51cU5xX1BrYkgzU3BJWDFSLXozUWQ4cmlfazdNTTljbVVBOXJEd0hEUdIBX0FVX3lxTE1lNTh1MVd2VmFEalBDbVA4QkNjSGNQZ2ZTZERTTi1vTUhYQkJMQ2liSUNqWVZOMnl2RXl2M0w4OGZRSUVSU1Juc2haYjlRV0EtdG1xQkNMc1JRaUxEOUxv?oc=5",
+      "source": {
+        "name": "경향신문",
+        "type": "언론"
+      },
+      "published_at": "2026-12-20T16:53:00+09:00",
+      "category": "속보",
+      "keywords": [
+        "유엔",
+        "사무총장",
+        "거부권",
+        "안보리"
+      ],
+      "collector_opinion": "교착은 다수 매체로 확인, 임시 대행 체제 확정은 미확인. 국내 업종 직접 영향 미미.",
+      "self_confidence": 4,
+      "round": 2
+    },
+    {
+      "id": "COL-3-13",
+      "title": "[부담당] 초유의 대법원장 탄핵심판 본안심리 시작",
+      "summary": "헌정사상 초유의 대법원장 탄핵 심판이 21일 본격화될 전망. 대학 총학생회는 23일 국회 행진 예고(복수 매체). 선고 시점은 확인 불가.",
+      "url": "https://www.yna.co.kr/view/AKR20261219049300004",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T05:30:01+09:00",
+      "category": "정책",
+      "keywords": [
+        "대법원장",
+        "탄핵심판",
+        "헌법재판소",
+        "정치"
+      ],
+      "collector_opinion": "[부담당] 정치 불확실성 요인. 업종 직접 영향 제한, 지수 변동성 심리 요인.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-3-14",
+      "title": "[부담당] 정부, 한은 이익금으로 서민금융지원 검토…독립성 논란",
+      "summary": "정부가 한국은행 이익금 일부를 서민금융 지원 재원으로 의무 출연하는 방안을 타진(20일 보도). 한은 독립성 논란. 확정 아님.",
+      "url": "https://www.yna.co.kr/view/AKR20261220047700002",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T05:40:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "한국은행",
+        "서민금융",
+        "독립성",
+        "이익금"
+      ],
+      "collector_opinion": "[부담당] 은행·저축은행 등 금융업 영향 중립~소폭 긍정 가능, 확정 전 단정 곤란.",
+      "self_confidence": 4,
+      "round": 1
+    },
+    {
+      "id": "COL-3-15",
+      "title": "[부담당] 옷·가전 안 산다…소매판매 28개월 만에 최대폭 감소",
+      "summary": "통계청 자료 기준 소매판매(상품 소비)가 2년 4개월 만에 가장 큰 폭 감소. 반도체 호황에도 가계 소비 여력 축소. 자영업 연체액 45% 급증 보도 병행.",
+      "url": "https://www.yna.co.kr/view/AKR20261218177400002",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T05:51:00+09:00",
+      "category": "거시",
+      "keywords": [
+        "소매판매",
+        "내수",
+        "소비",
+        "자영업"
+      ],
+      "collector_opinion": "[부담당] 내수·유통·의류·가전 업종 부정(-), 반도체 수출주와 양극화.",
+      "self_confidence": 6,
+      "round": 1
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+ "meta": {
+  "agent": "lnk-semi-it",
+  "team": "LNK-1",
+  "date": "2026-12-21",
+  "round": 1
+ },
+ "candidates": [
+  {
+   "ticker": "000660",
+   "name": "SK하이닉스",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T02",
+    "T01"
+   ],
+   "item_ids": [
+    "COL-2-06",
+    "COL-4-02",
+    "COL-5-02",
+    "COL-4-01"
+   ],
+   "link_type": "직접",
+   "rationale": "impact: 마이크론 FQ1 매출 636억달러 사상 최대·FQ2 가이던스 680억달러, 삼전닉스 설비투자 120조 / biz_link: D램·HBM 당사자 / recognition: 메모리 대장주 / timing: 마이크론 -6.2% 차익실현, 국내 월요일 반영 여지 / market: 필라델피아반도체 +0.14%, KOSPI -0.06% / risk: 임시값 / 시세(12/18): 전일 +0.08%·5일 +2.85%·거래대금 4.6조",
+   "risks": [
+    "미 수출통제·中공장 장비반입 허가 연말 만료 변수",
+    "마이크론 -6% 차익실현",
+    "금리 4.98% 긴축"
+   ],
+   "invalidation": "中공장 장비 반입 허가 불발 또는 메모리 가격 하락 전환",
+   "scores": {
+    "impact": 8,
+    "biz_link": 9,
+    "recognition": 9,
+    "timing": 7,
+    "market": 6,
+    "risk": 6
+   }
+  },
+  {
+   "ticker": "005930",
+   "name": "삼성전자",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T02",
+    "T01"
+   ],
+   "item_ids": [
+    "COL-4-01",
+    "COL-2-06",
+    "COL-4-02",
+    "COL-5-05"
+   ],
+   "link_type": "직접",
+   "rationale": "impact: 영업익 70% 범용 D램에서 발생, 설비투자 120조 / biz_link: 메모리 당사자 / recognition: 반도체 대표주 / timing: 호황 보도 일부 선반영 / market: 지수 중립 / risk: 임시값 / 시세(12/18): 전일 -0.5%·5일 +1.48%",
+   "risks": [
+    "HBM 비중 한자릿수",
+    "中공장 장비 반입 허가 만료 변수",
+    "주한미군·한미 무역 압박"
+   ],
+   "invalidation": "장비 반입 허가 미연장 확정 또는 D램 가격 하락",
+   "scores": {
+    "impact": 7,
+    "biz_link": 9,
+    "recognition": 9,
+    "timing": 5,
+    "market": 5,
+    "risk": 6
+   }
+  },
+  {
+   "ticker": "042700",
+   "name": "한미반도체",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T02"
+   ],
+   "item_ids": [
+    "COL-2-06",
+    "COL-4-02",
+    "COL-4-03"
+   ],
+   "link_type": "공급망",
+   "rationale": "impact: 메모리 설비투자 120조·AI 패키징 증설 / biz_link: HBM용 TC본더 등 후공정 장비 / recognition: HBM 장비 대표 / timing: 첫 보도 아님 / market: 확인 필요 / risk: 임시값 / 시세(12/18): 전일 -1.0%·5일 +7.8%·거래량 0.6배",
+   "risks": [
+    "특정 고객 의존",
+    "고평가 부담"
+   ],
+   "invalidation": "설비투자 축소 또는 고객 발주 지연",
+   "scores": {
+    "impact": 6,
+    "biz_link": 7,
+    "recognition": 7,
+    "timing": 5,
+    "market": 4,
+    "risk": 5
+   }
+  },
+  {
+   "ticker": "240810",
+   "name": "원익IPS",
+   "market": "KOSDAQ",
+   "theme_ids": [
+    "T11",
+    "T02"
+   ],
+   "item_ids": [
+    "COL-2-06",
+    "COL-4-02",
+    "COL-5-06",
+    "COL-3-01"
+   ],
+   "link_type": "공급망",
+   "rationale": "impact: 설비투자 120조 장비 수요·국산 대체 기대 / biz_link: 반도체 증착장비, 삼성·SK 납품 / recognition: PB-SUPPLY 대표주 / timing: 연상 테마, 미반영 여지 / market: 확인 필요 / risk: 임시값 / 시세(12/18): 전일 -2.33%·5일 +11.8% 일부 선반영",
+   "risks": [
+    "연상 2단계 개연성 5",
+    "테마 과열 후 급반락"
+   ],
+   "invalidation": "수출통제 법안이 하원·대통령 단계에서 무산 또는 설비투자 축소",
+   "scores": {
+    "impact": 6,
+    "biz_link": 7,
+    "recognition": 8,
+    "timing": 5,
+    "market": 4,
+    "risk": 5
+   }
+  },
+  {
+   "ticker": "357780",
+   "name": "솔브레인",
+   "market": "KOSDAQ",
+   "theme_ids": [
+    "T11",
+    "T02"
+   ],
+   "item_ids": [
+    "COL-5-06",
+    "COL-3-01",
+    "COL-2-06"
+   ],
+   "link_type": "공급망",
+   "rationale": "impact: 국산 소재 대체·가동률 확대 기대 / biz_link: 식각액 등 반도체 소재 / recognition: PB-SUPPLY 대표주 / timing: 연상, 미반영 여지 / market: 확인 필요 / risk: 임시값 / 시세(12/18): 전일 -1.64%·거래량 0.48배 저조",
+   "risks": [
+    "연상 개연성 5",
+    "테마성 변동"
+   ],
+   "invalidation": "수출통제 법안 무산",
+   "scores": {
+    "impact": 5,
+    "biz_link": 7,
+    "recognition": 8,
+    "timing": 6,
+    "market": 3,
+    "risk": 5
+   }
+  },
+  {
+   "ticker": "005290",
+   "name": "동진쎄미켐",
+   "market": "KOSDAQ",
+   "theme_ids": [
+    "T11",
+    "T02"
+   ],
+   "item_ids": [
+    "COL-5-06",
+    "COL-3-01",
+    "COL-2-06"
+   ],
+   "link_type": "공급망",
+   "rationale": "impact: 국산 소재 대체 기대 / biz_link: 포토레지스트·반도체 화학소재 / recognition: PB-SUPPLY 대표주 / timing: 연상, 미반영 / market: 확인 필요 / risk: 임시값 / 시세(12/18): 전일 -0.14%·5일 +4.3%",
+   "risks": [
+    "연상 개연성 5",
+    "디스플레이 소재 비중 병존"
+   ],
+   "invalidation": "수출통제 법안 무산",
+   "scores": {
+    "impact": 5,
+    "biz_link": 6,
+    "recognition": 7,
+    "timing": 6,
+    "market": 4,
+    "risk": 5
+   }
+  }
+ ],
+ "note": "T03(미 증시)·T08(해킹) 직접 종목은 사업 연결 근거 확인 부족으로 제외. T12는 리스크 테마로 종목 연결 안 함. 시세는 quotes.py로 후속 확인."
+}

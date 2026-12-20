@@ -1,0 +1,19 @@
+{
+  "id": "TKT-002",
+  "from_team": "VER",
+  "to_team": "COL-2",
+  "type": "보완_질",
+  "item_ids": [
+    "COL-2-10",
+    "COL-2-12",
+    "COL-2-14"
+  ],
+  "reason": "신뢰도 50~70 구간 3건",
+  "request": "[VER-1] bok.or.kr 발행공고 직접 URL 제시; [VER-1] 원문 URL 직접 제시 및 1차 출처(발표 주체) 확인; [VER-2] BEA 일정으로 PCE 발표일 확인; [VER-2] 천연고무 시세(SGX/TOCOM) 또는 타 매체로 50% 상승 기준 확인; [VER-3] 기준 가격·기간 확인; [VER-3] 제외 권고 또는 발행 규모 확인",
+  "round": 2,
+  "priority": "보통",
+  "status": "done",
+  "created_at": "2026-12-21T06:56:32+09:00",
+  "closed_at": "2026-12-21T06:57:51+09:00",
+  "note": "12:BEA 12/23 일정 확인·URL 교체, 14:SGX TSR20 48.7%(전년비) 기준 확인, 10:bok 원문 확인 불가로 항목 제외"
+}

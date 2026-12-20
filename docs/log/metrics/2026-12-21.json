@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-21",
+  "run": {
+    "duration_min": 17.8,
+    "status": "success"
+  },
+  "teams": {
+    "COL-1": {
+      "collected": 16,
+      "source_diversity": 8,
+      "primary_source_ratio": 0.31,
+      "pass_rate": 0.81,
+      "actions": {
+        "pass": 13,
+        "drop": 3
+      },
+      "calibration_error": 21.9,
+      "tickets_received": 1
+    },
+    "COL-2": {
+      "collected": 13,
+      "source_diversity": 7,
+      "primary_source_ratio": 0.23,
+      "pass_rate": 1.0,
+      "actions": {
+        "pass": 13
+      },
+      "calibration_error": 25.3,
+      "tickets_received": 1
+    },
+    "COL-3": {
+      "collected": 15,
+      "source_diversity": 9,
+      "primary_source_ratio": 0.0,
+      "pass_rate": 0.47,
+      "actions": {
+        "pass": 7,
+        "drop": 8
+      },
+      "calibration_error": 24.9,
+      "tickets_received": 1
+    },
+    "COL-4": {
+      "collected": 13,
+      "source_diversity": 7,
+      "primary_source_ratio": 0.15,
+      "pass_rate": 0.77,
+      "actions": {
+        "pass": 10,
+        "drop": 3
+      },
+      "calibration_error": 25.8,
+      "tickets_received": 1
+    },
+    "COL-5": {
+      "collected": 10,
+      "source_diversity": 7,
+      "primary_source_ratio": 0.4,
+      "pass_rate": 0.8,
+      "actions": {
+        "pass": 8,
+        "drop": 2
+      },
+      "calibration_error": 17.7,
+      "tickets_received": 1
+    },
+    "COL-6": {
+      "collected": 11,
+      "source_diversity": 7,
+      "primary_source_ratio": 0.27,
+      "pass_rate": 0.64,
+      "actions": {
+        "pass": 7,
+        "drop": 4
+      },
+      "calibration_error": 12.2,
+      "tickets_received": 1
+    },
+    "VER": {
+      "tickets_sent": 6
+    }
+  },
+  "agents": {
+    "main": {
+      "start": 1,
+      "gate": 7,
+      "dispatch": 6
+    },
+    "col-macro": {
+      "start": 2,
+      "done": 2
+    },
+    "col-industry": {
+      "start": 2,
+      "done": 2
+    },
+    "col-politics": {
+      "start": 2,
+      "done": 2
+    },
+    "col-disclosure": {
+      "start": 2,
+      "done": 2
+    },
+    "col-breaking": {
+      "start": 2,
+      "done": 2
+    },
+    "col-global": {
+      "start": 2,
+      "done": 2
+    },
+    "ver-counter": {
+      "start": 2,
+      "done": 3
+    },
+    "ver-crosscheck": {
+      "start": 2,
+      "done": 2
+    },
+    "ver-source": {
+      "start": 2,
+      "done": 2
+    },
+    "ana-keyword": {
+      "start": 1,
+      "done": 1
+    },
+    "ana-industry": {
+      "start": 1,
+      "done": 1
+    },
+    "ana-impact": {
+      "start": 1,
+      "done": 1
+    },
+    "lnk-semi-it": {
+      "start": 1,
+      "done": 1
+    },
+    "lnk-bio": {
+      "start": 1,
+      "done": 1
+    },
+    "lnk-industrial": {
+      "start": 1,
+      "done": 1
+    },
+    "lnk-battery-energy": {
+      "start": 1,
+      "done": 1
+    },
+    "lnk-finance-consumer": {
+      "start": 1,
+      "done": 1
+    },
+    "lnk-crossreview": {
+      "start": 1,
+      "done": 1
+    },
+    "lnk-screen": {
+      "start": 1,
+      "done": 1
+    },
+    "ed-report": {
+      "start": 1,
+      "done": 1
+    },
+    "ga-checklist": {
+      "start": 1,
+      "done": 1
+    }
+  },
+  "ga_checks": {
+    "GA-report": 100
+  },
+  "decisions": 7
+}

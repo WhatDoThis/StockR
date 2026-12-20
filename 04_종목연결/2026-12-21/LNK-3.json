@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "agent": "lnk-bio",
+    "team": "LNK-3",
+    "date": "2026-12-21",
+    "round": 1,
+    "basis": "다음 거래일 2026-12-21(월)"
+  },
+  "candidates": [
+    {
+      "ticker": "128940",
+      "name": "한미약품",
+      "market": "KOSPI",
+      "theme_ids": [
+        "T09"
+      ],
+      "item_ids": [
+        "COL-4-09",
+        "COL-4-10"
+      ],
+      "link_type": "직접",
+      "scores": {
+        "impact": 5,
+        "biz_link": 7,
+        "recognition": 7,
+        "timing": 6,
+        "market": 5,
+        "risk": 5
+      },
+      "rationale": "impact: T09 강도5 중기, 비만약 시장 2조·내년 건보 적용 예정(COL-4-09), biz_link: 자체 비만약 '에페' 정규 생산라인 가동·초도물량 완판(보도, 매출 규모 미확인), recognition: 국내 비만치료제 대표 연상주, timing: 12/20 주말 첫 보도로 미반영 추정(전일 등락률 확인 불가), market: 바이오 수급 미확인 KOSDAQ +0.47%, risk: 임시 5",
+      "risks": [
+        "에페 매출 기여는 보도 수준, 실적 확인 불가",
+        "건보 적용 일정·범위 불확실"
+      ],
+      "invalidation": "건보 적용 무산·연기 보도; 에페 판매·허가 차질"
+    },
+    {
+      "ticker": "372320",
+      "name": "큐로셀",
+      "market": "KOSDAQ",
+      "theme_ids": [
+        "T09"
+      ],
+      "item_ids": [
+        "COL-4-10"
+      ],
+      "link_type": "직접",
+      "scores": {
+        "impact": 4,
+        "biz_link": 5,
+        "recognition": 5,
+        "timing": 6,
+        "market": 4,
+        "risk": 4
+      },
+      "rationale": "impact: 생체 내 CAR-T 열풍(COL-4-10) 중기 보조재료, biz_link: 렌티바이러스 기반 생체 내 CAR-T 개발(보도), 상용 제품 없음, recognition: 기사 언급 수준, timing: 주말 첫 보도·전일 등락률 확인 불가, market: 52주 저점권 추정(9월 21,450원, 시점 불일치), risk: 임시 4(적자 바이오·임상 의존 가능성, 미확인)",
+      "risks": [
+        "상용화·임상 멀리 단기 모멘텀 제한(COL-4-10 수집의견)",
+        "재무·증자 이력 미확인"
+      ],
+      "invalidation": "증자·임상 지연 공시; 테마 열기 소멸"
+    },
+    {
+      "ticker": "174900",
+      "name": "앱클론",
+      "market": "KOSDAQ",
+      "theme_ids": [
+        "T09"
+      ],
+      "item_ids": [
+        "COL-4-10"
+      ],
+      "link_type": "직접",
+      "scores": {
+        "impact": 4,
+        "biz_link": 5,
+        "recognition": 5,
+        "timing": 6,
+        "market": 4,
+        "risk": 4
+      },
+      "rationale": "impact: 생체 내 CAR-T 열풍 보조재료, biz_link: mRNA-LNP 생체 내 CAR-T 개발 언급(보도), recognition: 기사 언급 수준, timing: 주말 첫 보도·등락률 확인 불가, market: 수급 미확인, risk: 임시 4",
+      "risks": [
+        "후보물질 초기 단계로 단기 실적 연결 약함",
+        "재무·증자 이력 미확인"
+      ],
+      "invalidation": "증자·임상 지연 공시; 테마 열기 소멸"
+    },
+    {
+      "ticker": "024850",
+      "name": "HLB이노베이션",
+      "market": "KOSDAQ",
+      "theme_ids": [
+        "T09"
+      ],
+      "item_ids": [
+        "COL-4-10"
+      ],
+      "link_type": "직접",
+      "scores": {
+        "impact": 4,
+        "biz_link": 5,
+        "recognition": 5,
+        "timing": 6,
+        "market": 4,
+        "risk": 4
+      },
+      "rationale": "impact: 생체 내 CAR-T 열풍 보조재료, biz_link: 렌티바이러스 기반 생체 내 CAR-T 개발(보도), recognition: 기사 언급 수준, timing: 주말 첫 보도·등락률 확인 불가, market: 수급 미확인, risk: 임시 4(HLB 그룹 이슈 미확인)",
+      "risks": [
+        "후보물질 초기 단계",
+        "그룹 리스크·재무 미확인"
+      ],
+      "invalidation": "그룹 관련 악재 공시; 테마 열기 소멸"
+    }
+  ],
+  "note": "담당 섹터 테마는 T09만 직접 해당(강도5 중기, 국내 직접 연결 약함). T12 헬스케어서비스는 정치 불확실성 중심이라 억지 연결 안 함. 종목코드: 한미약품·큐로셀 웹 확인, HLB이노베이션 024850 확인(295840 오류 정정), 앱클론 코스닥 확인. 아이진은 코드 확인 불가로 제외, 엠브릭스·GC녹십자도 미확인 제외. 전일 등락률·거래대금 확인 불가(quotes.py 대기)."
+}

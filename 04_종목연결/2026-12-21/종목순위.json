@@ -1,0 +1,514 @@
+{
+  "date": null,
+  "generated_at": "2026-12-21T07:04:17+09:00",
+  "criteria": [
+    {
+      "id": "impact",
+      "name": "재료 강도",
+      "weight": 20
+    },
+    {
+      "id": "trust",
+      "name": "근거 신뢰도",
+      "weight": 15,
+      "knockout_below": 7
+    },
+    {
+      "id": "biz_link",
+      "name": "사업 연결",
+      "weight": 10
+    },
+    {
+      "id": "recognition",
+      "name": "시장 인식(테마 대표성)",
+      "weight": 10
+    },
+    {
+      "id": "timing",
+      "name": "시의성·선반영 여지",
+      "weight": 15
+    },
+    {
+      "id": "market",
+      "name": "시장 데이터(수급·추세·동반 상승)",
+      "weight": 10
+    },
+    {
+      "id": "risk",
+      "name": "기업 위험 안전도(LNK-7 선별)",
+      "weight": 20,
+      "knockout_below": 4
+    }
+  ],
+  "bands": {
+    "adopt": 75,
+    "conditional": 65
+  },
+  "top": [
+    "000660",
+    "047040"
+  ],
+  "watch": [
+    "005930",
+    "042700",
+    "128940"
+  ],
+  "ranked": [
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-1"
+      ],
+      "item_ids": [
+        "COL-2-06",
+        "COL-4-02",
+        "COL-5-02",
+        "COL-4-01"
+      ],
+      "theme_ids": [
+        "T02",
+        "T01"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-1] impact: 마이크론 FQ1 매출 636억달러 사상 최대·FQ2 가이던스 680억달러, 삼전닉스 설비투자 120조 / biz_link: D램·HBM 당사자 / recognition: 메모리 대장주 / timing: 마이크론 -6.2% 차익실현, 국내 월요일 반영 여지 / market: 필라델피아반도체 +0.14%, KOSPI -0.06% / risk: 임시값 / 시세(12/18): 전일 +0.08%·5일 +2.85%·거래대금 4.6조"
+      ],
+      "risks": [
+        "미 수출통제·中공장 장비반입 허가 연말 만료 변수",
+        "마이크론 -6% 차익실현",
+        "금리 4.98% 긴축"
+      ],
+      "invalidation": [
+        "中공장 장비 반입 허가 불발 또는 메모리 가격 하락 전환"
+      ],
+      "valid_item_ids": [
+        "COL-2-06",
+        "COL-4-02",
+        "COL-5-02",
+        "COL-4-01"
+      ],
+      "scores": {
+        "impact": 8.0,
+        "biz_link": 9.0,
+        "recognition": 9.0,
+        "timing": 7.0,
+        "market": 6.0,
+        "risk": 9.5,
+        "trust": 7.62
+      },
+      "total": 80.93,
+      "verdict": "채택",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 16.0,
+        "trust": 11.43,
+        "biz_link": 9.0,
+        "recognition": 9.0,
+        "timing": 10.5,
+        "market": 6.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S5",
+            "severity": "low",
+            "note": "소송·지배구조 확인 불가 (웹 검색에서 관련 사실 미발견)",
+            "url": ""
+          }
+        ],
+        "comment": "대형 우량, 거래대금 4.6조, 시장조치·증자 사실 미발견"
+      },
+      "review": "메모리 직접 당사자, 5일 +2.85% 선반영 낮고 거래대금 4.6조. T02 패턴 중립(5일 중앙값 0.44 vs 평소 0.51). 마이크론 차익실현·수출통제 만료는 위험으로 병기"
+    },
+    {
+      "ticker": "047040",
+      "name": "대우건설",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-5"
+      ],
+      "item_ids": [
+        "COL-6-001",
+        "COL-4-05",
+        "COL-5-08"
+      ],
+      "theme_ids": [
+        "T04"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-5] impact: PNG LNG CPF 본계약 약 3.2조(12/18 공시, 공시 본사분 1.97조=25년 매출 24.5%), biz_link: 엑슨모빌 EPSCC 단독 수행, recognition: LNG 플랜트 해외수주 대표 건설주, timing: 12/18 공시 후 전일 등락률 확인 불가(시세 사이트 접근 불가) 중립 6, market: 거래대금 확인 불가 5, risk: 임시 5"
+      ],
+      "risks": [
+        "이미 선반영 가능성(12/18 공시)",
+        "금액 매체별 상이(1.97조/3.2조)",
+        "주가·거래대금 미확인"
+      ],
+      "invalidation": [
+        "공시 금액 정정·계약 해지 또는 공시일 대비 급등 후 하락 전환"
+      ],
+      "valid_item_ids": [
+        "COL-6-001",
+        "COL-4-05",
+        "COL-5-08"
+      ],
+      "scores": {
+        "impact": 7.0,
+        "biz_link": 9.0,
+        "recognition": 8.0,
+        "timing": 7,
+        "market": 6,
+        "risk": 9.0,
+        "trust": 7.54
+      },
+      "total": 76.81,
+      "verdict": "채택",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 14.0,
+        "trust": 11.31,
+        "biz_link": 9.0,
+        "recognition": 8.0,
+        "timing": 10.5,
+        "market": 6.0,
+        "risk": 18.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S6",
+            "severity": "low",
+            "note": "3분기 영업이익 1832억원(+223.7%) 잠정",
+            "url": "https://economist.co.kr/article/view/ecn202610270020"
+          },
+          {
+            "id": "S8",
+            "severity": "low",
+            "note": "수주 금액 매체별 상이(1.97조/3.2조), 관련성 부인 아님",
+            "url": ""
+          }
+        ],
+        "comment": "실적 양호, 거래대금 385억"
+      },
+      "review": "PNG LNG 본계약 3.2조 직접 공시. 1일 +0.89%·5일 -2.24%로 선반영 약하고 거래량 1.59배로 수급 유입 시작. 금액 매체별 상이(1.97조/3.2조) 주의"
+    },
+    {
+      "ticker": "005930",
+      "name": "삼성전자",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-1"
+      ],
+      "item_ids": [
+        "COL-4-01",
+        "COL-2-06",
+        "COL-4-02",
+        "COL-5-05"
+      ],
+      "theme_ids": [
+        "T02",
+        "T01"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-1] impact: 영업익 70% 범용 D램에서 발생, 설비투자 120조 / biz_link: 메모리 당사자 / recognition: 반도체 대표주 / timing: 호황 보도 일부 선반영 / market: 지수 중립 / risk: 임시값 / 시세(12/18): 전일 -0.5%·5일 +1.48%"
+      ],
+      "risks": [
+        "HBM 비중 한자릿수",
+        "中공장 장비 반입 허가 만료 변수",
+        "주한미군·한미 무역 압박"
+      ],
+      "invalidation": [
+        "장비 반입 허가 미연장 확정 또는 D램 가격 하락"
+      ],
+      "valid_item_ids": [
+        "COL-4-01",
+        "COL-2-06",
+        "COL-4-02",
+        "COL-5-05"
+      ],
+      "scores": {
+        "impact": 7.0,
+        "biz_link": 9.0,
+        "recognition": 9.0,
+        "timing": 5.0,
+        "market": 5.0,
+        "risk": 9.5,
+        "trust": 7.38
+      },
+      "total": 74.57,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 14.0,
+        "trust": 11.07,
+        "biz_link": 9.0,
+        "recognition": 9.0,
+        "timing": 7.5,
+        "market": 5.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S5",
+            "severity": "low",
+            "note": "소송·지배구조 확인 불가 (웹 검색에서 관련 사실 미발견)",
+            "url": ""
+          }
+        ],
+        "comment": "대형 우량, 시장조치·증자 사실 미발견"
+      },
+      "review": "메모리 직접 당사자. 패턴 5일 중앙값 -0.14·상승확률 0.47로 timing 5 유지가 타당. HBM 비중 낮음 주의"
+    },
+    {
+      "ticker": "042700",
+      "name": "한미반도체",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-1"
+      ],
+      "item_ids": [
+        "COL-2-06",
+        "COL-4-02",
+        "COL-4-03"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "link_types": [
+        "공급망"
+      ],
+      "rationales": [
+        "[LNK-1] impact: 메모리 설비투자 120조·AI 패키징 증설 / biz_link: HBM용 TC본더 등 후공정 장비 / recognition: HBM 장비 대표 / timing: 첫 보도 아님 / market: 확인 필요 / risk: 임시값 / 시세(12/18): 전일 -1.0%·5일 +7.8%·거래량 0.6배"
+      ],
+      "risks": [
+        "특정 고객 의존",
+        "고평가 부담"
+      ],
+      "invalidation": [
+        "설비투자 축소 또는 고객 발주 지연"
+      ],
+      "valid_item_ids": [
+        "COL-2-06",
+        "COL-4-02",
+        "COL-4-03"
+      ],
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 7.0,
+        "recognition": 7.0,
+        "timing": 4,
+        "market": 4.0,
+        "risk": 9.5,
+        "trust": 7.51
+      },
+      "total": 66.26,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 12.0,
+        "trust": 11.26,
+        "biz_link": 7.0,
+        "recognition": 7.0,
+        "timing": 6.0,
+        "market": 4.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S6",
+            "severity": "low",
+            "note": "최근 분기 실적·소송 확인 불가 (웹 검색에서 관련 사실 미발견)",
+            "url": ""
+          }
+        ],
+        "comment": "거래대금 758억, 5일 +7.8%, 플래그 사실 미발견"
+      },
+      "review": "5일 +7.82% 일부 선반영, 거래량 0.6배로 추가 매수세 약함. HBM 후공정 연결은 유효"
+    },
+    {
+      "ticker": "128940",
+      "name": "한미약품",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-3"
+      ],
+      "item_ids": [
+        "COL-4-09",
+        "COL-4-10"
+      ],
+      "theme_ids": [
+        "T09"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-3] impact: T09 강도5 중기, 비만약 시장 2조·내년 건보 적용 예정(COL-4-09), biz_link: 자체 비만약 '에페' 정규 생산라인 가동·초도물량 완판(보도, 매출 규모 미확인), recognition: 국내 비만치료제 대표 연상주, timing: 12/20 주말 첫 보도로 미반영 추정(전일 등락률 확인 불가), market: 바이오 수급 미확인 KOSDAQ +0.47%, risk: 임시 5"
+      ],
+      "risks": [
+        "에페 매출 기여는 보도 수준, 실적 확인 불가",
+        "건보 적용 일정·범위 불확실"
+      ],
+      "invalidation": [
+        "건보 적용 무산·연기 보도; 에페 판매·허가 차질"
+      ],
+      "valid_item_ids": [
+        "COL-4-09",
+        "COL-4-10"
+      ],
+      "scores": {
+        "impact": 5.0,
+        "biz_link": 7.0,
+        "recognition": 7.0,
+        "timing": 5,
+        "market": 5.0,
+        "risk": 9.0,
+        "trust": 7.03
+      },
+      "total": 65.04,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 10.0,
+        "trust": 10.54,
+        "biz_link": 7.0,
+        "recognition": 7.0,
+        "timing": 7.5,
+        "market": 5.0,
+        "risk": 18.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S6",
+            "severity": "low",
+            "note": "3분기 영업이익 378억원(-31.3%), 회사는 기술이전 계약금 일시 인식 기저효과로 설명, 3분기 누적 매출 1.2조",
+            "url": "https://dailypharm.com/user/news/343888"
+          },
+          {
+            "id": "S5",
+            "severity": "low",
+            "note": "소송·지배구조 확인 불가 (웹 검색에서 관련 사실 미발견)",
+            "url": ""
+          }
+        ],
+        "comment": "실적 쇼크로 보기 어려움(기저효과), 거래대금 217억"
+      },
+      "review": "에페 매출 기여 미확인. T09 패턴 5일 중앙값 -0.26·상승확률 0.46으로 평소 이하, 거래량 0.59배"
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "240810",
+      "name": "원익IPS",
+      "reason": "총점 61.04 < 65"
+    },
+    {
+      "ticker": "357780",
+      "name": "솔브레인",
+      "reason": "교차검토 기각: 연상 사슬(AI칩 수출통제법 → 국산 소재 대체) 약하고 근거 단일출처. 거래대금 45억·거래량 0.48배로 시장 관심 없음. 재료 부재"
+    },
+    {
+      "ticker": "005290",
+      "name": "동진쎄미켐",
+      "reason": "교차검토 기각: 수출통제법 단일출처 근거와 소재 국산 대체의 연결 약함(디스플레이 소재 비중 병존). 거래대금 66억 저조, 대표성 낮음"
+    },
+    {
+      "ticker": "034020",
+      "name": "두산에너빌리티",
+      "reason": "총점 63.57 < 65"
+    },
+    {
+      "ticker": "267260",
+      "name": "HD현대일렉트릭",
+      "reason": "총점 64.07 < 65"
+    },
+    {
+      "ticker": "298040",
+      "name": "효성중공업",
+      "reason": "총점 63.07 < 65"
+    },
+    {
+      "ticker": "372320",
+      "name": "큐로셀",
+      "reason": "교차검토 기각: 기사 언급 수준이고 상용 제품 없음. 거래대금 5억 극소로 유동성 부족, 근거 1건"
+    },
+    {
+      "ticker": "174900",
+      "name": "앱클론",
+      "reason": "교차검토 기각: 근거 1건에 기사 언급 수준 연결. 이미 1일 +5.91%·5일 +19.27%·거래량 1.86배로 선반영·과열"
+    },
+    {
+      "ticker": "024850",
+      "name": "HLB이노베이션",
+      "reason": "교차검토 기각: 근거 1건에 기사 언급 수준. 5일 -10.14%, 1일 -3.27%로 하락 추세, 거래량 0.47배로 관심 없음"
+    },
+    {
+      "ticker": "105560",
+      "name": "KB금융",
+      "reason": "총점 62.38 < 65"
+    },
+    {
+      "ticker": "055550",
+      "name": "신한지주",
+      "reason": "총점 61.35 < 65"
+    },
+    {
+      "ticker": "086790",
+      "name": "하나금융지주",
+      "reason": "총점 60.0 < 65"
+    },
+    {
+      "ticker": "032830",
+      "name": "삼성생명",
+      "reason": "총점 59.89 < 65"
+    },
+    {
+      "ticker": "000810",
+      "name": "삼성화재",
+      "reason": "총점 55.39 < 65"
+    },
+    {
+      "ticker": "028050",
+      "name": "삼성E&A",
+      "reason": "총점 60.88 < 65"
+    },
+    {
+      "ticker": "000720",
+      "name": "현대건설",
+      "reason": "교차검토 기각: 직접 재료 약한 간접 후보. 1일 +5.48%·거래량 1.69배로 이미 급등, 근거 대비 선반영 큼. T05 건설 기대 혼재"
+    }
+  ]
+}

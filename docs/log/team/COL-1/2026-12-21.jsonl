@@ -1,0 +1,4 @@
+{"ts": "2026-12-21T06:51:09+09:00", "date": "2026-12-21", "run_id": "2026-12-21", "level": "info", "team": "COL-1", "agent": "col-politics", "event": "start", "msg": "수집 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-21T06:52:35+09:00", "date": "2026-12-21", "run_id": "2026-12-21", "level": "info", "team": "COL-1", "agent": "col-politics", "event": "done", "msg": "수집 완료 16건", "metrics": {"items": 16, "sources": 10, "primary_ratio": 0.31, "secondary_items": 3}, "refs": []}
+{"ts": "2026-12-21T06:56:57+09:00", "date": "2026-12-21", "run_id": "2026-12-21", "level": "info", "team": "COL-1", "agent": "col-politics", "event": "start", "msg": "보완 수집 시작 round 2", "metrics": {}, "refs": []}
+{"ts": "2026-12-21T06:58:01+09:00", "date": "2026-12-21", "run_id": "2026-12-21", "level": "info", "team": "COL-1", "agent": "col-politics", "event": "done", "msg": "보완 round 2 완료", "metrics": {"items": 16, "sources": 10, "primary_ratio": 0.25, "secondary_items": 3}, "refs": []}

@@ -1,0 +1,2 @@
+{"ts": "2026-12-21T07:01:39+09:00", "date": "2026-12-21", "run_id": "2026-12-21", "level": "info", "team": "LNK-5", "agent": "lnk-industrial", "event": "start", "msg": "연결 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-21T07:02:51+09:00", "date": "2026-12-21", "run_id": "2026-12-21", "level": "info", "team": "LNK-5", "agent": "lnk-industrial", "event": "done", "msg": "T04 중심 4종목 연결", "metrics": {"candidates": 4, "themes_used": 1}, "refs": []}

@@ -1,0 +1,158 @@
+{
+ "meta": {
+  "agent": "lnk-finance-consumer",
+  "team": "LNK-4",
+  "date": "2026-12-21",
+  "round": 1,
+  "basis": "2026-12-21 확정 테마 T05~T07 연결",
+  "note": "T06 내수 부진 피해 업종(유통·의류)은 관심 대상 아님으로 제외. T05 한은 이전은 은행 영향 방향 불명이라 종목 미연결. 증권은 유동성 규정 강화로 부담이라 제외. timing·market 은 quotes.json(12/18 종가) 반영"
+ },
+ "candidates": [
+  {
+   "ticker": "105560",
+   "name": "KB금융",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T07",
+    "T06"
+   ],
+   "item_ids": [
+    "COL-2-07",
+    "COL-5-07",
+    "COL-2-04",
+    "COL-2-08"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 6,
+    "recognition": 6,
+    "timing": 6,
+    "market": 5,
+    "risk": 6
+   },
+   "rationale": "impact: BOJ 1.5% 인상·연준 추가 긴축 시사·미 10년물 4.98%로 순이자마진 우호, 업종 전반 수준; biz_link: 대형 시중은행, 예대마진 핵심; recognition: 금리 상승기 은행주 대표; timing: 전일 +0.15%, 5일 -4.71%로 눌림, 거래대금 1,480억; market: 코스피 -0.06%, 시세 수급 반영; risk: 자영업 연체 45%↑(T06) 건전성 부담, 임시값",
+   "risks": [
+    "자영업 연체 확대에 따른 충당금 부담",
+    "정책금융·서민금융 압박"
+   ],
+   "invalidation": "코스피 하락 전환 시 은행주 동반 약세 또는 연체율 악화 지표 발표 시"
+  },
+  {
+   "ticker": "055550",
+   "name": "신한지주",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T07",
+    "T06"
+   ],
+   "item_ids": [
+    "COL-2-07",
+    "COL-5-07",
+    "COL-2-04",
+    "COL-2-05"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 6,
+    "recognition": 6,
+    "timing": 6,
+    "market": 4,
+    "risk": 6
+   },
+   "rationale": "impact: 글로벌 긴축 지속, 기업예금 증가(5대 은행 정기예금 70% 기업) 조달 안정; biz_link: 대형 시중은행; recognition: 금리 상승기 은행주 대표; timing: 전일 +0.73%, 5일 -4.51%, 거래량 0.72배로 수급 약함; market: 코스피 -0.06%, 시세 수급 반영; risk: 자영업 연체 부담, 임시값",
+   "risks": [
+    "자영업 대출 부실 확대",
+    "금융당국 정책금융 기여 압박"
+   ],
+   "invalidation": "은행주 거래대금 감소·외국인 순매도 전환 시"
+  },
+  {
+   "ticker": "086790",
+   "name": "하나금융지주",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T07",
+    "T06"
+   ],
+   "item_ids": [
+    "COL-2-07",
+    "COL-2-04",
+    "COL-2-08",
+    "COL-6-007"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 5,
+    "recognition": 5,
+    "timing": 5,
+    "market": 6,
+    "risk": 6
+   },
+   "rationale": "impact: 금리 우호·기업예금 증가; biz_link: 대형 시중은행, 외환·기업금융 비중; recognition: 동반 종목 수준; timing: 전일 +2.53%, 5일 -4.28%, 거래량 1.7배 증가; market: 코스피 -0.06%, 시세 수급 반영; risk: 임시값",
+   "risks": [
+    "연체 확대",
+    "정책금융 확대에 따른 마진 압박"
+   ],
+   "invalidation": "기준금리 인하 시사 발언 등 긴축 기조 약화 시"
+  },
+  {
+   "ticker": "032830",
+   "name": "삼성생명",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T07"
+   ],
+   "item_ids": [
+    "COL-2-07",
+    "COL-5-07",
+    "COL-2-08"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 6,
+    "recognition": 5,
+    "timing": 5,
+    "market": 5,
+    "risk": 7
+   },
+   "rationale": "impact: 글로벌 금리 상승 시 채권 운용수익·자본 우호 기대; biz_link: 최대 생보사, 금리 민감도 높음; recognition: 금리 상승 보험 대표; timing: 전일 +0.95%, 5일 +2.92%, 거래량 1.0배; market: 코스피 -0.06%, 시세 수급 반영; risk: 대형 우량, 임시값",
+   "risks": [
+    "금리 급등 시 채권 평가손실·지급여력 변동",
+    "직접 수치 근거 부족"
+   ],
+   "invalidation": "미 10년물 급락 또는 연준 긴축 기조 후퇴 시"
+  },
+  {
+   "ticker": "000810",
+   "name": "삼성화재",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T07"
+   ],
+   "item_ids": [
+    "COL-2-07",
+    "COL-5-07",
+    "COL-2-08"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 4,
+    "biz_link": 5,
+    "recognition": 5,
+    "timing": 4,
+    "market": 5,
+    "risk": 7
+   },
+   "rationale": "impact: 금리 상승 시 투자수익 우호, 손보 업종 수준; biz_link: 최대 손보사; recognition: 금리 상승 보험 동반; timing: 전일 +1.42%, 5일 +7.55%로 일부 선반영; market: 코스피 -0.06%, 시세 수급 반영; risk: 대형 우량, 임시값",
+   "risks": [
+    "손해율 변동",
+    "금리 효과 수치 근거 부족"
+   ],
+   "invalidation": "긴축 기조 후퇴 또는 손해율 급등 시"
+  }
+ ]
+}
