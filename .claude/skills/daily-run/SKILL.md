@@ -87,7 +87,7 @@ description: StockR 일일 실행 (매일 07:00 예약 작업 또는 사용자�
 4) `python tools/board.py --gate G6 --status 통과 --note "발행 완료"`
 5) `python tools/log.py --agent main --event done --msg "일일 실행 완료" --metrics '{"top":n,"watch":n}'`
 6) `PROGRESS.md` "최근 실행" 표에 한 줄 추가 (일자, 결과, 추천 수, 특이)
-7) `config/runtime.json` 의 `auto_commit` 이 true 일 때만 (사용자 확인 없이): `git status --short` 로 비밀정보·`state/history/` 제외 확인 → `git add -A` → `git commit -m "daily: <D> 추천 n"` (푸시 안 함. 실패 종료 시에도 `daily: <D> 실패 (<게이트>)` 로 커밋)
+7) `python tools/autocommit.py --msg "daily: <D> 추천 n"` 를 사용자 확인 없이 실행 (`config/runtime.json` 의 `auto_commit`·`auto_push` 를 따름. 비밀정보·`state/history/` 포함 시 도구가 중단. 실패 종료 시에도 `--msg "daily: <D> 실패 (<게이트>)"` 로 실행. 결과 JSON 의 hash·pushed 를 최종 응답에 기록)
 8) 최종 응답 (사용자에게)
 
 ```text

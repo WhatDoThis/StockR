@@ -3,6 +3,7 @@
   "updated": "2026-12-20",
   "note": "운영 설정. 변경은 전략기획실 제안 → 사용자 승인",
   "auto_commit": true,
+  "auto_push": true,
   "parallel_limit": 6,
   "max_supplement_rounds": 2,
   "time_limits_min": {"G0": 5, "G1": 12, "VERIFY": 10, "G2": 8, "G3": 5, "LINK": 7, "G4": 3, "G5": 7, "G6": 3},
