@@ -1,0 +1,294 @@
+{
+ "meta": {
+  "agent": "col-breaking",
+  "team": "COL-3",
+  "date": "2026-12-20",
+  "round": 1
+ },
+ "items": [
+  {
+   "id": "COL-3-01",
+   "title": "이란 혁명수비대 \"호르무즈서 하루 새 유조선 4척 폭발\"",
+   "summary": "이란 IRGC가 호르무즈 해협에서 하루 사이 유조선 4척이 폭발했다고 주장(20일 03시대 보도). 기뢰 충돌 주장에 대해 연합뉴스TV는 근거가 희박하다고 보도. 통과 물동량 증가세 주춤.",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12bHhGbDlvZ3VjckFBU240Yk1PbklyTEJpNElDYzZYOGNISWNJWHMzVi1NZGtGVkd2SVg3Skt6UEpKZVd6T29ybGVuQkEzanJON0pxVVJCZTE4bnhHLXFuekN1bU5ObmM?oc=5",
+   "source": {
+    "name": "연합뉴스TV",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T03:19:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "호르무즈",
+    "유조선",
+    "이란",
+    "유가",
+    "해운"
+   ],
+   "collector_opinion": "유가·해상운임 상승 요인으로 정유·해운·방산에 변동성. 이란 측 주장이라 사실관계 후속 확인 필요.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-3-02",
+   "title": "루마니아, 흑해 상선 3척 무인기 공격 배후로 러시아 지목",
+   "summary": "루마니아 대통령이 18일 흑해 상선 3척 드론 공격이 러시아 소행이라고 발표. 선장 1명 실종, 전투기 6대 출격(제민일보).",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DN2JWU09LYlZaSXlGdFE3QWRsOE9VWVA3ZFdua2Ftd1RvRHBIYU1tcnUza0s1UnpqTFBseW9xZEtoQ0Nya3pCUlI3S2E2VWpK0gFTQVVfeXFMTklHemthZW5Ba3A0UVMxSTV4RVBzeFI0VzhnZFoxZ2JCc29aMndsVlVJdWpTUWtUcHZzSE1BXzNhX25hMWdzTjgwMnFzZjRKdmszRUU?oc=5",
+   "source": {
+    "name": "VOA 한국어",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-19T23:54:44+09:00",
+   "category": "속보",
+   "keywords": [
+    "루마니아",
+    "흑해",
+    "러시아",
+    "드론",
+    "상선"
+   ],
+   "collector_opinion": "지정학 긴장 확대로 방산·곡물·해운 심리에 영향. 월요일 장 초반 방산주 관심 가능.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-3-03",
+   "title": "美 정보당국, 세르비아 무기공장 폭발 배후로 러시아 지목",
+   "summary": "미 정보당국이 세르비아 폭탄공장 폭발 배후로 러시아 군정보국(GRU)을 지목(연합뉴스 인용 Chosunbiz). 세르비아는 국제사회에 수사 지원 요청, EU는 870억원 지원.",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT2NkdnktaTdtcmFGNExiRTRQSE1EdU5mNWo1cGZKcnNmcGxVQU5OTlZwUHVPLWJCUVRqOGJNckRlV1FOaTBlaDJIRXJpUE14eFZ2ekhrcmYzS0lEb2dmVXNfWlBFczNyNnRrdHE5T2ZoY21BVTVqZWVwVnRrd3BfOXFvd01CaVlQZVNzc0dBdUNTTVpESmE1OEhDaUNsZ9IBsgFBVV95cUxPZmhuc0x3T2dhQk92a1Y2UlRkbF9paDBVLWtROTJXaXVNMVRYbXJkM0dLT2xoNzRSNk8xd3VLT2daOFgzUlFLRmdlUVdlZl9PUHB2LUxoVm5ibkQwb1lHZGxlOVkwWmRnYmR1V1poRkxOd256MzZqaEItcUZpZmNWTmhNNDFYQjAzREpYSWtTQlZwejFrRFJ0ZGU1MHQzMjFiTWpfaEoxVmw1OXJSZ0RzWnNn?oc=5",
+   "source": {
+    "name": "Chosunbiz",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T08:22:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "세르비아",
+    "폭발",
+    "러시아",
+    "사보타주",
+    "유럽방산"
+   ],
+   "collector_opinion": "유럽 방산업체 겨냥 사보타주 확산 보도와 맞물려 방산 수요 기대 요인. 정보당국 발표 기반이라 단정 곤란.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-3-04",
+   "title": "트럼프, 美中 무역휴전 연장 질문에 \"중국에 몇 가지 요구\"",
+   "summary": "트럼프가 미중 무역휴전 연장 여부에 '몇 가지 요구한 상태, 지켜보자'고 발언. 시진핑과 4시간 가까이 만찬, '그 어느 때보다 사이 좋다'. 美, 정제용 원유 중국 수출 논의.",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5icDdwT1UtMDVqell4elhad1QtTUVqWXNiTjFkeEwxdVVHdEZNdmN0eVRKY0xZakZoVTZkbzd3a0xxSTNQa0lHTjNIYXlKSkJ5SUt2TEctcC1lQQ?oc=5",
+   "source": {
+    "name": "파이낸셜뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-19T12:16:40+09:00",
+   "category": "속보",
+   "keywords": [
+    "미중",
+    "무역휴전",
+    "트럼프",
+    "시진핑",
+    "원유수출"
+   ],
+   "collector_opinion": "휴전 연장 기대는 수출·반도체·화학 심리에 중립~긍정이나 요구 내용 불명확해 불확실성 잔존.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-3-05",
+   "title": "중국 지분 25% 넘으면 美 판매 금지, 미 의회 통과",
+   "summary": "미 의회가 중국 지분 25% 초과 업체의 자동차 미국 판매를 금지하는 내용을 통과(센머니 등). 현대차·기아 반사이익 vs 중국산 부품 리스크 논란(경향신문).",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tV1ZxU2ZBb0hCVEp5Qlg2Tkc3UFNQOEpoWGxGcXItdkhPMXF3VHA0U1V6c21zM2Z6aEM1cDBCQVJqTnVlRzUxX2J5YUNpM3hRTzIzNXZXVjBrMXhDN0ZFVjFqQXBrZHloalpxNg?oc=5",
+   "source": {
+    "name": "센머니",
+    "type": "언론"
+   },
+   "published_at": "2026-12-19T23:49:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "중국차",
+    "미국",
+    "현대차",
+    "기아",
+    "자동차부품"
+   ],
+   "collector_opinion": "완성차 반사이익 기대와 부품 공급망 부담이 공존. 법안 세부·시행시기 확인 필요.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-3-06",
+   "title": "트럼프 \"무너질 정권들 있다\", 쿠바 인근 해병대·항모 배치",
+   "summary": "미 해병대가 관타나모에서 훈련 예정, 항모 전개 보도. 쿠바는 올해 GDP 12% 역성장, 방어태세 격상 및 공습 대비 경고.",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13dkdwWGpaWEk5OUxRSE5IM3VhczdPM1NWMUFZT2pBWFFlV1FwMVRHZmw0cG9wR19BUXFFUVYyMms1T1FIbTlDdW1HSk9EZ05zMld6TE1mWHNGU0NPOHh0M3lrY0J1c0dLZWtEVTVCWQ?oc=5",
+   "source": {
+    "name": "한겨레",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T14:10:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "쿠바",
+    "트럼프",
+    "해병대",
+    "카리브해",
+    "정권교체"
+   ],
+   "collector_opinion": "카리브 긴장 고조는 안전자산 선호·방산 관심 요인이나 국내 직접 연관은 제한적.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-3-07",
+   "title": "사우디 연합군 후티 물자 타격, 후티 \"홍해 사우디 항구 반격\" 경고",
+   "summary": "사우디 연합군이 후티 물자를 타격하자 후티는 홍해의 모든 사우디 항구 공습을 경고. 후티는 사우디 정유·가스시설 공격 주장, 사우디는 자잔 배전소 피격만 확인.",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45NHRzc1ZvbXQ2TDlmZ1NQZjRldmh5VnBEbzN4aTEzX0x3dzRBdlFNeTJxTW5TTEd4SnNEM1FIMWdJRVlpN3N1UWc1WTVsdURwMzJ0TFZlTWp6UTJnMHhzZjZaMEFOVFpDZWtoVm9ZVmZSc0x1cWfSAXZBVV95cUxPSGJEMVhRMGM0UmVqTjlCOUdnV1UtQ2J5cWZFcC1JNWp0VU14UmpscUVSWVNiTlUtbW01NEozT1pHLVVGN211T3ZpSURMUXgxTkhHMDFGZDFrNkRLSnVOYkZtTlg3T1RNYXFpdHVFQ1lyWEJHTHd3?oc=5",
+   "source": {
+    "name": "MBC",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T05:03:14+09:00",
+   "category": "속보",
+   "keywords": [
+    "후티",
+    "사우디",
+    "홍해",
+    "해운",
+    "정유"
+   ],
+   "collector_opinion": "홍해 항로 위험 재부각 시 해운운임·유가 상승 요인. 주장 간 불일치로 확인 중.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-3-08",
+   "title": "인도 탄광 폭발 사망자 50명으로 증가, 8명 매몰 추정",
+   "summary": "인도 탄광 폭발 사고 사망자가 50명으로 늘고 8명이 매몰 추정(연합뉴스). 앞서 36명, 매몰 24명 수색 난항 보도에서 집계 변동.",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XWGlkb3IxaVVqQnk5UjlvdFJ4b3FWQXp6OU9Kcml6SW1ibmNCSnBOZVJLZmxid2l4aGN4WkU3UmxHMW9TQkpsZ2laWXJFOFFuQkVTeVd4VXFmZ1nSAWBBVV95cUxNdGxJX2p4bmljdE01VDFlLXg3dHZJcEtOVDhJbTM4cVFZQ3hubDVDQTk0ZWxjbHo5NF9MN1lFWkJ5UEczNV9MWlp5OVdVcXZOOTBUQ3dXSXZXZ2pERXlvSXA?oc=5",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T11:45:56+09:00",
+   "category": "속보",
+   "keywords": [
+    "인도",
+    "탄광",
+    "폭발",
+    "석탄",
+    "사망자"
+   ],
+   "collector_opinion": "국내 시장 직접 영향 미미. 석탄 공급 차질 장기화 시 원자재 일부 영향 가능.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-3-09",
+   "title": "유엔 사무총장 선출 무산, 65년 만의 임시 대행체제",
+   "summary": "유엔 사무총장 선출이 무산되어 65년 만에 대행체제 전환. 폴라드 사무차장이 임시총장 유력(마켓인·매일경제).",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ2xUV2l6bXFfRWpEVHRKZ204dGVmcGNudi13MHNWS3lSb01aUU9uSXFGQ1BGTThqaE1HVjItdHFMSjJzSVVyVERPWGJVSDQyUXY2N0RfSnNIWm9NSFhhZjdmQkVXRGR2Wm9WeU81U0JsR0hwZjNZTXdnMklmTzVzNFFBalN5N0F0WWNPMVVSNHdXcUcyVS1ndGpjODFKZ9IBsgFBVV95cUxQeS1CN0thYzlEb2xvcXBuSXR3dTdxSHBoSlhXTzcxSUpmOVk3ejc5YVdyUDFXU1NIbXktc1gxUkZmaExmZUhpdXpqaWpsd2luQzhTemVPdGx3aEpxelRLZ3NpX1FsekxENHNWTjduX3BEYzVwalNiNzhEZ2pWZnFrQkFlUHBfWmd5b2ZZdzd0TkpFR2ZjOXlXYlEzMEwwdVNqQi1TT0JZLWZaZUdQNDFrZEVn?oc=5",
+   "source": {
+    "name": "Chosunbiz",
+    "type": "언론"
+   },
+   "published_at": "2026-12-19T18:32:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "유엔",
+    "사무총장",
+    "대행체제",
+    "외교"
+   ],
+   "collector_opinion": "시장 영향 제한적. 대북·외교 이벤트로 남북 관련 테마 심리에 소폭 영향 가능.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-3-10",
+   "title": "NYT \"美 연방항공청, 항공관제사 AI 대체 추진\" 당국 부인",
+   "summary": "NYT가 FAA의 관제사 AI 대체 추진을 보도했으나 당국은 '명백히 아니다'라고 부인. 정정 가능성 높은 속보.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0R5bzZCWWkwZGh4bkNLWXo0azVQSTJ1bzN4ZzY4Tmk2WFBLcnJhV2dId1NXTkdfdlk4MDhlSVo5cUIxVWJMeGFDS0haNTgxbVFMSnpRYV93R09xUnRMTmFPbGh6bTY1TE5ZZTBleTMtOTFYSEZOb0F6NW81S3BNRFFscHlSVHhCMm84Ynhn?oc=5",
+   "source": {
+    "name": "국제신문",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T13:30:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "FAA",
+    "항공관제",
+    "AI",
+    "NYT",
+    "정정"
+   ],
+   "collector_opinion": "AI·항공 관련 테마 영향은 부인으로 제한적. 후속 보도 확인 필요.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-3-11",
+   "title": "李대통령 \"한은 지방이전, 대구·세종서도 독립 업무 가능\"",
+   "summary": "이재명 대통령이 한은 지방이전 반발에 대해 '대구·세종에서 독립 업무가 안 되는 것 아니다, 나만 빼고는 이상하게 보일 것'이라고 발언(20일 11시대). 대통령은 21일 귀국 예정.",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwOTlQQzhCaHZybGVXZ1k0dGZhV2NDU0NwTWZ6NHkwTEFmQm1WZ3BCTzRtUTV5MHJCYXpweGNnbjU2NEtKVEZhejZNWEI0RUFCem1IbDRn?oc=5",
+   "source": {
+    "name": "매일경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T11:13:04+09:00",
+   "category": "정책",
+   "keywords": [
+    "한국은행",
+    "지방이전",
+    "공공기관",
+    "독립성",
+    "대통령"
+   ],
+   "collector_opinion": "[부담당] 금융당국 정책 불확실성. 직접 업종 영향 작음, 금융주 심리에 소폭 변수.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-3-12",
+   "title": "내년 실손보험료 8~9% 오를 전망, 자동차보험료도 추가 인상 움직임",
+   "summary": "내년 실손보험료가 8~9% 인상 전망, 자동차보험료도 추가 인상 움직임(강원일보 속보).",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjbWdZTG9WcDFlcUstNzFZQ2tpdXZyUEJkeGx0NUZYbl9HNGFXZ05fcGlpaFc5WS0wUWxMRVQwdGlqbFp2NXFLTHpLckRaSzJvSHlXLXI1UHdDQk0?oc=5",
+   "source": {
+    "name": "강원일보",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T12:14:55+09:00",
+   "category": "정책",
+   "keywords": [
+    "실손보험",
+    "자동차보험",
+    "보험료",
+    "인상"
+   ],
+   "collector_opinion": "[부담당] 손해보험사 수익성 개선 기대(긍정), 소비자 부담 이슈. 수치는 속보 제목 기준.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-3-13",
+   "title": "국회, 조희대 대법원장 탄핵 대리인단 9명 확정",
+   "summary": "국회가 조희대 대법원장 탄핵심판 대리인단 한동수·서상범·이금규 등 9명 확정. 김민석 '민주주의 성장통' 발언, 오세훈 등 야권 반발.",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1NW1seDIxQXM2SVJETzZ1akhpZldQQVlXd2UwaVplaGRWeWRKWFB2TXdFNjlWdkRHb0Zrd3hPYVFoOTBSbFZNZm5oRjVLOVRxbnMyMG5Va3g?oc=5",
+   "source": {
+    "name": "세계일보",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T11:27:10+09:00",
+   "category": "정책",
+   "keywords": [
+    "탄핵",
+    "대법원장",
+    "국회",
+    "정국",
+    "사법부"
+   ],
+   "collector_opinion": "[부담당] 정치 불확실성 확대 요인, 시장 직접 영향은 제한적이나 정치테마 변동 가능.",
+   "self_confidence": 6,
+   "round": 1
+  }
+ ]
+}

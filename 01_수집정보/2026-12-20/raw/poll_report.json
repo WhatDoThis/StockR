@@ -1,0 +1,210 @@
+{
+  "date": null,
+  "window": [
+    "2026-12-19T10:40:20+09:00",
+    "2026-12-20T14:54:28+09:00"
+  ],
+  "feeds": [
+    {
+      "id": "yna-politics",
+      "team": "COL-1",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "gn-nation",
+      "team": "COL-1",
+      "count": 40,
+      "error": null
+    },
+    {
+      "id": "gn-policy",
+      "team": "COL-1",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "yna-economy",
+      "team": "COL-2",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "hk-economy",
+      "team": "COL-2",
+      "count": 26,
+      "error": null
+    },
+    {
+      "id": "fed-press",
+      "team": "COL-2",
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "yna-all",
+      "team": "COL-3",
+      "count": 0,
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "id": "gn-breaking",
+      "team": "COL-3",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "gn-world",
+      "team": "COL-3",
+      "count": 23,
+      "error": null
+    },
+    {
+      "id": "yna-industry",
+      "team": "COL-4",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "hk-it",
+      "team": "COL-4",
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "gn-tech",
+      "team": "COL-4",
+      "count": 32,
+      "error": null
+    },
+    {
+      "id": "yna-intl",
+      "team": "COL-5",
+      "count": 0,
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "id": "hk-intl",
+      "team": "COL-5",
+      "count": 16,
+      "error": null
+    },
+    {
+      "id": "gn-us-market",
+      "team": "COL-5",
+      "count": 34,
+      "error": null
+    },
+    {
+      "id": "yna-market",
+      "team": "COL-6",
+      "count": 31,
+      "error": null
+    },
+    {
+      "id": "hk-finance",
+      "team": "COL-6",
+      "count": 16,
+      "error": null
+    },
+    {
+      "id": "gn-disclosure",
+      "team": "COL-6",
+      "count": 24,
+      "error": null
+    },
+    {
+      "id": "gov-korea-1",
+      "team": "COL-1",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "gov-bok",
+      "team": "COL-2",
+      "count": 14,
+      "error": null
+    },
+    {
+      "id": "gov-fsc",
+      "team": "COL-6",
+      "count": 22,
+      "error": null
+    },
+    {
+      "id": "gov-motie",
+      "team": "COL-4",
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "sec-8k",
+      "team": "COL-5",
+      "count": 0,
+      "error": null
+    }
+  ],
+  "market": [
+    {
+      "symbol": "^KS11",
+      "ok": true
+    },
+    {
+      "symbol": "^KQ11",
+      "ok": true
+    },
+    {
+      "symbol": "^GSPC",
+      "ok": true
+    },
+    {
+      "symbol": "^IXIC",
+      "ok": true
+    },
+    {
+      "symbol": "^SOX",
+      "ok": true
+    },
+    {
+      "symbol": "^N225",
+      "ok": true
+    },
+    {
+      "symbol": "000001.SS",
+      "ok": true
+    },
+    {
+      "symbol": "KRW=X",
+      "ok": true
+    },
+    {
+      "symbol": "^TNX",
+      "ok": true
+    },
+    {
+      "symbol": "CL=F",
+      "ok": true
+    },
+    {
+      "symbol": "GC=F",
+      "ok": true
+    },
+    {
+      "symbol": "^VIX",
+      "ok": true
+    }
+  ],
+  "summary": {
+    "feeds_ok": 21,
+    "feeds_total": 23,
+    "items": {
+      "COL-1": 219,
+      "COL-2": 91,
+      "COL-3": 74,
+      "COL-4": 94,
+      "COL-5": 50,
+      "COL-6": 85
+    },
+    "quotes_ok": 12
+  }
+}

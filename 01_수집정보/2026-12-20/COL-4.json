@@ -1,0 +1,392 @@
+{
+ "meta": {
+  "agent": "col-industry",
+  "team": "COL-4",
+  "date": "2026-12-20",
+  "round": 1
+ },
+ "items": [
+  {
+   "id": "COL-4-01",
+   "title": "현대건설, 파푸아뉴기니 LNG 프로젝트 수주…계약액 2.1조원(종합)",
+   "summary": "현대건설이 파푸아뉴기니 LNG 다운스트림 프로젝트 수주, 계약액 2.1조원(연합 종합판; 같은 날 앞선 보도는 약 1조원으로 달라 금액 정정 가능성). DART 공시·원문 미확인.",
+   "url": "https://www.yna.co.kr/view/AKR20261220019851003",
+   "source": {
+    "name": "연합뉴스 산업",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T11:28:13+09:00",
+   "category": "공시",
+   "keywords": [
+    "현대건설",
+    "LNG",
+    "파푸아뉴기니",
+    "해외수주",
+    "플랜트"
+   ],
+   "collector_opinion": "[부담당] 해외 플랜트 수주 모멘텀으로 건설·플랜트 단기 호재. 다만 금액 불일치 및 공시 확인 전까지 보수적 해석.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-4-02",
+   "title": "두산·엑스에너지 '3연타'…美 아마존 960MW SMR 12기 추진 - 한국신용신문",
+   "summary": "한국신용신문 보도: 두산에너빌리티·엑스에너지가 美 아마존의 960MW 규모 SMR 12기 프로젝트에 3연속 참여 추진. 960MW 프로젝트 자체는 2024~25년 발표 건이 있어 이번 보도의 신규성은 불확실.",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RMnVibWJPRTgtTmRGNG1xMDhtZDV4X184cUJFd0tHOWlySDRSWnF2ZEE0eGZteXVneFJOY1Q2M1JnWndVWWJ4NTFjbVczUW1NUU55Zl85TzlEeXFCWnA3RnZWTllJRkFiZ3Z3?oc=5",
+   "source": {
+    "name": "Google 뉴스 기술",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T05:55:00+09:00",
+   "category": "산업",
+   "keywords": [
+    "두산에너빌리티",
+    "엑스에너지",
+    "아마존",
+    "SMR",
+    "960MW"
+   ],
+   "collector_opinion": "SMR·원전 주기기 업종 심리 호재이나 재료 신선도 낮을 수 있음(기존 발표 재탕 가능).",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-4-03",
+   "title": "AI가 키운 미국 원전…주기기·전력설비 등 K-원전기기 기회↑",
+   "summary": "연합뉴스: AI·데이터센터 투자로 미국 내 전력 수요가 늘고 신규 원전 개발이 이어지면서 주기기·전력설비 등 K-원전 기기 기회가 커진다는 분석.",
+   "url": "https://www.yna.co.kr/view/AKR20261220016100003",
+   "source": {
+    "name": "연합뉴스 산업",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T11:00:02+09:00",
+   "category": "산업",
+   "keywords": [
+    "AI 전력수요",
+    "미국 원전",
+    "원전기기",
+    "전력설비"
+   ],
+   "collector_opinion": "원전 기자재, 전력설비(변압기 등) 중기 우호. 구체 수치는 본문 미확인.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-4-04",
+   "title": "SK넥실리스, 유럽 동박 특허침해 소송 승소…핵심기술 권리인정",
+   "summary": "연합뉴스: SKC 투자사 SK넥실리스가 유럽 특허침해 소송에서 승소해 핵심 동박 기술 권리 인정. 단, 10월 보도는 UPC에서 솔루스첨단소재가 승소한 것으로 확인되어 이번 건과 상충 가능성, 사건 특정 불가.",
+   "url": "https://www.yna.co.kr/view/AKR20261220022900003",
+   "source": {
+    "name": "연합뉴스 산업",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T11:11:06+09:00",
+   "category": "산업",
+   "keywords": [
+    "SK넥실리스",
+    "동박",
+    "특허소송",
+    "SKC",
+    "유럽"
+   ],
+   "collector_opinion": "동박·2차전지 소재 SKC 단기 소재성이나 사건 혼선으로 검증 필요.",
+   "self_confidence": 3,
+   "round": 1
+  },
+  {
+   "id": "COL-4-05",
+   "title": "LG전자, 990g '그램 프로' 공개…16형 중 국내 최초 1kg 미만",
+   "summary": "연합뉴스: LG전자가 990g 그램 프로 공개, 16형 중 국내 최초 1kg 미만. 한경은 미국 CES 공개 예정으로 보도. LG 공식 자료로는 확인 못 함(CES 2026 모델은 1.199kg로 확인).",
+   "url": "https://www.yna.co.kr/view/AKR20261220024900017",
+   "source": {
+    "name": "연합뉴스 산업",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T11:43:45+09:00",
+   "category": "산업",
+   "keywords": [
+    "LG전자",
+    "그램 프로",
+    "CES",
+    "노트북"
+   ],
+   "collector_opinion": "IT 완제품 신제품 이벤트, 실적 영향은 제한적. CES 모멘텀으로 LG전자 단기 관심.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-4-06",
+   "title": "LG이노텍, CES 2027서 피지컬AI 혁신 솔루션 공개",
+   "summary": "연합뉴스: LG이노텍이 CES 2027에서 피지컬AI 혁신 솔루션 공개 예정.",
+   "url": "https://www.yna.co.kr/view/AKR20261220018100003",
+   "source": {
+    "name": "연합뉴스 산업",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T10:20:08+09:00",
+   "category": "산업",
+   "keywords": [
+    "LG이노텍",
+    "CES 2027",
+    "피지컬AI",
+    "카메라모듈"
+   ],
+   "collector_opinion": "카메라모듈·센서 부품 업종 CES 테마 연상. 구체 수치 없음.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-4-07",
+   "title": "현대차, 내년 전 승용 차종 원격진단…정비 대기 줄인다",
+   "summary": "연합뉴스: 현대차가 내년 전 승용 차종에 원격진단을 적용해 정비 대기를 줄인다는 계획.",
+   "url": "https://www.yna.co.kr/view/AKR20261220017700003",
+   "source": {
+    "name": "연합뉴스 산업",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T09:52:05+09:00",
+   "category": "산업",
+   "keywords": [
+    "현대차",
+    "원격진단",
+    "SDV",
+    "정비"
+   ],
+   "collector_opinion": "완성차 SDV·서비스 개선, 주가 영향 미미. 자동차 부품·소프트웨어 소폭 우호.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-4-08",
+   "title": "한미 커넥티드 자율차 표준화 협력…5년 로드맵 마련",
+   "summary": "연합뉴스: 한미 커넥티드 자율차 표준화 협력 5년 로드맵 마련. 정부 공식 보도자료는 검색으로 확인 못 함(2023년 국표원-SAE 합의만 확인).",
+   "url": "https://www.yna.co.kr/view/AKR20261220015300003",
+   "source": {
+    "name": "연합뉴스 산업",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T11:00:02+09:00",
+   "category": "정책",
+   "keywords": [
+    "자율주행",
+    "V2X",
+    "표준화",
+    "한미협력"
+   ],
+   "collector_opinion": "자율주행·V2X 통신장비 중기 테마. 단기 영향 제한.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-4-09",
+   "title": "젠슨 황 초고속 CEO 복귀는 어떻게 가능했을까 - 조선일보",
+   "summary": "조선일보: 엔비디아 젠슨 황 CEO 초고속 복귀 배경 분석. 한경은 엔비디아가 美 행정부 접촉을 인정했다고 보도(R044). 복귀 경위 상세는 미확인.",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUTBhVmYyZEFZNmtIM1hFZnAwZDdNOWxsd1AwaXNmdThqMlJWb0ZYdmtLdDRtbWQ3RTFNMlZzaVhRckxnd3ZUT2dEZHIxLXZUTm5td3BMYkhaYnpCMm1TZHJjTzZJTk5WZzFVQmM0SEM0TEYyTXpkUGpDLWoyMW5yT1NkZw?oc=5",
+   "source": {
+    "name": "Google 뉴스 기술",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T13:37:00+09:00",
+   "category": "산업",
+   "keywords": [
+    "엔비디아",
+    "젠슨 황",
+    "CEO 복귀",
+    "美 행정부",
+    "AI반도체"
+   ],
+   "collector_opinion": "엔비디아 경영 불확실성 해소 시 AI 반도체 밸류체인(HBM·후공정) 심리 개선, 반대로 정치 리스크 부각 가능.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-4-10",
+   "title": "엔비디아 \"젠슨 황 복귀 어쩔 수 없었다\"…美 행정부 접촉 인정",
+   "summary": "한국경제: 엔비디아 '젠슨 황 복귀 어쩔 수 없었다', 美 행정부와 접촉했음을 인정.",
+   "url": "https://www.hankyung.com/article/2026122007587",
+   "source": {
+    "name": "한국경제 IT",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T09:38:45+09:00",
+   "category": "산업",
+   "keywords": [
+    "엔비디아",
+    "젠슨 황",
+    "美 행정부",
+    "거버넌스"
+   ],
+   "collector_opinion": "엔비디아 거버넌스 변수. 국내 AI 반도체·HBM 관련주 변동성 요인.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-4-11",
+   "title": "[AI 고속도로] 클라우드도 무한하지 않다…AI 열풍에 용량 부족 심화 - 지디넷코리아",
+   "summary": "지디넷코리아: AI 열풍으로 클라우드 용량 부족이 심화, 클라우드도 무한하지 않다는 진단.",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wVXJ4NFE1WmkwVFE5TTVmYUhIU2lYTGI4WFA5cU5heXBuS3dVRTNtNm1UMjRxQXZIYnU5TWNQWmlhYWw3cGNKTmlWLWJGWWlnNWZZaE9B?oc=5",
+   "source": {
+    "name": "Google 뉴스 기술",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T09:27:00+09:00",
+   "category": "산업",
+   "keywords": [
+    "클라우드",
+    "용량부족",
+    "AI 인프라",
+    "데이터센터"
+   ],
+   "collector_opinion": "AI 인프라 수요 지속 시사. 데이터센터·서버·메모리 업종 우호.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-4-12",
+   "title": "앤트로픽, 클로드 활용한 AI 개발 제한…‘기술 독점’ 논란 - 한겨레",
+   "summary": "한겨레: 앤트로픽이 클로드를 활용한 AI 개발을 제한해 '기술 독점' 논란.",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzQkcyYmFSVlNhd2NxSndpVTR2djYzNnp6WHFIamMxR3Jjb1RLTnNfTHVlWlRDQmlTZlpFYWZzUEVpcnNZRnNjNThnRUM2cDlIUlZYQTZjdmxvQTNyZHFubg?oc=5",
+   "source": {
+    "name": "Google 뉴스 기술",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T14:08:00+09:00",
+   "category": "산업",
+   "keywords": [
+    "앤트로픽",
+    "클로드",
+    "AI 개발 제한",
+    "기술독점"
+   ],
+   "collector_opinion": "글로벌 AI 모델 경쟁 구도 변화. 국내 직접 수혜 제한, 국산 AI 모델 테마 연상 가능.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-4-13",
+   "title": "사표 던진 구글 연구원의 경고…“AI 체르노빌 사태 올 수도” - 동아일보",
+   "summary": "동아일보: 사표 낸 구글 연구원이 'AI 체르노빌 사태' 가능성을 경고.",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15aFg1Xy1RRHJlempfNFROUlJac0xYQXctSlRmeEh2Nk10M3QwUVVMeUdPOVZUUDRnUm9vTm16Ql9tYllHOVZkVTR6TlJOblloZmUxeDg1UHNMeUdmTTFNNi00cFFXNXh3clVQY28wOHFYTTTSAWZBVV95cUxNQ3F3VG1HbzdoYjNxa3UyWVJOOExTT2trRWRWb1pXSUdXV205d2FKSUZEdHpnVi1UWlA0NVVnbDdReTdnQ3RHUk5ocGhxMWgtb2V1WEFhdXp3WmJoS1FqWVo4dEd1R2c?oc=5",
+   "source": {
+    "name": "Google 뉴스 기술",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T13:30:23+09:00",
+   "category": "산업",
+   "keywords": [
+    "AI 안전",
+    "구글",
+    "규제",
+    "경고"
+   ],
+   "collector_opinion": "AI 안전 규제 논의 부각 가능. 직접 시장 영향 낮음.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-4-14",
+   "title": "“원전도 무탄소”라던 정부…전기차 보조금 우대선 ‘쏙’ 뺐다 - 매일경제",
+   "summary": "매일경제: 정부가 '원전도 무탄소'라면서 전기차 보조금 우대 기준에서는 원전을 뺐다고 비판. 정책 세부는 미확인.",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05dVRtaXBUZHpMamYxWDlDQkNCeVNLWWk5MTI2Z1EtSHpVQkJpQWxKR0kwd1NoOWl0dTBod1R6cmV2c0gzTm4wVTQzcmJSUUhLZS0zRg?oc=5",
+   "source": {
+    "name": "Google 뉴스 기술",
+    "type": "언론"
+   },
+   "published_at": "2026-12-19T18:20:36+09:00",
+   "category": "정책",
+   "keywords": [
+    "원전",
+    "무탄소",
+    "전기차 보조금",
+    "정책"
+   ],
+   "collector_opinion": "전기차·원전 정책 일관성 논란. 단기 시장 영향 낮음.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-4-15",
+   "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시 - AI타임스",
+   "summary": "AI타임스: 머스크(xAI)가 오픈AI처럼 '루프 트랜스포머'를 도입하고 다음 달 그록 4.9 출시 예정.",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnNDhuMnNMUlJDWTRHdkJxam5jb0NzamZMSF84YmxVUGF3Q2VwX1k0U1hJdHNFZ2hRZVQ1dnpDRWxDOUhBRE5ya25FVjdnLXU1MThBMExMdWZNVml4VjFyXzdUdXY3TWcybUE?oc=5",
+   "source": {
+    "name": "Google 뉴스 기술",
+    "type": "언론"
+   },
+   "published_at": "2026-12-19T20:05:35+09:00",
+   "category": "산업",
+   "keywords": [
+    "xAI",
+    "그록 4.9",
+    "루프 트랜스포머",
+    "AI모델"
+   ],
+   "collector_opinion": "AI 모델 경쟁 심화, GPU·HBM 수요 지속 연상.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-4-16",
+   "title": "AI가 암호 깰라…MS, 양자내성암호 전환 2027년으로 앞당겨 - 이데일리",
+   "summary": "이데일리: MS가 양자내성암호 전환 시점을 2027년으로 앞당김, AI가 암호를 깰 위험 대응.",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNEVfSmV0VlVycUtTbmVKVkFNMnFyY1o1OF9OamYxRkNUSFVMVHJaZUFDVHhIRVhpZlBtYVhiaUZTOV9xN2xKU1gxeWhKRGdmWUxtMHlyVF9HOTc5VjJYN2g3NGw5aTF1cWhBS3NwTlozR1FhMlhGbHpWeGJGaTRuMg?oc=5",
+   "source": {
+    "name": "Google 뉴스 기술",
+    "type": "언론"
+   },
+   "published_at": "2026-12-19T12:08:46+09:00",
+   "category": "산업",
+   "keywords": [
+    "MS",
+    "양자내성암호",
+    "PQC",
+    "보안"
+   ],
+   "collector_opinion": "양자암호·보안 소프트웨어 테마. 국내 PQC 관련 소형주 연상, 수혜 구체성 낮음.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-4-17",
+   "title": "'해양수도권 육성' 1천억원 펀드 출범…해운업·부산 기업 지원",
+   "summary": "연합뉴스: 해양수도권 육성 1천억원 규모 펀드 출범, 해운업·부산 기업 지원.",
+   "url": "https://www.yna.co.kr/view/AKR20261218121100051",
+   "source": {
+    "name": "연합뉴스 산업",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T11:00:06+09:00",
+   "category": "수급",
+   "keywords": [
+    "해양수도권",
+    "펀드",
+    "1000억",
+    "해운"
+   ],
+   "collector_opinion": "[부담당] 해운·부산 소재 기업 자금 우호이나 규모 작아 주가 영향 제한.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-4-18",
+   "title": "산업부·코트라, 내년 수출바우처 역대 최대 949억원 지원",
+   "summary": "연합뉴스: 산업부·코트라가 내년 수출바우처에 역대 최대 949억원 지원. 검색 결과 올해 예산은 899억원으로 보도되어 949억 수치는 미확인.",
+   "url": "https://www.yna.co.kr/view/AKR20261220020800003",
+   "source": {
+    "name": "연합뉴스 산업",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T12:00:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "수출바우처",
+    "산업부",
+    "코트라",
+    "949억"
+   ],
+   "collector_opinion": "수출 중소기업 지원. 주가 영향 미미.",
+   "self_confidence": 4,
+   "round": 1
+  }
+ ]
+}

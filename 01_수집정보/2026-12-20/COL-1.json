@@ -1,0 +1,428 @@
+{
+ "meta": {
+  "agent": "col-politics",
+  "team": "COL-1",
+  "date": "2026-12-20",
+  "round": 1
+ },
+ "items": [
+  {
+   "id": "COL-1-001",
+   "title": "한은 지방이전 갈등 확산, 23일 2차 공공기관 이전 발표 앞두고 정부-한은 충돌",
+   "summary": "국토부는 23일 오전 10시 제2차 공공기관 지방이전 계획 발표 예고(12/16). 이재명 대통령이 20일 한은 이전 반발에 직접 언급. 한은 이전 여부는 법 개정 필요 및 공식 통보 미확인.",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxaXJES2tvVno5LWU3eWJyS080WTVGZmlSdHBiZUdicURlcnJFWkx6WXNBeXpXejZfQ3ppNmhoeGxUT2hDYzU4TmgySW9wMG1XWWlzcjk3YWN5VjNVTmNKONIBeEFVX3lxTE1td2hRUGpCMWxrYzM3MDdvd2pPQV9ITDZJajBrRFJwdHd3Ml8wZGs1aGFLUlREb01NYWZTTHBOVGJHZzBmSzNabElWRnAtZ0RMbEdqSWVhQUhIMTlabHZFZG9qQTFtMEhuUjZsVGh5ZFAwbmtCLTlZSA?oc=5",
+   "source": {
+    "name": "뉴시스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T11:09:10+09:00",
+   "category": "정책",
+   "keywords": [
+    "한국은행",
+    "지방이전",
+    "공공기관",
+    "국책은행"
+   ],
+   "collector_opinion": "발표 전 불확실성. 은행·금융 지주 단기 변동성 가능, 이전 후보 지역 건설·부동산 기대는 발표 후 확인 필요.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-002",
+   "title": "이 대통령 \"한은, 대구나 세종서 독립적 업무 안 되는 것 아냐\"",
+   "summary": "이재명 대통령은 20일 한은 임직원의 지방 이전 반발에 대해 독립성 때문이라는 주장도 있지만 지방에서 독립 업무가 안 되는 것은 아니라는 취지로 발언. 정부 이전 의지 재확인.",
+   "url": "https://www.yna.co.kr/view/AKR20261220020000001",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T10:36:44+09:00",
+   "category": "정책",
+   "keywords": [
+    "이재명",
+    "한국은행",
+    "독립성",
+    "지방이전"
+   ],
+   "collector_opinion": "한은 이전 가능성 상향 신호. 산업은행·기업은행 등 국책은행 이전 가능성과 연결, 금융업 불확실성.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-003",
+   "title": "BIS \"정부 간섭 없는 중앙은행 독립성 중요\"…한은 이전 추진에 우려",
+   "summary": "국제결제은행(BIS)이 한은 지방 이전 추진 관련 중앙銀 독립성 중요성을 언급했다고 조선일보 보도. 한은 노조·총재도 반대 표명.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ0d5VDkzeU0yaUI1Q0VsTlJjR1RSemZ1T0NTSVI5ZXVOQ0dpMnhlZXNSblhhdGhyZjVBMW1IUXpCdEozenBWakcyLWhybGRBM2J6RGZOcE1lMS1Ga0lIaWtNWi15N25XYS1nUFJ2ek1YYUt3aVZBVnlfSUx2eU01VmwxbnZrOXN6OUNZTnNR?oc=5",
+   "source": {
+    "name": "조선일보",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T09:05:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "BIS",
+    "중앙은행독립성",
+    "한은노조"
+   ],
+   "collector_opinion": "정책 신뢰·금리 기대 영향은 제한적이나 국가 신용 인식 이슈. 시장 직접 영향은 낮음.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-1-004",
+   "title": "2차 지방이전 임박, 금융권 전운…정부 '잔류 최소화' vs 한은·금융권 총력 저지",
+   "summary": "정부는 서울 잔류 기관을 최소화한다는 기조, 한은·금융권은 총력 저지. 3대 국책은행(산은·수은·IBK), 농협중앙회, 마사회 등이 거론되나 국토부는 결정된 바 없다고 선을 그음.",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBENXpkMmxibDlqMm9aMGFXOExzT19XbkQxNXl1T1Y0NGZJdVdSMGtsQmU4VzNfVzN0QTFWUWVBOFdDVTBfOVBYWTBHQlB3ank0S0F2RDRaQ3dGU2J0NzRqcUVrNm0?oc=5",
+   "source": {
+    "name": "매일일보",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T10:00:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "국책은행",
+    "산업은행",
+    "기업은행",
+    "농협중앙회"
+   ],
+   "collector_opinion": "IBK기업은행(024110 등 상장 은행 이슈) 등 금융주 헤드라인 리스크. 이전지 연관 지역 수혜 기대는 연상 수준.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-1-005",
+   "title": "[이번주 경제] 22일 경제정책방향 발표, 정부도 내년 성장률 4%대 전망 여부 주목",
+   "summary": "뉴스1은 이번 주 22일 정부 경제정책방향 발표 예정, 한은에 이어 정부도 내년 성장률 4%대를 제시할지 주목된다고 보도. 구체 수치는 발표 전으로 확인 불가.",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93ZEhvTUxoakEzMGpNMlN4YlZyTW54QW1MWlVRV3FLQ01oWTB5WGRiYmxrYzc3YnBtV216S1ozYmxHRzlSX2hocjViZzA0UUJqbnFUaA?oc=5",
+   "source": {
+    "name": "뉴스1",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T11:45:42+09:00",
+   "category": "거시",
+   "keywords": [
+    "경제정책방향",
+    "성장률",
+    "재정경제부",
+    "내년전망"
+   ],
+   "collector_opinion": "발표 내용에 따라 내수·투자 지원 업종 테마 형성 가능. 수치 미확정, 발표 후 재확인 필요.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-1-006",
+   "title": "오늘 오후 고위당정협의회…민생법안·지방이전 등 논의 전망",
+   "summary": "KBS 보도: 20일 오후 고위당정협의회에서 민생법안과 공공기관 지방이전 등 논의 전망. 연말 국회 처리 법안 조율.",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vUkZzQkdBQ0R5TEE4ajVJVVRzRzBzbEFHWGFkLVFBd3Uyc0xpX3VldFJnVGhQX0FhN3FzM3owZXZianZ2MHZSeUZJc0V3ekJTWTB1YVZ5V2tRR1paLUZtZnZiOFpaZw?oc=5",
+   "source": {
+    "name": "KBS 뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T10:05:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "고위당정",
+    "민생법안",
+    "지방이전"
+   ],
+   "collector_opinion": "연말 입법 속도 신호. 구체 법안 확인 전까지 업종 영향 제한적.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-1-007",
+   "title": "국힘 재경위원들 \"與, 실수로 빠뜨린 예산부수법안 3건 강행처리 시도\"",
+   "summary": "국회 재경위 소속 국민의힘 의원들이 20일 민주당이 내년도 예산 집행에 필요한 예산부수법안 3건을 처리하려 한다고 주장. 법안 내용·세목은 확인 불가.",
+   "url": "https://www.yna.co.kr/view/AKR20261220022400001",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T11:22:53+09:00",
+   "category": "정책",
+   "keywords": [
+    "예산부수법안",
+    "재경위",
+    "국회",
+    "내년예산"
+   ],
+   "collector_opinion": "조세·세제 법안 통과 여부는 해당 세목 업종에 영향. 구체 내용 확인 전 중립.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-1-008",
+   "title": "비대면진료 제도화, 12월 24일부터 본격 시행",
+   "summary": "정책브리핑 보도: 비대면진료가 12월 24일 의료법 개정에 따라 시범사업에서 제도권으로 전환. 초진은 같은 시·도 의원급, 처방일수 원칙 7일(예외 30일) 등은 입법예고안 기준이며 시행규칙은 법제처 심사 미완료로 보도됨.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbXZvZGRWRFQtcVE3UTRIVFVmakZRM0R6TWt0V2RIYzFLTlR6dnlIaTlGejRzOHRSdWNXQ0FuSEgtejdkZjBzNGpvM2h4bTA2b25GcHZOaU9lZHI0eGRsc0NSbUh2N2FQU3BTQVRFd05pR2tSWS1oTDF6SlhRbHN5S3lUMm5PYW9KUlgtdWtzeGhpdw?oc=5",
+   "source": {
+    "name": "정책브리핑",
+    "type": "공공"
+   },
+   "published_at": "2026-12-20T12:05:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "비대면진료",
+    "의료법",
+    "제도화",
+    "처방일수"
+   ],
+   "collector_opinion": "원격의료 플랫폼·헬스케어 IT 단기 관심 가능. 약 배송 논란·규칙 미확정으로 불확실성 병존.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-009",
+   "title": "2027년 지식재산처 예산 역대 최대 7,084억원 확정",
+   "summary": "정책브리핑: 2027년 지식재산처 예산이 역대 최대 규모인 7,084억원으로 확정됨.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQzNHOXBoNVVDM0pUSjZ4NnpLVHRGUlRwaVh1OW5iU1FXdTlwUVFWTzdtVXNfQ2hlQ1VSVllfckhGQmd6VkFqUGh6YVpQbGFfaVJNRjZrSkl3N2x0dkxYZkdHcHdvQ3RPUWg2M1dVNXFoWk12MW9EOGdBcDY0azdNa0FFVUlIbWpSZXo0?oc=5",
+   "source": {
+    "name": "정책브리핑",
+    "type": "공공"
+   },
+   "published_at": "2026-12-20T11:05:38+09:00",
+   "category": "정책",
+   "keywords": [
+    "지식재산처",
+    "2027예산",
+    "특허",
+    "IP"
+   ],
+   "collector_opinion": "특허·IP 서비스 관련주 소규모 수혜 여지, 금액이 작아 영향은 제한적.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-010",
+   "title": "해수부, 부산시·금융기관 등과 1,000억 원 규모 '해양수도권 육성 지원 펀드' 출범",
+   "summary": "정책브리핑: 해양수산부가 부산시·금융기관 등과 1,000억원 규모 해양수도권 육성 지원 펀드를 공식 출범.",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbFljTG5WZjBmaWxyZXEwUnowTHl1WmpueG5WRlRKU1RQcUNYVE4xMVcyWUV4N1dRaGFkMWowbGk3TkZlbHBPNl9tSjR5OVZTOVVlZE90M09Bc0dua3V0N3RkX1hXU0N6UVpEOGlhSmRpUjdINHVkNkdsYkk0UjNmZl9HZnc0d0JhTnJXZGhzSFVwY2h0Mzg3THZNVTNxVHBrb1VmX0F0YV9TMDA5aE9hMnNUc0NCRk5KeHViRmJ2cXlHZHVNR0tkbnVVRlNYQVhlbUpsTlgtQjJmMVlqNkhlOTc0Q2FoNHJCQzR6T0JaYw?oc=5",
+   "source": {
+    "name": "정책브리핑",
+    "type": "공공"
+   },
+   "published_at": "2026-12-20T11:00:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "해양수산부",
+    "부산",
+    "해양수도권",
+    "펀드"
+   ],
+   "collector_opinion": "해운·조선·항만 및 부산 연고 기업에 중장기 소폭 긍정. 단기 영향 작음.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-011",
+   "title": "인천 제물포역에 주택 3,497호 첫 삽, 도심 공공주택 복합사업 본격화",
+   "summary": "정책브리핑: 인천 제물포역 일대 도심 공공주택 복합사업으로 주택 3,497호 착공.",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeUVRTHRRSmdBR2VSUGdCdDFRTUl1VTl1bHFBNHJRdVZOSkdXTm5IY0ZKUEJ1SkJWODhuclJudEFUQzNPcDBaclViSUdPYUhLcmNiWm9XWVdqZ001a3B2QmFxdF9xZjlzRHNKaTN5b3dzYXc1QW5HTGYwUENPblc0UVlZbk9oaEpOcWtrS1AybEdxV0dVaFh1X2VxNnlqVHoxNXVkWUZwRV9ONjhSQkw2dW1LaXR6enpYWHdPUWxDWS1nbjNpLVhOSXhxVXFiWnd4NUFORHVLTEdLQVE5Z210cmZfcUlJdnpYOUkwTjVkQQ?oc=5",
+   "source": {
+    "name": "정책브리핑",
+    "type": "공공"
+   },
+   "published_at": "2026-12-20T11:00:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "도심복합사업",
+    "공공주택",
+    "인천",
+    "착공"
+   ],
+   "collector_opinion": "건설사·시공 업종에 소규모 긍정(공공주택 공급 지속). 개별 수주 확인 불가.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-012",
+   "title": "냉매 전환 문턱 낮춘다…친환경 냉매사용기기 교체 지원사업 본격 추진",
+   "summary": "정책브리핑: 기후부 등이 친환경 냉매사용기기 교체 지원사업을 본격 추진. 지원 규모·대상 수치는 원문 미확인.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTW5sZjhNWVhlMXJTTHV3ZlRVNWt5eXhsQzV5a3FYZkVNLV93dXlUQnpnUG4zU3BVUVc3N2R6aW9XTGFDRzFTODljY0dvOTR0dkIwdWFIX1RoNFozMUs4VWU2VGF1TDN1WkozVnNwY0lJZTlBMmFpYklBb1oyY0pNOU5yVTV1aVdkdW1udG1mWVJoQQ?oc=5",
+   "source": {
+    "name": "정책브리핑",
+    "type": "공공"
+   },
+   "published_at": "2026-12-20T12:00:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "친환경냉매",
+    "교체지원",
+    "공조",
+    "환경규제"
+   ],
+   "collector_opinion": "냉동·공조 기기, 친환경 냉매 소재 업종에 중기 긍정 소재. 규모 미확인으로 보수적.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-1-013",
+   "title": "양양공항, 3년 7개월 만에 국제선 정기편 재개",
+   "summary": "정책브리핑: 양양공항 국제선 정기편이 3년 7개월 만에 재취항.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU0lWTjdtRi1xNVRUTGpNckxJcDh6cFctLUJ1Zm9vanI3eGRMajJncGVTZC1hZkpvMFNCOW55enRDTzlsMEhFOGFUSmp1WlNsM3pPakF3Vkp0akpYVEEzcmVIZkpjVkE1U0RoVWFVamRxbmVZNE1NYlVGc1hTTllDR1k2ZkdBdF95VEZFcEJXZ0NFZw?oc=5",
+   "source": {
+    "name": "정책브리핑",
+    "type": "공공"
+   },
+   "published_at": "2026-12-20T11:00:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "양양공항",
+    "국제선",
+    "지방공항",
+    "저비용항공"
+   ],
+   "collector_opinion": "지방 노선 확대로 LCC 소폭 긍정 여지, 노선·운항 횟수 확인 필요.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-014",
+   "title": "(주)일룸 대리점법 위반행위 제재",
+   "summary": "정책브리핑: 공정위가 일룸의 대리점법 위반행위에 제재. 과징금·시정 내용은 원문 미확인.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON3c0TVVCOUF2T0dMMjJhZjBSZkhUSFN1eUdfN0FXTlVQY0M4RWljT05TRDRSWXl4U1lWaWY0UXJZMFF6QWZOZkhodU8xZUFfUDFWaWdQZEMxNlJvdVg1TUpFREd1YzVkWGxrOXNLcGVNV1VQS0ZWMjVJcWNLM0RXeEJTRzRlYzI3Y2g0UWM2ZnlFUQ?oc=5",
+   "source": {
+    "name": "정책브리핑",
+    "type": "공공"
+   },
+   "published_at": "2026-12-20T12:00:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "공정위",
+    "일룸",
+    "대리점법",
+    "제재"
+   ],
+   "collector_opinion": "현대백화점 계열 가구업(일룸) 소폭 부정 이슈, 제재 규모 확인 전 중립~약한 부정.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-1-015",
+   "title": "靑, 통영 해상풍력 어민-사업자 갈등에 민관협의체 구성",
+   "summary": "청와대 공공갈등조정비서관실과 국민권익위가 20일 경남 통영 욕지도 해상풍력 단지 갈등 조정을 위한 민관협의체 구성.",
+   "url": "https://www.yna.co.kr/view/AKR20261218157800001",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T14:00:01+09:00",
+   "category": "정책",
+   "keywords": [
+    "해상풍력",
+    "통영",
+    "민관협의체",
+    "갈등조정"
+   ],
+   "collector_opinion": "해상풍력 인허가 지연 리스크 완화 방향이나 협의체 단계라 단기 효과 작음. 풍력 터빈·케이블 업종.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-1-016",
+   "title": "기업들 \"핵심기술 해외유출에 경제안보 차원 법체계 마련해야\"",
+   "summary": "연합뉴스: 국내 주요 기업 산업보안 담당자들이 핵심기술 해외유출을 국가안보 위협 범죄로 다뤄 경제안보 차원 법체계 마련이 필요하다고 응답(조사 수치는 미확인).",
+   "url": "https://www.yna.co.kr/view/AKR20261220019100003",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T12:00:01+09:00",
+   "category": "정책",
+   "keywords": [
+    "기술유출",
+    "경제안보",
+    "산업보안",
+    "법체계"
+   ],
+   "collector_opinion": "보안·방산 관련 정책 수요 신호, 입법 시점 불명으로 영향 제한적.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-1-017",
+   "title": "[부담당] 한미정상회담 후속: 핵잠·전작권 속도 공감, 트럼프 무역적자 새 청구서",
+   "summary": "한겨레: 한미 정상은 핵잠·전작권 속도에 공감했으나 트럼프가 무역적자 문제를 새로 거론. 정책브리핑은 조선협력 의지 재확인·핵잠 원자력 협의 가속 당부 보도. 전작권 2028 전환은 가시적 합의 없음(연합).",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rbmM5SE44Mkd0WHh1cGVHV0VRUklQREZxSTJPNmkxd1dka3B6eWhuMnNZT3Bzd3pBelh3U3ZHeWUzN3RJTFh4dEJrTkU0VUc1dkJMUThEZUlGLTk3OEhKWXdaVkV4MU1mUzNn?oc=5",
+   "source": {
+    "name": "한겨레",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T11:02:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "한미정상회담",
+    "핵추진잠수함",
+    "조선협력",
+    "무역적자"
+   ],
+   "collector_opinion": "[부담당] 조선·방산 중기 긍정 소재이나 무역적자 관련 관세·투자 압박은 수출주 부담. 방향 혼재.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-018",
+   "title": "[부담당] 조희대 대법원장 탄핵 정국, 연말 여야 대치 격화",
+   "summary": "경향신문·연합: 대법원장 탄핵심판 국회 대리인단 9명 발표, 오세훈 등 반대 시위, 대학가 학생총회 확산, 필리버스터 대결 예고. 헌재 심리 일정 불투명.",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5MmI2ZHZ6Y2RvYXpYSElfQnNlcUJWUWlNOElNUFB6TFNmOWloSnk5WHRIaVlNdndDSWxhQkY3cXlieUI1ZHgzS2kydXZlR0k1anctTkh4Q1hZUdIBX0FVX3lxTE1td2RyQm9kTGVzTEpvUGhsbzJXYlljSU5OSEljWlV3NDRxWmkzWlVJb2drOWpzejhmd1hFYUVaYnpHOTlrc3ZqbjRuMllwM0hMM3N5QzBSam9nVURWeGdz?oc=5",
+   "source": {
+    "name": "경향신문",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T11:34:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "대법원장탄핵",
+    "헌재",
+    "필리버스터",
+    "여야대치"
+   ],
+   "collector_opinion": "[부담당] 정치 불확실성 확대 요인이나 과거 사례상 증시 영향은 제한적일 수 있음. 휴장 후 월요일 심리 확인 필요.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-1-019",
+   "title": "[주간금융이슈] 한은·국책은행 가나…23일 공공기관 지방이전 윤곽",
+   "summary": "뉴스핌: 23일 제2차 공공기관 지방이전 계획 발표로 한은·국책은행 포함 여부가 금융권 최대 쟁점. 정주여건·종사자 지원방안도 함께 공개 예정.",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HakRMbXdBMjZSOFpwV3N6SzhYdzYyZ0w0cFhycElBb1pwaElvcC1JUTZsR092WlppRFBVeC14NklvYW9KLWM2R2lIUnkwOEltbnJNaHNVNTBERno1?oc=5",
+   "source": {
+    "name": "뉴스핌",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T07:00:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "지방이전",
+    "국책은행",
+    "한국은행",
+    "정주여건"
+   ],
+   "collector_opinion": "금융권 헤드라인 리스크가 주 초 집중. 이전 대상 확정 후 지역 부동산·건설 기대 판단 필요.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-1-020",
+   "title": "이 대통령 \"한은, 대구나 세종에서 독립 업무 안 되는 것 아냐\"",
+   "summary": "MBC 보도: 이재명 대통령이 20일 한은 지방 이전 반발에 독립성 보장과 이전은 별개라는 취지로 발언. 이전 협조 요청.",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91NGQ5aUxMbFNGb3Zwb2xyRElOdVl6WmJEMGxNVERoVlZjd3RBSTh3bHJ1VG52QWJwYjVmSDEydEt0S1BLQlhXNFdEMS0wWXJQc1Z6MEpBUFE0MlAwWEJtY0J1MzlTSHNNOEJPM0pQbkRMNVZuRTdOS1JB0gF6QVVfeXFMTkIycWRYVlc4VUM1T0poYmpPcmdnOXF3MHBpZW1RVGxjZmhRMzNoeDhNNEZtVmkzdlJqdDJSYmtpcFhaZU15U1ZfYW1zdm5zOVh5R1BEdWlXcjJOX1BxTktnSHBWZlpNRDAyTHl0Nmtkc3pVX2JOcjExSVE?oc=5",
+   "source": {
+    "name": "MBC 뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T10:57:25+09:00",
+   "category": "정책",
+   "keywords": [
+    "이재명",
+    "한국은행",
+    "독립성",
+    "세종"
+   ],
+   "collector_opinion": "정부 이전 기조 재확인(중복 보도 교차 확인용). 금융업 불확실성 지속.",
+   "self_confidence": 6,
+   "round": 1
+  }
+ ]
+}

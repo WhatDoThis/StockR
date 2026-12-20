@@ -1,0 +1,2 @@
+{"ts": "2026-12-20T14:55:38+09:00", "date": "2026-12-20", "run_id": "2026-12-20", "level": "info", "team": "COL-6", "agent": "col-disclosure", "event": "start", "msg": "수집 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-20T14:56:59+09:00", "date": "2026-12-20", "run_id": "2026-12-20", "level": "info", "team": "COL-6", "agent": "col-disclosure", "event": "done", "msg": "수집 완료 round 1", "metrics": {"items": 14, "sources": 11, "primary_ratio": 0.07, "secondary_items": 5}, "refs": []}

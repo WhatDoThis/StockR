@@ -1,0 +1,6 @@
+{"ts": "2026-12-20T14:54:29+09:00", "date": "2026-12-20", "run_id": "2026-12-20", "level": "info", "team": "CEO", "agent": "main", "event": "start", "msg": "일일 실행 시작 (일요일 휴장일 — 임시 규칙: G0·G1만)", "metrics": {}, "refs": []}
+{"ts": "2026-12-20T14:55:15+09:00", "date": "2026-12-20", "run_id": "2026-12-20", "level": "info", "team": "CEO", "agent": "main", "event": "gate", "msg": "G0 → 통과 71점", "metrics": {"selected": "pass", "total": 71.0}, "refs": []}
+{"ts": "2026-12-20T14:57:19+09:00", "date": "2026-12-20", "run_id": "2026-12-20", "level": "info", "team": "CEO", "agent": "main", "event": "gate", "msg": "G1 → 재작업 63점", "metrics": {"selected": "rework", "total": 63.0}, "refs": []}
+{"ts": "2026-12-20T15:00:22+09:00", "date": "2026-12-20", "run_id": "2026-12-20", "level": "info", "team": "CEO", "agent": "main", "event": "gate", "msg": "G1 → 통과 64점", "metrics": {"selected": "pass", "total": 64.5}, "refs": []}
+{"ts": "2026-12-20T15:05:35+09:00", "date": "2026-12-20", "run_id": "2026-12-20", "level": "info", "team": "CEO", "agent": "main", "event": "gate", "msg": "G5 → 통과 73점", "metrics": {"selected": "pass", "total": 73.0}, "refs": []}
+{"ts": "2026-12-20T15:05:43+09:00", "date": "2026-12-20", "run_id": "2026-12-20", "level": "info", "team": "CEO", "agent": "main", "event": "done", "msg": "일일 실행 완료 (휴장일 참고)", "metrics": {"top": 0, "watch": 0}, "refs": []}

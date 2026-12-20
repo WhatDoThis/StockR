@@ -1,0 +1,4 @@
+{"ts": "2026-12-20T15:00:44+09:00", "date": "2026-12-20", "run_id": "2026-12-20", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "start", "msg": "휴장일 보고서 작성 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-20T15:01:49+09:00", "date": "2026-12-20", "run_id": "2026-12-20", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "done", "msg": "휴장일 참고 보고서 작성", "metrics": {"top": 0, "watch": 0, "links": 0}, "refs": []}
+{"ts": "2026-12-20T15:03:47+09:00", "date": "2026-12-20", "run_id": "2026-12-20", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "start", "msg": "시정 TKT-001 시작 round 2", "metrics": {}, "refs": []}
+{"ts": "2026-12-20T15:04:28+09:00", "date": "2026-12-20", "run_id": "2026-12-20", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "done", "msg": "TKT-001 시정 완료", "metrics": {"top": 0, "watch": 0, "links": 0}, "refs": []}

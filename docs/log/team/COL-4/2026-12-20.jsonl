@@ -1,0 +1,2 @@
+{"ts": "2026-12-20T14:55:36+09:00", "date": "2026-12-20", "run_id": "2026-12-20", "level": "info", "team": "COL-4", "agent": "col-industry", "event": "start", "msg": "수집 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-20T14:56:49+09:00", "date": "2026-12-20", "run_id": "2026-12-20", "level": "info", "team": "COL-4", "agent": "col-industry", "event": "done", "msg": "COL-4 수집 완료 round 1 (A등급 원자료 없음, 1차 출처 확인 실패 다수)", "metrics": {"items": 18, "sources": 11, "primary_ratio": 0.0, "secondary_items": 2}, "refs": []}

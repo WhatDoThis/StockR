@@ -1,0 +1,428 @@
+{
+ "meta": {
+  "agent": "col-global",
+  "team": "COL-5",
+  "date": "2026-12-20",
+  "round": 2
+ },
+ "items": [
+  {
+   "id": "COL-5-01",
+   "title": "미 증시 3대 지수 3연속 상승 마감, 나스닥 +1.92% S&P500 +1.46% (12/18 마감, 트리플위칭)",
+   "summary": "12/18(금) 마감: 다우 49,574.63(+1.23%), S&P500 7,301.33(+1.46%), 나스닥 24,888.18(+1.92%), 필라델피아반도체 약 +0.1%, VIX 17.39(3일 연속 하락). 나스닥 +4.14%(24,420.18)는 12/17 종가 기준으로 정리되며 12/18 +1.92%와 산술 일치(24,420.18→24,888.18). 3거래일 누적 S&P +5.9%, 나스닥 +7.7%(로이터 기반 보도).",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41MVYzWFhpR19NMW11aS1JX0I5UndZZDRyQU9SMnJncUc4VDBfR2NzcTVQbHBua0hocllqd2MxLXF2b2hWSmQ1cTZtSU9VUndSTGZrV1FwNWF5WFp4UEVTVjFXb1U?oc=5",
+   "source": {
+    "name": "베타뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-19T19:58:32+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "뉴욕증시",
+    "나스닥",
+    "AI반도체",
+    "VIX",
+    "산타랠리"
+   ],
+   "collector_opinion": "월요일 국내 AI·반도체 대형주 심리에 우호적이나 3일 급등 후 차익실현 가능성. 나스닥 수치 충돌은 일자 혼재(12/17 +4.14%, 12/18 +1.92%)로 해소, 본문 직접 확인은 investing.com(COL-5-18) 참조.",
+   "self_confidence": 7,
+   "round": 2
+  },
+  {
+   "id": "COL-5-02",
+   "title": "뉴욕증시 주간결산: AI주 사흘 반등, 나스닥 주간 +5.5%·엔비디아 +10.7%·오라클 +24%",
+   "summary": "더페어 제목 기준 주간 나스닥 +5.5%, 엔비디아 +10.7%, 오라클 +24%. 본문 접근 불가(구글뉴스 링크), 제목 수치만 확인.",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FcWV4cnZvV2JTMFBScDhBX1NMeVp5X0VxSG1fTWR4YnZrakFhVHhzemc2VlpVVXNiUFowbDIza21MMWRmeUdhdFpSNk84TlMtX2t3RGVfbW16bXJFUjAydDFQR1JWZWhsUFd4eEd2a2TSAXRBVV95cUxONUtrY2M2MGg5TlFtcm1iSExITERfaDBwbWxRaTV1eDJ0a2s2eWtZQ2Vtc2VXVnVIcVY2OER4NVE5U3BFaDBwaHZhWTBFX2xaWVQ4WnRzRW5jWWVLQ2F5UTdqbGYxN3hmSWpKbUZGXzlHOEVpRQ?oc=5",
+   "source": {
+    "name": "더페어",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T00:01:50+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "나스닥",
+    "엔비디아",
+    "오라클",
+    "AI주",
+    "주간결산"
+   ],
+   "collector_opinion": "AI 인프라(반도체·서버·전력설비) 국내 연관주에 단기 우호. 제목 수치뿐이라 확신 낮음.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-5-03",
+   "title": "마이크론, 美 뉴욕주 마시에 250억 달러 HBM 패키징 공장 건설 발표 (12/17)",
+   "summary": "마이크론이 뉴욕주 마시(Marcy)에 약 250억 달러 규모 HBM 첨단 패키징 공장을 계획. 2031년 HBM 생산 지원 예정, 파트너로 울프스피드 언급. 2차 매체 기반이며 마이크론 공시 원문은 미확인.",
+   "url": "https://stockanalysis.com/news/micron-25b-hbm-packaging-plant-new-york/",
+   "source": {
+    "name": "stockanalysis.com",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-17T00:00:00+09:00",
+   "category": "산업",
+   "keywords": [
+    "마이크론",
+    "HBM",
+    "패키징",
+    "250억달러",
+    "뉴욕주"
+   ],
+   "collector_opinion": "HBM 장기 수요 확인은 SK하이닉스·삼성전자·HBM 후공정 장비 소부장에 중립~우호. 가동 2031년으로 단기 재료는 약함.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-5-04",
+   "title": "마이크론 2027년 메모리 물량 75% 판매 완료 발언, 마이크론 급락 속 코스피 반등",
+   "summary": "마이크론 FQ1 실적은 예상 상회했으나 FQ2 가이던스 중간값이 시장 기대(67.38B)를 밑돌고 수출통제·중국·데이터센터 규제를 수요 부담으로 언급, 12/18 정규장 약 -6.2%(806.37). 12/17 정규장은 +7.6%였고 시간외 -4.3%. 'CEO 2027년 75% 매진' 발언 및 11월 메모리주 급락은 2차 보도 수준.",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42TC04dks3aGowa3lqa2FtT0dseVdMQUZjTWUxTlNUb0NFbDBoSFZnSDFlU0ZWdzh5RC1WUVZHdTc3U096U3lOdk1wbw?oc=5",
+   "source": {
+    "name": "재경일보",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T11:44:32+09:00",
+   "category": "산업",
+   "keywords": [
+    "마이크론",
+    "HBM",
+    "메모리",
+    "2027",
+    "피크아웃우려"
+   ],
+   "collector_opinion": "메모리 호실적과 수요 둔화 경고 공존. SK하이닉스·삼성전자 월요일 변동성 확대 가능, HBM 장기 수요 논리는 유지. 1차 확인은 COL-5-14 참조.",
+   "self_confidence": 6,
+   "round": 2
+  },
+  {
+   "id": "COL-5-05",
+   "title": "앤트로픽 시총 2조 달러 논란: 완전희석 2조 vs stockanalysis 기본 시총 최대 1.52조·현재 1.19조",
+   "summary": "로이터 등은 나스닥 데뷔 시 완전희석 기준 약 2조 달러로 보도. stockanalysis는 기본 시총이 2조에 이른 적 없으며 첫날 정점 1.52조, 현재 1.19조라고 정정. YTN(12/19)은 '상장 한 달 만에 2조 돌파'로 보도해 기준 불일치.",
+   "url": "https://stockanalysis.com/news/anthropic-market-cap-never-2-trillion/",
+   "source": {
+    "name": "stockanalysis.com",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-19T15:06:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "앤트로픽",
+    "시가총액",
+    "AI",
+    "완전희석",
+    "상장"
+   ],
+   "collector_opinion": "AI 대장주 밸류에이션 논란은 AI 테마 심리 변동 요인. 수치 기준 상충으로 인용 시 주의, 국내 직접 수혜 불명확.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-5-06",
+   "title": "폭스콘 계열사 직원 엔비디아 GPU 반제품 유출, 대만 당국 13명 체포·12명 구속",
+   "summary": "대만 수사당국이 12/17 체포 작전, 훙바이커지 신주 공장 직원이 약 6개월간 엔비디아 GPU 반제품 약 100개를 빼돌려 홍콩·중국 본토에 판매 혐의. 잠정 피해 2000만 대만달러 이상. 폭스콘은 수사 협조 밝힘.",
+   "url": "https://www.hankyung.com/article/2026121903517",
+   "source": {
+    "name": "한국경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-19T16:25:34+09:00",
+   "category": "속보",
+   "keywords": [
+    "폭스콘",
+    "엔비디아",
+    "GPU",
+    "대만",
+    "중국유출"
+   ],
+   "collector_opinion": "미국 수출통제 강화 논의 재점화 가능성. 규모가 작아 시장 영향은 제한적, AI 서버 공급망 보안 이슈.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-5-07",
+   "title": "젠슨 황, 美 정부 인사에 칩 수출규제 완화 로비 (NYT 보도)",
+   "summary": "NYT 보도 인용: 황 CEO가 2023.12 레이몬도 당시 상무장관에 전화, 2025.1 AI확산규칙 관련 백악관과 화상통화 등 로비. AI확산규칙은 2025.5 트럼프 행정부가 폐지. 황은 12/1 의회 청문회서 해당 통화를 기억하지 못한다고 증언.",
+   "url": "https://www.hankyung.com/article/2026122010177",
+   "source": {
+    "name": "한국경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T14:28:16+09:00",
+   "category": "정책",
+   "keywords": [
+    "엔비디아",
+    "수출통제",
+    "AI확산규칙",
+    "중국",
+    "로비"
+   ],
+   "collector_opinion": "대중 AI칩 수출규제 동향은 엔비디아 및 국내 반도체·HBM 공급망에 불확실성. 새 정책 결정 아닌 과거 행적 보도로 단기 영향 제한.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-5-08",
+   "title": "홋카이도 인근 규모 7.4 지진, 일본 기상청 후발지진 주의 정보 발령",
+   "summary": "12/18 21:55경 현지 홋카이도 아사히카와 동쪽 372km 해역 규모 7.4(7.2에서 상향), 최대 진도 5강, 쓰나미 우려 없음·인명피해 미확인. 향후 약 1주 후발 지진 주의, 7일 내 규모 8 이상 확률 약 1%.",
+   "url": "https://www.hankyung.com/article/2026121900507",
+   "source": {
+    "name": "한국경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-19T11:01:33+09:00",
+   "category": "속보",
+   "keywords": [
+    "일본",
+    "홋카이도",
+    "지진",
+    "후발지진주의",
+    "닛케이"
+   ],
+   "collector_opinion": "일본 공급망 차질 우려는 현재 제한적. 닛케이 12/19 +1.20%로 영향 미미. 후발 지진 발생 시 일본 소재·부품 대체 수요 관찰.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-5-09",
+   "title": "[부담당] 주간 전망: 美 11월 PCE·근원물가 3.3%가 산타랠리 분수령",
+   "summary": "매일경제·포커스온경제·더페어 등 제목 기준 다음 주 11월 PCE 발표가 최대 변수, 근원물가 3.3% 시험대, 85년 만의 연말 약세 vs 산타랠리 논쟁. 본문 접근 불가로 발표 일자·예상치 미확인.",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wcUQtMTJSUlNiVXhQTklJcnI1NVU3SEwzYUg5WlNzUS1KSmZQUV9TVVVaRzZHLWxpUFhxNWZIcGhielRjM2FqM0h4clBQZXdvLXc?oc=5",
+   "source": {
+    "name": "매일경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-20T07:00:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "PCE",
+    "근원물가",
+    "산타랠리",
+    "연준",
+    "인플레이션"
+   ],
+   "collector_opinion": "[부담당] PCE 상회 시 금리 부담으로 성장·반도체 주가 압박, 부합·하회 시 산타랠리 기대. 방향은 이벤트 의존.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-5-10",
+   "title": "[부담당] 시장 지표: 美 10년물 4.98%, 원/달러 1,347, WTI 80.69, 금 3,677.9, 코스피 5,150.48",
+   "summary": "12/18 종가 기준 미 10년물 4.98%(+0.16%), 2년물 4.817%, 30년물 5.373%, 원/달러 1,347.00(+0.61%), 금 3,677.90(-1.52%), 닛케이 60,482.35(+1.20%). WTI는 digest 80.69(-1.01%)와 로이터 티커 81.05(+0.2%)로 소폭 불일치. 시장은 내년 추가 인상 가격 반영 중.",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrRldXV1FHd0NvVGk4ZFY5SWtDOXdtVXlwTmhPd2pIdTJETndKdEZIS2NrbFVhUEdodDcyWGhwOE12Sl8yZ2VaRG8zXzFadWVuZzlrVDdicTFFWE1CT0o3NEZjczNxbGhOR2k3alJrUm1VZw?oc=5",
+   "source": {
+    "name": "KB Think",
+    "type": "리서치"
+   },
+   "published_at": "2026-12-20T14:47:05+09:00",
+   "category": "거시",
+   "keywords": [
+    "미국10년물",
+    "원달러",
+    "WTI",
+    "금",
+    "연준"
+   ],
+   "collector_opinion": "[부담당] 10년물 5%대와 달러 강세는 외국인 수급 부담, 수출주 환율 우호와 상쇄. 금리 인상 국면이라 성장주 밸류에이션 압박 요인.",
+   "self_confidence": 6,
+   "round": 2
+  },
+  {
+   "id": "COL-5-11",
+   "title": "[부담당] 중동 위기에 국제유가 급등 보도 vs 최신 WTI -1.01%",
+   "summary": "유가 수치 정리: 12/15 WTI 76.08·브렌트 83.17(4개월 저점), 12/18 WTI 약 81.05(+0.2%, 로이터 티커)/80.69(digest, -1.01%), 브렌트 약 90.50. 12/15 저점 이후 반등한 흐름이며 digest 기준일·전일비 차이로 부호 상이. JTBC 12/19 '중동 위기 급등' 보도는 반등 구간과 부합, 본문 미확인.",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HczZuNXRBVzBDVVIycUlMWTk4VjNLZ0ZmX3YxcVJlVFNxMVhTTHZ5UDJyUEptUnRWRzczRDdCVWR3TlJLLVNGY2VHS1I0b29QX3BnU09ySGduUV9uX1k4ck5EOElsMXVSTGRFSDJRU2h3dHZMZG9vbFRMWQ?oc=5",
+   "source": {
+    "name": "JTBC",
+    "type": "언론"
+   },
+   "published_at": "2026-12-19T14:59:55+09:00",
+   "category": "거시",
+   "keywords": [
+    "국제유가",
+    "중동",
+    "WTI",
+    "정유",
+    "항공"
+   ],
+   "collector_opinion": "[부담당] 반등 후 80달러대 유지, 정유·항공 영향은 방향 중립. 월요일 개장 전 유가 재확인 필요.",
+   "self_confidence": 5,
+   "round": 2
+  },
+  {
+   "id": "COL-5-12",
+   "title": "한미 정상, 마러라고 회담 110분…트럼프 '미군 철수' 엄포, 李대통령 '스스로 방어'",
+   "summary": "한국경제 속보·제목 기준 12/19 마러라고 정상회담 110분여 진행, 트럼프의 미군 철수 언급과 李대통령의 자주국방 발언. 본문 미확인으로 구체 합의·관세 내용 불명.",
+   "url": "https://www.hankyung.com/article/2026121901987",
+   "source": {
+    "name": "한국경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-19T12:14:48+09:00",
+   "category": "정책",
+   "keywords": [
+    "한미정상회담",
+    "주한미군",
+    "방위비",
+    "방산",
+    "관세"
+   ],
+   "collector_opinion": "방산·조선 등 한미 협력 관련주 심리 변수. 구체 합의 미확인이라 방향성 중립.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "title": "[부담당] 연준 12/9 FOMC 25bp 인상, 기준금리 4.00~4.25% 12-0 만장일치",
+   "summary": "FOMC가 12/9 기준금리 목표범위를 0.25%p 올려 4.00~4.25%로 결정, 표결 12-0. 성명은 경제활동이 강한 속도로 확장 중, 인플레이션이 높은 수준이며 2% 목표로의 적기 복귀를 위한 조치라고 명시. 10월에는 3.75~4.00% 동결.",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "source": {
+    "name": "연방준비제도(Fed)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-10T04:00:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "FOMC",
+    "금리인상",
+    "연준",
+    "기준금리",
+    "인플레이션"
+   ],
+   "collector_opinion": "[부담당] 긴축 국면 지속은 성장·반도체 밸류에이션과 외국인 수급에 부담, 은행·보험 등 금융주는 상대 우위 가능. 발행일은 수집 기간 이전이나 금리 환경 기준선으로 포함.",
+   "self_confidence": 9,
+   "id": "COL-5-13",
+   "round": 2
+  },
+  {
+   "title": "마이크론 FQ1 2027 실적: 매출 63.61B달러, 비GAAP EPS 39.93달러, FQ2 매출 가이던스 68.0B±1.5B",
+   "summary": "마이크론이 12/17 FQ1(~12/3 종료) 매출 63.61B달러(전분기 54.23B, 전년 13.64B), 비GAAP EPS 39.93달러, 조정 매출총이익률 약 87%를 공시. FQ2 가이던스 매출 68.0B±1.5B, 비GAAP EPS 43.50±1.00. 분기배당 0.15달러, 자사주 매입 한도 36B달러 증액.",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+   "source": {
+    "name": "마이크론(SEC 8-K)",
+    "type": "기업"
+   },
+   "published_at": "2026-12-18T06:05:00+09:00",
+   "category": "산업",
+   "keywords": [
+    "마이크론",
+    "실적",
+    "가이던스",
+    "메모리",
+    "HBM"
+   ],
+   "collector_opinion": "메모리 슈퍼사이클 확인은 SK하이닉스·삼성전자·소부장에 우호. 단 시장은 가이던스 중간값 하회·수출통제 언급에 -6.2% 반응, 단기 변동성 요인. 보도자료에 HBM 언급은 없음.",
+   "self_confidence": 9,
+   "id": "COL-5-14",
+   "round": 2
+  },
+  {
+   "title": "일본은행 12/18 금융정책결정회합, '무담보콜 유도목표 변경' 성명 게시",
+   "summary": "BOJ 2026년 성명 목록에 12/18 '금융시장조절방침 변경(Change in the Guideline for Money Market Operations)' 및 참고자료 게시 확인. 제목상 정책금리 변경(인상)을 시사하나 PDF 본문 접근 실패(404)로 금리 수준·표결은 확인 불가. 9/18 인상 후 1.25%였다는 보도와 1.5% 표기가 상충.",
+   "url": "https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm",
+   "source": {
+    "name": "일본은행(BOJ)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-18T12:00:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "일본은행",
+    "금리인상",
+    "엔화",
+    "닛케이",
+    "금융정책결정회합"
+   ],
+   "collector_opinion": "[부담당] 엔화 강세 시 일본 수출주 부담·국내 수출 경쟁 개선 가능하나 금리 수준 미확인으로 방향 판단 보류. 월요일 BOJ 본문 재확인 필요.",
+   "self_confidence": 4,
+   "id": "COL-5-15",
+   "round": 2
+  },
+  {
+   "title": "나스닥, Nasdaq-100 연례 재구성 발표: 앤트로픽·GM·힐튼 등 5종 편입, 코어위브 등 5종 제외 (12/21 개장 전 효력)",
+   "summary": "Nasdaq이 12/12 발표: 앤트로픽(ANT, Fast Entry), GM, 힐튼, 킴벌리클라크, 메들라인 편입, 앨나일람·코어위브·덱스콤·마이크로칩·올드도미니언 제외. 12/21(월) 개장 전 적용, 추종 펀드 리밸런싱이 12/18 종가 부근 집중. JP모건은 앤트로픽 매수 수요 약 127억 달러 추정(2차).",
+   "url": "https://mondovisione.com/news/nasdaq-announces-annual-reconstitution-of-the-nasdaq100-index-20261212/",
+   "source": {
+    "name": "Nasdaq(Mondo Visione 전재)",
+    "type": "거래소"
+   },
+   "published_at": "2026-12-12T00:00:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "나스닥100",
+    "앤트로픽",
+    "코어위브",
+    "리밸런싱",
+    "지수편입"
+   ],
+   "collector_opinion": "AI 대표주 지수 편입은 미 AI 테마 수급 우호, 마이크로칩 제외 등 반도체 일부엔 중립. 국내 직접 연관은 제한적.",
+   "self_confidence": 8,
+   "id": "COL-5-16",
+   "round": 2
+  },
+  {
+   "title": "마이크론·애플 85억 달러 메모리 협력 확대: 버지니아 공장, LPDDR5X, 2028년 양산",
+   "summary": "마이크론과 애플이 12/16 공동 발표: 버지니아 매너서스 공장 제품 구매용 약 85억 달러 금융 약정, 애플 자체 5G 모뎀용 LPDDR5X(1-알파 공정), 2028년 생산 시작. 마이크론은 매너서스에 10억 달러 이상 추가 투자(버지니아 총 35억 달러 초과). 마이크론 12/16 약 +7%.",
+   "url": "https://finviz.com/news/434329/micron-and-apple-expand-memory-partnership-with-85-billion-in-financial-commitments-and-virginia-manufacturing-investment",
+   "source": {
+    "name": "마이크론·애플 공동 발표(finviz 전재)",
+    "type": "기업"
+   },
+   "published_at": "2026-12-16T23:45:00+09:00",
+   "category": "산업",
+   "keywords": [
+    "마이크론",
+    "애플",
+    "LPDDR5X",
+    "모뎀",
+    "미국생산"
+   ],
+   "collector_opinion": "범용 DRAM 제외 제한적 계약으로 국내 메모리 직접 영향은 작음, 미국 내 생산 확대 기조는 중장기 경쟁 요인. 발행일은 기간 이전 배경 자료.",
+   "self_confidence": 7,
+   "id": "COL-5-17",
+   "round": 2
+  },
+  {
+   "title": "美 증시 마감: 다우 +1.23% S&P +1.46% 나스닥 +1.92%, 마이크론 -6.2% 엔비디아 +2.5% (로이터)",
+   "summary": "12/18 마감 다우 49,574.63(+600.84), S&P500 7,301.33(+104.73), 나스닥 24,888.18(+468.00). 마이크론 806.37(-6.2%), 엔비디아 141.22(약 +2.5%), 필라델피아반도체 +0.1%. 시장은 내년 추가 연준 인상을 반영 중. 모든 11개 업종 상승.",
+   "url": "https://investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+   "source": {
+    "name": "Investing.com(로이터)",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-19T05:30:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "뉴욕증시",
+    "로이터",
+    "마이크론",
+    "엔비디아",
+    "트리플위칭"
+   ],
+   "collector_opinion": "엔비디아 강세·마이크론 약세 혼조로 국내 AI 서버·전력설비엔 우호, 메모리는 중립. 지수 수치의 1차 근거로 COL-5-01 정리에 사용.",
+   "self_confidence": 8,
+   "id": "COL-5-18",
+   "round": 2
+  },
+  {
+   "title": "[부담당] 연준 이행노트: 지급준비금 이자율 4.15%, 만기 에이전시 원금은 국채로 재투자",
+   "summary": "연준 이사회는 12/10부터 지급준비금 이자율(IORB)을 4.15%로 올리기로 전원 일치 의결. FOMC는 뉴욕연은에 국채 만기 원금 롤오버와 에이전시 원금 전액의 국채 재투자를 지시, 충분한 지준 유지 방침 지속.",
+   "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+   "source": {
+    "name": "연방준비제도 이행노트",
+    "type": "공공"
+   },
+   "published_at": "2026-12-10T04:00:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "IORB",
+    "이행노트",
+    "연준",
+    "재투자",
+    "국채"
+   ],
+   "collector_opinion": "[부담당] 양적긴축 완화 기조와 금리 인상 병존, 시장 유동성 급변 가능성은 낮음. 방향 중립. 본문 PDF 직접 열람은 미실시(검색 요약 기준).",
+   "self_confidence": 6,
+   "id": "COL-5-19",
+   "round": 2
+  }
+ ]
+}

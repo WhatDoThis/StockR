@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-20",
+  "run": {
+    "duration_min": 11.2,
+    "status": "success"
+  },
+  "teams": {
+    "COL-1": {
+      "collected": 20,
+      "source_diversity": 11,
+      "primary_source_ratio": 0.35,
+      "pass_rate": null,
+      "actions": {},
+      "calibration_error": null
+    },
+    "COL-2": {
+      "collected": 19,
+      "source_diversity": 8,
+      "primary_source_ratio": 0.21,
+      "pass_rate": null,
+      "actions": {},
+      "calibration_error": null
+    },
+    "COL-3": {
+      "collected": 13,
+      "source_diversity": 12,
+      "primary_source_ratio": 0.0,
+      "pass_rate": null,
+      "actions": {},
+      "calibration_error": null
+    },
+    "COL-4": {
+      "collected": 18,
+      "source_diversity": 3,
+      "primary_source_ratio": 0.0,
+      "pass_rate": null,
+      "actions": {},
+      "calibration_error": null
+    },
+    "COL-5": {
+      "collected": 19,
+      "source_diversity": 15,
+      "primary_source_ratio": 0.32,
+      "pass_rate": null,
+      "actions": {},
+      "calibration_error": null
+    },
+    "COL-6": {
+      "collected": 14,
+      "source_diversity": 11,
+      "primary_source_ratio": 0.07,
+      "pass_rate": null,
+      "actions": {},
+      "calibration_error": null
+    },
+    "ED-1": {
+      "tickets_received": 1
+    },
+    "GA-1": {
+      "tickets_sent": 1
+    }
+  },
+  "agents": {
+    "main": {
+      "start": 1,
+      "gate": 4
+    },
+    "col-politics": {
+      "start": 1,
+      "done": 1
+    },
+    "col-industry": {
+      "start": 1,
+      "done": 1
+    },
+    "col-breaking": {
+      "start": 1,
+      "done": 1
+    },
+    "col-disclosure": {
+      "start": 1,
+      "done": 1
+    },
+    "col-global": {
+      "start": 2,
+      "done": 2
+    },
+    "col-macro": {
+      "start": 2,
+      "done": 2
+    },
+    "ed-report": {
+      "start": 2,
+      "done": 2
+    },
+    "ga-checklist": {
+      "start": 2,
+      "done": 2
+    }
+  },
+  "ga_checks": {
+    "GA-report": 100
+  },
+  "decisions": 4
+}
