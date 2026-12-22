@@ -1,0 +1,4 @@
+{"ts": "2026-12-22T10:11:02+09:00", "date": "2026-12-22", "run_id": "2026-12-22", "level": "info", "team": "VER-3", "agent": "ver-counter", "event": "start", "msg": "검증 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-22T10:11:59+09:00", "date": "2026-12-22", "run_id": "2026-12-22", "level": "info", "team": "VER-3", "agent": "ver-counter", "event": "done", "msg": "VER-3 round1 완료", "metrics": {"verdicts": 108, "avg_score": 69, "flags": 28, "requests": 51}, "refs": []}
+{"ts": "2026-12-22T10:14:01+09:00", "date": "2026-12-22", "run_id": "2026-12-22", "level": "info", "team": "VER-3", "agent": "ver-counter", "event": "start", "msg": "검증 시작 round 2", "metrics": {}, "refs": []}
+{"ts": "2026-12-22T10:14:47+09:00", "date": "2026-12-22", "run_id": "2026-12-22", "level": "info", "team": "VER-3", "agent": "ver-counter", "event": "done", "msg": "round 2 재채점 79건", "metrics": {"verdicts": 79, "avg_score": 66, "flags": 30, "requests": 36}, "refs": []}

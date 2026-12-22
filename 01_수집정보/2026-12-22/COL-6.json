@@ -1,0 +1,438 @@
+{
+  "meta": {
+    "agent": "col-disclosure",
+    "team": "COL-6",
+    "date": "2026-12-22",
+    "round": 2
+  },
+  "items": [
+    {
+      "id": "COL-6-001",
+      "title": "현대모비스, 램프 분할 유지·매수청구 1.6조 자사주 대부분 소각 (12/18 공시)",
+      "summary": "현대모비스가 12/18 임시이사회에서 램프사업 물적분할을 예정대로 추진하기로 결의. 주식매수청구액 약 1조6000억원(한도 2300억원의 7배, 발행주식 약 4.3%)을 전량 매입하고 대부분 2027년 내 소각 계획. 대금 지급 2027-01-13, 분할기일 2027-04-01. 소각 시점은 보도별 상이(한경: 내년 중).",
+      "url": "https://news2day.co.kr/article/20261218500230",
+      "source": {
+        "name": "뉴스투데이",
+        "type": "언론"
+      },
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "category": "공시",
+      "keywords": [
+        "현대모비스",
+        "자사주 소각",
+        "주식매수청구",
+        "물적분할",
+        "주주환원"
+      ],
+      "collector_opinion": "[PB-VALUEUP] 대규모 자사주 매입·소각은 주주환원 긍정, 자동차부품. 매수청구 대금 유출·분할 이행 리스크 병행. DART 원문은 검색·접속 실패로 다수 매체 교차만(12/22 재시도 실패). [보완 12/22] 다수 매체(뉴스투데이·한경 등) 교차로 12/18 공시 내용(매수청구 1.6조, 대금 2027-01-13, 분할기일 04-01, 대부분 2027년 내 소각) 재확인. DART 원문·12/22 주가 반응은 확인 불가. 소각은 계획 단계로 확정 아님.",
+      "self_confidence": 6,
+      "round": 2
+    },
+    {
+      "id": "COL-6-002",
+      "title": "비트맥스, 비트코인 551.5개 전량 매각(349.6억) 및 460억 제3자배정 유증, 앱튼 인수",
+      "summary": "비트맥스가 12/21 공시로 BTC 551.5개 전량을 12/31까지 바이낸스에서 처분(약 349.6억원, 테더 보유)하고, 타우루스1호투자조합 대상 약 460억원 제3자배정 유상증자 결정. 자회사격 앱튼 지분 1,335만주(317억원) 취득, 지분율 75%. 22일 장초반 29.98% 급등(1,214원).",
+      "url": "https://www.hankyung.com/article/2026122244556",
+      "source": {
+        "name": "한국경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T09:27:48+09:00",
+      "category": "공시",
+      "keywords": [
+        "비트맥스",
+        "비트코인 매각",
+        "유상증자",
+        "앱튼",
+        "연료전지"
+      ],
+      "collector_opinion": "가상자산 연계 테마 약화, 유증·희석 부담. 단기 급등 후 변동성 큼, 추천 대상보다 리스크 참고. 코스닥 중소형.",
+      "self_confidence": 7,
+      "round": 2
+    },
+    {
+      "id": "COL-6-003",
+      "title": "한화에어로스페이스, 방사청 8,611억원 대공포(천호) 양산 수주 공시, 12/21 11% 급등",
+      "summary": "한화에어로스페이스가 12/21 방위사업청과 차륜형 대공포 '천호' 3차 양산 공급계약(8,611억~8,612억원) 공시. 뉴스핌·파이낸셜포스트·재경일보 등 5곳이 8,612억원(뉴데일리는 8,611억) 보도, 세이프머니 기준 주가 11.48% 급등(69만9,000원). 계약기간·매출 대비 비율은 DART 원문 접속 불가로 확인 불가.",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GSzdOY0IteElWSFNYZ3lVUzJJVURQWFQ4dXFRQ1N6dHAtOFRYdldpS2x6Zy1JNXJMWks5NnZtTEk2eGtSd3lGTzB2VUlpY3U0RVNOTllaV2syblI1MV9IbWVwZ3BXMV8tbV9tcDhB?oc=5",
+      "source": {
+        "name": "세이프머니",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T17:00:00+09:00",
+      "category": "공시",
+      "keywords": [
+        "한화에어로스페이스",
+        "대공포",
+        "천호",
+        "방위사업청",
+        "단일판매공급계약"
+      ],
+      "collector_opinion": "방산·대드론 방공 수주 모멘텀 긍정이나 12/21 이미 급등 반영, 추격 부담. DART 원문 미열람(다중 매체 교차만). [보완 12/22] 계약기간·매출 대비 비율·12/22 장중 반응은 재검색에서도 확인 불가(DART 미열람). 선반영 폭은 12/21 +11.48%만 확인.",
+      "self_confidence": 5,
+      "round": 2
+    },
+    {
+      "id": "COL-6-004",
+      "title": "GS건설, 필리핀 도로공사 3,145억원 수주 (계약기간 2029-12)",
+      "summary": "GS건설이 12/21 필리핀 공공사업도로부와 3,145억6,288만원 규모 도로 공사 계약 공시. 라구나 호수 일대 10.05km, 계약기간 2029년 12월까지. 한경은 하나증권이 건설업 톱픽으로 GS건설·계룡건설 제시.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpTndGUEF0VWZfT2VqdXduWkpXRG5rLU51MzQtVW5wSW1FN29NSFE4UUEtN24wQ21JaUhHVXluQVhGN3RybVU5ai0wNUQ1c1RrRDVOWHgyQVdUam1RbVdTUXhiNmpLTkd0TlhDaA?oc=5",
+      "source": {
+        "name": "파이낸스투데이",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T17:21:03+09:00",
+      "category": "공시",
+      "keywords": [
+        "GS건설",
+        "필리핀",
+        "도로공사",
+        "수주",
+        "건설"
+      ],
+      "collector_opinion": "건설 업종 수주 호재(규모 작아 영향 제한적). 해외 인프라 수주 확대 흐름 확인. [보완 12/22] 재검색에서 사업(LLRN CP1B, DPWH, 포스코이앤씨 JV, GS 지분 55%, 10.05km)은 확인되나 금액은 3,489억원(348,962,492,440원, 지분 기준, 낙찰통지 11월 23일 전후, 환율 1337.30)으로 보도되어 본 건 3,145억6,288만원과 불일치. 차이 원인(본계약 시 환율 재산정 가능성 등)은 DART 원문 미확인으로 설명 불가, 금액 신뢰 제한.",
+      "self_confidence": 4,
+      "round": 2
+    },
+    {
+      "id": "COL-6-005",
+      "title": "대우건설 3.2조·현대건설 2.1조 파푸아 LNG 수주(12/18 공시), 건설주 LNG 5조 겹호재",
+      "summary": "12/18 공시: 대우건설 CPF 본계약 총 3조2,169억원, 현대건설(JGC 합작) 총 2조1,409억원. 21일 현대건설 4.3% 상승, 삼성E&A 10.5% 상승(삼성전자 텍사스 투자 확대). 하나증권은 수주 일부가 이미 전망치에 반영됐다고 평가.",
+      "url": "https://www.hankyung.com/article/202612213445i",
+      "source": {
+        "name": "한국경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T16:57:51+09:00",
+      "category": "공시",
+      "keywords": [
+        "대우건설",
+        "현대건설",
+        "파푸아뉴기니 LNG",
+        "삼성E&A",
+        "건설"
+      ],
+      "collector_opinion": "건설·플랜트 모멘텀 지속이나 선반영 가능성. 22일 약세 개장 시 차익실현 여부 확인 필요. [보완 12/22] 12/18 공시 금액은 한경 기사 기준이며 DART 원문·22일 주가 흐름은 확인 불가.",
+      "self_confidence": 7,
+      "round": 2
+    },
+    {
+      "id": "COL-6-006",
+      "title": "장기투자 세제 지원 F4서 검토, 배당소득 분리과세 확대 (이찬진 금감원장)",
+      "summary": "이찬진 금감원장이 12/21 간담회에서 주식 장기투자 세제 지원을 F4에서 논의 중이라고 밝힘. 배당소득 분리과세 기본, 소득공제 강화 병행 검토. 현행 배당소득 기본 15.4%, 금융소득 2,000만원 초과 시 종합과세 최고 49.5%. 단일종목 레버리지 ETF 일부 상폐 논의도 언급.",
+      "url": "https://www.hankyung.com/article/2026122137021",
+      "source": {
+        "name": "한국경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T18:21:07+09:00",
+      "category": "정책",
+      "keywords": [
+        "배당소득 분리과세",
+        "장기투자",
+        "F4",
+        "금감원장",
+        "밸류업"
+      ],
+      "collector_opinion": "[PB-VALUEUP] 고배당·저PBR 주 수급 우호 요인. 세부안·시행시기 미정이라 기대 선반영 주의. 금융·지주·고배당주. [보완 12/22] 단일 매체(한경) 의존, 독립 교차 미확보. 세부안·시행시기 미정.",
+      "self_confidence": 7,
+      "round": 2
+    },
+    {
+      "id": "COL-6-007",
+      "title": "주가누르기방지법: 2028년 PBR 0.8배 미만 상장사 최대주주 상속세 순자산 기준, 저PBR 지주사 배당 확대 기대",
+      "summary": "2028년부터 PBR 0.8배 미만·업종 PBR 하위 50% 상장사 최대주주 지분을 순자산(최소 80%) 기준으로 상속·증여세 과세. 한경은 F&F홀딩스 0.26배, HL홀딩스 0.29배, 농심홀딩스 0.31배, SK디스커버리 0.31배, SNT홀딩스 0.41배를 배당 확대 후보로 제시. 내년 1월 시행령 업종 분류가 변수. 자사주 소각은 오너 상속세를 늘려 상충.",
+      "url": "https://www.hankyung.com/article/2026122135521",
+      "source": {
+        "name": "한국경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T17:52:38+09:00",
+      "category": "정책",
+      "keywords": [
+        "주가누르기방지법",
+        "PBR 0.8",
+        "지주사",
+        "배당 확대",
+        "시행령"
+      ],
+      "collector_opinion": "[PB-VALUEUP] 저PBR 지주사 배당 확대 기대, 단 자사주 소각 유인은 약화. 시행령(1월) 전까지 불확실성. [보완 12/22] 단일 매체(한경) 의존, 법령 원문·시행령 미확인.",
+      "self_confidence": 7,
+      "round": 2
+    },
+    {
+      "id": "COL-6-008",
+      "title": "NH증권 '대한조선, 유조선 호황·주주환원 확대' 리포트",
+      "summary": "NH투자증권이 12/22 대한조선에 대해 유조선 운임 강세에 따른 신조선가 상승과 충분한 수주잔고로 향후 2년간 20%대 영업이익률 유지, 주주환원 확대 전망 제시(제목 기준, 목표주가 등 본문 미확인).",
+      "url": "https://www.yna.co.kr/view/AKR20261222029500008",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T08:33:06+09:00",
+      "category": "산업",
+      "keywords": [
+        "대한조선",
+        "주주환원",
+        "유조선",
+        "조선",
+        "NH투자증권"
+      ],
+      "collector_opinion": "[PB-VALUEUP] 조선 업종 이익 가시성+환원 기대. 증권사 리포트로 공시 아님, 환원 구체안 확인 불가.",
+      "self_confidence": 4,
+      "round": 2
+    },
+    {
+      "id": "COL-6-009",
+      "title": "상장기업 영구채 발행 8조6,841억원, 전년 연간 대비 38.9% 증가",
+      "summary": "올해 12/21까지 상장기업 영구채 발행액 8조6,841억원으로 2025년 연간(6조2,538억원) 대비 38.9% 증가. 삼성생명 6.875%(1조9,866억원), 에코프로 7.378%(1,500억원). 스텝업 시점 차환 실패 시 부실 위험 경고.",
+      "url": "https://www.hankyung.com/article/202612213238i",
+      "source": {
+        "name": "한국경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T18:25:43+09:00",
+      "category": "공시",
+      "keywords": [
+        "영구채",
+        "신종자본증권",
+        "스텝업",
+        "차환",
+        "부채비율"
+      ],
+      "collector_opinion": "고금리·차환 부담으로 재무구조 취약 기업(2차전지·건설 등) 신용 리스크 요인. 방향 부정. [보완 12/22] 거래소 원데이터 미확인, 한경 단일 출처 수치.",
+      "self_confidence": 7,
+      "round": 2
+    },
+    {
+      "id": "COL-6-010",
+      "title": "금융위 등 4개 기관, 민생침해 불법행위 공동대응 MOU 체결",
+      "summary": "공정위·금융위·국세청·금감원이 12/22 민생침해 불법행위 공동대응 MOU 체결. 연합뉴스 보도는 불법사금융 적발부터 세금 추징까지 공조. 원문 본문 미열람(제목 기준).",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOalR0VTRubklFdUdZcFFnTVV1aUg1LXE5dThPMnlZNTdpT1RCM2k1SGd4Q0hFcHl5VWRrSDRYaERTZDUwcC05UjlzbTdvT2RFQkxpbDRTX3FPZmkxZU9sRHZnWWc1cS1BNVZBVGJyY1NnUVBZM1J0aDBTRndYU0NjVU91M0Y0bEdLeEpNUUhB?oc=5",
+      "source": {
+        "name": "금융위원회",
+        "type": "공공"
+      },
+      "published_at": "2026-12-22T08:45:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "금융위원회",
+        "MOU",
+        "불법사금융",
+        "공정위",
+        "국세청"
+      ],
+      "collector_opinion": "시장 영향 제한적. 대부·사금융 업종 규제 강화 참고.",
+      "self_confidence": 4,
+      "round": 2
+    },
+    {
+      "id": "COL-6-011",
+      "title": "[개장 전 주요 공시] JW중외제약 당뇨약 임상 3상 승인",
+      "summary": "12/22 개장 전 주요 공시로 JW중외제약 당뇨약 임상 3상 승인, 비트맥스 비트코인 350억 매도 등이 소개됨(제목 기준, 상세 미확인).",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BSHZGZmcxSHZJc2tWVWViQm9LS2JHbUdYanFqdlFxT3pPTHo2VE1CV0Q4V1p1VmR1aVVUUHVCVlo1VGhmd0hCMWpmRElHeGVNTDVrZWJ2MHh2NzR2MkY3NnF6eVdENmdzUjFFeVpKZWhHNUE?oc=5",
+      "source": {
+        "name": "데이터투자",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T08:36:12+09:00",
+      "category": "공시",
+      "keywords": [
+        "JW중외제약",
+        "임상 3상",
+        "당뇨",
+        "개장 전 공시"
+      ],
+      "collector_opinion": "제약·바이오 임상 모멘텀, 단 임상 승인은 이벤트성. 세부 내용 확인 불가. [보완 12/22] 개장 전 공시 소개 기사 제목 수준, DART 원문 미확인.",
+      "self_confidence": 4,
+      "round": 2
+    },
+    {
+      "id": "COL-6-012",
+      "title": "SK하이닉스 해외 가상자산거래소 무기한 선물 월 98조원, 본주 거래액 맞먹어",
+      "summary": "해외 가상자산 거래소 상장 SK하이닉스 무기한 선물 지난달 거래대금 약 98조원으로 본주 거래액에 맞먹음(연합, 12/21). 외국인·기관 순매수 상위 표는 원문 접근 불가로 수급 수치 확인 불가.",
+      "url": "https://www.yna.co.kr/view/AKR20261221139400002",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T16:51:33+09:00",
+      "category": "수급",
+      "keywords": [
+        "SK하이닉스",
+        "무기한 선물",
+        "변동성",
+        "수급"
+      ],
+      "collector_opinion": "반도체 대형주 변동성·투기 수급 확대 신호, 22일 미 반도체 수출통제로 약세 개장과 겹침. 단기 부정. [보완 12/22] 외국인·기관 종목별 순매수 원자료 확인 불가 유지.",
+      "self_confidence": 5,
+      "round": 2
+    },
+    {
+      "id": "COL-6-013",
+      "title": "[부담당] 두산에너빌리티, 美 텍사스 6.5GW 가스발전소(223억달러) 수혜 기대",
+      "summary": "[부담당] 21일 2.98% 상승한 5만1,900원 마감, 4거래일 연속 상승. 미국 엔시날 AI 데이터센터용 6.5GW 가스복합화력(총사업비 223억달러, 2027 착공·2029 가동)에 가스터빈·증기터빈 공급 기대. 유안타 내년 영업이익 30.7% 증가 추정.",
+      "url": "https://www.hankyung.com/article/2026122135561",
+      "source": {
+        "name": "한국경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T17:47:55+09:00",
+      "category": "산업",
+      "keywords": [
+        "두산에너빌리티",
+        "가스터빈",
+        "AI 데이터센터",
+        "대미투자"
+      ],
+      "collector_opinion": "[부담당] 발전설비·전력기기 업종 수주 기대 긍정. 수주 확정 전 기대 반영 단계. [보완 12/22] 21일 종가 5만1,900원(+2.98%)은 한경 단일, KRX 종가 미확인. 수주 확정 전 기대 단계.",
+      "self_confidence": 6,
+      "round": 2
+    },
+    {
+      "id": "COL-6-014",
+      "title": "[부담당] 현대차 15% 급등, 아틀라스 CES 2027 물류 전략·계열 동반 상승",
+      "summary": "[부담당] 21일 현대차 15.05%(31만3,500원), 기아 7.27%, 현대모비스 8.37%, 현대오토에버 13.69%, HL만도 8.21%, 에스엘 5.99% 상승. 계기는 CES 2027(내년 1월) 아틀라스 물류 진출 공개 예고. 22일 현대차 장중 2%대 추가 강세(연합 R191).",
+      "url": "https://www.hankyung.com/article/2026122135571",
+      "source": {
+        "name": "한국경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T17:54:36+09:00",
+      "category": "산업",
+      "keywords": [
+        "현대차",
+        "아틀라스",
+        "로봇",
+        "현대모비스",
+        "CES 2027"
+      ],
+      "collector_opinion": "[부담당] 자동차·로봇 업종 강세 지속 가능하나 단기 급등 과열 주의. [보완 12/22] 등락률은 한경 단일, KRX 종가 미확인. 22일 장중 2%대 추가 강세는 연합 속보 기준으로 종가 아님.",
+      "self_confidence": 7,
+      "round": 2
+    },
+    {
+      "id": "COL-6-015",
+      "title": "국민성장펀드가 K-바이오 산업의 글로벌 도약 뒷받침 (금융위)",
+      "summary": "금융위가 12/21 국민성장펀드의 K-바이오 지원 관련 자료 게시(제목만 확인, 지원 규모·대상 본문 미확인).",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb3RKVHphb2oxTVJSaXFRcU5rYUtwRVBMUnBQUS0wc3FGZkVTUTlDdU9zWERxbU85anZRYWRZX1lGZUlNanctZjlRTWpFaTNySXdqbW5TY1drS3NSZl94YWRsak9xSjFDdkRMYXBJZHBmQ25GUzVYM3Qxdm1LZXR1cGlMcmtrRUUwUm50UXJR?oc=5",
+      "source": {
+        "name": "금융위원회",
+        "type": "공공"
+      },
+      "published_at": "2026-12-21T09:00:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "국민성장펀드",
+        "K-바이오",
+        "금융위원회"
+      ],
+      "collector_opinion": "바이오 업종 정책 우호 신호이나 세부 규모 확인 불가, 영향 미약.",
+      "self_confidence": 3,
+      "round": 2
+    },
+    {
+      "id": "COL-6-016",
+      "title": "코스피 2.72% 급등 5,290선, 기관 1.3조 순매수·외국인 11거래일째 매도 (12/21)",
+      "summary": "12/21 코스피는 2.72% 상승한 5,290.34 마감(장중 5,300선 돌파). 기관 약 1조3,010억원 순매수(제민일보 1조2,962억 표기 차), 외국인은 11거래일 연속 매도. 삼성전자 4.21% 상승. 종목별 순매수 상위 표는 원문 접근 불가로 확인 불가.",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnV1h6MmU4WmZTdEFVZEpCUlV0a1BaUWw5bDJXQ0gwZWlvY3g0dUVKN2Rqei05dkhnYVNGai15RlBwSHdSTEh1eXhaNm5RQ21zcDEtbWxPQ2VlenZ1TzE5eFdneHNJOThoV1FVX1A4TC1SZw?oc=5",
+      "source": {
+        "name": "뉴스센터코리아",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T20:48:56+09:00",
+      "category": "수급",
+      "keywords": [
+        "코스피",
+        "기관 순매수",
+        "외국인 순매도",
+        "삼성전자",
+        "수급"
+      ],
+      "collector_opinion": "기관 주도 반등, 외국인 매도 지속은 지속성 제약. 반도체·자동차 대형주 중심. 22일 미 반도체 수출통제로 약세 개장해 수급 반전 여부 확인 필요.",
+      "self_confidence": 6,
+      "round": 2
+    },
+    {
+      "id": "COL-6-017",
+      "title": "[마감시황] 코스피 기관 1.3조 '사자'에 5290선 회복 (뉴스핌 교차)",
+      "summary": "뉴스핌은 12/21 코스피가 기관 1.3조원 순매수로 2.72% 상승, 5290선을 회복했다고 보도. 파이낸셜포스트는 반도체 수출 호조를 상승 요인으로 제시.",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iUXQ0OC05Z0d3UFVWa2JvY0U2RWhVVTNPemI2T0RoWHhOMjBBQVBOaWVheWRuTW5hRFQxMHZLRW1paFdURWVLb004YWs0WWZoWGtSZVVibmZ4LTJC?oc=5",
+      "source": {
+        "name": "뉴스핌",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T16:07:00+09:00",
+      "category": "수급",
+      "keywords": [
+        "마감시황",
+        "기관",
+        "코스피"
+      ],
+      "collector_opinion": "수급 다중 출처 교차 확인용. 기관 매수세 반도체·자동차 대형주 우호.",
+      "self_confidence": 6,
+      "round": 2
+    },
+    {
+      "id": "COL-6-018",
+      "title": "금융위, 온라인투자연계금융업 감독규정 일부개정고시안 규정변경예고",
+      "summary": "금융위원회가 12/21 온라인투자연계금융업(P2P) 감독규정 일부개정고시안을 규정변경예고로 게시. 개정 내용 본문은 미확인(제목 기준).",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT1k4VmlNY29XXzl2a3pibl9EWTdkWEd6a2pjSE9LYUp6TWplOTd2WGlFcUk1dmNWYnl2Y0FxdEl4SjZPazlPcTBXaVhCbVFId29WNUxPS2tLcDU1WUlYdlJpcllWTkFnMnJLTUt3NElNX0pSUlBxR2xtcWFZLVhmX0pRakxfVXQ1aGN4RFctT2FfQQ?oc=5",
+      "source": {
+        "name": "금융위원회",
+        "type": "공공"
+      },
+      "published_at": "2026-12-21T15:54:29+09:00",
+      "category": "정책",
+      "keywords": [
+        "금융위원회",
+        "온라인투자연계금융",
+        "감독규정"
+      ],
+      "collector_opinion": "시장 영향 제한적. 온투업·핀테크 대출 규제 참고, 세부 확인 불가.",
+      "self_confidence": 3,
+      "round": 2
+    },
+    {
+      "id": "COL-6-019",
+      "title": "금융위, 상호금융권 구조적 문제 해결 관계기관·민간전문가 협력 (12/21)",
+      "summary": "금융위원회가 12/21 상호금융권의 구조적 문제 해결과 미래 대응을 위해 관계기관·민간 전문가가 힘을 모으겠다는 자료 게시(제목 기준, 세부 본문 미확인).",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWFfYWZpTk5sdWM5VUl1NDRBbEhCTURqa05lbm5CRmJGVTB6S3VCOHk2NDlPTkF5TGNkQ3dfTDhBSGZsTHdkXzlpeG01elBfa19PQmc1VkVidm9ZcG0zdkFLbXhnUWtIQTllMFc4UnJDVkxSN0pkQmtRVFNSWUxBX0JFUTQyUTFtbHhiQVFB?oc=5",
+      "source": {
+        "name": "금융위원회",
+        "type": "공공"
+      },
+      "published_at": "2026-12-21T15:00:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "상호금융",
+        "금융위원회",
+        "구조개선"
+      ],
+      "collector_opinion": "상호금융 규제 방향 참고, 상장주 영향 제한적.",
+      "self_confidence": 3,
+      "round": 2
+    },
+    {
+      "id": "COL-6-020",
+      "title": "에스티팜 올리고 원료 1,689억원 공급계약, 고객사 비공개",
+      "summary": "에스티팜이 12/21 올리고 원료 1,689억원 규모 계약 공시(폴리뉴스). 고객사 비공개로 실적 검증은 과제라는 지적. 계약기간 등 원문 확인 불가.",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56MktJVS01dDJYSk9vY3NTWDZHSHk2Y1loQ2NJU2hUZlVHN0Jsbms1WDlnTy1ZZHJ5SXFxeUVNY21DUnlWSGJ0ODZMQ2ZFcUg4dkpJdDZaWXQzQWJKQTRST18yLW9ENS1JMExCUk53?oc=5",
+      "source": {
+        "name": "폴리뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T18:02:39+09:00",
+      "category": "공시",
+      "keywords": [
+        "에스티팜",
+        "올리고",
+        "공급계약",
+        "바이오"
+      ],
+      "collector_opinion": "CDMO·바이오 수주 긍정, 고객 비공개로 신뢰도 제한. [보완 12/22] 재검색에서 1,689억 건과 일치하는 별도 보도 미발견(올해 다른 계약 825/897/913억은 확인). 계약기간·매출 대비 확인 불가.",
+      "self_confidence": 4,
+      "round": 2
+    }
+  ]
+}

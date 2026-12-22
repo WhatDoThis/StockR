@@ -1,0 +1,327 @@
+{
+  "meta": {
+    "agent": "col-macro",
+    "team": "COL-2",
+    "date": "2026-12-22",
+    "round": 2
+  },
+  "items": [
+    {
+      "id": "COL-2-01",
+      "title": "한은 11월 생산자물가지수(잠정) 4개월 만에 하락",
+      "summary": "한국은행이 22일 발표한 11월 생산자물가(잠정)는 농림수산품·공산품·서비스 동반 하락으로 4개월 만에 내림세(연합뉴스 21일 보도). 한은은 \"물가 상승 압력 여전\"으로 평가. 하락폭 등 세부 수치는 원문 미확인.",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcGlmZ3hyRzhEV1ZYSGItSXBxcnBsTG80UTl5LS1oOFh0LTNweGV3SktyRm16VG8ydGNyZE9sRndVV0RvemtlTi1FSjgzTk9QUzMyU25mZTMzNnJScDV4WlRxNTVnUFRhZ1U2Y0ZWZlJUb1h1dnhzQ0VWWFY3aVFxNXA1a29WYmZ3QmwyamduTHMtYW1ENF9yeHZfbGNGaERJUDd4WDM2SjJSblB0YTl5bVo1M2FXU1pqeEhtdENzT2pvZmJGb1FydGFLaWdJTlgwUGJGNg?oc=5",
+      "source": {
+        "name": "한국은행",
+        "type": "공공"
+      },
+      "published_at": "2026-12-22T07:10:00+09:00",
+      "category": "거시",
+      "keywords": [
+        "생산자물가",
+        "한국은행",
+        "물가",
+        "11월 PPI"
+      ],
+      "collector_opinion": "물가 압력 완화 신호이나 한은이 상승 압력 여전을 강조해 금리인하 기대는 제한적. 내수·소비재 원가 부담 완화에 소폭 우호, 은행주 중립.",
+      "self_confidence": 6,
+      "round": 2
+    },
+    {
+      "id": "COL-2-02",
+      "title": "한은 BOK 이슈노트 제2026-39호 정책시계를 고려한 인플레이션 안정화 경로 점검",
+      "summary": "한국은행이 21일 발간한 BOK 이슈노트(제2026-39호) 제목은 '정책시계를 고려한 인플레이션 안정화 경로 점검'. 본문 수치·결론은 이번 수집에서 확인 불가(제목·게시만 확인).",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOdW1NRWdmMk54MTZMVjZmbHlUMXRYQnhaMDFKZDBkQWhKa0tYelZ4b2E2SzNZSEJOQ0VlMkNKNGVxWlVhMFJkNVgybkE1a0lKQWg5ZUxMTmFkd21iMHBFbTd6QWtVSmtaTW1BSmxPM0pTUTdHVHhJbkJaLWgxT216ejYzdklHMVMtM0N2UDV1TVlNTDFJR3M1Tkc1TE5JaEFCVnI5TEJfbDNJSjFQUGdZTUZVdnZEdlZfN2Q3OWMxaFpvSG1WTFJCbnA4emJBMHhMY3pWQ2pCUGUwUlcwRHAxZmFka2phaF93YkFrTjAtN1JRU28zWkV2UUZfRHlES1lUMnJCWFFsUXZRbFdFcVpUMkV1dktuT2tCb254aXJHelV6RFY3cEdXbU51eW0?oc=5",
+      "source": {
+        "name": "한국은행",
+        "type": "공공"
+      },
+      "published_at": "2026-12-21T11:17:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "한국은행",
+        "인플레이션",
+        "이슈노트",
+        "통화정책"
+      ],
+      "collector_opinion": "내용 미확인 상태라 방향 판단 보류. 물가 경로 판단은 금리 기대(금융주·성장주 밸류에이션) 변수로 참고만.",
+      "self_confidence": 3,
+      "round": 2
+    },
+    {
+      "id": "COL-2-03",
+      "title": "12월 1~20일 수출 789억달러 역대 최대, 반도체 393억달러 237% 증가",
+      "summary": "관세청 집계(21일 발표, 한국경제 보도) 12월 1~20일 수출 789억달러로 전년 동기 대비 83.5% 증가, 지난달 기록(774억달러) 경신. 반도체 393억달러(+237.3%, 비중 49.8%), 대중 197억달러·대미 +109.3%. 올해 누적 1조1,307억달러.",
+      "url": "https://www.hankyung.com/article/2026122136251",
+      "source": {
+        "name": "한국경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T17:54:00+09:00",
+      "category": "거시",
+      "keywords": [
+        "수출",
+        "반도체",
+        "관세청",
+        "12월 1~20일",
+        "대중 수출"
+      ],
+      "collector_opinion": "반도체 수출 쏠림 확인으로 반도체 대형주·소부장에 우호적, 원화 강세 압력 요인. 다만 지난해 수치는 기사 표기 오류 가능성(원문 '430억원')이 있어 증가율은 재확인 필요. [R2] 관세청 원문·타 매체 교차확인 실패(웹검색에서 12/1~20 789억달러 미확인, 12/1~10 377억달러·+83.4%는 확인). 수치는 한국경제 단독 근거.",
+      "self_confidence": 5,
+      "round": 2
+    },
+    {
+      "id": "COL-2-04",
+      "title": "美 상원 반도체 수출통제법 통과…MATCH법 동맹국 장비 통제 확대",
+      "summary": "한국경제: 미 상원이 20일(현지) 수출통제현대화법을 만장일치 통과. MATCH법은 시행 90일 내 통제 장비 지정, 한국 등 동맹국에 동등 대중 통제 요구, 150일 내 이행 점검. 한미반도체·한화세미텍(TC본더), 주성엔지니어링·유진테크 등 중국 향 장비사 노출, 삼성·SK 기존 중국 공장은 추가 통제 면제 전망.",
+      "url": "https://www.hankyung.com/article/2026122136701",
+      "source": {
+        "name": "한국경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T17:39:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "반도체 수출통제",
+        "MATCH법",
+        "상원",
+        "HBM",
+        "소부장"
+      ],
+      "collector_opinion": "대중 매출 비중 높은 반도체 장비 소부장에 단기 악재, 삼성전자·SK하이닉스 중국 공장은 연간 라이선스 갱신이 변수. 법 시행·하원 절차 전까지 불확실성. [R2] 상원 통과 여부는 타 출처에서 미확인(NDAA 포함 '반도체 3법' 보도만 확인, 삼성·SK 기존 중국 공장 예외 관측은 일치). 법안 명칭·표결 사실은 한국경제 단독 근거.",
+      "self_confidence": 5,
+      "round": 2
+    },
+    {
+      "id": "COL-2-05",
+      "title": "[특징주] 삼전닉스, 美반도체 수출통제법 가결에 장초반 약세",
+      "summary": "연합뉴스 22일 09:21: 삼성전자·SK하이닉스가 미국 의회의 대중 반도체 수출통제 강화 법안 통과 영향으로 장초반 약세. 같은 날 마켓뷰는 뉴욕증시 4거래일 연속 상승 속 규제 강화의 국내 증시 영향을 점검. 낙폭 수치는 원문 미확인.",
+      "url": "https://www.yna.co.kr/view/AKR20261222044500008",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T09:21:00+09:00",
+      "category": "속보",
+      "keywords": [
+        "삼성전자",
+        "SK하이닉스",
+        "수출통제",
+        "장초반",
+        "마켓뷰"
+      ],
+      "collector_opinion": "개장 직후 반도체 대형주 단기 눌림. 규제 실효 범위가 면제 전망으로 해석되면 낙폭 축소 가능, 종가 확인 필요.",
+      "self_confidence": 5,
+      "round": 2
+    },
+    {
+      "id": "COL-2-06",
+      "title": "국제유가 중동 공습·공급과잉 전망 속 등락, 소폭 상승 마감",
+      "summary": "연합뉴스 뉴욕 특파원: 21일(현지) 국제유가가 중동 선박·에너지 인프라 공격과 내년 공급과잉 우려가 맞물리며 등락 끝에 소폭 상승 마감. 구체적 종가·상승폭은 원문 미확인(WebFetch 차단 사이트).",
+      "url": "https://www.yna.co.kr/view/AKR20261222008400072",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T05:51:00+09:00",
+      "category": "거시",
+      "keywords": [
+        "국제유가",
+        "중동",
+        "공급과잉",
+        "원유"
+      ],
+      "collector_opinion": "유가 방향성 약해 정유·항공 영향 제한적. 중동 리스크 재확산 시 조선(유조선)·방산 단기 관심, 공급과잉은 항공·화학 원가에 우호.",
+      "self_confidence": 4,
+      "round": 2
+    },
+    {
+      "id": "COL-2-07",
+      "title": "연준, 대형은행 추가 자본요건 2027년 말까지 2026년 수준 유지",
+      "summary": "연준 이사회 21일 발표: 최대·복합 은행 추가 자본요건을 최종 규칙 시행 시까지 2027.12.31까지 2026년 수준으로 유지. 이달 초 확정된 변경은 2028.1.1 발효.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "source": {
+        "name": "Federal Reserve",
+        "type": "공공"
+      },
+      "published_at": "2026-12-22T06:00:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "연준",
+        "자본요건",
+        "대형은행",
+        "G-SIB"
+      ],
+      "collector_opinion": "미 대형은행 규제 완화 지속 신호로 글로벌 금융 심리에 소폭 우호이나 국내 금융주 직접 영향은 제한적.",
+      "self_confidence": 7,
+      "round": 2
+    },
+    {
+      "id": "COL-2-08",
+      "title": "한은 노조, 지방이전 모순론 반박…23일 공공기관 이전 계획 발표 앞두고 논란 지속",
+      "summary": "연합뉴스 22일: 한은 노조가 '지역균형발전을 강조하고도 지방 이전은 반대한다'는 비판에 보고서 말꼬리 잡기라며 반박. 정부는 23일 제2차 공공기관 지방이전 계획 발표 예정(전일 수집 기준). 한은 본점 이전은 한국은행법 개정 필요.",
+      "url": "https://www.yna.co.kr/view/AKR20261222054000002",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T09:48:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "한국은행",
+        "지방이전",
+        "중앙銀 독립성",
+        "공공기관 이전"
+      ],
+      "collector_opinion": "23일 발표 전후 이전 후보 지역 건설·부동산 테마 변동성 확대, 중앙은행 독립성 논란은 금융 불확실성 요인.",
+      "self_confidence": 5,
+      "round": 2
+    },
+    {
+      "id": "COL-2-09",
+      "title": "증권가 \"올해 산타랠리, 코스피보다 코스닥 주목\"",
+      "summary": "연합뉴스 22일(종합): 유안타증권 등 증권가가 연말연초 산타랠리가 코스피보다 코스닥에서 나타날 가능성 제시. 구체 지수·수치는 원문 미확인.",
+      "url": "https://www.yna.co.kr/view/AKR20261222031451008",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T09:20:00+09:00",
+      "category": "수급",
+      "keywords": [
+        "산타랠리",
+        "코스닥",
+        "연말 증시",
+        "유안타증권"
+      ],
+      "collector_opinion": "코스닥 중소형 성장주(바이오·AI·로봇)에 단기 수급 기대, 단 증권사 전망일 뿐 단정 불가.",
+      "self_confidence": 4,
+      "round": 2
+    },
+    {
+      "id": "COL-2-10",
+      "title": "[부담당] 월가 AI주 강세론 재부상…모건스탠리·골드만·시타델 낙관",
+      "summary": "한국경제 22일(뉴욕발, 미국시간 21일 보고서 인용): 모건스탠리 윌슨 '미 증시 강세장 재진입, AI·반도체 주도'. 골드만 '3거래일 S&P500 5.9% 상승, 횡보 시 CTA 이번주 약 27.5억달러·향후 1개월 약 165억달러 미 주식 매수 가능, 점진적 연말 랠리 예상'. 시타델 '여름 이후 첫 AI 강세 전환, AI 인프라 선행 PER 18.3배 vs 평균 21.2배, 12월 기업 AI 지출 약 12% 증가 가능'. 신중론: 시타델은 AI 규제·빅테크 설비투자 지속성을 위험으로, RBC블루베이 벨은 빅테크 비중이 S&P500 시총 약 절반이고 밸류에이션이 닷컴버블 수준에 근접하다고 경고.",
+      "url": "https://www.hankyung.com/article/202612224026i",
+      "source": {
+        "name": "한국경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T01:11:00+09:00",
+      "category": "해외시장",
+      "keywords": [
+        "월가",
+        "AI",
+        "산타랠리",
+        "미 국채",
+        "CTA"
+      ],
+      "collector_opinion": "[부담당] AI·반도체 심리 개선은 국내 반도체·AI 인프라주에 우호적이나, 밸류에이션 부담·빅테크 투자 지속성 우려와 수출통제 이슈가 겹쳐 변동성 가능.",
+      "self_confidence": 6,
+      "round": 3
+    },
+    {
+      "id": "COL-2-11",
+      "title": "[부담당] 수은, LS전선 희토류 기반 부품 설비에 1,500억원 지원",
+      "summary": "연합뉴스 22일: 한국수출입은행이 공급망안정화기금으로 LS전선의 희토류 기반 부품 생산설비 구축에 1,500억원 지원. 한국경제는 21일 LS전선 美 희토류 영구자석 공장 내년 착공 보도.",
+      "url": "https://www.yna.co.kr/view/AKR20261222034200002",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T08:55:00+09:00",
+      "category": "산업",
+      "keywords": [
+        "희토류",
+        "공급망",
+        "LS전선",
+        "수출입은행"
+      ],
+      "collector_opinion": "[부담당] 희토류·영구자석 공급망 내재화 기대로 LS 계열·전선·희토류 테마 단기 부각 가능.",
+      "self_confidence": 6,
+      "round": 2
+    },
+    {
+      "id": "COL-2-12",
+      "title": "한은 금융시장 주요지표(12.21) 게시",
+      "summary": "한국은행이 21일자 금융시장 주요지표를 게시(원/달러 환율·금리·주가 등 수록). 이번 수집에서는 본문 수치를 확인하지 못함(확인 불가).",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ0ktSFlRczZaMDg2My1hMjVLZGNHMlgzS2tlOUVzNXZxOVNUamJTWVdXNDhjZUF2cmlnUEFBYzBCY2ZRUEVFUG9yNHZlQmhqTXk3TTE1d0xYZUF6VTlfbENQcE9sMWl6LUI0NzRGUkxhbTM4UUdQam1hdXduNWRDMkZIcEM?oc=5",
+      "source": {
+        "name": "한국은행",
+        "type": "공공"
+      },
+      "published_at": "2026-12-21T20:37:00+09:00",
+      "category": "거시",
+      "keywords": [
+        "환율",
+        "국고채 금리",
+        "금융시장지표"
+      ],
+      "collector_opinion": "수치 미확인으로 방향 판단 보류. 후속 라운드에서 환율·금리 확인 필요.",
+      "self_confidence": 2,
+      "round": 2
+    },
+    {
+      "id": "COL-2-13",
+      "title": "재경부, 한국은행 이전 법안은 정부 공공기관 이전계획과 연계해 검토 필요 의견",
+      "summary": "대한민국 정책브리핑(재경부 자료) 21일 23:02 게시: 재경부가 한국은행 이전 법안에 대해 정부의 공공기관 이전계획과 연계한 검토가 필요하다는 의견을 밝힘. 제목만 확인, 본문 세부 확인 불가. 정부는 23일 공공기관 이전계획 발표 예정.",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhZXBzVENhYmh6U0luaTEtZ0V0ZENNRUNJMTdBMVNyNFl2b3hCWHJoU2pUSTUzQjVLaUtzODUwWGZQNzFaaDc1SkRoUkg1RVhQU0VqYm1xbUtnZmVHVTVzRUFVRVNFZ2M?oc=5",
+      "source": {
+        "name": "대한민국 정책브리핑",
+        "type": "공공"
+      },
+      "published_at": "2026-12-21T23:02:54+09:00",
+      "category": "정책",
+      "keywords": [
+        "재경부",
+        "한국은행 이전",
+        "공공기관 이전",
+        "한국은행법"
+      ],
+      "collector_opinion": "한은 이전은 법 개정과 연계돼 단기 확정 가능성 낮음. 이전 후보지 건설·부동산 테마 변동성, 중앙은행 독립성 이슈는 금융 불확실성 요인.",
+      "self_confidence": 4,
+      "round": 2
+    },
+    {
+      "id": "COL-2-14",
+      "title": "공정위·금융위·국세청·금감원, 민생침해 불법행위 공동대응 MOU 체결",
+      "summary": "금융위원회 22일 08:45 게시: 공정위·금융위·국세청·금감원 4개 기관이 민생침해 불법행위(불법사금융 등) 공동대응 MOU 체결. 세부 조항·수치는 본문 미확인(제목 확인).",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOalR0VTRubklFdUdZcFFnTVV1aUg1LXE5dThPMnlZNTdpT1RCM2k1SGd4Q0hFcHl5VWRrSDRYaERTZDUwcC05UjlzbTdvT2RFQkxpbDRTX3FPZmkxZU9sRHZnWWc1cS1BNVZBVGJyY1NnUVBZM1J0aDBTRndYU0NjVU91M0Y0bEdLeEpNUUhB?oc=5",
+      "source": {
+        "name": "금융위원회",
+        "type": "공공"
+      },
+      "published_at": "2026-12-22T08:45:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "금융위원회",
+        "불법사금융",
+        "MOU",
+        "금감원"
+      ],
+      "collector_opinion": "서민금융·대부업 규율 강화 방향으로 저신용 대출 의존 업종엔 부담, 시중 은행·카드 영향 제한적. 방향성 약한 이벤트.",
+      "self_confidence": 4,
+      "round": 2
+    },
+    {
+      "id": "COL-2-15",
+      "title": "한은 2026.12.21 통화안정증권 경쟁입찰 실시 결과 공지",
+      "summary": "한국은행이 21일 통화안정증권 경쟁입찰 결과를 공지. 낙찰금리·금액은 라운드2 재확인에서도 본문 확인 불가(검색에 입찰 결과 수치 없음, 12월 경쟁입찰 계획 5.1조원만 확인). 수치 없는 게시 사실만 기록.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLWw1OVIyd0dvRHI5aWdFd1ZVRF9YbmNZdURFcTZ0MS1SV0ZPQ2NtUE1hcmt5UEtxZXd6ZDhJZzluLUhCQnNpQV9SU0NwbV9sOGdGTUFxOUp2V0RLUllGRlp2eTkxZEsxRDFnb3gyU3ZfRFhPMlpMUnVfNUk4eDZWMm9lMW5YRUhBN2Y5NW94VlgtVVNJaGh0Y0ZyRHREdTdLRXRRNFdndU9JSjVtME9FZ2ZtaGN4dkxhOEJ0aTJ3?oc=5",
+      "source": {
+        "name": "한국은행",
+        "type": "공공"
+      },
+      "published_at": "2026-12-21T11:17:51+09:00",
+      "category": "금리",
+      "keywords": [
+        "통화안정증권",
+        "한국은행",
+        "단기금리"
+      ],
+      "collector_opinion": "수치 미확인으로 방향 판단 불가, 시장 영향 판단에서 제외 권고. 단기금리 참고용 게시 사실만.",
+      "self_confidence": 2,
+      "round": 3
+    }
+  ]
+}

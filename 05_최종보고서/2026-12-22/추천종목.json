@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-22",
+  "published_at": "2026-12-22T10:24:20+09:00",
+  "top": [
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "market": "KOSPI",
+      "total": 76.46,
+      "verdict": "채택",
+      "scores": {
+        "impact": 7.0,
+        "biz_link": 9.0,
+        "recognition": 9.0,
+        "timing": 6.0,
+        "market": 5.0,
+        "risk": 9.5,
+        "trust": 7.64
+      },
+      "teams": [
+        "LNK-1"
+      ],
+      "theme_ids": [
+        "T02",
+        "T01"
+      ],
+      "item_ids": [
+        "COL-2-03",
+        "COL-3-08",
+        "COL-2-05",
+        "COL-3-02"
+      ],
+      "risks": [
+        "미 수출통제법(MATCH법) 中공장 장비반입 변수",
+        "트럼프 서명 여부 미정",
+        "미 10년물 5.01%"
+      ],
+      "invalidation": [
+        "트럼프 서명 및 동맹국 장비통제 확대로 中공장 가동 차질 확정 시"
+      ]
+    },
+    {
+      "ticker": "005930",
+      "name": "삼성전자",
+      "market": "KOSPI",
+      "total": 76.46,
+      "verdict": "채택",
+      "scores": {
+        "impact": 7.0,
+        "biz_link": 9.0,
+        "recognition": 9.0,
+        "timing": 6.0,
+        "market": 5.0,
+        "risk": 9.5,
+        "trust": 7.64
+      },
+      "teams": [
+        "LNK-1"
+      ],
+      "theme_ids": [
+        "T02",
+        "T01"
+      ],
+      "item_ids": [
+        "COL-2-03",
+        "COL-2-05",
+        "COL-3-02",
+        "COL-3-08"
+      ],
+      "risks": [
+        "미 수출통제 中공장 영향",
+        "HBM 비중 제한적",
+        "금리 부담"
+      ],
+      "invalidation": [
+        "통제법 서명 후 中공장 장비반입 불허 확정 시"
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "ticker": "329180",
+      "name": "HD현대중공업",
+      "market": "KOSPI",
+      "total": 74.6,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 7.0,
+        "biz_link": 9.0,
+        "recognition": 8.0,
+        "timing": 5,
+        "market": 6.0,
+        "risk": 9.5,
+        "trust": 7.4
+      },
+      "teams": [
+        "LNK-5"
+      ],
+      "theme_ids": [
+        "T05"
+      ],
+      "item_ids": [
+        "COL-1-011",
+        "COL-4-13",
+        "COL-6-008"
+      ],
+      "risks": [
+        "조기 인도는 매출 인식 기확정분 가능성",
+        "당일 이미 상승",
+        "조선 업황·환율"
+      ],
+      "invalidation": [
+        "인도 효과 부재 확인 또는 조선·방산 바스켓 동반 하락 전환"
+      ]
+    },
+    {
+      "ticker": "105560",
+      "name": "KB금융",
+      "market": "KOSPI",
+      "total": 74.52,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 8.0,
+        "recognition": 9.0,
+        "timing": 6.0,
+        "market": 6.0,
+        "risk": 9.5,
+        "trust": 7.68
+      },
+      "teams": [
+        "LNK-4"
+      ],
+      "theme_ids": [
+        "T09",
+        "T10",
+        "T04"
+      ],
+      "item_ids": [
+        "COL-2-09",
+        "COL-2-01",
+        "COL-2-14"
+      ],
+      "risks": [
+        "외국인 차익실현 시 금융주 동반 조정",
+        "한은 이전·정책금융 압박 등 규제 이슈",
+        "금리 5% 안팎 높은 미 10년물"
+      ],
+      "invalidation": [
+        "코스피 하락 전환 또는 주주환원 정책 후퇴 보도 시"
+      ]
+    },
+    {
+      "ticker": "086790",
+      "name": "하나금융지주",
+      "market": "KOSPI",
+      "total": 74.02,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 8.0,
+        "recognition": 8.0,
+        "timing": 7.0,
+        "market": 5.0,
+        "risk": 9.5,
+        "trust": 7.68
+      },
+      "teams": [
+        "LNK-4"
+      ],
+      "theme_ids": [
+        "T09",
+        "T10"
+      ],
+      "item_ids": [
+        "COL-2-09",
+        "COL-2-01",
+        "COL-2-14"
+      ],
+      "risks": [
+        "외국인 차익실현 시 금융주 동반 조정",
+        "한은 이전·정책금융 압박 등 규제 이슈"
+      ],
+      "invalidation": [
+        "코스피 하락 전환 또는 주주환원 정책 후퇴 시"
+      ]
+    },
+    {
+      "ticker": "055550",
+      "name": "신한지주",
+      "market": "KOSPI",
+      "total": 73.52,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 8.0,
+        "recognition": 8.0,
+        "timing": 6.0,
+        "market": 6.0,
+        "risk": 9.5,
+        "trust": 7.68
+      },
+      "teams": [
+        "LNK-4"
+      ],
+      "theme_ids": [
+        "T09",
+        "T10"
+      ],
+      "item_ids": [
+        "COL-2-09",
+        "COL-2-01",
+        "COL-2-14"
+      ],
+      "risks": [
+        "외국인 차익실현 시 금융주 동반 조정",
+        "한은 이전·정책금융 압박 등 규제 이슈"
+      ],
+      "invalidation": [
+        "코스피 하락 전환 또는 주주환원 정책 후퇴 시"
+      ]
+    },
+    {
+      "ticker": "034020",
+      "name": "두산에너빌리티",
+      "market": "KOSPI",
+      "total": 71.3,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 7.0,
+        "biz_link": 7.0,
+        "recognition": 8.0,
+        "timing": 5,
+        "market": 5.0,
+        "risk": 9.5,
+        "trust": 7.2
+      },
+      "teams": [
+        "LNK-2"
+      ],
+      "theme_ids": [
+        "T06"
+      ],
+      "item_ids": [
+        "COL-5-05",
+        "COL-4-05"
+      ],
+      "risks": [
+        "중기 재료로 단기 반영 제한",
+        "미 계약 수혜 기업 직접 특정 아님",
+        "종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%)"
+      ],
+      "invalidation": [
+        "AI 데이터센터 전력투자 축소 또는 원전 수주 지연"
+      ]
+    }
+  ],
+  "excluded_by_main": [],
+  "disclaimer": "본 자료는 공개 정보를 자동 분석한 투자 참고용 정보이며 투자 권유가 아닙니다. 매매 판단과 책임은 이용자 본인에게 있으며, 본 시스템은 매매를 실행하지 않습니다."
+}

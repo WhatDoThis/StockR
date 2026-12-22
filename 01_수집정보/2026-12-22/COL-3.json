@@ -1,0 +1,381 @@
+{
+ "meta": {
+  "agent": "col-breaking",
+  "team": "COL-3",
+  "date": "2026-12-22",
+  "round": 2
+ },
+ "items": [
+  {
+   "id": "COL-3-01",
+   "title": "美의회, 반도체 수출통제 패키지 통과(하원 331-0)…트럼프 서명 여부 미정",
+   "summary": "ABC뉴스(21일 18:18 보도)·US뉴스: 하원이 21일 수출통제현대화법(AI OVERWATCH·MATCH·Chip Security 법안 통합)을 331-0으로 가결, 상원은 20일 전원동의로 통과해 대통령에 송부. 제한칩(블랙웰)은 중국 내 기업 라이선스 불가, 대상칩(H200)은 의회 15일 사전통보 후 허가 가능. 백악관 서명 여부 미확인.",
+   "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+   "source": {
+    "name": "ABC News",
+    "type": "언론"
+   },
+   "published_at": "2026-12-21T18:18:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "수출통제",
+    "AI칩",
+    "하원",
+    "상원",
+    "대중제재",
+    "반도체"
+   ],
+   "collector_opinion": "중국 향 첨단칩 규제 법제화로 반도체·소부장 단기 불확실성(-). 의회 1차 자료(congress.gov·clerk.house.gov)는 조회 시 미반영/미확인, 법안번호 확인 불가. 서명·시행 시점 후속 확인 필요.",
+   "self_confidence": 6,
+   "round": 2
+  },
+  {
+   "id": "COL-3-02",
+   "title": "코스피, 美반도체 수출통제법 통과에 개장초 1%대 약세",
+   "summary": "코스피 22일 장초반 1%대 약세(개장 5261.63, -0.54%; 코스닥 759.56, +0.05%). 삼성전자·SK하이닉스 약세(특징주 보도). 장중 변동 중이라 종가 확인 불가.",
+   "url": "https://www.yna.co.kr/view/AKR20261222040651008",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-22T09:46:03+09:00",
+   "category": "속보",
+   "keywords": [
+    "코스피",
+    "반도체",
+    "수출통제",
+    "삼전닉스",
+    "개장"
+   ],
+   "collector_opinion": "대형 반도체주 중심 단기 약세(-). 낙폭 확대·회복 여부는 장 마감 확인 필요.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-3-03",
+   "title": "中매체 \"美 반도체 수출통제법은 종이호랑이…韓 자율성 지켜야\"",
+   "summary": "중국 매체가 미 의회 AI 반도체 수출통제 강화 방안에 실효성이 낮다고 반박하며 한국에 자율성 유지를 촉구(22일 09:37 보도). 중국 정부 공식 대응은 확인 불가.",
+   "url": "https://www.yna.co.kr/view/AKR20261222048000009",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-22T09:37:48+09:00",
+   "category": "속보",
+   "keywords": [
+    "중국",
+    "수출통제",
+    "반도체",
+    "자율성",
+    "한중"
+   ],
+   "collector_opinion": "중국 보복·맞대응 가능성은 불확실(±). 한국 반도체 기업 중국 사업 노출 업종 주시.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-3-04",
+   "title": "쿠웨이트 전역 공습경보…이란 \"미군 기지 공습\" 주장",
+   "summary": "이란이 미국의 영공 침범 대응으로 쿠웨이트 미군 기지를 공격했다고 주장, 쿠웨이트 전역 공습경보(22일 08:12~08:48 보도). 피해·미국 입장은 미확인, 이란 측 주장 단계로 정정 가능성 높음.",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jcU9xWGZnT1o1ekhiOFR6X1dfNWFacEdIUjVXb0x4QWJUeVRIR3M0LTdKUExyekhvQnB2TFVxNjRNWlRTTjFjZUEzSGttazRSeS00OEF3UUY3aGF1YlHSAWNBVV95cUxNWG9KRDV4NjZyNHVGQnJxeVNITzZOUkhhZ3lGMUZEQ2JoMXl2ZWp1d0dMdmMzaVJsYXZzTnNaNF9QbDBodTk4aGtwbVlndUdIYWJfVk1MRjdvZDdkTlo0LVp0NlE?oc=5",
+   "source": {
+    "name": "채널A",
+    "type": "언론"
+   },
+   "published_at": "2026-12-22T08:48:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "이란",
+    "쿠웨이트",
+    "미군기지",
+    "공습경보",
+    "중동"
+   ],
+   "collector_opinion": "중동 긴장 고조로 유가 상승·방산(+), 항공·정유 비용 부담(-). 이란 주장만으로 단정 곤란.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-3-05",
+   "title": "이란 혁명수비대 \"미국 해상봉쇄 곧 돌파\"…호르무즈 선박 공격 급증",
+   "summary": "이란 혁명수비대가 미국 해상봉쇄를 곧 돌파하겠다고 주장(22일 05:54). 호르무즈 선박 피격 급증으로 인도까지 가서 환적한다는 보도 포함. 건수·수치는 확인 불가.",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuRTFfc2pHT3NMMzR4Sk9ORVdiWUFnWUZJZUQzbXU4Wm1EVm0xYWh6eHhvRTdSUlZ5blZKclYyS2RoNFRabjQ3elU0aGxWNVRQdDRIOUM5bVh0cktVX0d5X29MeDlYTE0?oc=5",
+   "source": {
+    "name": "연합뉴스TV",
+    "type": "언론"
+   },
+   "published_at": "2026-12-22T05:54:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "호르무즈",
+    "이란",
+    "해상봉쇄",
+    "혁명수비대",
+    "해운",
+    "유가"
+   ],
+   "collector_opinion": "호르무즈 공급망 차질은 유가·운임 상방(+/-), 정유·해운·방산에 변동성 확대. [R2 확인] IRGC 호르무즈 선박 공격·통제 주장 흐름은 3~7월 보도(YTN·한경)로 확인되나, 12/22 '봉쇄 돌파' 발언은 독립 매체 교차 확인 실패. IRGC 일방 주장·미측 발표 엇갈림 가능, 단정 금지.",
+   "self_confidence": 3,
+   "round": 2
+  },
+  {
+   "id": "COL-3-06",
+   "title": "네타냐후 \"美 없이도 이란 공습 준비…아이젠코트 총리가 취소\"",
+   "summary": "네타냐후가 미국 없이도 이란 공습을 준비했으나 신임 아이젠코트 총리가 취소했다고 밝힘(22일 04:10). 이스라엘 총리실은 트럼프-아이젠코트 회담이 이란 핵 대응 중심이라고 발표(03:17).",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ISHE1OFBwTWtpT1VWcHZENkV6dHhnWEZ3aGlBeHNUVFhYZ3RnTTdwWUtVVGI2Q084bHRpVWg3OE9uazBjbzRCTXVnZGhGdDBlMm92dERzWDlBeVXSAWBBVV95cUxPdF9HQW0wMEhSVUQ5RWRuVXFPZDBVYnktOGNLWlp0c2M4SncxUHd2RDBtUkhuanNZRHhHVjNUZjhhU2JNWHVmOUdxVXFJaTdYYWRHdzJibVZHTWxWRklPOEg?oc=5",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-22T04:10:29+09:00",
+   "category": "속보",
+   "keywords": [
+    "이스라엘",
+    "이란",
+    "핵",
+    "공습",
+    "아이젠코트"
+   ],
+   "collector_opinion": "확전 일단 제동 신호이나 불확실성 지속(±). 방산·에너지 영향은 제한적 관망. [R2 확인] NYT 인용 Times of Israel·Ynet은 네타냐후가 공습 대비를 지시했고 아이젠코트가 동참을 거절했다고 전함. '아이젠코트가 취소' 표현은 확인 못 함(재해석 가능성). 군은 시급성 없다 판단(Ynet).",
+   "self_confidence": 4,
+   "round": 2
+  },
+  {
+   "id": "COL-3-07",
+   "title": "김정은 \"핵무력 강화노선 견지…일방적 현상변경 용납 안해\"",
+   "summary": "북한 노동당 전원회의(18~21일 개최)에서 김정은이 핵무력 강화 노선 불변 및 새 부대 신형무기체계 언급(22일 06:12~06:35). 대남·대미 입장은 공개되지 않음.",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZeUtCRzAwcE1JOEQwQy1TbzFuSi1ZbnZhcVlLSUtvS2QxTnBGMUJaSklBVEJ4TktqRFFHSWNYdDdRU2phdjBsNUJra3h0Rlhhc1gyQ3FtSjFSV1nSAWBBVV95cUxONWxBNG1xSlROdGotVERBZ3NMZkZrcFpMVVZEYUgzaDd0RHd4SDZJRm9XZ1diRlN4N1hJZFJnSjRlZlM3QWNEUGdvTWZscENyUEhZdU5wR3l2OXVhWjM0aFM?oc=5",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-22T06:12:13+09:00",
+   "category": "속보",
+   "keywords": [
+    "북한",
+    "김정은",
+    "전원회의",
+    "핵무력",
+    "신형무기"
+   ],
+   "collector_opinion": "지정학 리스크 재부각이나 과거 유사 발표 대비 신규성 낮음. 방산·남북경협 단기 영향 제한(±). [R2 확인] 12/15 김정식 담화(조선중앙통신 인용; 알자지라·fnnews)가 연말 전원회의서 핵 분야 추가 조치 예고. 12/21 회의 결과 원문은 확인 못 함.",
+   "self_confidence": 5,
+   "round": 2
+  },
+  {
+   "id": "COL-3-08",
+   "title": "12월 1~20일 수출 789억달러…올해 누적 1조1300억 달러",
+   "summary": "12월 1~20일 수출 789억달러, 올해 누적 1조1300억달러(22일 09:08 보도, 관세청 집계 추정). 품목별·증감률은 확인 불가.",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UQnhTVW5pTVZPQkJKbnBWbXVmMnRjTHc0QkIzaWJhcnlXSUdVbl90eFhRcWkxcEgyZTdMV3NKTG1UUFdYanUtQzc2dnZqVTUteDJYY0FpaDM5TW9jMkw1VWNTLVhPNW5ER2pv0gFwQVVfeXFMTWlRaFZ6cmFRQXBsOFlzdUdmYVNPVWdUaVFDeTI0ZWhzWG9xd0phWFRkckpLT091dGR3VDczWG9WRnJuc3k1bEdQZTFaZmJ0NUNDZzVNVE5oUVFjeVJoMlNlaXRPRUhGRjVpeGFRTXpYRw?oc=5",
+   "source": {
+    "name": "머니투데이",
+    "type": "언론"
+   },
+   "published_at": "2026-12-22T09:08:15+09:00",
+   "category": "거시",
+   "keywords": [
+    "수출",
+    "관세청",
+    "누적수출",
+    "12월",
+    "반도체"
+   ],
+   "collector_opinion": "수출 호조 지속 시사(+), 반도체·수출주 실적 기대 지지. 단 수출통제 변수 존재.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-3-09",
+   "title": "中車 지난달 유럽 점유율 14% 육박…사상 2번째",
+   "summary": "중국 브랜드 11월 유럽 시장 점유율 14% 육박, 사상 2번째. EU의 중국산 하이브리드차 수출 제한 시행을 앞둔 선수요로 보도(22일 09:53).",
+   "url": "https://www.yna.co.kr/view/AKR20261222055300089",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-22T09:53:45+09:00",
+   "category": "산업",
+   "keywords": [
+    "중국차",
+    "유럽",
+    "점유율",
+    "하이브리드",
+    "EU수출제한"
+   ],
+   "collector_opinion": "중국차의 유럽 잠식은 현대차·기아 유럽 경쟁 부담(-), EU 제한 시행 시 완화 가능(±).",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-3-10",
+   "title": "쿠슈너 \"우크라 안전보장 검토하려면 유럽·러 안보 합의 필요\"",
+   "summary": "미국이 우크라이나 전후 안전보장을 유럽·러시아의 새 안보질서 논의와 연계하겠다고 밝힘(22일 09:42). 합의 일정은 확인 불가. 크림대교 철도 운행 중단(03:11) 보도도 있음.",
+   "url": "https://www.yna.co.kr/view/AKR20261222045900009",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-22T09:42:56+09:00",
+   "category": "속보",
+   "keywords": [
+    "우크라이나",
+    "쿠슈너",
+    "안전보장",
+    "러시아",
+    "종전"
+   ],
+   "collector_opinion": "종전 협상 진전 여부는 불투명(±). 재건·방산 테마 단기 재료성 제한적.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-3-11",
+   "title": "김민석, 대학 총학 탄핵 규탄 집회 앞두고 \"학생들 원하는 방식으로 소통\"",
+   "summary": "[부담당] 대법원장 탄핵소추 규탄 학생총회 가결(연세대 찬성 2714표, 97.6%) 이어 총학 총궐기 예정. 김민석이 대화 의사 표명(22일 09:13~09:58). 경찰 대책회의 소집.",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fVG11YlptZnNVUFZqQVk2amNzNFhUcTJqOGIxMy0ydmJZNXVvc0lSTFJWUGFwTmV5enI2X2FJV0N5VEllemNUVldRY1l5bmVVMFd3VG1YcnptZw?oc=5",
+   "source": {
+    "name": "뉴스1",
+    "type": "언론"
+   },
+   "published_at": "2026-12-22T09:13:40+09:00",
+   "category": "정책",
+   "keywords": [
+    "탄핵",
+    "대학총학",
+    "김민석",
+    "총궐기",
+    "정국"
+   ],
+   "collector_opinion": "[부담당] 정국 불확실성 확대는 지수 변동성 요인(±), 개별 업종 직접 영향은 제한. [R2 확인] 고려대 학생총회 12/17~18 가결(찬성 98.4%, inews24·뉴닉), 연세대 12/22 0시 총회 소집 공고 확인. 연세대 2714표·김민석 발언은 독립 확인 실패(뉴스1 단독).",
+   "self_confidence": 5,
+   "round": 2
+  },
+  {
+   "id": "COL-3-12",
+   "title": "2026년 11월 생산자물가지수(잠정) 발표",
+   "summary": "[부담당] 한국은행이 22일 11월 생산자물가지수(잠정) 통계 보도자료를 게시. 지수 수치·증감률은 원문 미열람으로 확인 불가.",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcGlmZ3hyRzhEV1ZYSGItSXBxcnBsTG80UTl5LS1oOFh0LTNweGV3SktyRm16VG8ydGNyZE9sRndVV0RvemtlTi1FSjgzTk9QUzMyU25mZTMzNnJScDV4WlRxNTVnUFRhZ1U2Y0ZWZlJUb1h1dnhzQ0VWWFY3aVFxNXA1a29WYmZ3QmwyamduTHMtYW1ENF9yeHZfbGNGaERJUDd4WDM2SjJSblB0YTl5bVo1M2FXU1pqeEhtdENzT2pvZmJGb1FydGFLaWdJTlgwUGJGNg?oc=5",
+   "source": {
+    "name": "한국은행",
+    "type": "공공"
+   },
+   "published_at": "2026-12-22T07:10:20+09:00",
+   "category": "거시",
+   "keywords": [
+    "생산자물가",
+    "한국은행",
+    "11월",
+    "물가"
+   ],
+   "collector_opinion": "[부담당] 수치 확인 전이라 방향 판단 불가(±). 물가 안정 시 금리 부담 완화 기대.",
+   "self_confidence": 3,
+   "round": 1
+  },
+  {
+   "id": "COL-3-13",
+   "title": "공정위·금융위·국세청·금감원, 민생침해 불법행위 공동대응 MOU 체결",
+   "summary": "[부담당] 4개 기관이 민생침해 불법행위 공동대응 MOU를 체결(22일 08:45 게시). 세부 내용은 미열람.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOalR0VTRubklFdUdZcFFnTVV1aUg1LXE5dThPMnlZNTdpT1RCM2k1SGd4Q0hFcHl5VWRrSDRYaERTZDUwcC05UjlzbTdvT2RFQkxpbDRTX3FPZmkxZU9sRHZnWWc1cS1BNVZBVGJyY1NnUVBZM1J0aDBTRndYU0NjVU91M0Y0bEdLeEpNUUhB?oc=5",
+   "source": {
+    "name": "금융위원회",
+    "type": "공공"
+   },
+   "published_at": "2026-12-22T08:45:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "금융위",
+    "공정위",
+    "MOU",
+    "민생침해"
+   ],
+   "collector_opinion": "[부담당] 시장 영향 제한적(±), 금융·플랫폼 규제 관련 업종 참고.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-3-14",
+   "title": "정부, '원전·공항 드론 방패' 보도에 설명자료 배포",
+   "summary": "[부담당] 정책브리핑이 21일 19:54 서울경제 '원전·공항에 드론 방패' 단독보도 관련 보도설명자료 게시. 구체 내용·예산은 원문 미열람으로 확인 불가.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQME1IbHAtNHU3WktFVk5vLTBiZjBBYkROM2NpQmppQlVKYnpsX1NJU1Y4V0djbUliMTMyOWpXaWN3V0tGVXBwZWVjbE13UTJNZk9STG9tSHBvZkVWcTktU0VEeXRMOEdYQmgwelBrQUdtdjdnZnNvbm55R2FPUDdmdFdNNmVLSmhnQlRn?oc=5",
+   "source": {
+    "name": "대한민국 정책브리핑",
+    "type": "공공"
+   },
+   "published_at": "2026-12-21T19:54:44+09:00",
+   "category": "정책",
+   "keywords": [
+    "드론방패",
+    "원전",
+    "공항",
+    "방산",
+    "정책브리핑"
+   ],
+   "collector_opinion": "[부담당] 드론 방호체계 정책 관련 방산·드론·보안 업종 관심(+/±). 사업 규모 확인 전이라 단정 불가.",
+   "self_confidence": 4,
+   "round": 2
+  },
+  {
+   "id": "COL-3-15",
+   "title": "재경부, 한국은행 이전 법안 관련 보도설명 게시",
+   "summary": "[부담당] 재경부가 한국은행 이전 법안에 정부 공공기관 이전계획과 연계한 검토가 필요하다는 의견을 낸 바 있다고 설명(21일 18:11 게시). 세부 일정 확인 불가.",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcW1JdUprb2ZjRGxEdFhlSGI1V2hmcDBnTXJkdjVaZGFpbDdWMnN0VUwyRUZ3bTA2N25STF9TY2t2bHBtWEtjZl9IdTJXcF9idWNCNEZuMXgySVZhUkRUSDVsSTA0Vms0XzZpRFdfZm9NbnYzTzBSbjJwcjRQcHdMZnFVb1BwS0dRcHRUSk9lMA?oc=5",
+   "source": {
+    "name": "대한민국 정책브리핑",
+    "type": "공공"
+   },
+   "published_at": "2026-12-21T18:11:36+09:00",
+   "category": "정책",
+   "keywords": [
+    "한국은행",
+    "이전법안",
+    "재경부",
+    "공공기관"
+   ],
+   "collector_opinion": "[부담당] 정책 불확실성 이슈이나 업종 직접 영향 제한(±).",
+   "self_confidence": 5,
+   "round": 2
+  },
+  {
+   "id": "COL-3-16",
+   "title": "한국은행, 정책시계 고려한 인플레이션 안정화 경로 점검(제2026-39호)",
+   "summary": "[부담당] 한국은행이 21일 조사연구 자료 '정책시계를 고려한 인플레이션 안정화 경로 점검'(제2026-39호) 게시. 결론·수치는 원문 미열람으로 확인 불가.",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOdW1NRWdmMk54MTZMVjZmbHlUMXRYQnhaMDFKZDBkQWhKa0tYelZ4b2E2SzNZSEJOQ0VlMkNKNGVxWlVhMFJkNVgybkE1a0lKQWg5ZUxMTmFkd21iMHBFbTd6QWtVSmtaTW1BSmxPM0pTUTdHVHhJbkJaLWgxT216ejYzdklHMVMtM0N2UDV1TVlNTDFJR3M1Tkc1TE5JaEFCVnI5TEJfbDNJSjFQUGdZTUZVdnZEdlZfN2Q3OWMxaFpvSG1WTFJCbnA4emJBMHhMY3pWQ2pCUGUwUlcwRHAxZmFka2phaF93YkFrTjAtN1JRU28zWkV2UUZfRHlES1lUMnJCWFFsUXZRbFdFcVpUMkV1dktuT2tCb254aXJHelV6RFY3cEdXbU51eW0?oc=5",
+   "source": {
+    "name": "bok.or.kr",
+    "type": "공공"
+   },
+   "published_at": "2026-12-21T11:17:52+09:00",
+   "category": "거시",
+   "keywords": [
+    "한국은행",
+    "인플레이션",
+    "금리",
+    "물가"
+   ],
+   "collector_opinion": "[부담당] 물가·금리 경로 판단 자료로 금융·성장주 금리 민감도 참고(±). 내용 확인 전 방향 불가.",
+   "self_confidence": 3,
+   "round": 2
+  },
+  {
+   "id": "COL-3-17",
+   "title": "한국은행 금융시장 주요지표(12.21) 게시",
+   "summary": "[부담당] 한국은행이 21일 20:37 금융시장 주요지표(12.21) 게시. 금리·환율 수치는 원문 미열람으로 확인 불가.",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ0ktSFlRczZaMDg2My1hMjVLZGNHMlgzS2tlOUVzNXZxOVNUamJTWVdXNDhjZUF2cmlnUEFBYzBCY2ZRUEVFUG9yNHZlQmhqTXk3TTE1d0xYZUF6VTlfbENQcE9sMWl6LUI0NzRGUkxhbTM4UUdQam1hdXduNWRDMkZIcEM?oc=5",
+   "source": {
+    "name": "bok.or.kr",
+    "type": "공공"
+   },
+   "published_at": "2026-12-21T20:37:45+09:00",
+   "category": "거시",
+   "keywords": [
+    "금융시장지표",
+    "환율",
+    "금리",
+    "한국은행"
+   ],
+   "collector_opinion": "[부담당] 환율·금리 종가 기준 자료로 22일 시장 해석 참고(±).",
+   "self_confidence": 3,
+   "round": 2
+  }
+ ]
+}

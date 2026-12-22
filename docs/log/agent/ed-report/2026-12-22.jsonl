@@ -1,0 +1,4 @@
+{"ts": "2026-12-22T10:19:14+09:00", "date": "2026-12-22", "run_id": "2026-12-22", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "start", "msg": "보고서 작성 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-22T10:20:03+09:00", "date": "2026-12-22", "run_id": "2026-12-22", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "done", "msg": "추천보고서 작성 완료", "metrics": {"top": 2, "watch": 5, "links": 16}, "refs": []}
+{"ts": "2026-12-22T10:22:04+09:00", "date": "2026-12-22", "run_id": "2026-12-22", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "start", "msg": "보고서 시정 시작 round 2", "metrics": {}, "refs": []}
+{"ts": "2026-12-22T10:22:15+09:00", "date": "2026-12-22", "run_id": "2026-12-22", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "done", "msg": "G5 시정 완료", "metrics": {"top": 2, "watch": 5, "links": 0}, "refs": []}

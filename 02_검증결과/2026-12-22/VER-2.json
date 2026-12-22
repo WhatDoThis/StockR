@@ -1,0 +1,1656 @@
+{
+ "meta": {
+  "agent": "ver-crosscheck",
+  "team": "VER-2",
+  "date": "2026-12-22",
+  "round": 2
+ },
+ "verdicts": [
+  {
+   "item_id": "COL-1-001",
+   "score": 72,
+   "reasons": [
+    "재경부 정책브리핑 보도설명 동일 원문 3개 항목(COL-1-001·COL-2-13·COL-3-15, 게시시각 23:02 vs 18:11 표기 불일치), 독립 출처는 정부 1곳. 한은 갈등 보도(COL-1-002·003·004, COL-2-08)가 맥락 보완"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "정책브리핑 게시 시각(18:11 vs 23:02) 원문 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-002",
+   "score": 70,
+   "reasons": [
+    "한은 지방이전 갈등: 뉴스투데이·hdnews·세계일보·연합(한은 노조) 등 복수 매체가 대립 구도를 일치 보도, 다만 제목/스니펫 기준이고 본문 미확인",
+    "대응 항목 COL-1-001·COL-2-13"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-003",
+   "score": 70,
+   "reasons": [
+    "한은 지방이전 갈등: 뉴스투데이·hdnews·세계일보·연합(한은 노조) 등 복수 매체가 대립 구도를 일치 보도, 다만 제목/스니펫 기준이고 본문 미확인",
+    "대응 항목 COL-1-001·COL-2-13"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-004",
+   "score": 70,
+   "reasons": [
+    "한은 지방이전 갈등: 뉴스투데이·hdnews·세계일보·연합(한은 노조) 등 복수 매체가 대립 구도를 일치 보도, 다만 제목/스니펫 기준이고 본문 미확인",
+    "대응 항목 COL-1-001·COL-2-13"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-005",
+   "score": 74,
+   "reasons": [
+    "23일 제2차 공공기관 이전 발표 예정: 부산일보·전북의소리·정부 설명자료(COL-1-001)가 일치"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-006",
+   "score": 74,
+   "reasons": [
+    "23일 제2차 공공기관 이전 발표 예정: 부산일보·전북의소리·정부 설명자료(COL-1-001)가 일치"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-007",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-008",
+   "score": 62,
+   "reasons": [
+    "지지율 20%대 첫 하락: 경향신문 외 '등' 보도, 정확한 수치 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "한국갤럽/리얼미터 원 조사 수치 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-009",
+   "score": 70,
+   "reasons": [
+    "청와대 보도 부인: 연합과 MBC 전언 상충 구도 확인(사실 부인 vs 시정 요구 전언)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-010",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-011",
+   "score": 70,
+   "reasons": [
+    "다산정약용함 조기 인도: 연합 보도 1곳(두 항목 동일 통신사), 인도 일정 구체 수치 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-012",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-013",
+   "score": 68,
+   "reasons": [
+    "정책브리핑 보도설명 단독(동일 출처 2항목), 서울경제 원 보도와 내용 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "서울경제 원 기사와 설명자료 본문 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-014",
+   "score": 70,
+   "reasons": [
+    "공공기관 1차 출처 단독, 독립 교차 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-015",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-016",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-017",
+   "score": 70,
+   "reasons": [
+    "공공기관 1차 출처 단독, 독립 교차 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-018",
+   "score": 70,
+   "reasons": [
+    "공공기관 1차 출처 단독, 독립 교차 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-019",
+   "score": 70,
+   "reasons": [
+    "공공기관 1차 출처 단독, 독립 교차 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-01",
+   "score": 76,
+   "reasons": [
+    "한은 11월 PPI 잠정 22일 발표: 한은 원문 게시와 연합 보도 2곳 확인. 하락폭 등 수치 없음(COL-3-12 동일 사건)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-02",
+   "score": 72,
+   "reasons": [
+    "한은 이슈노트 제2026-39호: 한은 게시 1곳(두 항목 동일 출처), 본문 확인 불가"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-03",
+   "score": 80,
+   "reasons": [
+    "12월 1~20일 수출 789억달러: 한경·머니투데이(COL-3-08) 2곳 일치(누적 1조1300억 일치). 11월 1~20일 774억달러는 웹에서 확인되어 비교 기준 정합, 12월 1~10일 377억달러도 웹 확인으로 추세 부합. 웹에서 789억 직접 확인은 못함",
+    "83.5%·반도체 393억달러(+237.3%)는 한경 단독"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-04",
+   "score": 68,
+   "reasons": [
+    "미 의회 반도체 수출통제법 통과(대응 항목 COL-2-04·COL-2-05·COL-3-01·COL-3-02·COL-3-03·COL-4-01·COL-5-02·COL-5-03·COL-5-14): 한경(상원 20일 만장일치)·ABC(하원 331-0 21일)·연합(가결 보도)·글로벌E·중국매체·Trading Economics가 통과 취지는 일치하나 통과 주체/시점이 상원 단독 vs 하원 포함으로 엇갈림. 웹검색(2회)에서 본회의 통과 기록 미확인, 4월 위원회 단계 자료만 확인. 법안명 수출통제현대화법도 검색 불가",
+    "MATCH 세부조항(90일/150일, 장비사 노출)은 한경 단독"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "의회 공식 출처(congress.gov, Senate/House 표결 기록) 또는 로이터·AP 원문으로 통과 단계(상원 20일/하원 21일)와 대통령 서명 여부 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-05",
+   "score": 72,
+   "reasons": [
+    "미 의회 반도체 수출통제법 통과(대응 항목 COL-2-04·COL-2-05·COL-3-01·COL-3-02·COL-3-03·COL-4-01·COL-5-02·COL-5-03·COL-5-14): 코스피 약세 자체는 연합 시장 보도로 확인되나 원인 법안의 통과 근거가 2차 보도 의존. COL-3-02 본문 장초반 1%대 약세 vs 같은 항목 개장가 -0.54% 표기로 수치 내부 불일치(장중 변동 가능). 연합 3개 항목은 동일 통신사라 독립 1곳"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-06",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-07",
+   "score": 70,
+   "reasons": [
+    "공공기관 1차 출처 단독, 독립 교차 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-08",
+   "score": 70,
+   "reasons": [
+    "한은 지방이전 갈등: 뉴스투데이·hdnews·세계일보·연합(한은 노조) 등 복수 매체가 대립 구도를 일치 보도, 다만 제목/스니펫 기준이고 본문 미확인",
+    "대응 항목 COL-1-001·COL-2-13"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-09",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-10",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-11",
+   "score": 74,
+   "reasons": [
+    "수은 LS전선 1,500억원: 연합 + 한경 LS전선 희토류 영구자석 관련 언급 2곳, 금액은 연합 단독"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-12",
+   "score": 70,
+   "reasons": [
+    "한은 금융시장 주요지표 12.21 게시 동일 출처 2항목, 수치 미확인(본문 확인 불가)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-13",
+   "score": 72,
+   "reasons": [
+    "재경부 정책브리핑 보도설명 동일 원문 3개 항목(COL-1-001·COL-2-13·COL-3-15, 게시시각 23:02 vs 18:11 표기 불일치), 독립 출처는 정부 1곳. 한은 갈등 보도(COL-1-002·003·004, COL-2-08)가 맥락 보완"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "정책브리핑 게시 시각(18:11 vs 23:02) 원문 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-14",
+   "score": 85,
+   "reasons": [
+    "4개 기관 MOU: 금융위 원문 + 연합 보도(COL-6-010) 일치, 동일 사건 COL-2-14·COL-3-13·COL-6-010 동일 판정"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-15",
+   "score": 66,
+   "reasons": [
+    "한은 통안증권 입찰 결과 게시 1곳, 수치 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "입찰 결과 수치(낙찰금리·금액) 본문 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-01",
+   "score": 70,
+   "reasons": [
+    "미 의회 반도체 수출통제법 통과(대응 항목 COL-2-04·COL-2-05·COL-3-01·COL-3-02·COL-3-03·COL-4-01·COL-5-02·COL-5-03·COL-5-14): 하원 331-0, 상원 20일 전원동의 주장은 ABC 단일 원출처, 한경 상원 20일과는 일치하나 다른 매체는 '의회 가결'로만 표기. 웹검색 미확인. 서명 여부 미확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-02",
+   "score": 72,
+   "reasons": [
+    "미 의회 반도체 수출통제법 통과(대응 항목 COL-2-04·COL-2-05·COL-3-01·COL-3-02·COL-3-03·COL-4-01·COL-5-02·COL-5-03·COL-5-14): 코스피 약세 자체는 연합 시장 보도로 확인되나 원인 법안의 통과 근거가 2차 보도 의존. COL-3-02 본문 장초반 1%대 약세 vs 같은 항목 개장가 -0.54% 표기로 수치 내부 불일치(장중 변동 가능). 연합 3개 항목은 동일 통신사라 독립 1곳"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-03",
+   "score": 66,
+   "reasons": [
+    "미 의회 반도체 수출통제법 통과(대응 항목 COL-2-04·COL-2-05·COL-3-01·COL-3-02·COL-3-03·COL-4-01·COL-5-02·COL-5-03·COL-5-14): 중국 매체·연합 인용 중심, 법안 통과 1차 근거 없음(COL-5-03은 '트럼프 서명만 남아'로 COL-3-01 '서명 여부 미정'과 표현 차이)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "의회 공식 출처(congress.gov, Senate/House 표결 기록) 또는 로이터·AP 원문으로 통과 단계(상원 20일/하원 21일)와 대통령 서명 여부 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-04",
+   "score": 76,
+   "reasons": [
+    "이란 쿠웨이트 기지 공격 주장: 채널A·한경 2곳 일치하나 이란 일방 주장, 피해·미국 입장 미확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-05",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-06",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-07",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-08",
+   "score": 77,
+   "reasons": [
+    "789억달러·누적 1조1300억달러는 COL-2-03(한경)과 일치(독립 2곳). 품목·증감률 없음, 웹 직접 확인 실패"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-09",
+   "score": 66,
+   "reasons": [
+    "중국차 유럽 점유율 14%: 연합 단독(두 항목), 원 통계(JATO/ACEA) 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "JATO·ACEA 등 원 통계 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-10",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-11",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-12",
+   "score": 76,
+   "reasons": [
+    "한은 11월 PPI 잠정 22일 발표: 한은 원문 게시와 연합 보도 2곳 확인. 하락폭 등 수치 없음(COL-3-12 동일 사건)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-13",
+   "score": 85,
+   "reasons": [
+    "4개 기관 MOU: 금융위 원문 + 연합 보도(COL-6-010) 일치, 동일 사건 COL-2-14·COL-3-13·COL-6-010 동일 판정"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-14",
+   "score": 68,
+   "reasons": [
+    "정책브리핑 보도설명 단독(동일 출처 2항목), 서울경제 원 보도와 내용 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "서울경제 원 기사와 설명자료 본문 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-15",
+   "score": 72,
+   "reasons": [
+    "재경부 정책브리핑 보도설명 동일 원문 3개 항목(COL-1-001·COL-2-13·COL-3-15, 게시시각 23:02 vs 18:11 표기 불일치), 독립 출처는 정부 1곳. 한은 갈등 보도(COL-1-002·003·004, COL-2-08)가 맥락 보완"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "정책브리핑 게시 시각(18:11 vs 23:02) 원문 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-16",
+   "score": 72,
+   "reasons": [
+    "한은 이슈노트 제2026-39호: 한은 게시 1곳(두 항목 동일 출처), 본문 확인 불가"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-17",
+   "score": 70,
+   "reasons": [
+    "한은 금융시장 주요지표 12.21 게시 동일 출처 2항목, 수치 미확인(본문 확인 불가)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-01",
+   "score": 72,
+   "reasons": [
+    "미 의회 반도체 수출통제법 통과(대응 항목 COL-2-04·COL-2-05·COL-3-01·COL-3-02·COL-3-03·COL-4-01·COL-5-02·COL-5-03·COL-5-14): 코스피 약세 자체는 연합 시장 보도로 확인되나 원인 법안의 통과 근거가 2차 보도 의존. COL-3-02 본문 장초반 1%대 약세 vs 같은 항목 개장가 -0.54% 표기로 수치 내부 불일치(장중 변동 가능). 연합 3개 항목은 동일 통신사라 독립 1곳"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-02",
+   "score": 74,
+   "reasons": [
+    "수은 LS전선 1,500억원: 연합 + 한경 LS전선 희토류 영구자석 관련 언급 2곳, 금액은 연합 단독"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-03",
+   "score": 55,
+   "reasons": [
+    "리벨리온 12-15 행사 기반 12-21 한경 단독, 사건 시점 오래됨"
+   ],
+   "flags": [
+    "outdated",
+    "single_source"
+   ],
+   "request": "독립 출처 1곳 이상 추가 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-05",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-06",
+   "score": 62,
+   "reasons": [
+    "GS건설 필리핀 라구나: 연합 5,719억원(JV 총액 추정) vs 파이낸스투데이 3,145억원(GS 지분)으로 5,719x55%=3,145 로 산술 정합. 그러나 웹(토요경제 11/23)은 낙찰 입찰금액 JV 약 6,345억원, GS 지분 55% 약 3,490억원으로 보도해 금액이 불일치, 계약 확정 시점도 다름(11/20 낙찰 vs 12/21 계약)",
+    "공시 원문 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "GS건설 12/21 공시 원문(DART)에서 계약금액·지분율·환율 기준과 JV 총액 확인, 낙찰(11월)과 본계약(12월) 구분 명시",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-07",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-08",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-09",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-10",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-11",
+   "score": 62,
+   "reasons": [
+    "해외 단일 출처, 교차 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "복수 출처 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-13",
+   "score": 70,
+   "reasons": [
+    "다산정약용함 조기 인도: 연합 보도 1곳(두 항목 동일 통신사), 인도 일정 구체 수치 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-15",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-16",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-17",
+   "score": 72,
+   "reasons": [
+    "산업통상부 보도자료 1차 출처 단독(정부 원문이므로 사실성 높음), 독립 2차 매체 교차 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-18",
+   "score": 72,
+   "reasons": [
+    "산업통상부 보도자료 1차 출처 단독(정부 원문이므로 사실성 높음), 독립 2차 매체 교차 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-19",
+   "score": 72,
+   "reasons": [
+    "산업통상부 보도자료 1차 출처 단독(정부 원문이므로 사실성 높음), 독립 2차 매체 교차 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-20",
+   "score": 72,
+   "reasons": [
+    "산업통상부 보도자료 1차 출처 단독(정부 원문이므로 사실성 높음), 독립 2차 매체 교차 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-21",
+   "score": 72,
+   "reasons": [
+    "산업통상부 보도자료 1차 출처 단독(정부 원문이므로 사실성 높음), 독립 2차 매체 교차 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-22",
+   "score": 72,
+   "reasons": [
+    "산업통상부 보도자료 1차 출처 단독(정부 원문이므로 사실성 높음), 독립 2차 매체 교차 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-01",
+   "score": 92,
+   "reasons": [
+    "미 3대 지수 4거래일 연속 상승: 연합·로이터·마켓워치 3곳 일치(다우 +220p vs +225p 근소 차)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-02",
+   "score": 70,
+   "reasons": [
+    "미 의회 반도체 수출통제법 통과(대응 항목 COL-2-04·COL-2-05·COL-3-01·COL-3-02·COL-3-03·COL-4-01·COL-5-02·COL-5-03·COL-5-14): 글로벌E·Trading Economics가 반도체 약세/SMIC 하락 수치 제시, 단 COL-5-14는 '상원 승인'으로 COL-3-01(상원 20일, 하원 21일)과 시점 차이. SOX -0.67%는 COL-5-01 계열과 정합"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-03",
+   "score": 66,
+   "reasons": [
+    "미 의회 반도체 수출통제법 통과(대응 항목 COL-2-04·COL-2-05·COL-3-01·COL-3-02·COL-3-03·COL-4-01·COL-5-02·COL-5-03·COL-5-14): 중국 매체·연합 인용 중심, 법안 통과 1차 근거 없음(COL-5-03은 '트럼프 서명만 남아'로 COL-3-01 '서명 여부 미정'과 표현 차이)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "의회 공식 출처(congress.gov, Senate/House 표결 기록) 또는 로이터·AP 원문으로 통과 단계(상원 20일/하원 21일)와 대통령 서명 여부 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-04",
+   "score": 50,
+   "reasons": [
+    "앤트로픽 나스닥100 편입 하락: published_at 12-11인데 내용은 12/21 사건으로 날짜 불일치, 단일 출처(Finviz 전재)"
+   ],
+   "flags": [
+    "single_source",
+    "outdated"
+   ],
+   "request": "발행 시각 정정 및 Nasdaq 원 발표·복수 매체로 12/21 사건 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-05",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-06",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-07",
+   "score": 76,
+   "reasons": [
+    "이란 쿠웨이트 기지 공격 주장: 채널A·한경 2곳 일치하나 이란 일방 주장, 피해·미국 입장 미확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-08",
+   "score": 55,
+   "reasons": [
+    "미 10년물 5.01%·1월 인상확률 85%: 아시아경제·블록미디어 인용 단독, 수치 이례적"
+   ],
+   "flags": [
+    "single_source",
+    "rumor"
+   ],
+   "request": "미 재무부/CME FedWatch 원 자료 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-09",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-10",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-11",
+   "score": 66,
+   "reasons": [
+    "중국차 유럽 점유율 14%: 연합 단독(두 항목), 원 통계(JATO/ACEA) 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "JATO·ACEA 등 원 통계 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-12",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-13",
+   "score": 62,
+   "reasons": [
+    "해외 단일 출처, 교차 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "복수 출처 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-14",
+   "score": 70,
+   "reasons": [
+    "미 의회 반도체 수출통제법 통과(대응 항목 COL-2-04·COL-2-05·COL-3-01·COL-3-02·COL-3-03·COL-4-01·COL-5-02·COL-5-03·COL-5-14): 글로벌E·Trading Economics가 반도체 약세/SMIC 하락 수치 제시, 단 COL-5-14는 '상원 승인'으로 COL-3-01(상원 20일, 하원 21일)과 시점 차이. SOX -0.67%는 COL-5-01 계열과 정합"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-15",
+   "score": 70,
+   "reasons": [
+    "공공기관 1차 출처 단독, 독립 교차 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-16",
+   "score": 62,
+   "reasons": [
+    "해외 단일 출처, 교차 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "복수 출처 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-17",
+   "score": 92,
+   "reasons": [
+    "미 3대 지수 4거래일 연속 상승: 연합·로이터·마켓워치 3곳 일치(다우 +220p vs +225p 근소 차)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-18",
+   "score": 92,
+   "reasons": [
+    "미 3대 지수 4거래일 연속 상승: 연합·로이터·마켓워치 3곳 일치(다우 +220p vs +225p 근소 차)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-001",
+   "score": 55,
+   "reasons": [
+    "현대모비스 12/18 공시: 수집 기간(12/21~) 이전 사건, 단일 매체"
+   ],
+   "flags": [
+    "outdated",
+    "single_source"
+   ],
+   "request": "12/22 시점 후속(주가 반응·소각 확정) 근거 보강, DART 공시 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-002",
+   "score": 80,
+   "reasons": [
+    "비트맥스 BTC 매각·유증: 한경·데이터투자(COL-6-011) 공시 요약 일치"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-003",
+   "score": 90,
+   "reasons": [
+    "한화에어로 천호 8,611억 공급계약: 공시와 5개 이상 매체 일치"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-004",
+   "score": 66,
+   "reasons": [
+    "GS건설 3,145억원: 파이낸스투데이 단독, COL-4-06 5,719억(JV 55% 환산)과 정합하나 웹 낙찰 보도의 GS 지분 3,490억과 불일치. 공시 원문 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "DART 공시 원문으로 계약금액 3,145억6,288만원과 지분율 확인, 11월 낙찰 보도(3,490억)와 차이 설명",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-005",
+   "score": 62,
+   "reasons": [
+    "대우건설·현대건설 12/18 공시 후 21일 주가: 한경 단독, 공시일 이전"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "DART 공시 원문 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-006",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-007",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-008",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-009",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-010",
+   "score": 85,
+   "reasons": [
+    "4개 기관 MOU: 금융위 원문 + 연합 보도(COL-6-010) 일치, 동일 사건 COL-2-14·COL-3-13·COL-6-010 동일 판정"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-011",
+   "score": 68,
+   "reasons": [
+    "개장 전 공시 요약 제목 기준, COL-6-002 일부 교차"
+   ],
+   "flags": [],
+   "request": "독립 출처 1곳 이상 추가 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-012",
+   "score": 56,
+   "reasons": [
+    "SK하이닉스 무기한 선물 98조원: 연합 단독, 수치 이례적, 원 표 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "거래소 원 데이터 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-013",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-014",
+   "score": 60,
+   "reasons": [
+    "현대차 15.05% 급등 등: 한경 단독이나 코스피 급등(COL-6-016)과 방향 정합, 수치 이례적"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "KRX 종가 자료로 등락률 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-015",
+   "score": 70,
+   "reasons": [
+    "공공기관 1차 출처 단독, 독립 교차 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-016",
+   "score": 86,
+   "reasons": [
+    "코스피 12/21 2.72% 상승 5,290.34, 기관 순매수 1.3조: 뉴스센터코리아·뉴스핌·제민일보 등 일치(기관 금액 1조3,010억 vs 1조2,962억 근소 차)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-017",
+   "score": 86,
+   "reasons": [
+    "코스피 12/21 2.72% 상승 5,290.34, 기관 순매수 1.3조: 뉴스센터코리아·뉴스핌·제민일보 등 일치(기관 금액 1조3,010억 vs 1조2,962억 근소 차)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-018",
+   "score": 70,
+   "reasons": [
+    "공공기관 1차 출처 단독, 독립 교차 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-019",
+   "score": 70,
+   "reasons": [
+    "공공기관 1차 출처 단독, 독립 교차 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-020",
+   "score": 60,
+   "reasons": [
+    "단일 매체 보도, 독립 교차 출처 미확인(제목·스니펫 기준 포함)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 또는 독립 매체·공시로 교차 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-002",
+   "score": 72,
+   "reasons": [
+    "한은 갈등: MTN·SBS Biz·연합 등 복수 매체 일치, 정부 1차 원문 미확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-1-003",
+   "score": 55,
+   "reasons": [
+    "제목 기준 단일 보도, 독립 매체·원문 교차 실패"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-1-004",
+   "score": 55,
+   "reasons": [
+    "세계일보 단일 보도, 정부 원문 실패, 검토 단계"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-1-005",
+   "score": 76,
+   "reasons": [
+    "23일 10시 발표: SBS Biz·부산일보·국토부 공지 일치, 명단 미확정"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-1-006",
+   "score": 76,
+   "reasons": [
+    "23일 발표: SBS Biz·전북의소리·국토부 공지 일치"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-1-008",
+   "score": 55,
+   "reasons": [
+    "'첫 20%대' 제목이 갤럽·리얼미터 기준과 불일치(갤럽 31%), 한길·조원씨앤아이에서만 20%대"
+   ],
+   "flags": [
+    "single_source",
+    "contradicted"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-1-015",
+   "score": 50,
+   "reasons": [
+    "시사캐스트 단일, 금융위 2027 원문 없음, 수치 확인 불가"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-1-016",
+   "score": 50,
+   "reasons": [
+    "센트럴경제 단일, 4%대는 KDI 3.9% 등 기관 전망 상회, 공식 수치 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-10",
+   "score": 65,
+   "reasons": [
+    "한경 단일 출처 인용(MS·골드만·시타델), 독립 원문 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-15",
+   "score": 40,
+   "reasons": [
+    "입찰 낙찰금리·금액 미확인, 게시 사실만 있어 교차 불가. 제외 권고"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-3-05",
+   "score": 55,
+   "reasons": [
+    "단일 보도, 건수 불명"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-3-06",
+   "score": 60,
+   "reasons": [
+    "네타냐후 발언은 단일, 총리실 회담 발표만 일부 부합"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-3-07",
+   "score": 66,
+   "reasons": [
+    "전원회의 개최·김정은 발언 보도, 대남 입장 비공개, 2곳 미만 확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-3-11",
+   "score": 60,
+   "reasons": [
+    "연세대 표결 등 단일 보도 중심, 독립 교차 미흡"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-03",
+   "score": 55,
+   "reasons": [
+    "리벨리온 행사 12/15, 삼성 투자 3,000억/2억달러 불일치·미확정"
+   ],
+   "flags": [
+    "outdated",
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-06",
+   "score": 48,
+   "reasons": [
+    "금액 5,719/6,345/3,145/3,490억 불일치, 11월 낙찰로 12/22 신규성 낮음. 대응 COL-6-004"
+   ],
+   "flags": [
+    "contradicted",
+    "outdated"
+   ],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-10",
+   "score": 68,
+   "reasons": [
+    "22조 데일리팜, 머투 21조 등 추세 일치, 집계 기준 상이"
+   ],
+   "flags": [],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-11",
+   "score": 55,
+   "reasons": [
+    "X에너지·비스트라 별건 혼재 가능, 12/22 반응 수치 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-15",
+   "score": 66,
+   "reasons": [
+    "공시상 4,500원, 5,500원 맞대응은 단일 출처, 결과 공시 대기"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-16",
+   "score": 50,
+   "reasons": [
+    "5월 옵션 구조 계약, 12/21 본계약 금액·공시 미확인"
+   ],
+   "flags": [
+    "single_source",
+    "outdated"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-02",
+   "score": 60,
+   "reasons": [
+    "상원 통과·하원 승인 필요로 정정, COL-5-03 '가결·서명만 남음'과 절차 단계 불일치(하원 21일 331-0은 COL-3-01)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-04",
+   "score": 50,
+   "reasons": [
+    "나스닥 편입은 확인, '12% 급락' 연합 단독 교차 실패"
+   ],
+   "flags": [
+    "single_source",
+    "outdated"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-08",
+   "score": 52,
+   "reasons": [
+    "10년물 5.01% 2차 보도, 85% 확률은 CME 원자료 확인 실패"
+   ],
+   "flags": [
+    "single_source",
+    "rumor"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-12",
+   "score": 52,
+   "reasons": [
+    "한경 단일, 12월 독립 출처 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-13",
+   "score": 78,
+   "reasons": [
+    "닛케이 61,439~61,452 복수 출처 일치, 종목 등락률 일치"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-001",
+   "score": 70,
+   "reasons": [
+    "12/18 결의·1.6조·2027 소각 복수 보도 일치, 소각 시점 보도별 상이, 12/22 후속 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-003",
+   "score": 84,
+   "reasons": [
+    "5곳 8,611~8,612억 일치, DART 원문 미접속"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-004",
+   "score": 52,
+   "reasons": [
+    "3,145억 vs 3,489·3,490억 불일치, 11월 낙찰로 신규성 낮음. 대응 COL-4-06"
+   ],
+   "flags": [
+    "contradicted",
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-005",
+   "score": 74,
+   "reasons": [
+    "12/18 공시 금액 복수 보도 일치, 건설주 반응 2곳"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-006",
+   "score": 62,
+   "reasons": [
+    "금감원장 발언 단일 보도, 세제 수치는 현행 기준"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-007",
+   "score": 62,
+   "reasons": [
+    "한경 단일 중심, 시행령 미정"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-009",
+   "score": 64,
+   "reasons": [
+    "영구채 수치 단일 집계, 독립 교차 미흡"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-011",
+   "score": 66,
+   "reasons": [
+    "개장 전 공시 요약, 비트맥스는 COL-6-002와 일치, JW중외 제목만"
+   ],
+   "flags": [],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-012",
+   "score": 56,
+   "reasons": [
+    "연합 단일, 수급 수치 확인 불가"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-013",
+   "score": 66,
+   "reasons": [
+    "종가 2.98%·6.5GW 223억달러 단일, 4연속 상승 일부 확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-014",
+   "score": 76,
+   "reasons": [
+    "현대차 15.05% 등 상승률·CES 계기 복수 매체 일치"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-020",
+   "score": 60,
+   "reasons": [
+    "폴리뉴스 단일, 계약기간 확인 불가"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "독립 출처·원문 추가 확인",
+   "round": 2
+  }
+ ]
+}

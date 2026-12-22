@@ -1,0 +1,407 @@
+{
+  "meta": {
+    "agent": "col-politics",
+    "team": "COL-1",
+    "date": "2026-12-22",
+    "round": 2
+  },
+  "items": [
+    {
+      "id": "COL-1-001",
+      "title": "재경부, 한은 이전 법안은 공공기관 이전계획과 연계 검토 필요 입장 밝혀(보도설명)",
+      "summary": "재경부가 한국은행 이전 법안과 관련해 정부 공공기관 이전계획과 연계한 검토가 필요하다는 의견을 낸 바 있다고 21일 설명. 23일 제2차 공공기관 이전계획 발표 예정.",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhZXBzVENhYmh6U0luaTEtZ0V0ZENNRUNJMTdBMVNyNFl2b3hCWHJoU2pUSTUzQjVLaUtzODUwWGZQNzFaaDc1SkRoUkg1RVhQU0VqYm1xbUtnZmVHVTVzRUFVRVNFZ2M?oc=5",
+      "source": {
+        "name": "대한민국 정책브리핑",
+        "type": "공공"
+      },
+      "published_at": "2026-12-21T23:02:54+09:00",
+      "category": "정책",
+      "keywords": [
+        "한국은행",
+        "지방이전",
+        "공공기관",
+        "재경부"
+      ],
+      "collector_opinion": "한은·정부 갈등으로 금융권 단기 불확실성. 발표 내용 확인 전 은행·금융지주 변동성 유의.",
+      "self_confidence": 7,
+      "round": 1
+    },
+    {
+      "id": "COL-1-002",
+      "title": "지방이전 놓고 정부-한은 극한대립, 독립성 논란 재점화",
+      "summary": "한은 팀·부장급이 18일 '졸속 이전 철회' 집단 성명, 노조 파업 찬반투표 추진(MTN). 국토부 차관은 '한은은 이전 검토 가능 기관'이라 언급. 한은 본점 이전은 한국은행법 제7조(주된 사무소 서울) 개정 필요. 정부는 23일 10시 2차 지방이전 계획 발표(SBS Biz 교차 확인). 정부 1차 원문(국토부 보도자료)은 미확인.",
+      "url": "https://news.mtn.co.kr/article/2026121813213939890",
+      "source": {
+        "name": "MTN",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T06:52:56+09:00",
+      "category": "정책",
+      "keywords": [
+        "한국은행",
+        "독립성",
+        "지방이전",
+        "공공기관"
+      ],
+      "collector_opinion": "금융 제도 불확실성 요인. 은행·금융지주 변동성, 이전지 건설·부동산 기대는 발표 후 판단.",
+      "self_confidence": 6,
+      "round": 2
+    },
+    {
+      "id": "COL-1-003",
+      "title": "청와대, 한은 지방이전 반발에 '독립성과 별개' 강경 대응",
+      "summary": "청와대가 22일 한은 지방이전 반발에 '독립성과 별개'로 대응했다는 제목 기준 보도. 라운드2 독립 매체·원문 교차 확인 실패(확인 불가). 확인된 사실은 재경부 '공적 기관 책무' 발언(MTN 18일)과 국토부 차관의 '검토 가능 기관' 발언까지.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Yd2NJZ3JReF9uaEJPOG1NQmlJM0ZQMHVsc1YydHgyZU9zamVPY1NHN2lLdjE1aFZUVDlubjd2RjcxV3JaZFhSUTlybDNfOW56bWhvNHloLVZwV3hHcnhnR3JxNmhVMHBJQlk0?oc=5",
+      "source": {
+        "name": "www.hdnews.co.kr",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T08:15:57+09:00",
+      "category": "정책",
+      "keywords": [
+        "청와대",
+        "한국은행",
+        "지방이전",
+        "독립성"
+      ],
+      "collector_opinion": "단일 매체 제목 기준 미확인 보도, 보조자료로만 사용. 이전 강행 신호 여부는 23일 발표 후 판단.",
+      "self_confidence": 3,
+      "round": 2
+    },
+    {
+      "id": "COL-1-004",
+      "title": "정부, 한은 이익금 떼 서민금융 출연 검토, 독립성 침해 논란",
+      "summary": "정부가 한은 이익금 일부를 서민금융에 출연하는 방안을 검토한다는 세계일보 보도(21일). 라운드2 독립 매체·정부 원문 확인 실패(확인 불가), 검토 단계로 확정 아님.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vQzhGVkk0dENsTm5hWXlVSU9jODRZTDJsZkRIazR6ZTRVc25QVW9LRHBCY3ZqVmRNelJOR0Q5MlNGdkgzUWpsdWxmbzBsc1FubWEtaHI4ODlXMDhFOGcwVGM0aVlUNXNJRTM0?oc=5",
+      "source": {
+        "name": "세계일보",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T18:15:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "한국은행",
+        "서민금융",
+        "이익금",
+        "독립성"
+      ],
+      "collector_opinion": "미확정 단일 매체 보도, 영향 제한적이며 보조자료. 확정 시 금융지주·저축은행 부담 완화 소지.",
+      "self_confidence": 3,
+      "round": 2
+    },
+    {
+      "id": "COL-1-005",
+      "title": "23일 공공기관 이전 발표, 부울경 미래 달렸다",
+      "summary": "정부(국무총리·지방시대위원장·국토부 장관 합동 브리핑)가 23일 10시 정부서울청사에서 제2차 공공기관 지방이전 계획 발표 예정(SBS Biz, 국토부 16일 공지 인용). 대상은 수도권 공공기관 350여개, 원칙은 수도권 잔류 최소화. 이전 명단은 발표 전 미확정. 국토부 원문은 미확인.",
+      "url": "https://biz.sbs.co.kr/amp/article/20000353285",
+      "source": {
+        "name": "SBS Biz",
+        "type": "언론"
+      },
+      "published_at": "2026-12-21T18:29:57+09:00",
+      "category": "정책",
+      "keywords": [
+        "공공기관이전",
+        "혁신도시",
+        "부울경",
+        "23일 발표"
+      ],
+      "collector_opinion": "발표 당일 이전 지역·기관 확정 시 해당 지역 건설·부동산 테마 단기 변동 가능.",
+      "self_confidence": 7,
+      "round": 2
+    },
+    {
+      "id": "COL-1-006",
+      "title": "'2차 공공기관 이전' 발표 임박, 전북 등 지역 긴장 고조",
+      "summary": "전북 등 지역에서 2차 공공기관 이전 발표 임박에 핵심 기관 유치 요구(전북의소리 22일). 발표는 23일 10시(SBS Biz 교차 확인), 대상 수도권 350여개, 명단 미확정. 3대 국책은행·농협중앙회 포함 여부 관심.",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GeGNWejBFOFJ5VW5FYU5ENEpldTVKZldnWmZ4cTFwVEd6eExocXNCb0NiUDY1ZFNCRi1fcEJIYWpWbGthRC1kTHI3SFhsVlZ4VkZVQXYzWFhWbVppYmRfXzYtT2s1dDA?oc=5",
+      "source": {
+        "name": "전북의소리",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T04:42:19+09:00",
+      "category": "정책",
+      "keywords": [
+        "공공기관이전",
+        "전북",
+        "혁신도시",
+        "지역균형"
+      ],
+      "collector_opinion": "이전 지역 건설·부동산 테마 기대 선반영 가능, 발표 후 재료 소멸 위험. 명단 확정 전이라 종목 연결은 보류.",
+      "self_confidence": 6,
+      "round": 2
+    },
+    {
+      "id": "COL-1-007",
+      "title": "국회, 대법원장 탄핵소추 후 첫 본회의 22일, 국힘 필리버스터 예고",
+      "summary": "국회가 22일 조희대 대법원장 탄핵소추안 처리 후 첫 본회의를 민주당 주도로 개최. 국민의힘은 상정 법안에 필리버스터 방침이나 전체 법안 적용 여부는 당일 결정.",
+      "url": "https://www.yna.co.kr/view/AKR20261221167800001",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T05:00:01+09:00",
+      "category": "정책",
+      "keywords": [
+        "본회의",
+        "필리버스터",
+        "대법원장탄핵",
+        "법안처리"
+      ],
+      "collector_opinion": "법안 처리 지연·정국 불안 요인. 본회의 상정 법안 중 경제 관련 법안 확인 필요(본문 접근 차단, 미확인).",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-1-008",
+      "title": "국정 지지율 첫 20%대 하락, 여권 내 한준호 정리 요구",
+      "summary": "한국갤럽 12/15~17 조사 대통령 직무 긍정 31%(취임 후 최저, -4%p, 경향 주간지), 리얼미터 12/7~11 33.2%(최저). 20%대는 한길리서치 12~14일 29.8%, 조원씨앤아이 29.4%에서 확인. 제목의 '첫 20%대'는 갤럽·리얼미터 기준이 아니며 22일 경향 원문·갤럽 12월 4주 조사는 미확인.",
+      "url": "https://weekly.khan.co.kr/article/202612181009001",
+      "source": {
+        "name": "경향신문",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T06:01:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "지지율",
+        "국정운영",
+        "탄핵",
+        "여당내홍"
+      ],
+      "collector_opinion": "정책 추진 동력 약화·정치 불확실성. 지수 직접 영향 제한적, 정책 테마 지속성 약화. 지지율 수치는 조사기관별 상이.",
+      "self_confidence": 6,
+      "round": 2
+    },
+    {
+      "id": "COL-1-009",
+      "title": "청와대, '美 공정위원장 교체 요구' 보도 부인",
+      "summary": "청와대가 22일 미국이 한미정상회담 전 주병기 공정위원장 교체를 요구했다는 언론 보도에 대해 사실이 아니라고 밝힘(MBC는 시정 요구 전언).",
+      "url": "https://www.yna.co.kr/view/AKR20261222027100001",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T08:57:46+09:00",
+      "category": "정책",
+      "keywords": [
+        "공정위",
+        "한미정상회담",
+        "플랫폼규제",
+        "통상"
+      ],
+      "collector_opinion": "플랫폼 규제 관련 미국 압박 논란. 네이버·카카오 등 플랫폼 규제 기대 변동 요인.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-1-010",
+      "title": "美전문가 '삼성 투자 직후 한미회담, 트럼프 구독 동맹 인식'",
+      "summary": "한미정상회담 결과를 둘러싼 미국 전문가 평가. 핵추진잠수함 관련 진전 평가와 전략적 신뢰 부족 지적이 공존(워싱턴 특파원 보도).",
+      "url": "https://www.yna.co.kr/view/AKR20261222003351071",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T03:31:37+09:00",
+      "category": "정책",
+      "keywords": [
+        "한미정상회담",
+        "핵추진잠수함",
+        "대미투자",
+        "동맹"
+      ],
+      "collector_opinion": "[부담당] 대미 투자 압박·핵잠 이슈. 조선·방산 테마 기대와 대미 부담이 교차.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-1-011",
+      "title": "HD현대중공업, 최신예 이지스구축함 다산정약용함 해군에 조기 인도",
+      "summary": "HD현대중공업[329180]이 이지스구축함 '다산정약용함'을 해군에 조기 인도(22일 보도).",
+      "url": "https://www.yna.co.kr/view/AKR20261222038700003",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T09:20:36+09:00",
+      "category": "산업",
+      "keywords": [
+        "HD현대중공업",
+        "이지스구축함",
+        "방산",
+        "조선"
+      ],
+      "collector_opinion": "[부담당] 조선·방산 호재성 뉴스지만 이미 알려진 일정이라 신규 재료 강도는 낮음.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-1-012",
+      "title": "李정부 첫 국방전략서 이르면 이달 공개, 국정과제·국제정세 반영",
+      "summary": "국방 최상위 문서 '국방전략서'가 이재명 정부 국정과제와 국제정세를 반영해 이르면 이달 중 나올 전망(22일 연합뉴스).",
+      "url": "https://www.yna.co.kr/view/AKR20261221164200504",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T06:00:01+09:00",
+      "category": "정책",
+      "keywords": [
+        "국방전략서",
+        "방위산업",
+        "국정과제",
+        "국방"
+      ],
+      "collector_opinion": "[부담당] 방산 중기 정책 방향 확인 요소. 방산주 단기 재료는 내용 공개 후 판단.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-1-013",
+      "title": "원전·공항 드론 방패 서울경제 보도 관련 정책브리핑 보도설명자료",
+      "summary": "21일 서울경제 '원전·공항에 드론 방패 세운다' 보도에 대한 정부 보도설명자료. 구체 내용 미확인. 5년 새 드론 불법비행 1천667건 적발 보도(R201)도 있음.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQME1IbHAtNHU3WktFVk5vLTBiZjBBYkROM2NpQmppQlVKYnpsX1NJU1Y4V0djbUliMTMyOWpXaWN3V0tGVXBwZWVjbE13UTJNZk9STG9tSHBvZkVWcTktU0VEeXRMOEdYQmgwelBrQUdtdjdnZnNvbm55R2FPUDdmdFdNNmVLSmhnQlRn?oc=5",
+      "source": {
+        "name": "대한민국 정책브리핑",
+        "type": "공공"
+      },
+      "published_at": "2026-12-21T19:54:44+09:00",
+      "category": "정책",
+      "keywords": [
+        "드론",
+        "원전",
+        "공항",
+        "대드론"
+      ],
+      "collector_opinion": "대드론·보안 테마 연상 소지. 정부 설명자료라 사업 확정 여부는 불명, 과도한 기대 경계.",
+      "self_confidence": 4,
+      "round": 1
+    },
+    {
+      "id": "COL-1-014",
+      "title": "대학생 6만 명, 월 230만 원 지원받고 첫 경력 쌓는다",
+      "summary": "정부가 대학생 6만 명에게 월 230만 원 수준 지원으로 첫 경력 기회를 제공하는 정책 발표(21일 정책브리핑). 세부 사업명·예산 미확인.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81NHhibktnZlZGY0FiQVFHcU5tVFIwd1g4WnFSVXV6U1l6a1J6c1BWbkpMa1oxRWRGSEVNazNPNGhNQk13WHY5MkRNNkhXNGNsdzQ5bVY1VGhGMVgwTC1PckpPZXhBaFNpeGlfSw?oc=5",
+      "source": {
+        "name": "대한민국 정책브리핑",
+        "type": "공공"
+      },
+      "published_at": "2026-12-21T17:24:51+09:00",
+      "category": "정책",
+      "keywords": [
+        "청년일자리",
+        "대학생",
+        "지원금",
+        "내년사업"
+      ],
+      "collector_opinion": "직접 수혜 종목 제한적. 청년·인력 서비스 테마성 보조 재료.",
+      "self_confidence": 4,
+      "round": 1
+    },
+    {
+      "id": "COL-1-015",
+      "title": "금융위, 2027년 복합지원 업무계획 발표",
+      "summary": "금융위 2027년 복합지원(재기 지원) 업무계획 발표 보도(시사캐스트 22일). 라운드2 금융위 원문 확인 실패(검색에서는 2025.12.16 '2026 업무계획'만 확인, 2027년 자료 없음). 수치 확인 불가.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HUmE0alpjbXF5Ml81dnpPNkxIaUFLOHBUNE02b0RoeENUblJVVFlXMEFRdFV2QVpmTUc4Wk1Sa2kxaXg0WkpyMFNCbGFlR0wzTGhuUkVpb05yRjctRW9mWkdEc01CZjhK?oc=5",
+      "source": {
+        "name": "시사캐스트",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T09:33:07+09:00",
+      "category": "정책",
+      "keywords": [
+        "금융위",
+        "서민금융",
+        "재기지원",
+        "업무계획"
+      ],
+      "collector_opinion": "[보조자료 강등] 원문 미확인, 종목 연결 가능한 수혜 업종·수치 없음. 서민금융·채무조정 정책 동향 참고용.",
+      "self_confidence": 2,
+      "round": 2
+    },
+    {
+      "id": "COL-1-016",
+      "title": "정부, 내년 성장률 전망 4%대로 올릴까",
+      "summary": "정부 내년 성장률 전망 4%대 상향 여부 보도(센트럴경제 22일). 재경부 2027년 경제정책방향 골자는 양극화 완화·잠재성장률 제고, 공식 수치는 미확인. 참고: KDI 2027년 3.9%, 국회예산정책처 2.7%, 금융연구원 3.1%로 4%대는 기관 전망 상회.",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42WGlxdEdpcjhvMW96ZkhtR292NzRoUjZGYnJlQlBSY2lwb2RCdzhLSVlYRmsxVEViWklJRWZvQXZKSUxoYUI3UVRUMVBuVVJya0gwVHNoTDZLWGh4RTNOci13eEdmZ9IBakFVX3lxTFAxbXF0c2JiMlp3a1JrTkdzbmxka1BKd0xmY3hXV3E5RnFISWJSZ1ZmTXM3c3FROVF5TDlYMTBWS0Z6bjJBQThybUJzc0ZPdl9ldmw5MWt6NTVhRTg1bzg2RTNTZF81c0ZWZWc?oc=5",
+      "source": {
+        "name": "센트럴경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T07:43:24+09:00",
+      "category": "거시",
+      "keywords": [
+        "성장률전망",
+        "경제정책방향",
+        "내년경제"
+      ],
+      "collector_opinion": "[부담당][보조자료 강등] 정부 공식 수치 미발표·미확인, 4%대 가능성 근거 약함. 발표 후 경기민감주 심리 확인 필요.",
+      "self_confidence": 3,
+      "round": 2
+    },
+    {
+      "id": "COL-1-017",
+      "title": "내년 농식품 바우처 지원금 평균 25% 증액, 18만 가구 지원",
+      "summary": "정부가 내년 농식품 바우처 지원금을 평균 25% 증액해 18만 가구를 지원(21일 정책브리핑).",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY0VlQ0Z0aEF2SUN3Y0ZGa0FYaVFQRkxYcGZTSkRqNGVXOFcwdk1IUjE4enVmeFh1eWtXZVktR0lPbFJsbG5jWFQzaHVBS1Q1WnNUeGo4NW52ZGVubmNWUnZFYmdEMVc3V0RWWU1yTERxclNjNl91eEFxazV5N1JWSUhXclZ2Vk55eWc?oc=5",
+      "source": {
+        "name": "대한민국 정책브리핑",
+        "type": "공공"
+      },
+      "published_at": "2026-12-21T17:23:56+09:00",
+      "category": "정책",
+      "keywords": [
+        "농식품바우처",
+        "증액",
+        "복지",
+        "내년예산"
+      ],
+      "collector_opinion": "식품·유통 소폭 수혜 소지이나 규모 작아 시장 영향 제한적.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-1-018",
+      "title": "인공지능 해외특허 확보 지원 강화",
+      "summary": "정부가 AI 분야 해외특허 확보 준비를 쉽게 하는 지원책 안내(22일 정책브리핑). 세부 수치 미확인.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUlhGNXRnRm5OVjdjQ2k5RDZjcFR4TGI4azUyTG5qempRVkxxS1kyUVdPWU1TYUlqdlg2cENsTWJIbVZQRjNBY3phcUlKX1RJMWMyVl90ZVhwZXBRYlJ5VTBYSkpzMllFTkh1RmxYb2xlTTY5c0tqQzZrNUt4N1Z1ZW1TcGRrODNBTXZZ?oc=5",
+      "source": {
+        "name": "대한민국 정책브리핑",
+        "type": "공공"
+      },
+      "published_at": "2026-12-22T04:34:57+09:00",
+      "category": "정책",
+      "keywords": [
+        "AI",
+        "해외특허",
+        "지식재산",
+        "지원"
+      ],
+      "collector_opinion": "AI 정책 보조 재료. 직접 수혜 종목 불명확, 영향 약함.",
+      "self_confidence": 4,
+      "round": 1
+    },
+    {
+      "id": "COL-1-019",
+      "title": "경미한 학교폭력 교육적 해결 강화, 불합리한 맞신고 엄정 대응",
+      "summary": "교육부 등 정부가 경미한 학교폭력의 교육적 해결을 강화하고 불합리한 맞신고에는 엄정 대응(21일 정책브리핑).",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RcnMzNWhHT2FjM19iakdBNS14a3hGZ01fX0paRk5MN1VQQThYd185aURuTXRnR2Y2dmFRNlN2SFA3a280aVMwa2pXdk1fQ1lRbWtqRnN3SjZnWFFNQWxtcmlSS3I4d1JTRURIMw?oc=5",
+      "source": {
+        "name": "대한민국 정책브리핑",
+        "type": "공공"
+      },
+      "published_at": "2026-12-21T18:24:48+09:00",
+      "category": "정책",
+      "keywords": [
+        "학교폭력",
+        "교육정책",
+        "제도개선"
+      ],
+      "collector_opinion": "시장 영향 거의 없음(참고용).",
+      "self_confidence": 5,
+      "round": 1
+    }
+  ]
+}

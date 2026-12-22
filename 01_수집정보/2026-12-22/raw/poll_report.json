@@ -1,0 +1,210 @@
+{
+  "date": null,
+  "window": [
+    "2026-12-21T06:50:38+09:00",
+    "2026-12-22T10:05:13+09:00"
+  ],
+  "feeds": [
+    {
+      "id": "yna-politics",
+      "team": "COL-1",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "gn-nation",
+      "team": "COL-1",
+      "count": 58,
+      "error": null
+    },
+    {
+      "id": "gn-policy",
+      "team": "COL-1",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "yna-economy",
+      "team": "COL-2",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "hk-economy",
+      "team": "COL-2",
+      "count": 50,
+      "error": null
+    },
+    {
+      "id": "fed-press",
+      "team": "COL-2",
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "yna-all",
+      "team": "COL-3",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "gn-breaking",
+      "team": "COL-3",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "gn-world",
+      "team": "COL-3",
+      "count": 26,
+      "error": null
+    },
+    {
+      "id": "yna-industry",
+      "team": "COL-4",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "hk-it",
+      "team": "COL-4",
+      "count": 40,
+      "error": null
+    },
+    {
+      "id": "gn-tech",
+      "team": "COL-4",
+      "count": 47,
+      "error": null
+    },
+    {
+      "id": "yna-intl",
+      "team": "COL-5",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "hk-intl",
+      "team": "COL-5",
+      "count": 47,
+      "error": null
+    },
+    {
+      "id": "gn-us-market",
+      "team": "COL-5",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "yna-market",
+      "team": "COL-6",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "hk-finance",
+      "team": "COL-6",
+      "count": 50,
+      "error": null
+    },
+    {
+      "id": "gn-disclosure",
+      "team": "COL-6",
+      "count": 59,
+      "error": null
+    },
+    {
+      "id": "gov-korea-1",
+      "team": "COL-1",
+      "count": 60,
+      "error": null
+    },
+    {
+      "id": "gov-bok",
+      "team": "COL-2",
+      "count": 29,
+      "error": null
+    },
+    {
+      "id": "gov-fsc",
+      "team": "COL-6",
+      "count": 42,
+      "error": null
+    },
+    {
+      "id": "gov-motie",
+      "team": "COL-4",
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "sec-8k",
+      "team": "COL-5",
+      "count": 40,
+      "error": null
+    }
+  ],
+  "market": [
+    {
+      "symbol": "^KS11",
+      "ok": true
+    },
+    {
+      "symbol": "^KQ11",
+      "ok": true
+    },
+    {
+      "symbol": "^GSPC",
+      "ok": true
+    },
+    {
+      "symbol": "^IXIC",
+      "ok": true
+    },
+    {
+      "symbol": "^SOX",
+      "ok": true
+    },
+    {
+      "symbol": "^N225",
+      "ok": true
+    },
+    {
+      "symbol": "000001.SS",
+      "ok": true
+    },
+    {
+      "symbol": "KRW=X",
+      "ok": true
+    },
+    {
+      "symbol": "^TNX",
+      "ok": true
+    },
+    {
+      "symbol": "CL=F",
+      "ok": true
+    },
+    {
+      "symbol": "GC=F",
+      "ok": true
+    },
+    {
+      "symbol": "^VIX",
+      "ok": true
+    }
+  ],
+  "summary": {
+    "feeds_ok": 23,
+    "feeds_total": 23,
+    "items": {
+      "COL-1": 234,
+      "COL-2": 122,
+      "COL-3": 137,
+      "COL-4": 148,
+      "COL-5": 170,
+      "COL-6": 192
+    },
+    "quotes_ok": 12
+  }
+}

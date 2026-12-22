@@ -1,0 +1,1186 @@
+{
+  "date": null,
+  "generated_at": "2026-12-22T10:19:02+09:00",
+  "criteria": [
+    {
+      "id": "impact",
+      "name": "재료 강도",
+      "weight": 20
+    },
+    {
+      "id": "trust",
+      "name": "근거 신뢰도",
+      "weight": 15,
+      "knockout_below": 7
+    },
+    {
+      "id": "biz_link",
+      "name": "사업 연결",
+      "weight": 10
+    },
+    {
+      "id": "recognition",
+      "name": "시장 인식(테마 대표성)",
+      "weight": 10
+    },
+    {
+      "id": "timing",
+      "name": "시의성·선반영 여지",
+      "weight": 15
+    },
+    {
+      "id": "market",
+      "name": "시장 데이터(수급·추세·동반 상승)",
+      "weight": 10
+    },
+    {
+      "id": "risk",
+      "name": "기업 위험 안전도(LNK-7 선별)",
+      "weight": 20,
+      "knockout_below": 4
+    }
+  ],
+  "bands": {
+    "adopt": 75,
+    "conditional": 65
+  },
+  "top": [
+    "000660",
+    "005930"
+  ],
+  "watch": [
+    "329180",
+    "105560",
+    "086790",
+    "055550",
+    "034020"
+  ],
+  "ranked": [
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-1"
+      ],
+      "item_ids": [
+        "COL-2-03",
+        "COL-3-08",
+        "COL-2-05",
+        "COL-3-02"
+      ],
+      "theme_ids": [
+        "T02",
+        "T01"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-1] impact: 12/1~20 반도체 수출 393억달러 +237%, 수출통제법 통과는 단기 부담 / biz_link: D램·HBM 당사자 / recognition: 메모리 대장주 / timing: 개장초 약세로 통제 악재 일부 선반영, 수출 호재는 기보도 / market: 코스피 개장초 -1%대, 필라델피아반도체 -0.67% / risk: 임시값 / 시세: 12/22 실시간 확인 불가"
+      ],
+      "risks": [
+        "미 수출통제법(MATCH법) 中공장 장비반입 변수",
+        "트럼프 서명 여부 미정",
+        "미 10년물 5.01%"
+      ],
+      "invalidation": [
+        "트럼프 서명 및 동맹국 장비통제 확대로 中공장 가동 차질 확정 시"
+      ],
+      "valid_item_ids": [
+        "COL-2-03",
+        "COL-3-08",
+        "COL-2-05",
+        "COL-3-02"
+      ],
+      "scores": {
+        "impact": 7.0,
+        "biz_link": 9.0,
+        "recognition": 9.0,
+        "timing": 6.0,
+        "market": 5.0,
+        "risk": 9.5,
+        "trust": 7.64
+      },
+      "total": 76.46,
+      "verdict": "채택",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 14.0,
+        "trust": 11.46,
+        "biz_link": 9.0,
+        "recognition": 9.0,
+        "timing": 9.0,
+        "market": 5.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S1",
+            "severity": "low",
+            "note": "S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)",
+            "url": ""
+          }
+        ],
+        "comment": "SK하이닉스: 통과, 시세 기준 S7 기계 판정, 나머지 항목 확인 불가"
+      },
+      "review": "직접 당사자·대장주. 당일 -3.6%로 통제법 악재 일부 반영, T02 패턴(-6~-3 구간 5일 중앙값 +0.51 vs 평소 +0.46, 상승확률 55%) 평소 수준. 단 테마 breadth 0%라 market 하향"
+    },
+    {
+      "ticker": "005930",
+      "name": "삼성전자",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-1"
+      ],
+      "item_ids": [
+        "COL-2-03",
+        "COL-2-05",
+        "COL-3-02",
+        "COL-3-08"
+      ],
+      "theme_ids": [
+        "T02",
+        "T01"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-1] impact: 반도체 수출 237% 급증 수혜, 통제법 부담 병존 / biz_link: 메모리 당사자 / recognition: 반도체 대표주 / timing: 장초반 약세 반영 / market: 코스피 개장초 약세, 필라델피아반도체 -0.67% / risk: 임시값 / 시세: 확인 불가"
+      ],
+      "risks": [
+        "미 수출통제 中공장 영향",
+        "HBM 비중 제한적",
+        "금리 부담"
+      ],
+      "invalidation": [
+        "통제법 서명 후 中공장 장비반입 불허 확정 시"
+      ],
+      "valid_item_ids": [
+        "COL-2-03",
+        "COL-2-05",
+        "COL-3-02",
+        "COL-3-08"
+      ],
+      "scores": {
+        "impact": 7.0,
+        "biz_link": 9.0,
+        "recognition": 9.0,
+        "timing": 6.0,
+        "market": 5.0,
+        "risk": 9.5,
+        "trust": 7.64
+      },
+      "total": 76.46,
+      "verdict": "채택",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 14.0,
+        "trust": 11.46,
+        "biz_link": 9.0,
+        "recognition": 9.0,
+        "timing": 9.0,
+        "market": 5.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S1",
+            "severity": "low",
+            "note": "S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)",
+            "url": ""
+          }
+        ],
+        "comment": "삼성전자: 통과, 시세 기준 S7 기계 판정, 나머지 항목 확인 불가"
+      },
+      "review": "하이닉스와 동일 논리. 당일 -2.9%, 5일 +3.6%, 패턴 평소 수준. 통제법 변수 병존"
+    },
+    {
+      "ticker": "329180",
+      "name": "HD현대중공업",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-5"
+      ],
+      "item_ids": [
+        "COL-1-011",
+        "COL-4-13",
+        "COL-6-008"
+      ],
+      "theme_ids": [
+        "T05"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-5] impact: 이지스구축함 다산정약용함 조기 인도(2건 검증 통과), biz_link: 건조·인도 당사자, recognition: 조선·방산 대표주, timing: 전일 +0.4% 당일 10시대 +2.7%로 부분 반영 6, market: 조선·방산 동반 강세 6, risk: 임시 5"
+      ],
+      "risks": [
+        "조기 인도는 매출 인식 기확정분 가능성",
+        "당일 이미 상승",
+        "조선 업황·환율"
+      ],
+      "invalidation": [
+        "인도 효과 부재 확인 또는 조선·방산 바스켓 동반 하락 전환"
+      ],
+      "valid_item_ids": [
+        "COL-1-011",
+        "COL-4-13",
+        "COL-6-008"
+      ],
+      "scores": {
+        "impact": 7.0,
+        "biz_link": 9.0,
+        "recognition": 8.0,
+        "timing": 5,
+        "market": 6.0,
+        "risk": 9.5,
+        "trust": 7.4
+      },
+      "total": 74.6,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 14.0,
+        "trust": 11.1,
+        "biz_link": 9.0,
+        "recognition": 8.0,
+        "timing": 7.5,
+        "market": 6.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S1",
+            "severity": "low",
+            "note": "S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)",
+            "url": ""
+          }
+        ],
+        "comment": "HD현대중공업: 통과, 시세 기준 S7 기계 판정, 나머지 항목 확인 불가"
+      },
+      "review": "직접 당사자이나 당일 +2.7%, 5일 +7.4%로 선반영. 조기 인도는 기확정 매출 가능성. T05 패턴은 양호(3~6 구간 5일 중앙값 +1.14 vs +0.73, 상승확률 60%)"
+    },
+    {
+      "ticker": "105560",
+      "name": "KB금융",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-4"
+      ],
+      "item_ids": [
+        "COL-2-09",
+        "COL-2-01",
+        "COL-2-14"
+      ],
+      "theme_ids": [
+        "T09",
+        "T10",
+        "T04"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-4] impact: 저PBR 밸류업·주주환원 기대, PPI 하락으로 금리 부담 완화; biz_link: 국내 최대 금융지주, 주주환원 핵심; recognition: PB-VALUEUP 1순위 대표; timing: 장중 +1.5%, 5일 -1.4%로 고점(144,300) 대비 눌림, 미반영 여지; market: 코스피 +1.46% 동반, 거래대금 장중 약 349억 진행; risk: 임시값, 관리·증자 이슈 미확인"
+      ],
+      "risks": [
+        "외국인 차익실현 시 금융주 동반 조정",
+        "한은 이전·정책금융 압박 등 규제 이슈",
+        "금리 5% 안팎 높은 미 10년물"
+      ],
+      "invalidation": [
+        "코스피 하락 전환 또는 주주환원 정책 후퇴 보도 시"
+      ],
+      "valid_item_ids": [
+        "COL-2-09",
+        "COL-2-01",
+        "COL-2-14"
+      ],
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 8.0,
+        "recognition": 9.0,
+        "timing": 6.0,
+        "market": 6.0,
+        "risk": 9.5,
+        "trust": 7.68
+      },
+      "total": 74.52,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 12.0,
+        "trust": 11.52,
+        "biz_link": 8.0,
+        "recognition": 9.0,
+        "timing": 9.0,
+        "market": 6.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S1",
+            "severity": "low",
+            "note": "S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)",
+            "url": ""
+          }
+        ],
+        "comment": "KB금융: 통과, 시세 기준 S7 기계 판정, 나머지 항목 확인 불가"
+      },
+      "review": "T09·T10 대표주, 코스피 동반, 5일 +4.8%·당일 +1.4%로 과열 아님. T09/T10 패턴 5일 중앙값 평소보다 낮음(+0.06/+0.09 vs +0.39/+0.30)이라 timing 소폭 하향"
+    },
+    {
+      "ticker": "086790",
+      "name": "하나금융지주",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-4"
+      ],
+      "item_ids": [
+        "COL-2-09",
+        "COL-2-01",
+        "COL-2-14"
+      ],
+      "theme_ids": [
+        "T09",
+        "T10"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-4] impact: 밸류업 수혜; biz_link: 대형 금융지주; recognition: PB-VALUEUP 대표 3순위; timing: 장중 +0.27%, 5일 -3.0%로 낙폭 큼, 미반영; market: 장중 거래대금 약 88억, 상대 약세; risk: 임시값"
+      ],
+      "risks": [
+        "외국인 차익실현 시 금융주 동반 조정",
+        "한은 이전·정책금융 압박 등 규제 이슈"
+      ],
+      "invalidation": [
+        "코스피 하락 전환 또는 주주환원 정책 후퇴 시"
+      ],
+      "valid_item_ids": [
+        "COL-2-09",
+        "COL-2-01",
+        "COL-2-14"
+      ],
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 8.0,
+        "recognition": 8.0,
+        "timing": 7.0,
+        "market": 5.0,
+        "risk": 9.5,
+        "trust": 7.68
+      },
+      "total": 74.02,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 12.0,
+        "trust": 11.52,
+        "biz_link": 8.0,
+        "recognition": 8.0,
+        "timing": 10.5,
+        "market": 5.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S1",
+            "severity": "low",
+            "note": "S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)",
+            "url": ""
+          }
+        ],
+        "comment": "하나금융지주: 통과, 시세 기준 S7 기계 판정, 나머지 항목 확인 불가"
+      },
+      "review": "당일 +0.3%, 5일 +4.5%로 미반영 여지 상대적으로 큼. 패턴 평소보다 낮아 timing 7 -> 6"
+    },
+    {
+      "ticker": "055550",
+      "name": "신한지주",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-4"
+      ],
+      "item_ids": [
+        "COL-2-09",
+        "COL-2-01",
+        "COL-2-14"
+      ],
+      "theme_ids": [
+        "T09",
+        "T10"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-4] impact: 밸류업·주주환원 기대 수혜; biz_link: 대형 금융지주; recognition: PB-VALUEUP 대표 2순위; timing: 장중 +1.2%, 5일 -2.2%; market: 코스피 동반 강세, 장중 거래대금 약 79억(초반); risk: 임시값"
+      ],
+      "risks": [
+        "외국인 차익실현 시 금융주 동반 조정",
+        "한은 이전·정책금융 압박 등 규제 이슈"
+      ],
+      "invalidation": [
+        "코스피 하락 전환 또는 주주환원 정책 후퇴 시"
+      ],
+      "valid_item_ids": [
+        "COL-2-09",
+        "COL-2-01",
+        "COL-2-14"
+      ],
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 8.0,
+        "recognition": 8.0,
+        "timing": 6.0,
+        "market": 6.0,
+        "risk": 9.5,
+        "trust": 7.68
+      },
+      "total": 73.52,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 12.0,
+        "trust": 11.52,
+        "biz_link": 8.0,
+        "recognition": 8.0,
+        "timing": 9.0,
+        "market": 6.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S1",
+            "severity": "low",
+            "note": "S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)",
+            "url": ""
+          }
+        ],
+        "comment": "신한지주: 통과, 시세 기준 S7 기계 판정, 나머지 항목 확인 불가"
+      },
+      "review": "KB와 동일. 패턴이 평소보다 낮아 timing 하향"
+    },
+    {
+      "ticker": "034020",
+      "name": "두산에너빌리티",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-2"
+      ],
+      "item_ids": [
+        "COL-5-05",
+        "COL-4-05"
+      ],
+      "theme_ids": [
+        "T06"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-2] impact: 아마존 PA 원전 20년 전력계약·SMR 검토로 원전 수요 우호(중기) / biz_link: 원전 주기기·SMR·가스터빈 보유 / recognition: 국내 원전 대표주 / timing: 미 계약 보도 후 첫 반응, 급등 여부 확인 불가 / market: 종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%) / risk: 임시값, 대형주 변동성"
+      ],
+      "risks": [
+        "중기 재료로 단기 반영 제한",
+        "미 계약 수혜 기업 직접 특정 아님",
+        "종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%)"
+      ],
+      "invalidation": [
+        "AI 데이터센터 전력투자 축소 또는 원전 수주 지연"
+      ],
+      "valid_item_ids": [
+        "COL-5-05",
+        "COL-4-05"
+      ],
+      "scores": {
+        "impact": 7.0,
+        "biz_link": 7.0,
+        "recognition": 8.0,
+        "timing": 5,
+        "market": 5.0,
+        "risk": 9.5,
+        "trust": 7.2
+      },
+      "total": 71.3,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 14.0,
+        "trust": 10.8,
+        "biz_link": 7.0,
+        "recognition": 8.0,
+        "timing": 7.5,
+        "market": 5.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S1",
+            "severity": "low",
+            "note": "S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)",
+            "url": ""
+          }
+        ],
+        "comment": "두산에너빌리티: 통과, 시세 기준 S7 기계 판정, 나머지 항목 확인 불가"
+      },
+      "review": "5일 +8.3%, 당일 +0.8%로 선반영 상당. 중기 재료이고 직접 수주 특정 아님. T06 5일 평균 +5.5%"
+    },
+    {
+      "ticker": "042660",
+      "name": "한화오션",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-5"
+      ],
+      "item_ids": [
+        "COL-6-008",
+        "COL-1-011",
+        "COL-1-012"
+      ],
+      "theme_ids": [
+        "T05"
+      ],
+      "link_types": [
+        "간접"
+      ],
+      "rationales": [
+        "[LNK-5] impact: 유조선 호황·국방전략서 공개 기대, biz_link: 특수선·상선 건조 사업, recognition: 조선 3사 동반 거론, timing: 전일 -1.9% 당일 +2.7% 미반영 7, market: 중립 5, risk: 임시 5"
+      ],
+      "risks": [
+        "직접 수주 재료 없음",
+        "국방전략서 공개 시점 불확실"
+      ],
+      "invalidation": [
+        "조선주 동반 약세 또는 유조선 운임 급락"
+      ],
+      "valid_item_ids": [
+        "COL-6-008",
+        "COL-1-011",
+        "COL-1-012"
+      ],
+      "scores": {
+        "impact": 5.0,
+        "biz_link": 7.0,
+        "recognition": 7.0,
+        "timing": 7.0,
+        "market": 5.0,
+        "risk": 9.5,
+        "trust": 7.23
+      },
+      "total": 69.35,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 10.0,
+        "trust": 10.85,
+        "biz_link": 7.0,
+        "recognition": 7.0,
+        "timing": 10.5,
+        "market": 5.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S1",
+            "severity": "low",
+            "note": "S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)",
+            "url": ""
+          }
+        ],
+        "comment": "한화오션: 통과, 시세 기준 S7 기계 판정, 나머지 항목 확인 불가"
+      },
+      "review": "당일 +2.9%이나 5일 +3.3%로 상대적 덜 반영. 직접 재료 없는 간접 연결. 패턴 양호"
+    },
+    {
+      "ticker": "039490",
+      "name": "키움증권",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-4"
+      ],
+      "item_ids": [
+        "COL-2-09",
+        "COL-2-01",
+        "COL-3-02"
+      ],
+      "theme_ids": [
+        "T04",
+        "T10"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-4] impact: 코스피 급반등·기관 수급·거래대금 확대 수혜, 산타랠리 코스닥 주목; biz_link: 국내 리테일 1위 온라인 증권, 위탁수수료 직결; recognition: PB-RATE-CUT 대표; timing: 장중 +0.4%, 5일 +8.9%로 단기 선반영; market: 코스피 +1.46%, 코스닥 +0.07% 정체; risk: 임시값"
+      ],
+      "risks": [
+        "5일 +8.9% 단기 급등 부담",
+        "거래대금 감소 시 실적 기대 약화"
+      ],
+      "invalidation": [
+        "코스피 거래대금 감소 또는 지수 반락 시"
+      ],
+      "valid_item_ids": [
+        "COL-2-09",
+        "COL-2-01",
+        "COL-3-02"
+      ],
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 8.0,
+        "recognition": 8.0,
+        "timing": 3,
+        "market": 6.0,
+        "risk": 9.5,
+        "trust": 7.68
+      },
+      "total": 69.02,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 12.0,
+        "trust": 11.52,
+        "biz_link": 8.0,
+        "recognition": 8.0,
+        "timing": 4.5,
+        "market": 6.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S1",
+            "severity": "low",
+            "note": "S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)",
+            "url": ""
+          }
+        ],
+        "comment": "키움증권: 통과, 시세 기준 S7 기계 판정, 나머지 항목 확인 불가"
+      },
+      "review": "5일 +11.4%로 선반영·과열, 당일 0%. 증권 T04 패턴 5일 중앙값 -0.34, 상승확률 46%로 평소 이하. timing 4도 후하다"
+    },
+    {
+      "ticker": "012450",
+      "name": "한화에어로스페이스",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-5"
+      ],
+      "item_ids": [
+        "COL-5-13",
+        "COL-1-012",
+        "COL-6-003"
+      ],
+      "theme_ids": [
+        "T05"
+      ],
+      "link_types": [
+        "간접"
+      ],
+      "rationales": [
+        "[LNK-5] impact: 방산 강세 동반(대공포 8,611억 공시 건은 검증 drop이라 근거 제외), biz_link: 방산 최대 매출, recognition: 방산 대장주, timing: 전일 +11.5% 당일 +5.4% 선반영 2, market: 거래 활발 7, risk: 임시 5"
+      ],
+      "risks": [
+        "이틀 연속 급등 선반영",
+        "공시 항목 검증 탈락",
+        "차익실현"
+      ],
+      "invalidation": [
+        "급등 후 거래량 동반 음봉 전환"
+      ],
+      "valid_item_ids": [
+        "COL-5-13",
+        "COL-1-012"
+      ],
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 9.0,
+        "recognition": 9.0,
+        "timing": 1,
+        "market": 7.0,
+        "risk": 9.5,
+        "trust": 7.28
+      },
+      "total": 68.42,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 12.0,
+        "trust": 10.92,
+        "biz_link": 9.0,
+        "recognition": 9.0,
+        "timing": 1.5,
+        "market": 7.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S1",
+            "severity": "low",
+            "note": "S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)",
+            "url": ""
+          }
+        ],
+        "comment": "한화에어로스페이스: 통과, 시세 기준 S7 기계 판정, 나머지 항목 확인 불가"
+      },
+      "review": "당일 +5.6%, 5일 +12.7%로 이미 급등. 간접 연결에 추격 위험. timing 최저로 하향 (유지하되 순위 하단 권고)"
+    },
+    {
+      "ticker": "010120",
+      "name": "LS ELECTRIC",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-2"
+      ],
+      "item_ids": [
+        "COL-5-05",
+        "COL-4-07"
+      ],
+      "theme_ids": [
+        "T06"
+      ],
+      "link_types": [
+        "공급망"
+      ],
+      "rationales": [
+        "[LNK-2] impact: AI 전력수요·원전 전력계약으로 배전·전력기기 수요 우호 / biz_link: 배전반·변압기 등 전력설비 업체, 해당 계약 직접 수주 확인 불가 / recognition: 전력설비 3대주 인식 / timing: 종목 반응 확인 불가 / market: 종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%) / risk: 임시값"
+      ],
+      "risks": [
+        "수혜 직접성 불확실",
+        "중기 재료",
+        "종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%)"
+      ],
+      "invalidation": [
+        "북미 전력기기 수주 둔화"
+      ],
+      "valid_item_ids": [
+        "COL-5-05",
+        "COL-4-07"
+      ],
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 6.0,
+        "recognition": 6.0,
+        "timing": 6.0,
+        "market": 5.0,
+        "risk": 9.5,
+        "trust": 7.2
+      },
+      "total": 67.8,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 12.0,
+        "trust": 10.8,
+        "biz_link": 6.0,
+        "recognition": 6.0,
+        "timing": 9.0,
+        "market": 5.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S1",
+            "severity": "low",
+            "note": "S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)",
+            "url": ""
+          }
+        ],
+        "comment": "LS ELECTRIC: 통과, 시세 기준 S7 기계 판정, 나머지 항목 확인 불가"
+      },
+      "review": "5일 +5.0%·당일 -1.4%로 눌림. 직접성은 약하나 T06 패턴 평소 수준(5일 중앙값 +0.88)"
+    },
+    {
+      "ticker": "064350",
+      "name": "현대로템",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-5"
+      ],
+      "item_ids": [
+        "COL-5-13",
+        "COL-1-012"
+      ],
+      "theme_ids": [
+        "T05"
+      ],
+      "link_types": [
+        "간접"
+      ],
+      "rationales": [
+        "[LNK-5] impact: 일본 방산주 강세·국방전략서 공개 기대, biz_link: K2 전차 등 방산 매출, recognition: 방산 대표 4사, timing: 전일 +3.6% 당일 +3.9% 5, market: 방산 동반 상승 6, risk: 임시 5"
+      ],
+      "risks": [
+        "이미 2일 연속 상승",
+        "국방전략서 지연"
+      ],
+      "invalidation": [
+        "방산 바스켓 급락 또는 수출 계약 차질"
+      ],
+      "valid_item_ids": [
+        "COL-5-13",
+        "COL-1-012"
+      ],
+      "scores": {
+        "impact": 5.0,
+        "biz_link": 7.0,
+        "recognition": 7.0,
+        "timing": 5.0,
+        "market": 6.0,
+        "risk": 9.5,
+        "trust": 7.28
+      },
+      "total": 67.42,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 10.0,
+        "trust": 10.92,
+        "biz_link": 7.0,
+        "recognition": 7.0,
+        "timing": 7.5,
+        "market": 6.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S1",
+            "severity": "low",
+            "note": "S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)",
+            "url": ""
+          }
+        ],
+        "comment": "현대로템: 통과, 시세 기준 S7 기계 판정, 나머지 항목 확인 불가"
+      },
+      "review": "당일 +3.7%, 5일 +6.6%로 반영 진행 중. timing 5 이미 반영된 점수. 간접 연결 한계"
+    },
+    {
+      "ticker": "267260",
+      "name": "HD현대일렉트릭",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-2"
+      ],
+      "item_ids": [
+        "COL-5-05",
+        "COL-4-07"
+      ],
+      "theme_ids": [
+        "T06"
+      ],
+      "link_types": [
+        "공급망"
+      ],
+      "rationales": [
+        "[LNK-2] impact: AI 전력수요·원전 장기계약으로 전력인프라 투자 우호 / biz_link: 북미 변압기 공급사, 해당 계약 직접 수주 확인 불가 / recognition: 전력설비 대장주 / timing: 12월 초 급등 이력, 최근 흐름 확인 불가로 중립 / market: 종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%) / risk: 임시값, 고점 변동성"
+      ],
+      "risks": [
+        "수혜 직접성 불확실",
+        "AI 투자 속도조절론 재부각 시 부정적",
+        "종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%)"
+      ],
+      "invalidation": [
+        "북미 전력기기 수요 둔화 또는 수주 취소"
+      ],
+      "valid_item_ids": [
+        "COL-5-05",
+        "COL-4-07"
+      ],
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 6.0,
+        "recognition": 7.0,
+        "timing": 5,
+        "market": 5.0,
+        "risk": 9.5,
+        "trust": 7.2
+      },
+      "total": 67.3,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 12.0,
+        "trust": 10.8,
+        "biz_link": 6.0,
+        "recognition": 7.0,
+        "timing": 7.5,
+        "market": 5.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S1",
+            "severity": "low",
+            "note": "S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)",
+            "url": ""
+          }
+        ],
+        "comment": "HD현대일렉트릭: 통과, 시세 기준 S7 기계 판정, 나머지 항목 확인 불가"
+      },
+      "review": "12월 초 급등 이력, 5일 +6.2%, 당일 -1.6%. 직접 수주 불확실. 선반영 감안"
+    },
+    {
+      "ticker": "006800",
+      "name": "미래에셋증권",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-4"
+      ],
+      "item_ids": [
+        "COL-2-09",
+        "COL-2-01",
+        "COL-3-02"
+      ],
+      "theme_ids": [
+        "T04",
+        "T09"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-4] impact: 증시 반등·거래대금 및 주주환원 기대; biz_link: 대형 증권사, 브로커리지·IB; recognition: 증권 대표주; timing: 장중 -0.77%, 5일 +4.9%; market: 장중 거래대금 약 69억; risk: 임시값"
+      ],
+      "risks": [
+        "장중 약세 전환 이력",
+        "증시 변동성 확대"
+      ],
+      "invalidation": [
+        "코스피 반락 또는 거래대금 급감 시"
+      ],
+      "valid_item_ids": [
+        "COL-2-09",
+        "COL-2-01",
+        "COL-3-02"
+      ],
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 7.0,
+        "recognition": 8.0,
+        "timing": 3,
+        "market": 5.0,
+        "risk": 9.5,
+        "trust": 7.68
+      },
+      "total": 67.02,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 12.0,
+        "trust": 11.52,
+        "biz_link": 7.0,
+        "recognition": 8.0,
+        "timing": 4.5,
+        "market": 5.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S1",
+            "severity": "low",
+            "note": "S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)",
+            "url": ""
+          }
+        ],
+        "comment": "미래에셋증권: 통과, 시세 기준 S7 기계 판정, 나머지 항목 확인 불가"
+      },
+      "review": "5일 +10.1%, 당일 -1.0%로 과열 후 반락. T04 패턴 평소 이하"
+    },
+    {
+      "ticker": "010140",
+      "name": "삼성중공업",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-5"
+      ],
+      "item_ids": [
+        "COL-6-008",
+        "COL-1-011"
+      ],
+      "theme_ids": [
+        "T05"
+      ],
+      "link_types": [
+        "간접"
+      ],
+      "rationales": [
+        "[LNK-5] impact: 유조선 호황 업황 수혜, biz_link: 상선·FLNG 건조, recognition: 조선 3사 동반, timing: 전일 +0.5% 당일 +2.3% 7, market: 중립 5, risk: 임시 5"
+      ],
+      "risks": [
+        "개별 재료 부재",
+        "업황 연상 성격"
+      ],
+      "invalidation": [
+        "유조선 발주 둔화"
+      ],
+      "valid_item_ids": [
+        "COL-6-008",
+        "COL-1-011"
+      ],
+      "scores": {
+        "impact": 5.0,
+        "biz_link": 7.0,
+        "recognition": 6.0,
+        "timing": 5,
+        "market": 5.0,
+        "risk": 9.5,
+        "trust": 7.3
+      },
+      "total": 65.45,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 10.0,
+        "trust": 10.95,
+        "biz_link": 7.0,
+        "recognition": 6.0,
+        "timing": 7.5,
+        "market": 5.0,
+        "risk": 19.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S1",
+            "severity": "low",
+            "note": "S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)",
+            "url": ""
+          }
+        ],
+        "comment": "삼성중공업: 통과, 시세 기준 S7 기계 판정, 나머지 항목 확인 불가"
+      },
+      "review": "5일 +7.2%, 당일 +2.3%로 반영 진행. 개별 재료 부재"
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "357780",
+      "name": "솔브레인",
+      "reason": "정밀 선별 제외: S7 일 거래대금 7.18억 (10억 미만), 5일 -1.26%; S1 S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)"
+    },
+    {
+      "ticker": "240810",
+      "name": "원익IPS",
+      "reason": "총점 58.62 < 65"
+    },
+    {
+      "ticker": "005290",
+      "name": "동진쎄미켐",
+      "reason": "총점 57.62 < 65"
+    },
+    {
+      "ticker": "034220",
+      "name": "LG디스플레이",
+      "reason": "교차검토 기각: 연상 사슬 약함(간접, impact 3), 당일 -1.4%에 T07 breadth 0%, 거래대금 17억. 지금 살 이유 부족"
+    },
+    {
+      "ticker": "006260",
+      "name": "LS",
+      "reason": "검증 통과 출처 1건 < 2건"
+    },
+    {
+      "ticker": "096770",
+      "name": "SK이노베이션",
+      "reason": "총점 61.33 < 65"
+    },
+    {
+      "ticker": "086280",
+      "name": "현대글로비스",
+      "reason": "교차검토 기각: 근거 약함(LNK-2 스스로 중국차 T11 근거 약하다고 제외 언급), impact 4. 5일 +6.6%. 연상 사슬이 상식적으로 이어지지 않음"
+    },
+    {
+      "ticker": "439260",
+      "name": "대한조선",
+      "reason": "정밀 선별 제외: S7 일 거래대금 4.67억 (10억 미만), 5일 4.35%; S1 S1~S6,S8 종목별 공시·시장조치 웹 확인 불가(검색에서 유증·CB·투자경고 등 해당 보도 미발견, 공시 직접 확인 필요)"
+    },
+    {
+      "ticker": "047040",
+      "name": "대우건설",
+      "reason": "교차검토 기각: 유가(T08) 연상은 양면 방향 불명, impact 4·market 4로 근거·시장 인식 모두 약함. T08 패턴 5일 중앙값 -0.41, 상승확률 46%"
+    },
+    {
+      "ticker": "028050",
+      "name": "삼성E&A",
+      "reason": "총점 58.15 < 65"
+    }
+  ]
+}

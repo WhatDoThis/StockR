@@ -1,0 +1,2297 @@
+{
+  "method": "D-12 가격 이벤트 조건부 (테마 바스켓 당일 등락 구간 → 이후 종가 수익률)",
+  "horizons": [
+    1,
+    5,
+    20
+  ],
+  "min_sample": 20,
+  "themes": {
+    "T02": {
+      "members": [
+        "000660.KS",
+        "005930.KS"
+      ],
+      "last_date": "2026-12-22",
+      "today_ret": -3.23,
+      "today_breadth": 0.0,
+      "today_bucket": "-6~-3",
+      "history_days": 1219,
+      "cond": {
+        "1": {
+          "n": 62,
+          "mean": 0.19,
+          "median": 0.04,
+          "p25": -1.43,
+          "p75": 1.64,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "5": {
+          "n": 62,
+          "mean": 0.73,
+          "median": 0.51,
+          "p25": -3.63,
+          "p75": 4.91,
+          "up_ratio": 0.55,
+          "low_sample": false
+        },
+        "20": {
+          "n": 62,
+          "mean": 2.48,
+          "median": -0.26,
+          "p25": -7.1,
+          "p75": 7.16,
+          "up_ratio": 0.5,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.18,
+          "median": 0.13,
+          "p25": -1.17,
+          "p75": 1.51,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.87,
+          "median": 0.46,
+          "p25": -2.67,
+          "p75": 3.98,
+          "up_ratio": 0.54,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 3.69,
+          "median": 1.86,
+          "p25": -4.03,
+          "p75": 8.44,
+          "up_ratio": 0.58,
+          "low_sample": false
+        }
+      }
+    },
+    "T01": {
+      "members": [
+        "000660.KS",
+        "005930.KS"
+      ],
+      "last_date": "2026-12-22",
+      "today_ret": -3.23,
+      "today_breadth": 0.0,
+      "today_bucket": "-6~-3",
+      "history_days": 1219,
+      "cond": {
+        "1": {
+          "n": 62,
+          "mean": 0.19,
+          "median": 0.04,
+          "p25": -1.43,
+          "p75": 1.64,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "5": {
+          "n": 62,
+          "mean": 0.73,
+          "median": 0.51,
+          "p25": -3.63,
+          "p75": 4.91,
+          "up_ratio": 0.55,
+          "low_sample": false
+        },
+        "20": {
+          "n": 62,
+          "mean": 2.48,
+          "median": -0.26,
+          "p25": -7.1,
+          "p75": 7.16,
+          "up_ratio": 0.5,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.18,
+          "median": 0.13,
+          "p25": -1.17,
+          "p75": 1.51,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.87,
+          "median": 0.46,
+          "p25": -2.67,
+          "p75": 3.98,
+          "up_ratio": 0.54,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 3.69,
+          "median": 1.86,
+          "p25": -4.03,
+          "p75": 8.44,
+          "up_ratio": 0.58,
+          "low_sample": false
+        }
+      }
+    },
+    "T12": {
+      "members": [
+        "357780.KQ",
+        "240810.KQ",
+        "005290.KQ"
+      ],
+      "last_date": "2026-12-22",
+      "today_ret": -2.55,
+      "today_breadth": 0.0,
+      "today_bucket": "-3~-1",
+      "history_days": 1219,
+      "cond": {
+        "1": {
+          "n": 277,
+          "mean": 0.58,
+          "median": 0.35,
+          "p25": -1.14,
+          "p75": 2.09,
+          "up_ratio": 0.56,
+          "low_sample": false
+        },
+        "5": {
+          "n": 276,
+          "mean": 0.84,
+          "median": 0.35,
+          "p25": -2.86,
+          "p75": 4.14,
+          "up_ratio": 0.53,
+          "low_sample": false
+        },
+        "20": {
+          "n": 273,
+          "mean": 1.54,
+          "median": 0.49,
+          "p25": -7.23,
+          "p75": 9.55,
+          "up_ratio": 0.52,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.08,
+          "median": -0.14,
+          "p25": -1.69,
+          "p75": 1.56,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.32,
+          "median": -0.14,
+          "p25": -3.7,
+          "p75": 3.88,
+          "up_ratio": 0.49,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 1.19,
+          "median": 0.94,
+          "p25": -7.23,
+          "p75": 8.49,
+          "up_ratio": 0.53,
+          "low_sample": false
+        }
+      }
+    },
+    "T07": {
+      "members": [
+        "357780.KQ",
+        "240810.KQ",
+        "005290.KQ",
+        "034220.KS",
+        "006260.KS"
+      ],
+      "last_date": "2026-12-22",
+      "today_ret": -2.09,
+      "today_breadth": 0.0,
+      "today_bucket": "-3~-1",
+      "history_days": 1219,
+      "cond": {
+        "1": {
+          "n": 239,
+          "mean": 0.11,
+          "median": 0.02,
+          "p25": -1.14,
+          "p75": 1.4,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "5": {
+          "n": 239,
+          "mean": -0.04,
+          "median": 0.18,
+          "p25": -2.81,
+          "p75": 2.98,
+          "up_ratio": 0.51,
+          "low_sample": false
+        },
+        "20": {
+          "n": 238,
+          "mean": 0.6,
+          "median": 0.93,
+          "p25": -5.36,
+          "p75": 6.37,
+          "up_ratio": 0.54,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.07,
+          "median": 0.02,
+          "p25": -1.2,
+          "p75": 1.33,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.32,
+          "median": 0.12,
+          "p25": -3.01,
+          "p75": 3.47,
+          "up_ratio": 0.51,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 1.17,
+          "median": 1.68,
+          "p25": -5.27,
+          "p75": 7.16,
+          "up_ratio": 0.58,
+          "low_sample": false
+        }
+      }
+    },
+    "T06": {
+      "members": [
+        "034020.KS",
+        "267260.KS",
+        "010120.KS",
+        "096770.KS",
+        "086280.KS"
+      ],
+      "last_date": "2026-12-22",
+      "today_ret": -0.44,
+      "today_breadth": 0.4,
+      "today_bucket": "-1~1",
+      "history_days": 1219,
+      "cond": {
+        "1": {
+          "n": 498,
+          "mean": 0.14,
+          "median": 0.11,
+          "p25": -0.98,
+          "p75": 1.22,
+          "up_ratio": 0.53,
+          "low_sample": false
+        },
+        "5": {
+          "n": 497,
+          "mean": 0.88,
+          "median": 0.88,
+          "p25": -1.94,
+          "p75": 3.94,
+          "up_ratio": 0.56,
+          "low_sample": false
+        },
+        "20": {
+          "n": 491,
+          "mean": 3.56,
+          "median": 2.6,
+          "p25": -2.93,
+          "p75": 10.45,
+          "up_ratio": 0.64,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.18,
+          "median": 0.18,
+          "p25": -1.11,
+          "p75": 1.45,
+          "up_ratio": 0.54,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.86,
+          "median": 1.0,
+          "p25": -2.22,
+          "p75": 4.12,
+          "up_ratio": 0.57,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 3.49,
+          "median": 3.01,
+          "p25": -3.36,
+          "p75": 10.55,
+          "up_ratio": 0.64,
+          "low_sample": false
+        }
+      }
+    },
+    "T08": {
+      "members": [
+        "096770.KS",
+        "047040.KS",
+        "028050.KS"
+      ],
+      "last_date": "2026-12-22",
+      "today_ret": -0.56,
+      "today_breadth": 0.33,
+      "today_bucket": "-1~1",
+      "history_days": 1219,
+      "cond": {
+        "1": {
+          "n": 504,
+          "mean": -0.05,
+          "median": -0.1,
+          "p25": -1.28,
+          "p75": 1.02,
+          "up_ratio": 0.47,
+          "low_sample": false
+        },
+        "5": {
+          "n": 504,
+          "mean": -0.1,
+          "median": -0.41,
+          "p25": -2.81,
+          "p75": 2.46,
+          "up_ratio": 0.46,
+          "low_sample": false
+        },
+        "20": {
+          "n": 500,
+          "mean": 0.45,
+          "median": -0.8,
+          "p25": -5.05,
+          "p75": 4.63,
+          "up_ratio": 0.44,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.08,
+          "median": 0.0,
+          "p25": -1.26,
+          "p75": 1.18,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.39,
+          "median": 0.02,
+          "p25": -2.71,
+          "p75": 3.1,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 1.66,
+          "median": -0.34,
+          "p25": -5.42,
+          "p75": 6.19,
+          "up_ratio": 0.48,
+          "low_sample": false
+        }
+      }
+    },
+    "T09": {
+      "members": [
+        "105560.KS",
+        "055550.KS",
+        "086790.KS",
+        "006800.KS"
+      ],
+      "last_date": "2026-12-22",
+      "today_ret": 0.48,
+      "today_breadth": 0.75,
+      "today_bucket": "-1~1",
+      "history_days": 1219,
+      "cond": {
+        "1": {
+          "n": 587,
+          "mean": -0.04,
+          "median": 0.04,
+          "p25": -1.14,
+          "p75": 0.97,
+          "up_ratio": 0.51,
+          "low_sample": false
+        },
+        "5": {
+          "n": 585,
+          "mean": 0.16,
+          "median": 0.06,
+          "p25": -2.23,
+          "p75": 2.54,
+          "up_ratio": 0.51,
+          "low_sample": false
+        },
+        "20": {
+          "n": 579,
+          "mean": 1.72,
+          "median": 0.59,
+          "p25": -3.51,
+          "p75": 4.96,
+          "up_ratio": 0.55,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.11,
+          "median": 0.06,
+          "p25": -1.01,
+          "p75": 1.12,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.51,
+          "median": 0.39,
+          "p25": -2.22,
+          "p75": 2.9,
+          "up_ratio": 0.54,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 2.21,
+          "median": 1.07,
+          "p25": -3.52,
+          "p75": 6.02,
+          "up_ratio": 0.58,
+          "low_sample": false
+        }
+      }
+    },
+    "T10": {
+      "members": [
+        "105560.KS",
+        "055550.KS",
+        "086790.KS",
+        "039490.KS"
+      ],
+      "last_date": "2026-12-22",
+      "today_ret": 0.72,
+      "today_breadth": 0.75,
+      "today_bucket": "-1~1",
+      "history_days": 1219,
+      "cond": {
+        "1": {
+          "n": 568,
+          "mean": 0.04,
+          "median": 0.07,
+          "p25": -1.01,
+          "p75": 1.08,
+          "up_ratio": 0.53,
+          "low_sample": false
+        },
+        "5": {
+          "n": 567,
+          "mean": 0.1,
+          "median": 0.09,
+          "p25": -2.3,
+          "p75": 2.46,
+          "up_ratio": 0.51,
+          "low_sample": false
+        },
+        "20": {
+          "n": 563,
+          "mean": 1.61,
+          "median": 0.52,
+          "p25": -4.01,
+          "p75": 5.28,
+          "up_ratio": 0.53,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.1,
+          "median": 0.04,
+          "p25": -1.04,
+          "p75": 1.16,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.48,
+          "median": 0.3,
+          "p25": -2.31,
+          "p75": 3.04,
+          "up_ratio": 0.54,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 1.94,
+          "median": 1.05,
+          "p25": -3.87,
+          "p75": 6.35,
+          "up_ratio": 0.55,
+          "low_sample": false
+        }
+      }
+    },
+    "T04": {
+      "members": [
+        "105560.KS",
+        "039490.KS",
+        "006800.KS"
+      ],
+      "last_date": "2026-12-22",
+      "today_ret": 0.15,
+      "today_breadth": 0.33,
+      "today_bucket": "-1~1",
+      "history_days": 1219,
+      "cond": {
+        "1": {
+          "n": 541,
+          "mean": 0.05,
+          "median": 0.0,
+          "p25": -0.94,
+          "p75": 1.08,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "5": {
+          "n": 539,
+          "mean": 0.05,
+          "median": -0.34,
+          "p25": -3.03,
+          "p75": 2.38,
+          "up_ratio": 0.46,
+          "low_sample": false
+        },
+        "20": {
+          "n": 535,
+          "mean": 1.55,
+          "median": -0.21,
+          "p25": -4.61,
+          "p75": 5.35,
+          "up_ratio": 0.47,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.12,
+          "median": 0.0,
+          "p25": -1.16,
+          "p75": 1.21,
+          "up_ratio": 0.49,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.57,
+          "median": 0.25,
+          "p25": -2.7,
+          "p75": 3.2,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 2.43,
+          "median": 0.23,
+          "p25": -4.86,
+          "p75": 6.92,
+          "up_ratio": 0.51,
+          "low_sample": false
+        }
+      }
+    },
+    "T05": {
+      "members": [
+        "329180.KS",
+        "042660.KS",
+        "010140.KS",
+        "439260.KS",
+        "064350.KS",
+        "012450.KS"
+      ],
+      "last_date": "2026-12-22",
+      "today_ret": 3.28,
+      "today_breadth": 1.0,
+      "today_bucket": "3~6",
+      "history_days": 1219,
+      "cond": {
+        "1": {
+          "n": 128,
+          "mean": 0.39,
+          "median": 0.08,
+          "p25": -1.22,
+          "p75": 1.76,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "5": {
+          "n": 128,
+          "mean": 1.18,
+          "median": 1.14,
+          "p25": -2.75,
+          "p75": 4.85,
+          "up_ratio": 0.6,
+          "low_sample": false
+        },
+        "20": {
+          "n": 126,
+          "mean": 4.17,
+          "median": 4.55,
+          "p25": -5.17,
+          "p75": 12.34,
+          "up_ratio": 0.63,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.17,
+          "median": 0.08,
+          "p25": -1.3,
+          "p75": 1.64,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.83,
+          "median": 0.73,
+          "p25": -3.01,
+          "p75": 4.52,
+          "up_ratio": 0.55,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 3.28,
+          "median": 3.32,
+          "p25": -4.59,
+          "p75": 10.67,
+          "up_ratio": 0.6,
+          "low_sample": false
+        }
+      }
+    }
+  },
+  "stocks": {
+    "000660": {
+      "symbol": "000660.KS",
+      "theme_id": "T02",
+      "bucket": "-6~-3",
+      "cond": {
+        "1": {
+          "n": 62,
+          "mean": 0.03,
+          "median": -0.07,
+          "p25": -1.37,
+          "p75": 2.24,
+          "up_ratio": 0.45,
+          "low_sample": false
+        },
+        "5": {
+          "n": 62,
+          "mean": 0.74,
+          "median": 0.05,
+          "p25": -5.22,
+          "p75": 5.15,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "20": {
+          "n": 62,
+          "mean": 4.23,
+          "median": -0.29,
+          "p25": -7.55,
+          "p75": 14.12,
+          "up_ratio": 0.48,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.25,
+          "median": 0.0,
+          "p25": -1.5,
+          "p75": 2.01,
+          "up_ratio": 0.49,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 1.25,
+          "median": 0.55,
+          "p25": -3.47,
+          "p75": 5.63,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 5.29,
+          "median": 2.42,
+          "p25": -5.22,
+          "p75": 12.44,
+          "up_ratio": 0.57,
+          "low_sample": false
+        }
+      }
+    },
+    "005930": {
+      "symbol": "005930.KS",
+      "theme_id": "T02",
+      "bucket": "-6~-3",
+      "cond": {
+        "1": {
+          "n": 62,
+          "mean": 0.35,
+          "median": 0.0,
+          "p25": -1.36,
+          "p75": 1.06,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "5": {
+          "n": 62,
+          "mean": 0.72,
+          "median": 0.94,
+          "p25": -2.96,
+          "p75": 4.43,
+          "up_ratio": 0.55,
+          "low_sample": false
+        },
+        "20": {
+          "n": 62,
+          "mean": 0.73,
+          "median": -2.2,
+          "p25": -8.34,
+          "p75": 6.65,
+          "up_ratio": 0.44,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.1,
+          "median": 0.0,
+          "p25": -1.11,
+          "p75": 1.17,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.49,
+          "median": 0.0,
+          "p25": -2.38,
+          "p75": 3.29,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 2.09,
+          "median": 0.53,
+          "p25": -4.56,
+          "p75": 7.18,
+          "up_ratio": 0.53,
+          "low_sample": false
+        }
+      }
+    },
+    "357780": {
+      "symbol": "357780.KQ",
+      "theme_id": "T07",
+      "bucket": "-3~-1",
+      "cond": {
+        "1": {
+          "n": 239,
+          "mean": 0.1,
+          "median": 0.0,
+          "p25": -1.52,
+          "p75": 1.72,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "5": {
+          "n": 239,
+          "mean": -0.03,
+          "median": 0.0,
+          "p25": -3.42,
+          "p75": 3.85,
+          "up_ratio": 0.49,
+          "low_sample": false
+        },
+        "20": {
+          "n": 238,
+          "mean": 0.29,
+          "median": 0.34,
+          "p25": -7.76,
+          "p75": 7.18,
+          "up_ratio": 0.51,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.05,
+          "median": -0.18,
+          "p25": -1.68,
+          "p75": 1.57,
+          "up_ratio": 0.45,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.18,
+          "median": -0.44,
+          "p25": -4.01,
+          "p75": 3.79,
+          "up_ratio": 0.46,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 0.73,
+          "median": 0.25,
+          "p25": -8.19,
+          "p75": 7.48,
+          "up_ratio": 0.51,
+          "low_sample": false
+        }
+      }
+    },
+    "240810": {
+      "symbol": "240810.KQ",
+      "theme_id": "T07",
+      "bucket": "-3~-1",
+      "cond": {
+        "1": {
+          "n": 239,
+          "mean": 0.18,
+          "median": 0.0,
+          "p25": -1.88,
+          "p75": 1.71,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "5": {
+          "n": 239,
+          "mean": 0.31,
+          "median": 0.15,
+          "p25": -3.76,
+          "p75": 3.67,
+          "up_ratio": 0.51,
+          "low_sample": false
+        },
+        "20": {
+          "n": 238,
+          "mean": 1.32,
+          "median": -0.41,
+          "p25": -7.86,
+          "p75": 8.07,
+          "up_ratio": 0.47,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.14,
+          "median": 0.0,
+          "p25": -1.87,
+          "p75": 1.67,
+          "up_ratio": 0.47,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.6,
+          "median": -0.16,
+          "p25": -4.04,
+          "p75": 4.3,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 2.21,
+          "median": 0.77,
+          "p25": -7.25,
+          "p75": 9.96,
+          "up_ratio": 0.52,
+          "low_sample": false
+        }
+      }
+    },
+    "005290": {
+      "symbol": "005290.KQ",
+      "theme_id": "T07",
+      "bucket": "-3~-1",
+      "cond": {
+        "1": {
+          "n": 239,
+          "mean": 0.09,
+          "median": 0.16,
+          "p25": -1.96,
+          "p75": 2.09,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "5": {
+          "n": 239,
+          "mean": -0.28,
+          "median": -0.48,
+          "p25": -4.02,
+          "p75": 3.28,
+          "up_ratio": 0.44,
+          "low_sample": false
+        },
+        "20": {
+          "n": 238,
+          "mean": -0.13,
+          "median": -2.11,
+          "p25": -8.01,
+          "p75": 6.97,
+          "up_ratio": 0.43,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.05,
+          "median": -0.14,
+          "p25": -2.03,
+          "p75": 1.74,
+          "up_ratio": 0.46,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.17,
+          "median": -0.5,
+          "p25": -4.27,
+          "p75": 3.97,
+          "up_ratio": 0.46,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 0.62,
+          "median": -1.08,
+          "p25": -8.7,
+          "p75": 9.08,
+          "up_ratio": 0.47,
+          "low_sample": false
+        }
+      }
+    },
+    "034220": {
+      "symbol": "034220.KS",
+      "theme_id": "T07",
+      "bucket": "-3~-1",
+      "cond": {
+        "1": {
+          "n": 239,
+          "mean": 0.01,
+          "median": 0.0,
+          "p25": -1.64,
+          "p75": 1.33,
+          "up_ratio": 0.46,
+          "low_sample": false
+        },
+        "5": {
+          "n": 239,
+          "mean": -0.73,
+          "median": -0.71,
+          "p25": -3.88,
+          "p75": 2.28,
+          "up_ratio": 0.43,
+          "low_sample": false
+        },
+        "20": {
+          "n": 238,
+          "mean": -1.74,
+          "median": -2.94,
+          "p25": -6.83,
+          "p75": 3.42,
+          "up_ratio": 0.37,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": -0.05,
+          "median": -0.08,
+          "p25": -1.58,
+          "p75": 1.33,
+          "up_ratio": 0.45,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": -0.3,
+          "median": -0.44,
+          "p25": -3.75,
+          "p75": 2.72,
+          "up_ratio": 0.46,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": -1.4,
+          "median": -2.77,
+          "p25": -7.88,
+          "p75": 4.89,
+          "up_ratio": 0.39,
+          "low_sample": false
+        }
+      }
+    },
+    "034020": {
+      "symbol": "034020.KS",
+      "theme_id": "T06",
+      "bucket": "-1~1",
+      "cond": {
+        "1": {
+          "n": 498,
+          "mean": 0.19,
+          "median": 0.0,
+          "p25": -1.54,
+          "p75": 1.83,
+          "up_ratio": 0.46,
+          "low_sample": false
+        },
+        "5": {
+          "n": 497,
+          "mean": 0.54,
+          "median": 0.0,
+          "p25": -4.08,
+          "p75": 4.19,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "20": {
+          "n": 491,
+          "mean": 2.75,
+          "median": 0.28,
+          "p25": -6.77,
+          "p75": 10.07,
+          "up_ratio": 0.51,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.14,
+          "median": 0.0,
+          "p25": -1.64,
+          "p75": 1.77,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.69,
+          "median": 0.06,
+          "p25": -4.15,
+          "p75": 4.74,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 2.98,
+          "median": 0.96,
+          "p25": -7.16,
+          "p75": 11.44,
+          "up_ratio": 0.53,
+          "low_sample": false
+        }
+      }
+    },
+    "267260": {
+      "symbol": "267260.KS",
+      "theme_id": "T06",
+      "bucket": "-1~1",
+      "cond": {
+        "1": {
+          "n": 498,
+          "mean": 0.36,
+          "median": 0.0,
+          "p25": -1.69,
+          "p75": 2.24,
+          "up_ratio": 0.49,
+          "low_sample": false
+        },
+        "5": {
+          "n": 497,
+          "mean": 1.83,
+          "median": 1.2,
+          "p25": -2.87,
+          "p75": 6.05,
+          "up_ratio": 0.57,
+          "low_sample": false
+        },
+        "20": {
+          "n": 491,
+          "mean": 7.52,
+          "median": 5.85,
+          "p25": -2.24,
+          "p75": 16.99,
+          "up_ratio": 0.68,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.35,
+          "median": 0.11,
+          "p25": -2.05,
+          "p75": 2.68,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 1.72,
+          "median": 1.32,
+          "p25": -3.33,
+          "p75": 6.42,
+          "up_ratio": 0.57,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 6.84,
+          "median": 5.14,
+          "p25": -3.37,
+          "p75": 16.76,
+          "up_ratio": 0.65,
+          "low_sample": false
+        }
+      }
+    },
+    "010120": {
+      "symbol": "010120.KS",
+      "theme_id": "T06",
+      "bucket": "-1~1",
+      "cond": {
+        "1": {
+          "n": 498,
+          "mean": 0.11,
+          "median": 0.0,
+          "p25": -1.68,
+          "p75": 1.6,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "5": {
+          "n": 497,
+          "mean": 1.69,
+          "median": 1.24,
+          "p25": -3.06,
+          "p75": 5.6,
+          "up_ratio": 0.59,
+          "low_sample": false
+        },
+        "20": {
+          "n": 491,
+          "mean": 6.32,
+          "median": 3.79,
+          "p25": -5.9,
+          "p75": 14.61,
+          "up_ratio": 0.59,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.3,
+          "median": 0.0,
+          "p25": -1.78,
+          "p75": 1.95,
+          "up_ratio": 0.49,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 1.48,
+          "median": 1.18,
+          "p25": -3.97,
+          "p75": 6.27,
+          "up_ratio": 0.56,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 6.3,
+          "median": 3.78,
+          "p25": -6.64,
+          "p75": 14.92,
+          "up_ratio": 0.59,
+          "low_sample": false
+        }
+      }
+    },
+    "006260": {
+      "symbol": "006260.KS",
+      "theme_id": "T07",
+      "bucket": "-3~-1",
+      "cond": {
+        "1": {
+          "n": 239,
+          "mean": 0.14,
+          "median": 0.0,
+          "p25": -1.8,
+          "p75": 2.08,
+          "up_ratio": 0.47,
+          "low_sample": false
+        },
+        "5": {
+          "n": 239,
+          "mean": 0.54,
+          "median": 0.57,
+          "p25": -5.28,
+          "p75": 4.99,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "20": {
+          "n": 238,
+          "mean": 3.24,
+          "median": 2.55,
+          "p25": -8.7,
+          "p75": 14.4,
+          "up_ratio": 0.56,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.19,
+          "median": 0.0,
+          "p25": -1.89,
+          "p75": 2.08,
+          "up_ratio": 0.47,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.95,
+          "median": 0.56,
+          "p25": -4.33,
+          "p75": 5.17,
+          "up_ratio": 0.53,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 3.7,
+          "median": 2.53,
+          "p25": -8.11,
+          "p75": 14.16,
+          "up_ratio": 0.57,
+          "low_sample": false
+        }
+      }
+    },
+    "096770": {
+      "symbol": "096770.KS",
+      "theme_id": "T06",
+      "bucket": "-1~1",
+      "cond": {
+        "1": {
+          "n": 498,
+          "mean": -0.16,
+          "median": -0.33,
+          "p25": -1.77,
+          "p75": 1.38,
+          "up_ratio": 0.42,
+          "low_sample": false
+        },
+        "5": {
+          "n": 497,
+          "mean": 0.13,
+          "median": -0.27,
+          "p25": -4.49,
+          "p75": 4.31,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "20": {
+          "n": 491,
+          "mean": -0.4,
+          "median": -1.36,
+          "p25": -7.37,
+          "p75": 7.09,
+          "up_ratio": 0.43,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": -0.01,
+          "median": -0.21,
+          "p25": -1.76,
+          "p75": 1.47,
+          "up_ratio": 0.44,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": -0.12,
+          "median": -0.37,
+          "p25": -4.51,
+          "p75": 3.78,
+          "up_ratio": 0.47,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": -0.69,
+          "median": -1.49,
+          "p25": -8.7,
+          "p75": 7.72,
+          "up_ratio": 0.44,
+          "low_sample": false
+        }
+      }
+    },
+    "086280": {
+      "symbol": "086280.KS",
+      "theme_id": "T06",
+      "bucket": "-1~1",
+      "cond": {
+        "1": {
+          "n": 498,
+          "mean": 0.18,
+          "median": 0.0,
+          "p25": -1.07,
+          "p75": 1.06,
+          "up_ratio": 0.47,
+          "low_sample": false
+        },
+        "5": {
+          "n": 497,
+          "mean": 0.21,
+          "median": 0.0,
+          "p25": -2.76,
+          "p75": 2.67,
+          "up_ratio": 0.49,
+          "low_sample": false
+        },
+        "20": {
+          "n": 491,
+          "mean": 1.61,
+          "median": 0.75,
+          "p25": -5.06,
+          "p75": 6.31,
+          "up_ratio": 0.53,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.11,
+          "median": 0.0,
+          "p25": -1.15,
+          "p75": 1.21,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.54,
+          "median": 0.41,
+          "p25": -2.55,
+          "p75": 3.29,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 2.02,
+          "median": 1.53,
+          "p25": -4.61,
+          "p75": 6.74,
+          "up_ratio": 0.56,
+          "low_sample": false
+        }
+      }
+    },
+    "105560": {
+      "symbol": "105560.KS",
+      "theme_id": "T09",
+      "bucket": "-1~1",
+      "cond": {
+        "1": {
+          "n": 587,
+          "mean": -0.09,
+          "median": 0.0,
+          "p25": -1.27,
+          "p75": 1.1,
+          "up_ratio": 0.46,
+          "low_sample": false
+        },
+        "5": {
+          "n": 585,
+          "mean": 0.17,
+          "median": -0.16,
+          "p25": -2.65,
+          "p75": 2.75,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "20": {
+          "n": 579,
+          "mean": 1.12,
+          "median": 0.42,
+          "p25": -4.07,
+          "p75": 5.99,
+          "up_ratio": 0.52,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.1,
+          "median": 0.0,
+          "p25": -1.18,
+          "p75": 1.28,
+          "up_ratio": 0.49,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.49,
+          "median": 0.12,
+          "p25": -2.51,
+          "p75": 3.31,
+          "up_ratio": 0.51,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 1.91,
+          "median": 1.22,
+          "p25": -3.76,
+          "p75": 7.18,
+          "up_ratio": 0.56,
+          "low_sample": false
+        }
+      }
+    },
+    "055550": {
+      "symbol": "055550.KS",
+      "theme_id": "T09",
+      "bucket": "-1~1",
+      "cond": {
+        "1": {
+          "n": 587,
+          "mean": -0.01,
+          "median": 0.0,
+          "p25": -1.06,
+          "p75": 1.11,
+          "up_ratio": 0.49,
+          "low_sample": false
+        },
+        "5": {
+          "n": 585,
+          "mean": 0.18,
+          "median": 0.0,
+          "p25": -2.2,
+          "p75": 2.5,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "20": {
+          "n": 579,
+          "mean": 1.39,
+          "median": 0.96,
+          "p25": -3.15,
+          "p75": 5.56,
+          "up_ratio": 0.57,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.09,
+          "median": 0.0,
+          "p25": -1.05,
+          "p75": 1.21,
+          "up_ratio": 0.49,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.41,
+          "median": 0.23,
+          "p25": -2.18,
+          "p75": 2.75,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 1.66,
+          "median": 1.43,
+          "p25": -2.83,
+          "p75": 6.18,
+          "up_ratio": 0.58,
+          "low_sample": false
+        }
+      }
+    },
+    "086790": {
+      "symbol": "086790.KS",
+      "theme_id": "T09",
+      "bucket": "-1~1",
+      "cond": {
+        "1": {
+          "n": 587,
+          "mean": -0.07,
+          "median": 0.0,
+          "p25": -1.03,
+          "p75": 1.2,
+          "up_ratio": 0.49,
+          "low_sample": false
+        },
+        "5": {
+          "n": 585,
+          "mean": 0.14,
+          "median": 0.08,
+          "p25": -2.49,
+          "p75": 2.76,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "20": {
+          "n": 579,
+          "mean": 1.62,
+          "median": 0.34,
+          "p25": -3.99,
+          "p75": 6.19,
+          "up_ratio": 0.52,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.1,
+          "median": 0.0,
+          "p25": -1.08,
+          "p75": 1.27,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.49,
+          "median": 0.27,
+          "p25": -2.43,
+          "p75": 3.25,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 2.04,
+          "median": 0.98,
+          "p25": -3.79,
+          "p75": 6.94,
+          "up_ratio": 0.55,
+          "low_sample": false
+        }
+      }
+    },
+    "039490": {
+      "symbol": "039490.KS",
+      "theme_id": "T10",
+      "bucket": "-1~1",
+      "cond": {
+        "1": {
+          "n": 568,
+          "mean": 0.07,
+          "median": 0.0,
+          "p25": -1.36,
+          "p75": 1.37,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "5": {
+          "n": 567,
+          "mean": 0.11,
+          "median": -0.1,
+          "p25": -3.47,
+          "p75": 3.39,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "20": {
+          "n": 563,
+          "mean": 1.9,
+          "median": -0.21,
+          "p25": -6.79,
+          "p75": 7.53,
+          "up_ratio": 0.49,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.12,
+          "median": 0.0,
+          "p25": -1.44,
+          "p75": 1.53,
+          "up_ratio": 0.47,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.54,
+          "median": 0.1,
+          "p25": -3.39,
+          "p75": 3.9,
+          "up_ratio": 0.51,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 2.16,
+          "median": -0.3,
+          "p25": -6.69,
+          "p75": 8.41,
+          "up_ratio": 0.49,
+          "low_sample": false
+        }
+      }
+    },
+    "006800": {
+      "symbol": "006800.KS",
+      "theme_id": "T09",
+      "bucket": "-1~1",
+      "cond": {
+        "1": {
+          "n": 587,
+          "mean": 0.02,
+          "median": -0.14,
+          "p25": -1.33,
+          "p75": 1.02,
+          "up_ratio": 0.44,
+          "low_sample": false
+        },
+        "5": {
+          "n": 585,
+          "mean": 0.13,
+          "median": -0.13,
+          "p25": -3.29,
+          "p75": 2.59,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "20": {
+          "n": 579,
+          "mean": 2.76,
+          "median": 0.0,
+          "p25": -5.74,
+          "p75": 6.67,
+          "up_ratio": 0.5,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.14,
+          "median": 0.0,
+          "p25": -1.4,
+          "p75": 1.18,
+          "up_ratio": 0.45,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.67,
+          "median": 0.0,
+          "p25": -3.02,
+          "p75": 3.13,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 3.23,
+          "median": 0.16,
+          "p25": -6.46,
+          "p75": 7.47,
+          "up_ratio": 0.5,
+          "low_sample": false
+        }
+      }
+    },
+    "329180": {
+      "symbol": "329180.KS",
+      "theme_id": "T05",
+      "bucket": "3~6",
+      "cond": {
+        "1": {
+          "n": 128,
+          "mean": 0.21,
+          "median": -0.06,
+          "p25": -1.79,
+          "p75": 1.74,
+          "up_ratio": 0.45,
+          "low_sample": false
+        },
+        "5": {
+          "n": 128,
+          "mean": 1.01,
+          "median": 0.57,
+          "p25": -3.09,
+          "p75": 4.72,
+          "up_ratio": 0.57,
+          "low_sample": false
+        },
+        "20": {
+          "n": 126,
+          "mean": 2.54,
+          "median": 1.96,
+          "p25": -6.25,
+          "p75": 10.27,
+          "up_ratio": 0.54,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.14,
+          "median": 0.0,
+          "p25": -1.72,
+          "p75": 1.69,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.69,
+          "median": 0.16,
+          "p25": -3.62,
+          "p75": 4.72,
+          "up_ratio": 0.51,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 2.56,
+          "median": 1.69,
+          "p25": -6.97,
+          "p75": 11.26,
+          "up_ratio": 0.55,
+          "low_sample": false
+        }
+      }
+    },
+    "042660": {
+      "symbol": "042660.KS",
+      "theme_id": "T05",
+      "bucket": "3~6",
+      "cond": {
+        "1": {
+          "n": 128,
+          "mean": 0.72,
+          "median": 0.15,
+          "p25": -1.51,
+          "p75": 1.86,
+          "up_ratio": 0.53,
+          "low_sample": false
+        },
+        "5": {
+          "n": 128,
+          "mean": 1.31,
+          "median": -0.06,
+          "p25": -3.44,
+          "p75": 4.77,
+          "up_ratio": 0.49,
+          "low_sample": false
+        },
+        "20": {
+          "n": 126,
+          "mean": 5.54,
+          "median": 2.89,
+          "p25": -7.98,
+          "p75": 15.75,
+          "up_ratio": 0.55,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.16,
+          "median": 0.0,
+          "p25": -1.87,
+          "p75": 1.86,
+          "up_ratio": 0.47,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.78,
+          "median": -0.13,
+          "p25": -4.54,
+          "p75": 4.9,
+          "up_ratio": 0.49,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 2.93,
+          "median": 0.26,
+          "p25": -8.6,
+          "p75": 11.71,
+          "up_ratio": 0.51,
+          "low_sample": false
+        }
+      }
+    },
+    "010140": {
+      "symbol": "010140.KS",
+      "theme_id": "T05",
+      "bucket": "3~6",
+      "cond": {
+        "1": {
+          "n": 128,
+          "mean": 0.31,
+          "median": -0.26,
+          "p25": -1.48,
+          "p75": 1.56,
+          "up_ratio": 0.42,
+          "low_sample": false
+        },
+        "5": {
+          "n": 128,
+          "mean": 0.8,
+          "median": -0.34,
+          "p25": -2.83,
+          "p75": 3.61,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "20": {
+          "n": 126,
+          "mean": 2.71,
+          "median": 0.89,
+          "p25": -5.44,
+          "p75": 11.71,
+          "up_ratio": 0.55,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.13,
+          "median": 0.0,
+          "p25": -1.41,
+          "p75": 1.45,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.6,
+          "median": 0.22,
+          "p25": -3.18,
+          "p75": 3.66,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 2.28,
+          "median": 0.51,
+          "p25": -5.41,
+          "p75": 9.96,
+          "up_ratio": 0.52,
+          "low_sample": false
+        }
+      }
+    },
+    "439260": {
+      "symbol": "439260.KS",
+      "theme_id": "T05",
+      "bucket": "3~6",
+      "cond": {
+        "1": {
+          "n": 39,
+          "mean": -0.23,
+          "median": -0.21,
+          "p25": -2.29,
+          "p75": 1.62,
+          "up_ratio": 0.38,
+          "low_sample": false
+        },
+        "5": {
+          "n": 39,
+          "mean": -2.01,
+          "median": -4.09,
+          "p25": -8.09,
+          "p75": 2.47,
+          "up_ratio": 0.36,
+          "low_sample": false
+        },
+        "20": {
+          "n": 37,
+          "mean": -5.39,
+          "median": -8.62,
+          "p25": -16.15,
+          "p75": 4.87,
+          "up_ratio": 0.32,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 338,
+          "mean": -0.17,
+          "median": -0.44,
+          "p25": -2.47,
+          "p75": 1.71,
+          "up_ratio": 0.43,
+          "low_sample": false
+        },
+        "5": {
+          "n": 334,
+          "mean": -1.05,
+          "median": -1.18,
+          "p25": -5.65,
+          "p75": 3.34,
+          "up_ratio": 0.44,
+          "low_sample": false
+        },
+        "20": {
+          "n": 319,
+          "mean": -3.96,
+          "median": -6.06,
+          "p25": -14.18,
+          "p75": 5.87,
+          "up_ratio": 0.31,
+          "low_sample": false
+        }
+      }
+    },
+    "064350": {
+      "symbol": "064350.KS",
+      "theme_id": "T05",
+      "bucket": "3~6",
+      "cond": {
+        "1": {
+          "n": 128,
+          "mean": 0.51,
+          "median": 0.25,
+          "p25": -1.54,
+          "p75": 2.51,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "5": {
+          "n": 128,
+          "mean": 1.51,
+          "median": 0.52,
+          "p25": -3.54,
+          "p75": 5.8,
+          "up_ratio": 0.52,
+          "low_sample": false
+        },
+        "20": {
+          "n": 126,
+          "mean": 3.66,
+          "median": 0.78,
+          "p25": -9.57,
+          "p75": 16.12,
+          "up_ratio": 0.51,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.17,
+          "median": 0.0,
+          "p25": -1.76,
+          "p75": 1.93,
+          "up_ratio": 0.49,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.82,
+          "median": 0.1,
+          "p25": -4.01,
+          "p75": 4.77,
+          "up_ratio": 0.5,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 3.34,
+          "median": 1.05,
+          "p25": -7.83,
+          "p75": 13.35,
+          "up_ratio": 0.53,
+          "low_sample": false
+        }
+      }
+    },
+    "012450": {
+      "symbol": "012450.KS",
+      "theme_id": "T05",
+      "bucket": "3~6",
+      "cond": {
+        "1": {
+          "n": 128,
+          "mean": 0.42,
+          "median": 0.0,
+          "p25": -1.21,
+          "p75": 1.89,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "5": {
+          "n": 128,
+          "mean": 1.8,
+          "median": 2.01,
+          "p25": -4.25,
+          "p75": 5.66,
+          "up_ratio": 0.6,
+          "low_sample": false
+        },
+        "20": {
+          "n": 126,
+          "mean": 6.97,
+          "median": 3.92,
+          "p25": -7.59,
+          "p75": 15.85,
+          "up_ratio": 0.6,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.29,
+          "median": 0.0,
+          "p25": -1.65,
+          "p75": 2.1,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 1.39,
+          "median": 1.05,
+          "p25": -4.11,
+          "p75": 5.69,
+          "up_ratio": 0.54,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 5.7,
+          "median": 3.64,
+          "p25": -5.6,
+          "p75": 15.44,
+          "up_ratio": 0.61,
+          "low_sample": false
+        }
+      }
+    },
+    "047040": {
+      "symbol": "047040.KS",
+      "theme_id": "T08",
+      "bucket": "-1~1",
+      "cond": {
+        "1": {
+          "n": 504,
+          "mean": 0.0,
+          "median": -0.13,
+          "p25": -1.38,
+          "p75": 1.1,
+          "up_ratio": 0.44,
+          "low_sample": false
+        },
+        "5": {
+          "n": 504,
+          "mean": 0.04,
+          "median": -0.62,
+          "p25": -3.27,
+          "p75": 2.37,
+          "up_ratio": 0.43,
+          "low_sample": false
+        },
+        "20": {
+          "n": 500,
+          "mean": 0.78,
+          "median": -1.93,
+          "p25": -7.06,
+          "p75": 3.23,
+          "up_ratio": 0.4,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.12,
+          "median": -0.12,
+          "p25": -1.45,
+          "p75": 1.33,
+          "up_ratio": 0.46,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.61,
+          "median": -0.48,
+          "p25": -3.36,
+          "p75": 3.06,
+          "up_ratio": 0.45,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 3.15,
+          "median": -1.62,
+          "p25": -7.31,
+          "p75": 6.34,
+          "up_ratio": 0.44,
+          "low_sample": false
+        }
+      }
+    },
+    "028050": {
+      "symbol": "028050.KS",
+      "theme_id": "T08",
+      "bucket": "-1~1",
+      "cond": {
+        "1": {
+          "n": 504,
+          "mean": 0.08,
+          "median": 0.0,
+          "p25": -1.38,
+          "p75": 1.33,
+          "up_ratio": 0.49,
+          "low_sample": false
+        },
+        "5": {
+          "n": 504,
+          "mean": -0.18,
+          "median": -0.62,
+          "p25": -3.38,
+          "p75": 2.71,
+          "up_ratio": 0.45,
+          "low_sample": false
+        },
+        "20": {
+          "n": 500,
+          "mean": 1.27,
+          "median": 0.28,
+          "p25": -7.19,
+          "p75": 8.14,
+          "up_ratio": 0.51,
+          "low_sample": false
+        }
+      },
+      "base": {
+        "1": {
+          "n": 1218,
+          "mean": 0.14,
+          "median": 0.0,
+          "p25": -1.42,
+          "p75": 1.49,
+          "up_ratio": 0.48,
+          "low_sample": false
+        },
+        "5": {
+          "n": 1214,
+          "mean": 0.68,
+          "median": 0.21,
+          "p25": -3.14,
+          "p75": 3.97,
+          "up_ratio": 0.51,
+          "low_sample": false
+        },
+        "20": {
+          "n": 1199,
+          "mean": 2.52,
+          "median": 0.97,
+          "p25": -6.43,
+          "p75": 8.9,
+          "up_ratio": 0.53,
+          "low_sample": false
+        }
+      }
+    }
+  },
+  "date": "2026-12-22",
+  "failed": []
+}

@@ -1,0 +1,181 @@
+{
+ "meta": {
+  "agent": "lnk-battery-energy",
+  "team": "LNK-2",
+  "date": "2026-12-22",
+  "round": 1,
+  "basis": "다음 거래일 2026-12-22",
+  "note": "T06(원전·전력설비)·T07(희토류)·T08(유가) 중심 6종목. T11(중국차 유럽, 부정)은 근거 약해 완성차 제외. 정유 순수주는 유가 방향 양면이라 SK이노베이션 복합만 연결. 종목별 시세는 확인 불가로 중립 처리, 한전기술·S-Oil 등은 근거 부족으로 제외"
+ },
+ "candidates": [
+  {
+   "ticker": "034020",
+   "name": "두산에너빌리티",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T06"
+   ],
+   "item_ids": [
+    "COL-5-05",
+    "COL-4-05"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 7,
+    "biz_link": 7,
+    "recognition": 8,
+    "timing": 6,
+    "market": 5,
+    "risk": 6
+   },
+   "rationale": "impact: 아마존 PA 원전 20년 전력계약·SMR 검토로 원전 수요 우호(중기) / biz_link: 원전 주기기·SMR·가스터빈 보유 / recognition: 국내 원전 대표주 / timing: 미 계약 보도 후 첫 반응, 급등 여부 확인 불가 / market: 종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%) / risk: 임시값, 대형주 변동성",
+   "risks": [
+    "중기 재료로 단기 반영 제한",
+    "미 계약 수혜 기업 직접 특정 아님",
+    "종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%)"
+   ],
+   "invalidation": "AI 데이터센터 전력투자 축소 또는 원전 수주 지연"
+  },
+  {
+   "ticker": "267260",
+   "name": "HD현대일렉트릭",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T06"
+   ],
+   "item_ids": [
+    "COL-5-05",
+    "COL-4-07"
+   ],
+   "link_type": "공급망",
+   "scores": {
+    "impact": 6,
+    "biz_link": 6,
+    "recognition": 7,
+    "timing": 6,
+    "market": 5,
+    "risk": 6
+   },
+   "rationale": "impact: AI 전력수요·원전 장기계약으로 전력인프라 투자 우호 / biz_link: 북미 변압기 공급사, 해당 계약 직접 수주 확인 불가 / recognition: 전력설비 대장주 / timing: 12월 초 급등 이력, 최근 흐름 확인 불가로 중립 / market: 종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%) / risk: 임시값, 고점 변동성",
+   "risks": [
+    "수혜 직접성 불확실",
+    "AI 투자 속도조절론 재부각 시 부정적",
+    "종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%)"
+   ],
+   "invalidation": "북미 전력기기 수요 둔화 또는 수주 취소"
+  },
+  {
+   "ticker": "010120",
+   "name": "LS ELECTRIC",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T06"
+   ],
+   "item_ids": [
+    "COL-5-05",
+    "COL-4-07"
+   ],
+   "link_type": "공급망",
+   "scores": {
+    "impact": 6,
+    "biz_link": 6,
+    "recognition": 6,
+    "timing": 6,
+    "market": 5,
+    "risk": 6
+   },
+   "rationale": "impact: AI 전력수요·원전 전력계약으로 배전·전력기기 수요 우호 / biz_link: 배전반·변압기 등 전력설비 업체, 해당 계약 직접 수주 확인 불가 / recognition: 전력설비 3대주 인식 / timing: 종목 반응 확인 불가 / market: 종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%) / risk: 임시값",
+   "risks": [
+    "수혜 직접성 불확실",
+    "중기 재료",
+    "종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%)"
+   ],
+   "invalidation": "북미 전력기기 수주 둔화"
+  },
+  {
+   "ticker": "006260",
+   "name": "LS",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T07"
+   ],
+   "item_ids": [
+    "COL-2-11",
+    "COL-4-02"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 6,
+    "recognition": 5,
+    "timing": 7,
+    "market": 5,
+    "risk": 6
+   },
+   "rationale": "impact: 수은 1,500억원 LS전선 희토류 기반 부품 설비 지원, 소재 공급망 정책 우호 / biz_link: LS전선 모회사(지주), 지분 연결이라 간접 / recognition: 희토류 대표주로는 약함 / timing: 12/22 보도 첫 반응, 미반영 추정 / market: 종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%) / risk: 임시값",
+   "risks": [
+    "지주 구조로 희석",
+    "자회사 상장 구조(LS에코에너지 등) 재확인 필요",
+    "종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%)"
+   ],
+   "invalidation": "희토류 설비 지원 철회 또는 가동 지연"
+  },
+  {
+   "ticker": "096770",
+   "name": "SK이노베이션",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T06",
+    "T08"
+   ],
+   "item_ids": [
+    "COL-4-08",
+    "COL-2-06"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 6,
+    "recognition": 6,
+    "timing": 7,
+    "market": 5,
+    "risk": 6
+   },
+   "rationale": "impact: SK온-현대글로비스 미국 ESS 물류 협약, 유가 중동 공습 속 소폭 상승 / biz_link: SK온 모회사, 정유·배터리 겸영 / recognition: 2차전지·정유 복합 대표주 / timing: 협약 보도 첫 반응, 급등 확인 불가 / market: 종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%) / risk: 임시값, 배터리 적자 부담",
+   "risks": [
+    "협약은 물류 MOU로 실적 영향 제한",
+    "배터리 적자·부채 부담",
+    "유가 방향 양면",
+    "종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%)"
+   ],
+   "invalidation": "SK온 ESS 사업 차질 또는 유가 급락"
+  },
+  {
+   "ticker": "086280",
+   "name": "현대글로비스",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T06"
+   ],
+   "item_ids": [
+    "COL-4-08"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 4,
+    "biz_link": 7,
+    "recognition": 5,
+    "timing": 7,
+    "market": 5,
+    "risk": 7
+   },
+   "rationale": "impact: SK온과 미국 ESS 물류 협력 MOU / biz_link: 협약 당사자, 물류 직접 / recognition: 2차전지 테마 대표주는 아님 / timing: 첫 보도 후 반응 확인 불가 / market: 종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%) / risk: 임시값",
+   "risks": [
+    "MOU 단계로 매출 기여 미미",
+    "단일 근거 의존, 중국차 유럽 확대 부담 병존",
+    "종목별 전일 등락률·거래대금·수급 웹 확인 불가, 지수만 반영(KOSPI +1.46%)"
+   ],
+   "invalidation": "협약 구체화 무산"
+  }
+ ]
+}

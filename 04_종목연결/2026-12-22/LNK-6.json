@@ -1,0 +1,207 @@
+{
+ "meta": {
+  "agent": "lnk-crossreview",
+  "team": "LNK-6",
+  "date": "2026-12-22",
+  "round": 1
+ },
+ "reviews": [
+  {
+   "ticker": "000660",
+   "verdict": "유지",
+   "adjusted_scores": {
+    "market": 4
+   },
+   "comment": "직접 당사자·대장주. 당일 -3.6%로 통제법 악재 일부 반영, T02 패턴(-6~-3 구간 5일 중앙값 +0.51 vs 평소 +0.46, 상승확률 55%) 평소 수준. 단 테마 breadth 0%라 market 하향"
+  },
+  {
+   "ticker": "005930",
+   "verdict": "유지",
+   "adjusted_scores": {
+    "market": 4
+   },
+   "comment": "하이닉스와 동일 논리. 당일 -2.9%, 5일 +3.6%, 패턴 평소 수준. 통제법 변수 병존"
+  },
+  {
+   "ticker": "357780",
+   "verdict": "수정",
+   "adjusted_scores": {
+    "timing": 6,
+    "market": 4
+   },
+   "comment": "국산화 연상은 간접·테마성인데 T12 당일 -2.6%·breadth 0%로 시장이 호응하지 않음. 거래대금 7억 미만으로 유동성 얕음. timing 8은 과대"
+  },
+  {
+   "ticker": "240810",
+   "verdict": "수정",
+   "adjusted_scores": {
+    "timing": 5,
+    "market": 3,
+    "impact": 3
+   },
+   "comment": "당일 -4.4%로 가장 약함, T12 동반 하락. 연상 사슬 약해 impact·timing 하향"
+  },
+  {
+   "ticker": "005290",
+   "verdict": "수정",
+   "adjusted_scores": {
+    "timing": 5,
+    "market": 4
+   },
+   "comment": "T12 동반 약세(-2.1%), 거래대금 13억 얕음. 첫 연상 단계라는 timing 7 근거 약함"
+  },
+  {
+   "ticker": "034220",
+   "verdict": "기각",
+   "adjusted_scores": {},
+   "comment": "연상 사슬 약함(간접, impact 3), 당일 -1.4%에 T07 breadth 0%, 거래대금 17억. 지금 살 이유 부족"
+  },
+  {
+   "ticker": "034020",
+   "verdict": "수정",
+   "adjusted_scores": {
+    "timing": 5
+   },
+   "comment": "5일 +8.3%, 당일 +0.8%로 선반영 상당. 중기 재료이고 직접 수주 특정 아님. T06 5일 평균 +5.5%"
+  },
+  {
+   "ticker": "267260",
+   "verdict": "수정",
+   "adjusted_scores": {
+    "timing": 5
+   },
+   "comment": "12월 초 급등 이력, 5일 +6.2%, 당일 -1.6%. 직접 수주 불확실. 선반영 감안"
+  },
+  {
+   "ticker": "010120",
+   "verdict": "유지",
+   "adjusted_scores": {},
+   "comment": "5일 +5.0%·당일 -1.4%로 눌림. 직접성은 약하나 T06 패턴 평소 수준(5일 중앙값 +0.88)"
+  },
+  {
+   "ticker": "006260",
+   "verdict": "수정",
+   "adjusted_scores": {
+    "market": 4,
+    "timing": 6
+   },
+   "comment": "희토류 T07 연상이 간접·테마성, 당일 -1.8%, T07 breadth 0%. 시장 인식 약함"
+  },
+  {
+   "ticker": "096770",
+   "verdict": "수정",
+   "adjusted_scores": {
+    "impact": 4,
+    "timing": 5,
+    "market": 4
+   },
+   "comment": "정유·유가는 양면(방향 불명), 전기차 배터리와 T06 연결은 억지. T08 패턴 5일 중앙값 -0.41, 상승확률 46%로 평소보다 낮음"
+  },
+  {
+   "ticker": "086280",
+   "verdict": "기각",
+   "adjusted_scores": {},
+   "comment": "근거 약함(LNK-2 스스로 중국차 T11 근거 약하다고 제외 언급), impact 4. 5일 +6.6%. 연상 사슬이 상식적으로 이어지지 않음"
+  },
+  {
+   "ticker": "105560",
+   "verdict": "유지",
+   "adjusted_scores": {
+    "timing": 5
+   },
+   "comment": "T09·T10 대표주, 코스피 동반, 5일 +4.8%·당일 +1.4%로 과열 아님. T09/T10 패턴 5일 중앙값 평소보다 낮음(+0.06/+0.09 vs +0.39/+0.30)이라 timing 소폭 하향"
+  },
+  {
+   "ticker": "055550",
+   "verdict": "유지",
+   "adjusted_scores": {
+    "timing": 5
+   },
+   "comment": "KB와 동일. 패턴이 평소보다 낮아 timing 하향"
+  },
+  {
+   "ticker": "086790",
+   "verdict": "유지",
+   "adjusted_scores": {
+    "timing": 6
+   },
+   "comment": "당일 +0.3%, 5일 +4.5%로 미반영 여지 상대적으로 큼. 패턴 평소보다 낮아 timing 7 -> 6"
+  },
+  {
+   "ticker": "039490",
+   "verdict": "수정",
+   "adjusted_scores": {
+    "timing": 3
+   },
+   "comment": "5일 +11.4%로 선반영·과열, 당일 0%. 증권 T04 패턴 5일 중앙값 -0.34, 상승확률 46%로 평소 이하. timing 4도 후하다"
+  },
+  {
+   "ticker": "006800",
+   "verdict": "수정",
+   "adjusted_scores": {
+    "timing": 3
+   },
+   "comment": "5일 +10.1%, 당일 -1.0%로 과열 후 반락. T04 패턴 평소 이하"
+  },
+  {
+   "ticker": "329180",
+   "verdict": "수정",
+   "adjusted_scores": {
+    "timing": 5
+   },
+   "comment": "직접 당사자이나 당일 +2.7%, 5일 +7.4%로 선반영. 조기 인도는 기확정 매출 가능성. T05 패턴은 양호(3~6 구간 5일 중앙값 +1.14 vs +0.73, 상승확률 60%)"
+  },
+  {
+   "ticker": "042660",
+   "verdict": "유지",
+   "adjusted_scores": {},
+   "comment": "당일 +2.9%이나 5일 +3.3%로 상대적 덜 반영. 직접 재료 없는 간접 연결. 패턴 양호"
+  },
+  {
+   "ticker": "010140",
+   "verdict": "수정",
+   "adjusted_scores": {
+    "timing": 5
+   },
+   "comment": "5일 +7.2%, 당일 +2.3%로 반영 진행. 개별 재료 부재"
+  },
+  {
+   "ticker": "439260",
+   "verdict": "수정",
+   "adjusted_scores": {
+    "market": 3,
+    "timing": 6
+   },
+   "comment": "거래대금 4.7억으로 유동성 극히 얕음, 근거 1건뿐, recognition 5. 신뢰도 낮음"
+  },
+  {
+   "ticker": "064350",
+   "verdict": "유지",
+   "adjusted_scores": {},
+   "comment": "당일 +3.7%, 5일 +6.6%로 반영 진행 중. timing 5 이미 반영된 점수. 간접 연결 한계"
+  },
+  {
+   "ticker": "012450",
+   "verdict": "수정",
+   "adjusted_scores": {
+    "timing": 1
+   },
+   "comment": "당일 +5.6%, 5일 +12.7%로 이미 급등. 간접 연결에 추격 위험. timing 최저로 하향 (유지하되 순위 하단 권고)"
+  },
+  {
+   "ticker": "047040",
+   "verdict": "기각",
+   "adjusted_scores": {},
+   "comment": "유가(T08) 연상은 양면 방향 불명, impact 4·market 4로 근거·시장 인식 모두 약함. T08 패턴 5일 중앙값 -0.41, 상승확률 46%"
+  },
+  {
+   "ticker": "028050",
+   "verdict": "수정",
+   "adjusted_scores": {
+    "timing": 3,
+    "impact": 3
+   },
+   "comment": "5일 +11.7%로 선반영·과열. T08 연상 간접, 패턴 평소 이하"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "meta": {
+  "agent": "lnk-industrial",
+  "team": "LNK-5",
+  "date": "2026-12-22",
+  "round": 1
+ },
+ "candidates": [
+  {
+   "ticker": "329180",
+   "name": "HD현대중공업",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T05"
+   ],
+   "item_ids": [
+    "COL-1-011",
+    "COL-4-13",
+    "COL-6-008"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 7,
+    "biz_link": 9,
+    "recognition": 8,
+    "timing": 6,
+    "market": 6,
+    "risk": 5
+   },
+   "rationale": "impact: 이지스구축함 다산정약용함 조기 인도(2건 검증 통과), biz_link: 건조·인도 당사자, recognition: 조선·방산 대표주, timing: 전일 +0.4% 당일 10시대 +2.7%로 부분 반영 6, market: 조선·방산 동반 강세 6, risk: 임시 5",
+   "risks": [
+    "조기 인도는 매출 인식 기확정분 가능성",
+    "당일 이미 상승",
+    "조선 업황·환율"
+   ],
+   "invalidation": "인도 효과 부재 확인 또는 조선·방산 바스켓 동반 하락 전환"
+  },
+  {
+   "ticker": "042660",
+   "name": "한화오션",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T05"
+   ],
+   "item_ids": [
+    "COL-6-008",
+    "COL-1-011",
+    "COL-1-012"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 7,
+    "recognition": 7,
+    "timing": 7,
+    "market": 5,
+    "risk": 5
+   },
+   "rationale": "impact: 유조선 호황·국방전략서 공개 기대, biz_link: 특수선·상선 건조 사업, recognition: 조선 3사 동반 거론, timing: 전일 -1.9% 당일 +2.7% 미반영 7, market: 중립 5, risk: 임시 5",
+   "risks": [
+    "직접 수주 재료 없음",
+    "국방전략서 공개 시점 불확실"
+   ],
+   "invalidation": "조선주 동반 약세 또는 유조선 운임 급락"
+  },
+  {
+   "ticker": "010140",
+   "name": "삼성중공업",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T05"
+   ],
+   "item_ids": [
+    "COL-6-008",
+    "COL-1-011"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 7,
+    "recognition": 6,
+    "timing": 7,
+    "market": 5,
+    "risk": 5
+   },
+   "rationale": "impact: 유조선 호황 업황 수혜, biz_link: 상선·FLNG 건조, recognition: 조선 3사 동반, timing: 전일 +0.5% 당일 +2.3% 7, market: 중립 5, risk: 임시 5",
+   "risks": [
+    "개별 재료 부재",
+    "업황 연상 성격"
+   ],
+   "invalidation": "유조선 발주 둔화"
+  },
+  {
+   "ticker": "439260",
+   "name": "대한조선",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T05"
+   ],
+   "item_ids": [
+    "COL-6-008"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 8,
+    "recognition": 5,
+    "timing": 7,
+    "market": 4,
+    "risk": 5
+   },
+   "rationale": "impact: NH증권 유조선 호황·주주환원 리포트(1건, 증권사 리포트), biz_link: 탱커 전문 조선소, recognition: 중소형 조선 대표 5, timing: 전일 -1.4% 당일 +2.4% 7, market: 거래대금 확인 불가 4, risk: 임시 5",
+   "risks": [
+    "근거 1건뿐(2건 미충족)",
+    "리포트 단일 의존"
+   ],
+   "invalidation": "유조선 운임·발주 반전"
+  },
+  {
+   "ticker": "064350",
+   "name": "현대로템",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T05"
+   ],
+   "item_ids": [
+    "COL-5-13",
+    "COL-1-012"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 7,
+    "recognition": 7,
+    "timing": 5,
+    "market": 6,
+    "risk": 5
+   },
+   "rationale": "impact: 일본 방산주 강세·국방전략서 공개 기대, biz_link: K2 전차 등 방산 매출, recognition: 방산 대표 4사, timing: 전일 +3.6% 당일 +3.9% 5, market: 방산 동반 상승 6, risk: 임시 5",
+   "risks": [
+    "이미 2일 연속 상승",
+    "국방전략서 지연"
+   ],
+   "invalidation": "방산 바스켓 급락 또는 수출 계약 차질"
+  },
+  {
+   "ticker": "012450",
+   "name": "한화에어로스페이스",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T05"
+   ],
+   "item_ids": [
+    "COL-5-13",
+    "COL-1-012",
+    "COL-6-003"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 9,
+    "recognition": 9,
+    "timing": 2,
+    "market": 7,
+    "risk": 5
+   },
+   "rationale": "impact: 방산 강세 동반(대공포 8,611억 공시 건은 검증 drop이라 근거 제외), biz_link: 방산 최대 매출, recognition: 방산 대장주, timing: 전일 +11.5% 당일 +5.4% 선반영 2, market: 거래 활발 7, risk: 임시 5",
+   "risks": [
+    "이틀 연속 급등 선반영",
+    "공시 항목 검증 탈락",
+    "차익실현"
+   ],
+   "invalidation": "급등 후 거래량 동반 음봉 전환"
+  },
+  {
+   "ticker": "047040",
+   "name": "대우건설",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T08"
+   ],
+   "item_ids": [
+    "COL-4-07",
+    "COL-4-05"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 4,
+    "biz_link": 6,
+    "recognition": 6,
+    "timing": 7,
+    "market": 4,
+    "risk": 5
+   },
+   "rationale": "impact: 무보 카타르 4조 금융지원·알래스카 LNG 협의(건설·플랜트 우호), biz_link: LNG 플랜트 EPC, recognition: LNG 건설 대표, timing: 전일 +2.6% 당일 -1.0% 7, market: 약세 4, risk: 임시 5",
+   "risks": [
+    "금융지원은 발주 확정 아님",
+    "중동 긴장 변동성"
+   ],
+   "invalidation": "카타르 발주 한국 배제 또는 LNG 협의 결렬"
+  },
+  {
+   "ticker": "028050",
+   "name": "삼성E&A",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T08"
+   ],
+   "item_ids": [
+    "COL-4-07",
+    "COL-4-05"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 4,
+    "biz_link": 7,
+    "recognition": 6,
+    "timing": 7,
+    "market": 5,
+    "risk": 5
+   },
+   "rationale": "impact: 카타르·LNG 플랜트 발주 환경 개선, biz_link: 가스·LNG EPC, recognition: 플랜트 대표, timing: 전일 +0.6% 당일 +0.7% 미반영 7, market: 5, risk: 임시 5",
+   "risks": [
+    "직접 수주 재료 없음",
+    "연상 성격"
+   ],
+   "invalidation": "카타르 발주 지연"
+  }
+ ],
+ "note": "T05·T08 연결. T11 운송·물류는 부정 방향·섹터 직접 종목 없어 제외, GS건설은 검증 탈락(COL-4-06·COL-6-004) 제외. 시세는 야후 10시대 장중값(전일/당일 등락), 거래대금 확인 불가. LIG넥스원·KAI는 당일 +10.6%·+7.9% 급등으로 timing 과열 제외."
+}

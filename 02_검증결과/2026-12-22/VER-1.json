@@ -1,0 +1,2079 @@
+{
+ "meta": {
+  "agent": "ver-source",
+  "team": "VER-1",
+  "date": "2026-12-22",
+  "round": 2
+ },
+ "verdicts": [
+  {
+   "item_id": "COL-1-001",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-002",
+   "score": 58,
+   "reasons": [
+    "소규모 매체, google RSS 경유 2차 링크, 1차 인용 불명"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-003",
+   "score": 52,
+   "reasons": [
+    "소규모 매체(hdnews) google RSS 2차 링크, 청와대 발언 1차 인용 불명"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-004",
+   "score": 60,
+   "reasons": [
+    "google RSS 2차 링크, \"검토 보도\" 성격으로 정부 1차 확인 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-005",
+   "score": 58,
+   "reasons": [
+    "소규모 매체, google RSS 경유 2차 링크, 1차 인용 불명"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-006",
+   "score": 55,
+   "reasons": [
+    "지역 소규모 매체, google RSS 2차 링크"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-007",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-008",
+   "score": 58,
+   "reasons": [
+    "소규모 매체, google RSS 경유 2차 링크, 1차 인용 불명"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-009",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-010",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-011",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-012",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-013",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-014",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-015",
+   "score": 55,
+   "reasons": [
+    "소규모 매체 google RSS 경유, 금융위 원문 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-016",
+   "score": 54,
+   "reasons": [
+    "소규모 매체 google RSS 경유, 정부 발표 아닌 관측성 보도"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-017",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-018",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-019",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-01",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-02",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-03",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-04",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-05",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-06",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-07",
+   "score": 95,
+   "reasons": [
+    "연준 공식 사이트 원문"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-08",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-09",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-10",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-11",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-12",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-13",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-14",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-15",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-01",
+   "score": 80,
+   "reasons": [
+    "ABC News 직접 URL"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-02",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-03",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-04",
+   "score": 66,
+   "reasons": [
+    "주요 매체이나 google RSS 경유 2차 링크, 원문 URL 미확인"
+   ],
+   "flags": [],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-05",
+   "score": 66,
+   "reasons": [
+    "주요 매체이나 google RSS 경유 2차 링크, 원문 URL 미확인"
+   ],
+   "flags": [],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-06",
+   "score": 66,
+   "reasons": [
+    "주요 매체이나 google RSS 경유 2차 링크, 원문 URL 미확인"
+   ],
+   "flags": [],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-07",
+   "score": 66,
+   "reasons": [
+    "주요 매체이나 google RSS 경유 2차 링크, 원문 URL 미확인"
+   ],
+   "flags": [],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-08",
+   "score": 66,
+   "reasons": [
+    "주요 매체이나 google RSS 경유 2차 링크, 원문 URL 미확인"
+   ],
+   "flags": [],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-09",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-10",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-11",
+   "score": 66,
+   "reasons": [
+    "주요 매체이나 google RSS 경유 2차 링크, 원문 URL 미확인",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용"
+   ],
+   "flags": [],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-12",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-13",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-14",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-15",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-16",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-17",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-01",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-02",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-03",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-05",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-06",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-07",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-08",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-09",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-10",
+   "score": 62,
+   "reasons": [
+    "전문지 google RSS 경유, 기술수출 수치 집계 근거 불명"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-11",
+   "score": 60,
+   "reasons": [
+    "google RSS 경유 2차 링크, 해외 원보도·계약 발표 1차 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-13",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-15",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-16",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-17",
+   "score": 93,
+   "reasons": [
+    "공공기관 공식 사이트 직접 URL, 1차 출처"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-18",
+   "score": 93,
+   "reasons": [
+    "공공기관 공식 사이트 직접 URL, 1차 출처"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-19",
+   "score": 93,
+   "reasons": [
+    "공공기관 공식 사이트 직접 URL, 1차 출처"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-20",
+   "score": 93,
+   "reasons": [
+    "공공기관 공식 사이트 직접 URL, 1차 출처"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-21",
+   "score": 93,
+   "reasons": [
+    "공공기관 공식 사이트 직접 URL, 1차 출처"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-22",
+   "score": 93,
+   "reasons": [
+    "공공기관 공식 사이트 직접 URL, 1차 출처"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-01",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-02",
+   "score": 58,
+   "reasons": [
+    "소규모 매체 google RSS 경유, 지수 수치 1차 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-03",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-04",
+   "score": 58,
+   "reasons": [
+    "published_at 12-11 과 본문 일자 12/21 불일치, 보도자료 전재(Finviz) 원문 확인 불가"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-05",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-06",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-07",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-08",
+   "score": 64,
+   "reasons": [
+    "google RSS 경유 2차 링크, 10년물 5% 돌파 수치 1차(미 재무부·시장 데이터) 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-09",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-10",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-11",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-12",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-13",
+   "score": 72,
+   "reasons": [
+    "Trading Economics 시황 집계, 거래소 1차 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-14",
+   "score": 72,
+   "reasons": [
+    "Trading Economics 시황 집계, 거래소 1차 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-15",
+   "score": 95,
+   "reasons": [
+    "인민은행 공식 사이트 LPR 공고 원문"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-16",
+   "score": 82,
+   "reasons": [
+    "CNBC 직접 URL, 캐피털원 공식 발표 1차 미확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-17",
+   "score": 76,
+   "reasons": [
+    "MarketWatch 표기이나 본문이 로이터 인용(재인용), 5-18과 동일 사건"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-18",
+   "score": 84,
+   "reasons": [
+    "로이터 직접 URL, 5-17과 동일 사건"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-001",
+   "score": 62,
+   "reasons": [
+    "공시일 12-18로 수집기간 이전, 2차 매체 직접 URL, DART 원문 미확인"
+   ],
+   "flags": [
+    "outdated"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-002",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-003",
+   "score": 58,
+   "reasons": [
+    "소규모 매체, google RSS 경유 2차 링크, 1차 인용 불명"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-004",
+   "score": 58,
+   "reasons": [
+    "소규모 매체, google RSS 경유 2차 링크, 1차 인용 불명"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-005",
+   "score": 70,
+   "reasons": [
+    "12/18 공시를 12/21 보도, 한경 직접 URL이나 DART 원문 미확인"
+   ],
+   "flags": [
+    "outdated"
+   ],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-006",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-007",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-008",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-009",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-010",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-011",
+   "score": 58,
+   "reasons": [
+    "소규모 매체, google RSS 경유 2차 링크, 1차 인용 불명"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-012",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-013",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-014",
+   "score": 74,
+   "reasons": [
+    "한경 직접 URL이나 현대차 15% 급등 등 이례적 수치, 거래소 시세 1차 미확인",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-015",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-016",
+   "score": 58,
+   "reasons": [
+    "소규모 매체, google RSS 경유 2차 링크, 1차 인용 불명"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-017",
+   "score": 58,
+   "reasons": [
+    "소규모 매체, google RSS 경유 2차 링크, 1차 인용 불명"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-018",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-019",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-020",
+   "score": 58,
+   "reasons": [
+    "소규모 매체, google RSS 경유 2차 링크, 1차 인용 불명"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-002",
+   "score": 58,
+   "reasons": [
+    "소규모 매체, google RSS 경유 2차 링크, 1차 인용 불명",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-1-003",
+   "score": 52,
+   "reasons": [
+    "소규모 매체(hdnews) google RSS 2차 링크, 청와대 발언 1차 인용 불명",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-1-004",
+   "score": 60,
+   "reasons": [
+    "google RSS 2차 링크, \"검토 보도\" 성격으로 정부 1차 확인 없음",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-1-005",
+   "score": 58,
+   "reasons": [
+    "소규모 매체, google RSS 경유 2차 링크, 1차 인용 불명",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-1-006",
+   "score": 55,
+   "reasons": [
+    "지역 소규모 매체, google RSS 2차 링크",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-1-008",
+   "score": 60,
+   "reasons": [
+    "한국갤럽·한길리서치 등 수치 교차 확인되나 제목 \"첫 20%대\" 불일치, 경향 원문 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "경향 22일 원문 또는 한국갤럽 12월 4주 조사 원문 URL 제시",
+   "round": 2
+  },
+  {
+   "item_id": "COL-1-015",
+   "score": 50,
+   "reasons": [
+    "R2에서도 금융위 2027 업무계획 원문 미확인(검색 결과 없음), 수치 확인 불가"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "금융위 보도자료 원문 URL 제시, 없으면 항목 제외",
+   "round": 2
+  },
+  {
+   "item_id": "COL-1-016",
+   "score": 52,
+   "reasons": [
+    "정부 공식 수치 없는 관측성 보도, 원문 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "재경부 경제정책방향 원문 또는 항목 제외",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-01",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-02",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-03",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-04",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-05",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-06",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-07",
+   "score": 95,
+   "reasons": [
+    "연준 공식 사이트 원문",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-08",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-09",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-10",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 3
+  },
+  {
+   "item_id": "COL-2-11",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-12",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-13",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-14",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-2-15",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 3
+  },
+  {
+   "item_id": "COL-3-01",
+   "score": 80,
+   "reasons": [
+    "ABC News 직접 URL",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-3-05",
+   "score": 66,
+   "reasons": [
+    "주요 매체이나 google RSS 경유 2차 링크, 원문 URL 미확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-3-06",
+   "score": 66,
+   "reasons": [
+    "주요 매체이나 google RSS 경유 2차 링크, 원문 URL 미확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-3-07",
+   "score": 66,
+   "reasons": [
+    "주요 매체이나 google RSS 경유 2차 링크, 원문 URL 미확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-3-11",
+   "score": 66,
+   "reasons": [
+    "주요 매체이나 google RSS 경유 2차 링크, 원문 URL 미확인",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-3-14",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-3-15",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-3-16",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-3-17",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-01",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-02",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-03",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-05",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-06",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-07",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-08",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-09",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-10",
+   "score": 62,
+   "reasons": [
+    "전문지 google RSS 경유, 기술수출 수치 집계 근거 불명",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-11",
+   "score": 60,
+   "reasons": [
+    "google RSS 경유 2차 링크, 해외 원보도·계약 발표 1차 미확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-13",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-15",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-16",
+   "score": 70,
+   "reasons": [
+    "한경 직접 URL이나 12/21 본계약 금액·공시 원문 확인 불가, 기존 5월 옵션 구조와 혼재 우려"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-17",
+   "score": 93,
+   "reasons": [
+    "공공기관 공식 사이트 직접 URL, 1차 출처",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-18",
+   "score": 93,
+   "reasons": [
+    "공공기관 공식 사이트 직접 URL, 1차 출처",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-19",
+   "score": 93,
+   "reasons": [
+    "공공기관 공식 사이트 직접 URL, 1차 출처",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-20",
+   "score": 93,
+   "reasons": [
+    "공공기관 공식 사이트 직접 URL, 1차 출처",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-21",
+   "score": 93,
+   "reasons": [
+    "공공기관 공식 사이트 직접 URL, 1차 출처",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-22",
+   "score": 93,
+   "reasons": [
+    "공공기관 공식 사이트 직접 URL, 1차 출처",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-02",
+   "score": 60,
+   "reasons": [
+    "지수 -0.67% 및 수출통제 법안 절차 단계 서술 보완, 필라델피아반도체 지수 원자료 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "Nasdaq/지수 제공처 12/21 종가 원자료 또는 로이터·블룸버그 링크",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-04",
+   "score": 62,
+   "reasons": [
+    "Nasdaq 공식 보도자료로 12/21 편입 사실 확인(1차), 첫날 12% 급락은 독립 확인 실패"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "12/21 앤트로픽 낙폭 독립 매체 또는 거래소 시세 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-08",
+   "score": 64,
+   "reasons": [
+    "google RSS 경유 2차 링크, 10년물 5% 돌파 수치 1차(미 재무부·시장 데이터) 미확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-12",
+   "score": 68,
+   "reasons": [
+    "한경 직접 URL이나 R2 독립 출처 확인 실패, 세부 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "규제 당국(연준·OCC·FDIC) 발표 원문 또는 독립 매체",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-13",
+   "score": 72,
+   "reasons": [
+    "Trading Economics 시황 집계, 거래소 1차 아님",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-14",
+   "score": 72,
+   "reasons": [
+    "Trading Economics 시황 집계, 거래소 1차 아님",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-15",
+   "score": 95,
+   "reasons": [
+    "인민은행 공식 사이트 LPR 공고 원문",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-16",
+   "score": 82,
+   "reasons": [
+    "CNBC 직접 URL, 캐피털원 공식 발표 1차 미확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-17",
+   "score": 76,
+   "reasons": [
+    "MarketWatch 표기이나 본문이 로이터 인용(재인용), 5-18과 동일 사건",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-18",
+   "score": 84,
+   "reasons": [
+    "로이터 직접 URL, 5-17과 동일 사건",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-001",
+   "score": 62,
+   "reasons": [
+    "공시일 12-18로 수집기간 이전, 2차 매체 직접 URL, DART 원문 미확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [
+    "outdated"
+   ],
+   "request": "DART 공시 원문 URL 제시, 12/22 후속 확인",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-002",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-003",
+   "score": 62,
+   "reasons": [
+    "5개 매체가 8,612억원으로 일치(뉴데일리 8,611억), DART 원문 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "DART 공시 원문 URL 제시(계약기간·매출 대비 비율 포함)",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-004",
+   "score": 62,
+   "reasons": [
+    "3,145억6,288만원 등 공시 수치 구체적이나 DART 원문 미확인, 2차 링크"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "DART 공시 원문 URL 제시",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-005",
+   "score": 70,
+   "reasons": [
+    "12/18 공시를 12/21 보도, 한경 직접 URL이나 DART 원문 미확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [
+    "outdated"
+   ],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-006",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-007",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-008",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-009",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-010",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-011",
+   "score": 52,
+   "reasons": [
+    "제목 기준만 확인, 상세 미확인, 소규모 매체 google RSS"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "DART 개장 전 공시(JW중외제약 임상3상) 원문 URL 제시",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-012",
+   "score": 80,
+   "reasons": [
+    "연합뉴스(통신사) 직접 URL, 원문 차단으로 제목·요약 기준 확인",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-013",
+   "score": 78,
+   "reasons": [
+    "한국경제 직접 URL, 인용 출처 명시",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-014",
+   "score": 74,
+   "reasons": [
+    "한경 직접 URL이나 현대차 15% 급등 등 이례적 수치, 거래소 시세 1차 미확인",
+    "부담당 중복 항목, 주담당 대응 항목과 동일 기준 적용",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-015",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-016",
+   "score": 60,
+   "reasons": [
+    "코스피 5,290.34 수치 복수 매체 일치, 거래소 원자료 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "KRX 12/21 시황 원자료 또는 연합·한경 직접 URL",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-017",
+   "score": 60,
+   "reasons": [
+    "6-016과 동일 사건, 뉴스핌 보도로 상호 일치, 거래소 원자료 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "KRX 12/21 시황 원자료 또는 직접 URL",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-018",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-019",
+   "score": 82,
+   "reasons": [
+    "공공기관 게시물을 google RSS 경유 확인, 1차 기관 명시되나 원문 URL 아님",
+    "R2 재확인, 출처 상태 변동 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-020",
+   "score": 56,
+   "reasons": [
+    "에스티팜 1,689억원 계약 공시 원문 확인 불가, 폴리뉴스 단독"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "DART 공시 원문 URL 제시",
+   "round": 2
+  }
+ ]
+}

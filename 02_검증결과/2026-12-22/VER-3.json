@@ -1,0 +1,1996 @@
+{
+  "meta": {
+    "agent": "ver-counter",
+    "team": "VER-3",
+    "date": "2026-12-22",
+    "round": 2
+  },
+  "verdicts": [
+    {
+      "item_id": "COL-1-001",
+      "score": 65,
+      "reasons": [
+        "재경부 '밝힌 바 있다' 과거 의견 보도설명 재게시, 신규성 낮음. 대응 COL-1-001/COL-2-13/COL-3-15"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "신규 재료 여부 확인: 원 의견 최초 보도일과 법안 일정 변화 제시, 없으면 보조자료로 강등",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-002",
+      "score": 78,
+      "reasons": [
+        "22일 신규, 23일 발표 전 불확실"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-003",
+      "score": 70,
+      "reasons": [
+        "제목 기준 단일 보도, 세부 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-004",
+      "score": 72,
+      "reasons": [
+        "21일 검토 보도, 확정 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-005",
+      "score": 72,
+      "reasons": [
+        "23일 발표 대기, 기대감 일부 선반영 가능"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-006",
+      "score": 72,
+      "reasons": [
+        "23일 발표 대기, 기대감 일부 선반영 가능"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-007",
+      "score": 78,
+      "reasons": [
+        "22일 신규, 경미한 변동성"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-008",
+      "score": 78,
+      "reasons": [
+        "22일 신규, 경미한 변동성"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-009",
+      "score": 70,
+      "reasons": [
+        "청와대 부인으로 원 보도 신뢰 저하, 부인 사실 자체는 확인"
+      ],
+      "flags": [
+        "rumor"
+      ],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-010",
+      "score": 70,
+      "reasons": [
+        "전문가 의견 중심, 사실성 낮음"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-011",
+      "score": 78,
+      "reasons": [
+        "22일 인도 보도, 조기 인도 장중 반영 가능. 대응 COL-1-011/COL-4-13"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-012",
+      "score": 72,
+      "reasons": [
+        "'이르면 이달' 전망 기사, 확정 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-013",
+      "score": 70,
+      "reasons": [
+        "보도설명자료, 구체 내용 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-014",
+      "score": 66,
+      "reasons": [
+        "정책 안내성, 종목 재료성 낮고 세부 미확인"
+      ],
+      "flags": [],
+      "request": "종목 연결 가능한 구체 수혜 업종·수치 보완 또는 보조자료 강등",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-015",
+      "score": 66,
+      "reasons": [
+        "정책 안내성, 종목 재료성 낮고 세부 미확인"
+      ],
+      "flags": [],
+      "request": "종목 연결 가능한 구체 수혜 업종·수치 보완 또는 보조자료 강등",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-016",
+      "score": 66,
+      "reasons": [
+        "정책 안내성, 종목 재료성 낮고 세부 미확인"
+      ],
+      "flags": [],
+      "request": "종목 연결 가능한 구체 수혜 업종·수치 보완 또는 보조자료 강등",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-017",
+      "score": 66,
+      "reasons": [
+        "정책 안내성, 종목 재료성 낮고 세부 미확인"
+      ],
+      "flags": [],
+      "request": "종목 연결 가능한 구체 수혜 업종·수치 보완 또는 보조자료 강등",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-018",
+      "score": 66,
+      "reasons": [
+        "정책 안내성, 종목 재료성 낮고 세부 미확인"
+      ],
+      "flags": [],
+      "request": "종목 연결 가능한 구체 수혜 업종·수치 보완 또는 보조자료 강등",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-019",
+      "score": 66,
+      "reasons": [
+        "정책 안내성, 종목 재료성 낮고 세부 미확인"
+      ],
+      "flags": [],
+      "request": "종목 연결 가능한 구체 수혜 업종·수치 보완 또는 보조자료 강등",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-01",
+      "score": 88,
+      "reasons": [
+        "22일 07:10 공식 발표, 반대 증거 없음"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-02",
+      "score": 60,
+      "reasons": [
+        "21일 연구자료, 종목 재료성 낮고 일반 분석"
+      ],
+      "flags": [],
+      "request": "본문 핵심 결론과 시장 영향 수치 보완",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-03",
+      "score": 72,
+      "reasons": [
+        "관세청 집계 확정, 이미 21일 코스피 급등(+2.72%)에 반도체 수출 호조 선반영 가능. 대응 COL-2-03/COL-3-08"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-04",
+      "score": 65,
+      "reasons": [
+        "수출통제법 통과는 22일 개장초 코스피 1%대 약세에 이미 반영, 트럼프 서명 미정. 대응 COL-2-04/COL-3-01/COL-5-03"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "장중 낙폭 반영 여부와 서명 일정 확인 후 재료 소진 여부 명시",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-05",
+      "score": 85,
+      "reasons": [
+        "22일 장중 실시간 반응 최신. 개장 5261.63(-0.54%) 후 1%대 약세 표현 간 수치 차이 경미. 대응 COL-2-05/COL-3-02/COL-4-01"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-06",
+      "score": 80,
+      "reasons": [
+        "21일 발표·마감 확인 최신"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-07",
+      "score": 80,
+      "reasons": [
+        "21일 발표·마감 확인 최신"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-08",
+      "score": 70,
+      "reasons": [
+        "22일 논란 지속, 신규 전개 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-09",
+      "score": 70,
+      "reasons": [
+        "증권가 전망, 확정 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-10",
+      "score": 68,
+      "reasons": [
+        "강세론 재부상 의견 기사, 반대 전망 병존 가능"
+      ],
+      "flags": [],
+      "request": "월가 신중론 병기 보완",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-11",
+      "score": 78,
+      "reasons": [
+        "22일 지원 결정 신규. 대응 COL-2-11/COL-4-02"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-12",
+      "score": 55,
+      "reasons": [
+        "제목·게시만 확인, 수치 미확인, 재료성 없음"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "본문 수치 확인 또는 제외",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-13",
+      "score": 65,
+      "reasons": [
+        "재경부 '밝힌 바 있다' 과거 의견 보도설명 재게시, 신규성 낮음. 대응 COL-1-001/COL-2-13/COL-3-15"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "신규 재료 여부 확인: 원 의견 최초 보도일과 법안 일정 변화 제시, 없으면 보조자료로 강등",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-14",
+      "score": 65,
+      "reasons": [
+        "MOU 일반 발표, 종목 재료성 낮음. 대응 COL-2-14/COL-3-13/COL-6-010"
+      ],
+      "flags": [],
+      "request": "종목 연결 근거 없으면 제외",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-15",
+      "score": 55,
+      "reasons": [
+        "제목·게시만 확인, 수치 미확인, 재료성 없음"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "본문 수치 확인 또는 제외",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-01",
+      "score": 65,
+      "reasons": [
+        "수출통제법 통과는 22일 개장초 코스피 1%대 약세에 이미 반영, 트럼프 서명 미정. 대응 COL-2-04/COL-3-01/COL-5-03"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "장중 낙폭 반영 여부와 서명 일정 확인 후 재료 소진 여부 명시",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-02",
+      "score": 85,
+      "reasons": [
+        "22일 장중 실시간 반응 최신. 개장 5261.63(-0.54%) 후 1%대 약세 표현 간 수치 차이 경미. 대응 COL-2-05/COL-3-02/COL-4-01"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-03",
+      "score": 68,
+      "reasons": [
+        "중국 매체 주장, 단일 출처 선전 성격"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "비중국 출처 교차 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-04",
+      "score": 68,
+      "reasons": [
+        "이란 측 일방 주장, 미확인 군사 정보. 대응 COL-3-04/COL-5-07"
+      ],
+      "flags": [
+        "rumor"
+      ],
+      "request": "미군·쿠웨이트 당국 발표로 교차 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-05",
+      "score": 68,
+      "reasons": [
+        "당사자 발언 중심 주장, 검증 어려움"
+      ],
+      "flags": [
+        "rumor"
+      ],
+      "request": "독립 출처 교차 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-06",
+      "score": 68,
+      "reasons": [
+        "당사자 발언 중심 주장, 검증 어려움"
+      ],
+      "flags": [
+        "rumor"
+      ],
+      "request": "독립 출처 교차 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-07",
+      "score": 78,
+      "reasons": [
+        "21일 전원회의 결과, 재료성 제한"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-08",
+      "score": 72,
+      "reasons": [
+        "관세청 집계 확정, 이미 21일 코스피 급등(+2.72%)에 반도체 수출 호조 선반영 가능. 대응 COL-2-03/COL-3-08"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-09",
+      "score": 70,
+      "reasons": [
+        "사상 2번째 점유율 사실 확인, EU 규제 이전 수치로 향후 둔화 가능. 대응 COL-3-09/COL-5-11"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-10",
+      "score": 68,
+      "reasons": [
+        "협의 전제 발언, 구체안 없음"
+      ],
+      "flags": [],
+      "request": "추가 근거 보완",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-11",
+      "score": 62,
+      "reasons": [
+        "정치 사안 주변, 종목 재료성 낮음"
+      ],
+      "flags": [],
+      "request": "종목 연결 근거 보완 또는 제외",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-12",
+      "score": 80,
+      "reasons": [
+        "공식 발표 확인, 수치 미열람 (대응 COL-2-01)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-13",
+      "score": 65,
+      "reasons": [
+        "MOU 일반 발표, 종목 재료성 낮음. 대응 COL-2-14/COL-3-13/COL-6-010"
+      ],
+      "flags": [],
+      "request": "종목 연결 근거 없으면 제외",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-14",
+      "score": 70,
+      "reasons": [
+        "보도설명자료, 구체 내용 미확인. 대응 COL-1-013"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-15",
+      "score": 65,
+      "reasons": [
+        "재경부 '밝힌 바 있다' 과거 의견 보도설명 재게시, 신규성 낮음. 대응 COL-1-001/COL-2-13/COL-3-15"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "신규 재료 여부 확인: 원 의견 최초 보도일과 법안 일정 변화 제시, 없으면 보조자료로 강등",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-16",
+      "score": 60,
+      "reasons": [
+        "21일 연구자료, 종목 재료성 낮고 일반 분석"
+      ],
+      "flags": [],
+      "request": "본문 핵심 결론과 시장 영향 수치 보완",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-17",
+      "score": 55,
+      "reasons": [
+        "제목·게시만 확인, 수치 미확인, 재료성 없음"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "본문 수치 확인 또는 제외",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-01",
+      "score": 85,
+      "reasons": [
+        "22일 장중 실시간 반응 최신. 개장 5261.63(-0.54%) 후 1%대 약세 표현 간 수치 차이 경미. 대응 COL-2-05/COL-3-02/COL-4-01"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-02",
+      "score": 78,
+      "reasons": [
+        "22일 지원 결정 신규. 대응 COL-2-11/COL-4-02"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-03",
+      "score": 62,
+      "reasons": [
+        "12/15 행사 기사 재정리, 오래됨"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "신규 계약·수주 근거 보완",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-05",
+      "score": 75,
+      "reasons": [
+        "22일 발언, 협의 중으로 확정 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-06",
+      "score": 70,
+      "reasons": [
+        "GS건설 수주 12/21 공시로 일부 선반영 가능(금액 차이: 공동 5,719억 vs GS 3,145억 지분 분리). 대응 COL-4-06/COL-6-004"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-07",
+      "score": 74,
+      "reasons": [
+        "22일 신규, 구체 수혜 수치 제한"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-08",
+      "score": 74,
+      "reasons": [
+        "22일 신규, 구체 수혜 수치 제한"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-09",
+      "score": 74,
+      "reasons": [
+        "22일 신규, 구체 수혜 수치 제한"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-10",
+      "score": 62,
+      "reasons": [
+        "누적 기술수출 재정리, 신규성 낮음"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "당일 신규 계약·공시 근거 보완",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-11",
+      "score": 70,
+      "reasons": [
+        "미국 종목 급등 단일 매체, 한국 연결 간접"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-13",
+      "score": 78,
+      "reasons": [
+        "22일 인도 보도, 조기 인도 장중 반영 가능. 대응 COL-1-011/COL-4-13"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-15",
+      "score": 60,
+      "reasons": [
+        "공개매수 오늘 마감, 가격 협의 변동 큰 이벤트성"
+      ],
+      "flags": [],
+      "request": "마감 결과 확인 후 갱신",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-16",
+      "score": 70,
+      "reasons": [
+        "21일 신규 공시성 보도, 단일 출처"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-17",
+      "score": 65,
+      "reasons": [
+        "21일 정부 발표, 종목 재료성 낮음"
+      ],
+      "flags": [],
+      "request": "종목 연결 구체성 보완 또는 보조자료 강등",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-18",
+      "score": 65,
+      "reasons": [
+        "21일 정부 발표, 종목 재료성 낮음"
+      ],
+      "flags": [],
+      "request": "종목 연결 구체성 보완 또는 보조자료 강등",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-19",
+      "score": 65,
+      "reasons": [
+        "21일 정부 발표, 종목 재료성 낮음"
+      ],
+      "flags": [],
+      "request": "종목 연결 구체성 보완 또는 보조자료 강등",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-20",
+      "score": 65,
+      "reasons": [
+        "21일 정부 발표, 종목 재료성 낮음"
+      ],
+      "flags": [],
+      "request": "종목 연결 구체성 보완 또는 보조자료 강등",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-21",
+      "score": 65,
+      "reasons": [
+        "21일 정부 발표, 종목 재료성 낮음"
+      ],
+      "flags": [],
+      "request": "종목 연결 구체성 보완 또는 보조자료 강등",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-22",
+      "score": 65,
+      "reasons": [
+        "21일 정부 발표, 종목 재료성 낮음"
+      ],
+      "flags": [],
+      "request": "종목 연결 구체성 보완 또는 보조자료 강등",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-01",
+      "score": 85,
+      "reasons": [
+        "12/21 마감 확인 최신"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-02",
+      "score": 85,
+      "reasons": [
+        "12/21 마감 확인 최신"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-03",
+      "score": 65,
+      "reasons": [
+        "수출통제법 통과는 22일 개장초 코스피 1%대 약세에 이미 반영, 트럼프 서명 미정. 대응 COL-2-04/COL-3-01/COL-5-03"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "장중 낙폭 반영 여부와 서명 일정 확인 후 재료 소진 여부 명시",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-04",
+      "score": 55,
+      "reasons": [
+        "published_at(12-11)과 본문 12/21 사건 불일치, 신뢰도 낮은 단일 출처"
+      ],
+      "flags": [
+        "single_source",
+        "outdated"
+      ],
+      "request": "원문 게재일 재확인 및 2차 출처 확보",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-05",
+      "score": 80,
+      "reasons": [
+        "22일 신규 계약 보도, 장중 반영 중일 수 있음"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-06",
+      "score": 80,
+      "reasons": [
+        "12/21 발표, 한국 15% 상한 유지로 영향 제한"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-07",
+      "score": 68,
+      "reasons": [
+        "이란 측 일방 주장, 미확인 군사 정보. 대응 COL-3-04/COL-5-07"
+      ],
+      "flags": [
+        "rumor"
+      ],
+      "request": "미군·쿠웨이트 당국 발표로 교차 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-08",
+      "score": 68,
+      "reasons": [
+        "금리 5% 돌파 수치 단일 매체, 1월 인상 확률 출처 불명"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "CME FedWatch 등 1차 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-09",
+      "score": 70,
+      "reasons": [
+        "분석·전망, 확정 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-10",
+      "score": 70,
+      "reasons": [
+        "분석·전망, 확정 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-11",
+      "score": 70,
+      "reasons": [
+        "사상 2번째 점유율 사실 확인, EU 규제 이전 수치로 향후 둔화 가능. 대응 COL-3-09/COL-5-11"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-12",
+      "score": 64,
+      "reasons": [
+        "세부 내용 미확인"
+      ],
+      "flags": [],
+      "request": "본문 세부 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-13",
+      "score": 74,
+      "reasons": [
+        "12/21 마감 확인, 수치 일부 근사치"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-14",
+      "score": 74,
+      "reasons": [
+        "12/21 마감 확인, 수치 일부 근사치"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-15",
+      "score": 65,
+      "reasons": [
+        "19개월째 동결, 이미 예상 가능 재료"
+      ],
+      "flags": [],
+      "request": "시장 영향 근거 보완 또는 제외",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-16",
+      "score": 72,
+      "reasons": [
+        "12/21 인수 발표, 한국 연결 간접"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-17",
+      "score": 75,
+      "reasons": [
+        "로이터 등 교차 확인, 중복 항목. 대응 COL-5-17/COL-5-18"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-18",
+      "score": 75,
+      "reasons": [
+        "로이터 등 교차 확인, 중복 항목. 대응 COL-5-17/COL-5-18"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-001",
+      "score": 50,
+      "reasons": [
+        "12/18 공시 재보도, 매수청구 결과까지 주가 선반영 가능"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "12/21~22 주가 반응과 신규 전개 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-002",
+      "score": 75,
+      "reasons": [
+        "12/21 공시, 오늘 장초반 반응 진행"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-003",
+      "score": 55,
+      "reasons": [
+        "12/21 공시와 동시에 11% 급등, 선반영"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "12/22 장중 추가 반응 및 선반영 폭 수치화",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-004",
+      "score": 70,
+      "reasons": [
+        "GS건설 수주 12/21 공시로 일부 선반영 가능(금액 차이: 공동 5,719억 vs GS 3,145억 지분 분리). 대응 COL-4-06/COL-6-004"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-005",
+      "score": 52,
+      "reasons": [
+        "12/18 공시 후 3일 경과, 선반영"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "12/22 주가 흐름 및 신규 모멘텀 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-006",
+      "score": 70,
+      "reasons": [
+        "정책 검토 단계, 확정 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-007",
+      "score": 70,
+      "reasons": [
+        "정책 검토 단계, 확정 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-008",
+      "score": 70,
+      "reasons": [
+        "증권사 리포트, 선반영 여부 확인 필요"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-009",
+      "score": 65,
+      "reasons": [
+        "집계 통계, 종목 재료성 낮음"
+      ],
+      "flags": [],
+      "request": "종목별 연결 근거 보완",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-010",
+      "score": 65,
+      "reasons": [
+        "MOU 일반 발표, 종목 재료성 낮음. 대응 COL-2-14/COL-3-13/COL-6-010"
+      ],
+      "flags": [],
+      "request": "종목 연결 근거 없으면 제외",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-011",
+      "score": 72,
+      "reasons": [
+        "22일 개장전 공시 최신"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-012",
+      "score": 62,
+      "reasons": [
+        "해외 파생 거래대금 단일 출처, 성격 특이"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "출처 교차 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-013",
+      "score": 55,
+      "reasons": [
+        "4거래일 연속 상승, 선반영 가능"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "추가 상승 여력 근거 수치 보완",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-014",
+      "score": 52,
+      "reasons": [
+        "현대차 15% 급등 이미 반영, 후행 재료"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "급등 후 22일 장중 흐름과 신규 재료 구분",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-015",
+      "score": 62,
+      "reasons": [
+        "제목만 확인, 세부 불명"
+      ],
+      "flags": [],
+      "request": "본문 세부 확인 또는 제외",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-016",
+      "score": 85,
+      "reasons": [
+        "21일 마감 확정, 교차 확인. 대응 COL-6-016/COL-6-017"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-017",
+      "score": 85,
+      "reasons": [
+        "21일 마감 확정, 교차 확인. 대응 COL-6-016/COL-6-017"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-018",
+      "score": 62,
+      "reasons": [
+        "제목만 확인, 세부 불명"
+      ],
+      "flags": [],
+      "request": "본문 세부 확인 또는 제외",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-019",
+      "score": 62,
+      "reasons": [
+        "제목만 확인, 세부 불명"
+      ],
+      "flags": [],
+      "request": "본문 세부 확인 또는 제외",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-020",
+      "score": 72,
+      "reasons": [
+        "21일 공시, 고객사 비공개로 검증 제한"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-002",
+      "score": 78,
+      "reasons": [
+        "23일 발표 전 불확실, 18일 성명 재정리 성격 일부"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-003",
+      "score": 62,
+      "reasons": [
+        "교차 확인 실패, 제목 기준 단일 보도"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "본문·독립 매체 확보 불가 시 제외",
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-004",
+      "score": 65,
+      "reasons": [
+        "세계일보 단일, 검토 단계 확정 아님"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "정부 원문 확보 불가 시 보조자료 강등",
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-005",
+      "score": 75,
+      "reasons": [
+        "23일 발표 일정 SBS·국토부 공지로 교차, 명단 미확정 기대감 선반영 가능"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-006",
+      "score": 74,
+      "reasons": [
+        "발표 일정 교차 확인, 명단 미확정"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-008",
+      "score": 60,
+      "reasons": [
+        "제목 '첫 20%대'가 갤럽·리얼미터(31%/33.2%) 기준과 불일치, 일부 조사만 20%대. 이전 라운드 대비 사실 불일치로 하향"
+      ],
+      "flags": [
+        "contradicted"
+      ],
+      "request": "제목 정정 또는 조사기관 명시",
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-015",
+      "score": 55,
+      "reasons": [
+        "금융위 원문 확인 실패, 수치 없음, 재료성 낮음"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "제외 권고",
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-016",
+      "score": 66,
+      "reasons": [
+        "공식 수치 미확인, 4%대는 기관 전망(2.7~3.9%) 상회로 반론 존재"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "재경부 공식 발표 확인 또는 제외",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-01",
+      "score": 88,
+      "reasons": [
+        "22일 07:10 공식 발표, 반대 증거 없음, 세부수치 미확인 경미"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-02",
+      "score": 55,
+      "reasons": [
+        "본문 확인 불가 유지, 재료성 낮음"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "제외 권고",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-03",
+      "score": 74,
+      "reasons": [
+        "관세청 확정, 21일 코스피 급등에 선반영 가능. 대응 COL-3-08"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-04",
+      "score": 66,
+      "reasons": [
+        "22일 개장초 약세에 반영, 서명 미정. 하원 331-0 통과 확인(COL-3-01)으로 법안 사실은 보강. 대응 COL-3-01/COL-5-03"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-05",
+      "score": 84,
+      "reasons": [
+        "22일 장중 최신, 낙폭 수치 원문 미확인 경미. 대응 COL-3-02/COL-4-01"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-06",
+      "score": 80,
+      "reasons": [
+        "21일 마감, 수치 미확인 경미"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-07",
+      "score": 80,
+      "reasons": [
+        "21일 연준 발표 최신"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-08",
+      "score": 68,
+      "reasons": [
+        "22일 논란 지속, 신규 전개 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-09",
+      "score": 70,
+      "reasons": [
+        "증권가 전망, 확정 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-11",
+      "score": 78,
+      "reasons": [
+        "22일 지원 결정 신규. 대응 COL-4-02"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-12",
+      "score": 50,
+      "reasons": [
+        "본문 수치 재확인 실패, 재료성 없음"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "제외 권고",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-13",
+      "score": 62,
+      "reasons": [
+        "재경부 과거 의견 재게시, 신규성 낮음, 본문 미확인. 대응 COL-1-001/COL-3-15"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "보조자료 강등",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-14",
+      "score": 64,
+      "reasons": [
+        "MOU 일반 발표, 종목 재료성 낮음. 대응 COL-3-13/COL-6-010"
+      ],
+      "flags": [],
+      "request": "종목 연결 근거 없으면 제외",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-01",
+      "score": 70,
+      "reasons": [
+        "하원 331-0·상원 통과 교차 확인으로 사실성 보강, 22일 개장초 약세 선반영, 서명 미확인. 대응 COL-2-04/COL-5-03"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-05",
+      "score": 66,
+      "reasons": [
+        "IRGC 일방 주장 유지, 독립 교차 없음"
+      ],
+      "flags": [
+        "rumor"
+      ],
+      "request": "독립 출처 교차 확인",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-06",
+      "score": 70,
+      "reasons": [
+        "이스라엘 총리실 발표로 부분 교차, 네타냐후 발언은 당사자 주장"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-07",
+      "score": 76,
+      "reasons": [
+        "21일 전원회의 결과, 재료성 제한"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-11",
+      "score": 60,
+      "reasons": [
+        "정치 사안, 종목 재료성 낮음"
+      ],
+      "flags": [],
+      "request": "제외 권고",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-14",
+      "score": 66,
+      "reasons": [
+        "설명자료 내용 미확인 유지. 대응 COL-1-013"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-15",
+      "score": 62,
+      "reasons": [
+        "재경부 과거 의견 재게시, 신규성 낮음. 대응 COL-1-001/COL-2-13"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "보조자료 강등",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-16",
+      "score": 55,
+      "reasons": [
+        "본문 확인 불가 유지, 재료성 낮음. 대응 COL-2-02"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "제외 권고",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-17",
+      "score": 50,
+      "reasons": [
+        "본문 수치 재확인 실패. 대응 COL-2-12"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "제외 권고",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-01",
+      "score": 84,
+      "reasons": [
+        "22일 장중 최신, 법안 최종 가결 세부 웹 미확인이나 COL-3-01로 보강. 대응 COL-2-05"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-02",
+      "score": 78,
+      "reasons": [
+        "22일 신규, 수은 지원 구조 세부 미확인 경미. 대응 COL-2-11"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-03",
+      "score": 58,
+      "reasons": [
+        "12/15 행사 기사 재정리, 삼성 투자 검토는 제목만 확인, 3,000억 표기 불일치"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "신규 계약·수주 근거 없으면 제외",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-05",
+      "score": 72,
+      "reasons": [
+        "22일 발언이나 10월 국감과 동일 입장, 신규 확정 없음"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-06",
+      "score": 58,
+      "reasons": [
+        "금액(5,719/6,345/3,145/3,490억)·시점(11월 낙찰 vs 12/22 보도) 상충, 11월 낙찰 보도 존재로 신규성·선반영 의심. 대응 COL-6-004"
+      ],
+      "flags": [
+        "contradicted"
+      ],
+      "request": "금액·시점 정리, 상충 해소 전 보조자료",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-07",
+      "score": 72,
+      "reasons": [
+        "22일 신규, 대상 사업 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-08",
+      "score": 74,
+      "reasons": [
+        "22일 신규, 수치 없음"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-09",
+      "score": 72,
+      "reasons": [
+        "22일 보도이나 CES는 내년 1월 예고성 사전 공개"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-10",
+      "score": 60,
+      "reasons": [
+        "누적 집계 재정리, 매체별 기준 상이, 신규성 낮음"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "당일 신규 계약·공시 근거 보완",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-11",
+      "score": 62,
+      "reasons": [
+        "두 건(비스트라 SMR/X에너지 10월) 혼재 가능, 미디어펜 단일, 일부 오래된 계약"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "12월 신규 여부 구분 확인",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-13",
+      "score": 78,
+      "reasons": [
+        "22일 인도 보도. 대응 COL-1-011"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-15",
+      "score": 60,
+      "reasons": [
+        "공개매수 오늘 마감, 결과 불확실 이벤트성"
+      ],
+      "flags": [],
+      "request": "마감 결과 확인 후 갱신",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-16",
+      "score": 50,
+      "reasons": [
+        "5월 옵션 구조 계약 기보도, 12/21 본계약 금액·공시 확인 불가, 비상장 여부 미확인으로 신규성·사실 모두 불명"
+      ],
+      "flags": [
+        "contradicted"
+      ],
+      "request": "공시 원문 확인 불가 시 제외",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-17",
+      "score": 65,
+      "reasons": [
+        "21일 정부 발표, 종목 재료성 낮으나 수치 확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-18",
+      "score": 66,
+      "reasons": [
+        "21일 발표, 수치 구체적이나 종목 연결 약함"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-19",
+      "score": 66,
+      "reasons": [
+        "21일 발표, 종목 연결 약함"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-20",
+      "score": 60,
+      "reasons": [
+        "로드맵 일반, 재료성 낮음"
+      ],
+      "flags": [],
+      "request": "제외 권고",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-21",
+      "score": 60,
+      "reasons": [
+        "설명회 성격, 재료성 낮음"
+      ],
+      "flags": [],
+      "request": "제외 권고",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-22",
+      "score": 58,
+      "reasons": [
+        "2029년 행사, 단기 재료성 매우 낮음"
+      ],
+      "flags": [],
+      "request": "제외 권고",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-02",
+      "score": 82,
+      "reasons": [
+        "12/21 마감 확인, 법안 절차 단계(상원 통과, 하원 331-0은 COL-3-01) 표현 차이 경미"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-04",
+      "score": 52,
+      "reasons": [
+        "published_at 12/4(편입 공시 12/3)로 수집 기간(12/21~) 밖. 12/21 편입 사실은 Nasdaq 공식 확인, '한때 12% 급락'은 연합 단일, 독립 교차 실패"
+      ],
+      "flags": [
+        "single_source",
+        "outdated"
+      ],
+      "request": "기간 밖 항목으로 보조 처리, 12/21 낙폭 독립 확인 불가 시 제외",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-08",
+      "score": 62,
+      "reasons": [
+        "10년물 5.01% 2차 확인이나 1월 인상 85%는 블록미디어 2차 인용, FedWatch 원자료 실패, Kalshi 70%(12/8)와 격차"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "CME FedWatch 원자료 확인 또는 확률 수치 제외",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-12",
+      "score": 55,
+      "reasons": [
+        "12월 독립 출처 실패, 세부 불명"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "제외 권고",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-13",
+      "score": 74,
+      "reasons": [
+        "12/21 마감 확인, 수치 출처 간 소차"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-14",
+      "score": 75,
+      "reasons": [
+        "12/21 마감 확인, 법안 승인 표현 절차 단계 경미"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-15",
+      "score": 62,
+      "reasons": [
+        "19개월 동결로 예상 가능 재료, 원문 값 미확인"
+      ],
+      "flags": [],
+      "request": "제외 권고",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-16",
+      "score": 72,
+      "reasons": [
+        "12/21 인수 발표, 한국 연결 간접"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-17",
+      "score": 75,
+      "reasons": [
+        "로이터 헤드라인 교차, 중복. 대응 COL-5-18"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-18",
+      "score": 75,
+      "reasons": [
+        "로이터 헤드라인 교차, 중복. 대응 COL-5-17"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-001",
+      "score": 50,
+      "reasons": [
+        "12/18 공시, 주가 반응·신규 전개 보완 없음, 선반영 가능; 소각 시점 보도별 상이"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "12/21~22 주가 반응 수치 제시",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-002",
+      "score": 74,
+      "reasons": [
+        "12/21 공시, 22일 29.98% 급등으로 상당 선반영"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-003",
+      "score": 55,
+      "reasons": [
+        "12/21 공시 당일 11.48% 급등 선반영"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "22일 장중 추가 반응 수치 제시",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-004",
+      "score": 60,
+      "reasons": [
+        "GS 3,145억 공시 vs 공동 5,719억, 11월 낙찰 보도 존재로 시점·금액 상충. 대응 COL-4-06"
+      ],
+      "flags": [
+        "contradicted"
+      ],
+      "request": "공시 원문 대비 금액·시점 정리",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-005",
+      "score": 52,
+      "reasons": [
+        "12/18 공시, 하나증권도 일부 선반영 평가"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-006",
+      "score": 70,
+      "reasons": [
+        "F4 검토 단계, 확정 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-007",
+      "score": 70,
+      "reasons": [
+        "2028년 시행 예정, 시행령 변수, 확정 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-008",
+      "score": 68,
+      "reasons": [
+        "증권사 리포트 제목 기준, 선반영 여부 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-009",
+      "score": 62,
+      "reasons": [
+        "집계 통계, 종목 재료성 낮음"
+      ],
+      "flags": [],
+      "request": "종목별 근거 없으면 제외",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-010",
+      "score": 64,
+      "reasons": [
+        "MOU 일반 발표. 대응 COL-2-14/COL-3-13"
+      ],
+      "flags": [],
+      "request": "종목 연결 근거 없으면 제외",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-011",
+      "score": 72,
+      "reasons": [
+        "22일 개장전 공시, 제목 기준"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-012",
+      "score": 60,
+      "reasons": [
+        "연합 단일, 성격 특이, 수급 수치 확인 불가"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "출처 교차 확인",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-013",
+      "score": 55,
+      "reasons": [
+        "4거래일 연속 상승, 선반영 가능"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-014",
+      "score": 52,
+      "reasons": [
+        "현대차 15% 급등 선반영, 22일 추가 2%대, CES 이벤트는 내년 1월 예고"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-015",
+      "score": 58,
+      "reasons": [
+        "제목만 확인 유지"
+      ],
+      "flags": [],
+      "request": "제외 권고",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-016",
+      "score": 85,
+      "reasons": [
+        "21일 마감 확정. 대응 COL-6-017"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-017",
+      "score": 85,
+      "reasons": [
+        "21일 마감 확정. 대응 COL-6-016"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-018",
+      "score": 55,
+      "reasons": [
+        "제목만 확인 유지, 재료성 낮음"
+      ],
+      "flags": [],
+      "request": "제외 권고",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-019",
+      "score": 55,
+      "reasons": [
+        "제목만 확인 유지, 재료성 낮음"
+      ],
+      "flags": [],
+      "request": "제외 권고",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-020",
+      "score": 70,
+      "reasons": [
+        "21일 공시, 고객사 비공개 검증 제한"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    }
+  ]
+}

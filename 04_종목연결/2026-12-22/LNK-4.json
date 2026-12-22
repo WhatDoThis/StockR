@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "agent": "lnk-finance-consumer",
+  "team": "LNK-4",
+  "date": "2026-12-22",
+  "round": 1,
+  "basis": "2026-12-22 확정 테마 T04·T09·T10 연결",
+  "note": "담당 섹터 중 T09(주주환원·저PBR 밸류업, PB-VALUEUP 대두)·T04(증권)·T10(금리·은행) 연결. 유통·음식료·엔터·게임 등은 해당 테마 없음. 한은 이전(T10)은 방향 불명이라 직접 연결 제외. timing·market 은 quotes.json 미생성이라 야후 일봉(12/22 장중 약 10시대 기준, 잠정치) 직접 확인. 지주사(밸류업) 후보는 미확인으로 제외"
+ },
+ "candidates": [
+  {
+   "ticker": "105560",
+   "name": "KB금융",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T09",
+    "T10",
+    "T04"
+   ],
+   "item_ids": [
+    "COL-2-09",
+    "COL-2-01",
+    "COL-2-14"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 8,
+    "recognition": 9,
+    "timing": 6,
+    "market": 6,
+    "risk": 6
+   },
+   "rationale": "impact: 저PBR 밸류업·주주환원 기대, PPI 하락으로 금리 부담 완화; biz_link: 국내 최대 금융지주, 주주환원 핵심; recognition: PB-VALUEUP 1순위 대표; timing: 장중 +1.5%, 5일 -1.4%로 고점(144,300) 대비 눌림, 미반영 여지; market: 코스피 +1.46% 동반, 거래대금 장중 약 349억 진행; risk: 임시값, 관리·증자 이슈 미확인",
+   "risks": [
+    "외국인 차익실현 시 금융주 동반 조정",
+    "한은 이전·정책금융 압박 등 규제 이슈",
+    "금리 5% 안팎 높은 미 10년물"
+   ],
+   "invalidation": "코스피 하락 전환 또는 주주환원 정책 후퇴 보도 시"
+  },
+  {
+   "ticker": "055550",
+   "name": "신한지주",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T09",
+    "T10"
+   ],
+   "item_ids": [
+    "COL-2-09",
+    "COL-2-01",
+    "COL-2-14"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 8,
+    "recognition": 8,
+    "timing": 6,
+    "market": 6,
+    "risk": 6
+   },
+   "rationale": "impact: 밸류업·주주환원 기대 수혜; biz_link: 대형 금융지주; recognition: PB-VALUEUP 대표 2순위; timing: 장중 +1.2%, 5일 -2.2%; market: 코스피 동반 강세, 장중 거래대금 약 79억(초반); risk: 임시값",
+   "risks": [
+    "외국인 차익실현 시 금융주 동반 조정",
+    "한은 이전·정책금융 압박 등 규제 이슈"
+   ],
+   "invalidation": "코스피 하락 전환 또는 주주환원 정책 후퇴 시"
+  },
+  {
+   "ticker": "086790",
+   "name": "하나금융지주",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T09",
+    "T10"
+   ],
+   "item_ids": [
+    "COL-2-09",
+    "COL-2-01",
+    "COL-2-14"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 8,
+    "recognition": 8,
+    "timing": 7,
+    "market": 5,
+    "risk": 6
+   },
+   "rationale": "impact: 밸류업 수혜; biz_link: 대형 금융지주; recognition: PB-VALUEUP 대표 3순위; timing: 장중 +0.27%, 5일 -3.0%로 낙폭 큼, 미반영; market: 장중 거래대금 약 88억, 상대 약세; risk: 임시값",
+   "risks": [
+    "외국인 차익실현 시 금융주 동반 조정",
+    "한은 이전·정책금융 압박 등 규제 이슈"
+   ],
+   "invalidation": "코스피 하락 전환 또는 주주환원 정책 후퇴 시"
+  },
+  {
+   "ticker": "039490",
+   "name": "키움증권",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04",
+    "T10"
+   ],
+   "item_ids": [
+    "COL-2-09",
+    "COL-2-01",
+    "COL-3-02"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 8,
+    "recognition": 8,
+    "timing": 4,
+    "market": 6,
+    "risk": 6
+   },
+   "rationale": "impact: 코스피 급반등·기관 수급·거래대금 확대 수혜, 산타랠리 코스닥 주목; biz_link: 국내 리테일 1위 온라인 증권, 위탁수수료 직결; recognition: PB-RATE-CUT 대표; timing: 장중 +0.4%, 5일 +8.9%로 단기 선반영; market: 코스피 +1.46%, 코스닥 +0.07% 정체; risk: 임시값",
+   "risks": [
+    "5일 +8.9% 단기 급등 부담",
+    "거래대금 감소 시 실적 기대 약화"
+   ],
+   "invalidation": "코스피 거래대금 감소 또는 지수 반락 시"
+  },
+  {
+   "ticker": "006800",
+   "name": "미래에셋증권",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04",
+    "T09"
+   ],
+   "item_ids": [
+    "COL-2-09",
+    "COL-2-01",
+    "COL-3-02"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 7,
+    "recognition": 8,
+    "timing": 5,
+    "market": 5,
+    "risk": 6
+   },
+   "rationale": "impact: 증시 반등·거래대금 및 주주환원 기대; biz_link: 대형 증권사, 브로커리지·IB; recognition: 증권 대표주; timing: 장중 -0.77%, 5일 +4.9%; market: 장중 거래대금 약 69억; risk: 임시값",
+   "risks": [
+    "장중 약세 전환 이력",
+    "증시 변동성 확대"
+   ],
+   "invalidation": "코스피 반락 또는 거래대금 급감 시"
+  }
+ ]
+}
