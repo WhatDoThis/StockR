@@ -1,0 +1,2 @@
+{"ts": "2026-12-23T18:43:58+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "LNK-4", "agent": "lnk-finance-consumer", "event": "start", "msg": "연결 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-23T18:44:43+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "LNK-4", "agent": "lnk-finance-consumer", "event": "done", "msg": "금융지주 3종목 연결", "metrics": {"candidates": 3, "themes_used": 2}, "refs": []}

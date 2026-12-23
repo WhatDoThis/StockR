@@ -1,0 +1,2 @@
+{"ts": "2026-12-23T18:43:55+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "LNK-1", "agent": "lnk-semi-it", "event": "start", "msg": "연결 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-23T18:44:56+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "LNK-1", "agent": "lnk-semi-it", "event": "done", "msg": "후보 2종목", "metrics": {"candidates": 2, "themes_used": 1}, "refs": []}

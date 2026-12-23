@@ -1,0 +1,2 @@
+{"ts": "2026-12-23T18:45:50+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "LNK-6", "agent": "lnk-crossreview", "event": "start", "msg": "교차검토 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-23T18:46:29+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "LNK-6", "agent": "lnk-crossreview", "event": "done", "msg": "교차검토 완료", "metrics": {"reviewed": 15, "kept": 1, "adjusted": 12, "rejected": 2}, "refs": []}

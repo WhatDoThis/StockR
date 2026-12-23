@@ -1,0 +1,4 @@
+{"ts": "2026-12-23T18:41:35+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "ANA-2", "agent": "ana-keyword", "event": "start", "msg": "키워드 분류 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-23T18:42:19+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "ANA-2", "agent": "ana-keyword", "event": "done", "msg": "키워드 분류 완료 round 1", "metrics": {"themes": 12, "covered_items": 52}, "refs": []}
+{"ts": "2026-12-23T18:42:32+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "ANA-2", "agent": "ana-impact", "event": "start", "msg": "통합 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-23T18:43:26+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "ANA-2", "agent": "ana-impact", "event": "done", "msg": "ANA-3 통합 완료", "metrics": {"themes": 12, "inferred": 1, "covered_items": 60, "conflicts": 6}, "refs": []}

@@ -1,0 +1,237 @@
+{
+ "meta": {
+  "agent": "lnk-industrial",
+  "team": "LNK-5",
+  "date": "2026-12-23",
+  "round": 1
+ },
+ "candidates": [
+  {
+   "ticker": "034020",
+   "name": "두산에너빌리티",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T07"
+   ],
+   "item_ids": [
+    "COL-6-003",
+    "COL-1-011",
+    "COL-1-007"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 8,
+    "biz_link": 9,
+    "recognition": 8,
+    "timing": 8,
+    "market": 5,
+    "risk": 5
+   },
+   "rationale": "impact: 한동평대해상풍력 6195억 공시+보급목표 차질없음(3건), biz_link: 풍력터빈 공급 당사자, recognition: 풍력·원전·전력설비 대표주, timing: 공시 16:24 장 마감 후 첫 반영 8, market: 당일 등락·거래대금 확인 불가 5, risk: 임시 5",
+   "risks": [
+    "DART 본문(계약처·기간) 직접 확인 불가",
+    "고PER 밸류에이션 부담",
+    "당일 종가 등락률 미확인"
+   ],
+   "invalidation": "풍력·전력설비 동반 약세 또는 계약 정정·해지 공시"
+  },
+  {
+   "ticker": "272210",
+   "name": "한화시스템",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04",
+    "T05"
+   ],
+   "item_ids": [
+    "COL-6-004",
+    "COL-1-014",
+    "COL-4-04",
+    "COL-4-05"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 8,
+    "biz_link": 9,
+    "recognition": 8,
+    "timing": 8,
+    "market": 5,
+    "risk": 5
+   },
+   "rationale": "impact: 레이저 대공무기 1653억 양산계약+제주 우주 1조 투자+스페이스X 회수(4건), biz_link: 계약·투자 당사자, recognition: 우주·방산 대표(PB-SPACE/DEFENSE), timing: 공시·협약 15:28~16:30 장 마감 후 8, market: 종가 반응 확인 불가 5, risk: 임시 5",
+   "risks": [
+    "제주 투자는 2027~2032 장기, 단기 실적 제한",
+    "같은 날 필리조선소 지분 처분 정정공시",
+    "시장 반응 미확인"
+   ],
+   "invalidation": "방산 바스켓 동반 하락 또는 계약 정정"
+  },
+  {
+   "ticker": "012450",
+   "name": "한화에어로스페이스",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04"
+   ],
+   "item_ids": [
+    "COL-1-013",
+    "COL-1-014",
+    "COL-3-15"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 7,
+    "recognition": 8,
+    "timing": 7,
+    "market": 5,
+    "risk": 5
+   },
+   "rationale": "impact: 핵잠 TF 3차·레이저 대공무기 방산 심리(3건), biz_link: 방산 대표 사업자, 직접 계약 아님, recognition: PB-DEFENSE 대표주 8, timing: 방산 심리 장 마감 후 확산 미반영 7, market: 확인 불가 5, risk: 임시 5",
+   "risks": [
+    "직접 수주 재료 없음",
+    "핵잠 사업자 미정"
+   ],
+   "invalidation": "방산 대표주 동반 약세"
+  },
+  {
+   "ticker": "329180",
+   "name": "HD현대중공업",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04"
+   ],
+   "item_ids": [
+    "COL-1-013",
+    "COL-3-15"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 7,
+    "recognition": 7,
+    "timing": 7,
+    "market": 5,
+    "risk": 5
+   },
+   "rationale": "impact: 핵잠 TF 3차 상세설계·건조계약 내년 목표(2건), biz_link: 특수선 건조 보유, 사업자 미정, recognition: 조선 대표 7, timing: 장 마감 후 보도 7, market: 확인 불가 5, risk: 임시 5",
+   "risks": [
+    "예산·사업자 미정으로 단기 영향 제한",
+    "재료 중기"
+   ],
+   "invalidation": "핵잠 일정 지연 또는 조선주 약세"
+  },
+  {
+   "ticker": "042660",
+   "name": "한화오션",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04"
+   ],
+   "item_ids": [
+    "COL-1-013",
+    "COL-3-15"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 7,
+    "recognition": 7,
+    "timing": 7,
+    "market": 5,
+    "risk": 5
+   },
+   "rationale": "impact: 핵잠 TF 3차(2건), biz_link: 잠수함 건조 사업 보유, 사업자 미정, recognition: 핵잠 후보로 자주 거론 7, timing: 장 마감 후 보도 7, market: 확인 불가 5, risk: 임시 5",
+   "risks": [
+    "사업자 미정",
+    "재료 중기"
+   ],
+   "invalidation": "핵잠 일정 지연 또는 조선주 약세"
+  },
+  {
+   "ticker": "277810",
+   "name": "레인보우로보틱스",
+   "market": "KOSDAQ",
+   "theme_ids": [
+    "T06"
+   ],
+   "item_ids": [
+    "COL-4-14",
+    "COL-6-014",
+    "COL-3-18"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 7,
+    "recognition": 8,
+    "timing": 6,
+    "market": 5,
+    "risk": 5
+   },
+   "rationale": "impact: 2027 국산 로봇 1400대 3100억 공공구매(국산부품 의무)(3건), biz_link: 휴머노이드·협동로봇 제조, 수혜 구체 배분 미정, recognition: 로봇 대장주 8, timing: 정책 14:20 발표, 당일 반응 확인 불가 6, market: 확인 불가 5, risk: 임시 5",
+   "risks": [
+    "예산 2027년부터라 중기",
+    "공공구매 배분 불확실",
+    "고밸류"
+   ],
+   "invalidation": "로봇주 동반 약세 또는 공공구매 축소"
+  },
+  {
+   "ticker": "454910",
+   "name": "두산로보틱스",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T06"
+   ],
+   "item_ids": [
+    "COL-4-14",
+    "COL-6-014"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 6,
+    "recognition": 7,
+    "timing": 6,
+    "market": 4,
+    "risk": 5
+   },
+   "rationale": "impact: 공공구매 1400대(2건), biz_link: 협동로봇 제조, 국산부품 의무 조건 충족 여부 미확인, recognition: 로봇 주요주 7, timing: 당일 반응 확인 불가 6, market: 확인 불가 4, risk: 임시 5",
+   "risks": [
+    "수혜 배분 불확실",
+    "적자 지속 가능성"
+   ],
+   "invalidation": "로봇주 동반 약세"
+  },
+  {
+   "ticker": "348340",
+   "name": "뉴로메카",
+   "market": "KOSDAQ",
+   "theme_ids": [
+    "T06"
+   ],
+   "item_ids": [
+    "COL-4-14",
+    "COL-6-014"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 6,
+    "recognition": 5,
+    "timing": 7,
+    "market": 4,
+    "risk": 5
+   },
+   "rationale": "impact: 산업부 보도자료에서 로봇 실증 기업으로 언급, 공공구매 1400대(2건), biz_link: 협동로봇 제조, recognition: 중소형 로봇 5, timing: 확인 불가, 미반영 가정 7, market: 거래대금 확인 불가 4, risk: 임시 5",
+   "risks": [
+    "소형주 변동성·저유동성 가능",
+    "증자·적자 확인 필요",
+    "수혜 구체성 낮음"
+   ],
+   "invalidation": "로봇 테마 약세 또는 거래대금 급감"
+  }
+ ],
+ "note": "기준 거래일 12-24. 건설(T03)은 현대건설 +8%·계룡 +11% 당일 선반영으로 추격 연결 제외. HJ중공업 579억은 정정공시 반복·본문 미확인으로 제외. T07 중 케이블·건설 종목은 근거 부족. 개별 종목 12-23 종가 등락률은 웹·수집분 모두 확인 불가(웹검색에서 해당 일자 시세 못 찾음), 확인 불가 항목은 market 중립 처리."
+}

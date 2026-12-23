@@ -1,0 +1,4 @@
+{"ts": "2026-12-23T18:47:28+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "start", "msg": "보고서 작성 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-23T18:49:16+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "done", "msg": "추천보고서 작성 완료 (추천 1, 관심 5)", "metrics": {"top": 1, "watch": 5, "links": 23}, "refs": []}
+{"ts": "2026-12-23T18:52:09+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "start", "msg": "시정 TKT-007 시작 round 2", "metrics": {}, "refs": []}
+{"ts": "2026-12-23T18:52:24+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "done", "msg": "TKT-007 시정 완료", "metrics": {"top": 1, "watch": 5, "links": 0}, "refs": []}

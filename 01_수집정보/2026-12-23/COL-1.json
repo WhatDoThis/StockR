@@ -1,0 +1,450 @@
+{
+ "meta": {
+  "agent": "col-politics",
+  "team": "COL-1",
+  "date": "2026-12-23",
+  "round": 2
+ },
+ "items": [
+  {
+   "id": "COL-1-001",
+   "title": "정부 제2차 공공기관 지방이전 계획 발표…174곳, 한은 세종·농협 전북·코트라 부산",
+   "summary": "정부가 23일 제2차 공공기관 지방이전 계획을 발표, 수도권 소재 약 350곳 중 174개 기관을 내년 하반기부터 지방으로 이전. 한국은행 세종, 농협중앙회 등 15개 기관 전북, KOTRA 부산 배치. 충청권 비중 42.5%(매일경제 보도).",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMZGthb25rMmdOLWRvTmUwbXNmRmk0OUxxZThOR0wxNnBLV3J4cERFZ21JWDNzbnhqMkF0SWRzT3N4M1E0aVBWME5PWldLdjMySEl4YzF6bFBnUmhHTFZR?oc=5",
+   "source": {
+    "name": "포커스온경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-23T13:59:54+09:00",
+   "category": "정책",
+   "keywords": [
+    "공공기관이전",
+    "지방이전",
+    "한국은행",
+    "농협중앙회",
+    "혁신도시"
+   ],
+   "collector_opinion": "지방 이전 대상 지역(세종·전북·부산·충남) 건설·부동산·지역은행 단기 테마 가능. 이전 시기·범위는 협의 중이라 실행 불확실.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-002",
+   "title": "한은 세종 이전 공식화…한은법 개정 놓고 '진통' 예고",
+   "summary": "정부가 제2차 이전계획에 한국은행을 포함하며 선결 과제인 한은법 개정이 쟁점으로 부상. 정부는 이전 시기·범위를 한은과 협의하겠다는 입장, 한은 노조는 삭발·청와대 행진 등 강력 반발 예고.",
+   "url": "https://www.yna.co.kr/view/AKR20261223146200001",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-23T17:08:13+09:00",
+   "category": "정책",
+   "keywords": [
+    "한국은행",
+    "한은법",
+    "세종이전",
+    "노조반발",
+    "통화정책"
+   ],
+   "collector_opinion": "한은 독립성 논란·노조 갈등으로 금융권 단기 불확실성. 은행·금융지주 직접 영향은 제한적, 변동성 유의.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-003",
+   "title": "기업 워크아웃 2030년까지 연장…기촉법 국회 통과",
+   "summary": "기업구조조정촉진법(기촉법)이 23일 국회 본회의를 통과, 일몰(25일 만료) 이틀 전 효력이 4년 연장되어 2030년 말까지 워크아웃 제도 유지. 국민의힘 필리버스터 종료 후 표결.",
+   "url": "https://www.yna.co.kr/view/AKR20261223148700002",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-23T17:01:25+09:00",
+   "category": "정책",
+   "keywords": [
+    "기촉법",
+    "워크아웃",
+    "구조조정",
+    "국회통과",
+    "필리버스터"
+   ],
+   "collector_opinion": "한계기업 채권단 구조조정 안전판 유지로 건설·조선 등 취약 업종 및 은행권 불확실성 완화(소폭 +). 사후 확인 필요.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-004",
+   "title": "[2027 경제정책] '주가 누르기' 방지 세부 기준 마련…배당소득 분리과세에 '주주환원형' 추가",
+   "summary": "22일 확정된 2027년 경제정책방향에 배당소득 분리과세 특례 요건으로 자사주 신규 매입 후 소각을 인정하는 '주주환원형'을 내년 1월 신설(헤럴드경제·파이낸셜뉴스·아주경제 일치). 주가 누르기 방지는 상속·증여세법 개정(2028년 1월 시행)으로 PBR 0.8배 미만 기업 대상, 정량 제외기준 세부 마련 예정. 세율·보유기간 등 세부는 정부 원문(PDF 텍스트 추출 실패)에서 미확인.",
+   "url": "https://biz.heraldcorp.com/article/10977171",
+   "source": {
+    "name": "헤럴드경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-23T09:01:54+09:00",
+   "category": "정책",
+   "keywords": [
+    "경제정책방향",
+    "주주환원",
+    "배당분리과세",
+    "밸류업",
+    "주가누르기"
+   ],
+   "collector_opinion": "자사주 소각·배당 확대 유인으로 금융지주·증권·저PBR 고배당 업종에 우호적(+). 세율·세부 요건은 원문 미확인이라 단정 어려움.",
+   "self_confidence": 7,
+   "round": 2
+  },
+  {
+   "id": "COL-1-005",
+   "title": "[2027 경제정책] 정책금융 678조원으로 늘린다…국민성장펀드 승인액 40% 이상 지방에",
+   "summary": "22일 2027년 경제정책방향: 8개 정책금융기관 기준 내년 정책금융 공급을 올해 633.7조원에서 678.3조원으로 확대(아이뉴스24 등), 공공기관 투자 72조원 이상. 지방 40%는 정책금융 전체가 아니라 국민성장펀드(연 30→40조원) 승인액 40% 이상 지방 지원 목표. 성장률 3.9% 전망, 민생 50조원.",
+   "url": "https://m.inews24.com/v/9990834",
+   "source": {
+    "name": "아이뉴스24",
+    "type": "언론"
+   },
+   "published_at": "2026-12-23T09:06:16+09:00",
+   "category": "정책",
+   "keywords": [
+    "정책금융",
+    "국민성장펀드",
+    "경제정책방향",
+    "성장률3.9%",
+    "지방"
+   ],
+   "collector_opinion": "첨단산업(반도체·AI·바이오) 자금 공급 확대와 정책금융·창투사 수혜 기대(+). 678조는 공급 규모, 지방 40%는 국민성장펀드 한정으로 구분 필요.",
+   "self_confidence": 8,
+   "round": 2
+  },
+  {
+   "id": "COL-1-006",
+   "title": "내년 민생에 50조 원 투입…소득·금융·주거 '3대 프로젝트' 추진",
+   "summary": "정부가 내년 민생 분야에 50조 원을 투입해 소득·금융·주거 3대 민생프로젝트를 추진한다고 정책브리핑이 22일 밝힘. 내년 공적주택 21만 8천호 공급, 청년 전월세대출 만 39세까지 확대(23일 정책브리핑).",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMVFSNkU1RHVXN0N2SS1qQjhtdFJNZ2hYWnFieExaU2xjNTNDMk90OC16Y3BvZV9fTXZiSGtPQlFWcVVBX0tnUV9xUW9OSmNOMndJN25LWE5UYXM2NUNlendSdS1WanR5S3VhZHN2UVZlS1JicjhOSlhoaFdIZGJ3UlZuRnVFWWo5Tnc?oc=5",
+   "source": {
+    "name": "대한민국 정책브리핑",
+    "type": "공공"
+   },
+   "published_at": "2026-12-22T20:04:48+09:00",
+   "category": "정책",
+   "keywords": [
+    "3대민생프로젝트",
+    "50조",
+    "공적주택",
+    "청년전월세대출",
+    "재정"
+   ],
+   "collector_opinion": "서민금융·주거 지원 확대로 건설·은행 일부 수혜 여지, 재정 확대는 금리 부담 요인(±).",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-007",
+   "title": "수도권에서 멀수록 산업용 전기요금 인하…지역별 차등요금제 도입",
+   "summary": "정책브리핑 카드뉴스: 수도권에서 멀수록 산업용 전기요금이 내려감. 연합뉴스TV 보도로 내년 4월부터 충남 산업용 kWh당 최대 13.5원 인하, 포스코 약 400억 절감 추정(동아일보), 가정용 조정 가능성(매일경제). 한전 재무 부담 쟁점.",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTVE5M1VnVHo1Q1VoZVFWWU1XOFBNZ3NWRlozcF9zSVR2RlJ4R0kyb0pWVmJlZGZRay1LLUwwNkhCMnJNVG1WaFA1R1AwOUVmbTRUaDRGeFFrZWg5Q2RWdU1TOUUwWGZZWmV0d1JXZkJxTHVIWEgwTzBNT3d2ZnY2SUFqUWh6WUxOeUE?oc=5",
+   "source": {
+    "name": "대한민국 정책브리핑",
+    "type": "공공"
+   },
+   "published_at": "2026-12-23T15:23:03+09:00",
+   "category": "정책",
+   "keywords": [
+    "산업용전기요금",
+    "지역차등",
+    "한국전력",
+    "철강",
+    "비수도권"
+   ],
+   "collector_opinion": "비수도권 철강·화학 등 전력다소비 업종 원가 개선(+), 한국전력 재무 부담(-). 구체 단가·시행 시점은 보도별로 상이해 원문 확인 필요.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-008",
+   "title": "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자",
+   "summary": "정부가 미래 바이오 기술 선점을 위해 AI 신약, 뇌-컴퓨터 인터페이스(BCI) 등에 8,736억 원 투자한다고 23일 정책브리핑이 공개.",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUUdnZ3NXSGN1QTdyOU9JcW9idDhJRlNzMXRhZGthTFZESElsUnNBVXR3YkNxSi1zbzB6N2JlRFhycmxFNHFaYXdpR1NkVURTZldURDR0cDkxS0hvSVpXUkdWVm1xVnVKTlVOWEd5cFlWd0lZMUNKdXRFUXZudTllc2R4RVRlbm1fNmNRY1Z2Z29SRjBxaWJrU1hINWZ2Wk52MUd5V0FTTQ?oc=5",
+   "source": {
+    "name": "대한민국 정책브리핑",
+    "type": "공공"
+   },
+   "published_at": "2026-12-23T12:00:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "바이오",
+    "AI신약",
+    "뇌컴퓨터인터페이스",
+    "R&D",
+    "8736억"
+   ],
+   "collector_opinion": "AI 신약·BCI 관련 바이오·헬스케어 R&D 수혜 기대(+). 연도·사업 기간 등 세부는 확인 불가.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-009",
+   "title": "고속 무인기 간 협업 AI 핵심기술 개발 70억 원 반영",
+   "summary": "정책브리핑(23일): 고속 무인기 간 협업 시 자율운용·생존성 향상을 위한 AI 핵심기술 개발에 70억 원 반영.",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNYloxbEVrVS1hbkhQbFRlUmQ3ZE5UMnUyc0ZveFQzNGFfZEw5VklLNmlOUmd4c2RmUi05RVAyLURqby1UclZzOVlOSEdITnRzWnBQSmpzZFBpWUJJVDg5ZU16VWFrbHAxSWdrMGhaVF9KRl80bDNIZWxwM3lWQUtOS2k3OVlNWmhER3VzUHd5X1JGdHBRM29raUhMOTJ3b3FiVzhRV05pU3Qxb3BtOHozQ0VCeGRyb0JhYW1wUTJ4c29nSU5TQ2JrX2tvTnM1UDdBYkt5VVRESXdpdDZjdmp3cDl3SlFuUjlqSEJzNXNRdllqNDlvZWhJcUoyc1djRHVqMmE3a3NnY2pYaFZkOUg0dFR2VTdGR0tfTEtZWXYyazI2UmYtNUFWeGdjRUtiZkpBd0hnZE9WS3pyZ1dWeC1lcS1n?oc=5",
+   "source": {
+    "name": "대한민국 정책브리핑",
+    "type": "공공"
+   },
+   "published_at": "2026-12-23T13:35:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "무인기",
+    "AI",
+    "방위산업",
+    "국방R&D",
+    "70억"
+   ],
+   "collector_opinion": "무인기·방산 AI 관련 소형 방산주에 소폭 호재(+), 금액이 작아 파급은 제한.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-1-010",
+   "title": "12월 24일부터 비대면진료 정식 시행",
+   "summary": "정책브리핑(23일): 12월 24일부터 비대면진료가 정식 시행되며 진료부터 약 수령까지 이용 방법 안내.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc1BNbXpwZG8wZS1ISkpfYThPUEFQVTJBWnlJTW8tYjVSOE5Udll6TGRVSVM5enJJQWdnUWd2d1VqeFlIMi1mb0lSRVN5Mjk4SzJ1NTByRGN4OXdnNl9lWEU3bGtWOG14XzRUWklJMDhhOElJT3lLR1dDd25fbEFNOEVLVVR4QXJFMVdhNlJB?oc=5",
+   "source": {
+    "name": "대한민국 정책브리핑",
+    "type": "공공"
+   },
+   "published_at": "2026-12-23T13:06:54+09:00",
+   "category": "정책",
+   "keywords": [
+    "비대면진료",
+    "제도화",
+    "플랫폼",
+    "의료",
+    "12월24일"
+   ],
+   "collector_opinion": "비대면진료 플랫폼·약국 연계 업체에 수혜 기대(+). 이용 제한 범위는 확인 불가.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-011",
+   "title": "정부, 해상풍력 2035년 25GW 보급목표 차질 없이 추진 설명",
+   "summary": "정책브리핑 설명자료(23일): 해상풍력 2035년 25GW 보급목표 달성을 차질 없이 추진 중이라고 설명. 상세 내용은 확인 불가.",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIbEFhM2F4Q3VLWS02dzhjVEFPMmE5U1ZZWTlORE1KZGRtdFlwRU9VU3c1RGZxYXRGbnVobjVsYkdvS3lsaHZJdHFSWEhhOU5uU0xmQ3BpZ2ZMSzl0SUNVemhFa005WFduMG1QVHdJTQ?oc=5",
+   "source": {
+    "name": "대한민국 정책브리핑",
+    "type": "공공"
+   },
+   "published_at": "2026-12-23T08:25:28+09:00",
+   "category": "정책",
+   "keywords": [
+    "해상풍력",
+    "25GW",
+    "재생에너지",
+    "2035년",
+    "풍력"
+   ],
+   "collector_opinion": "풍력 터빈·해저케이블·조선 연계주에 중립~소폭 우호. 새 수치가 아닌 기존 목표 재확인.",
+   "self_confidence": 4,
+   "round": 1
+  },
+  {
+   "id": "COL-1-012",
+   "title": "국힘, 조희대 대법원장 탄핵소추 취소 결의안 제출…헌재 권한쟁의 각하·재판소원 첫 인용",
+   "summary": "국민의힘이 23일 대법원장 탄핵소추 취소 결의안 제출. 헌재는 대법관 재제청 관련 국힘 권한쟁의를 만장일치 각하, 첫 재판소원에서 대법원 판결 취소. 서울중앙지법 판사회의 '깊은 유감', 대학생 집회·학생총회 확산.",
+   "url": "https://www.yna.co.kr/view/AKR20261223157300001",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-23T17:34:16+09:00",
+   "category": "속보",
+   "keywords": [
+    "대법원장탄핵",
+    "헌법재판소",
+    "재판소원",
+    "정치갈등",
+    "사법리스크"
+   ],
+   "collector_opinion": "정치 불확실성 확대로 지수 변동성 요인(±). 특정 업종 직접 영향은 불명.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-013",
+   "title": "[부담당] 핵잠 범정부 TF 3차 회의…내년 상세설계·건조계약 목표",
+   "summary": "국방부가 핵추진잠수함 상세설계 착수를 내년 목표로 범정부 TF 3차 회의를 개최(23일). 건조계약도 내년 목표.",
+   "url": "https://www.yna.co.kr/view/AKR20261223149400504",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-23T16:56:55+09:00",
+   "category": "속보",
+   "keywords": [
+    "핵추진잠수함",
+    "국방부",
+    "조선",
+    "방위산업",
+    "TF"
+   ],
+   "collector_opinion": "[부담당] 조선·방산 중장기 수혜 기대(+). 예산·사업자 미정으로 단기 영향 제한.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-1-014",
+   "title": "[부담당] 한화시스템, 1천653억원 규모 레이저 대공무기 추가 양산 계약",
+   "summary": "한화시스템이 방위사업청과 1천653억원 규모 레이저 대공무기(블록-Ⅰ) 추가 양산 계약 체결(23일 공개).",
+   "url": "https://www.yna.co.kr/view/AKR20261223130400003",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-23T15:28:56+09:00",
+   "category": "속보",
+   "keywords": [
+    "한화시스템",
+    "레이저대공무기",
+    "방위사업청",
+    "1653억",
+    "방산"
+   ],
+   "collector_opinion": "[부담당] 한화시스템 단기 수주 재료(+), 방산 섹터 심리 개선. 시장 반응은 장 마감 후 확인 불가.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-015",
+   "title": "금융권 '5년짜리 정부가 나라 망신'…지방이전 발표에 금융권 반발",
+   "summary": "23일 공공기관 지방이전 발표 직후 금융권에서 '5년짜리 정부가 나라 망신'이라는 반발 발언이 나왔다고 위키트리 보도. 라운드2 검색에서 해당 표현·발언 주체는 다른 매체에서 확인되지 않음(미확인). 한은 노조 파업 찬반·집회, 산은·기은·수은 노조 첫 공동집회 등 금융권 반발 흐름 자체는 뉴시스·헤럴드경제 등 복수 보도로 확인.",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54cXhnSmxwTDdlVEVGenhlbUNNdDJ5MlloU3hPNWszMkxSeE5DQjdHMG1IVktFVENYNEVUYUFhdGZ2R2U5cFpIaEowYW9Nd0Z1YzVvQ1ZB?oc=5",
+   "source": {
+    "name": "위키트리",
+    "type": "언론"
+   },
+   "published_at": "2026-12-23T14:20:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "지방이전",
+    "금융권반발",
+    "한국은행",
+    "노조",
+    "독립성"
+   ],
+   "collector_opinion": "특정 발언은 단일 매체·출처 불명이라 근거로 쓰지 말 것(제외 권고). 금융권 노사·정부 갈등 장기화 시 한은·국책은행 불확실성(-), 민간은행 직접 영향 제한.",
+   "self_confidence": 3,
+   "round": 2
+  },
+  {
+   "id": "COL-1-016",
+   "title": "반도체 호황에 내년 성장률 3.9% 전망…정부, 양극화 해소에 50조 투입",
+   "summary": "YTN(23일) 보도: 정부가 반도체 호황을 근거로 내년 성장률을 3.9%로 전망하고 양극화 해소에 50조원을 투입. 2027년 경제정책방향 연계.",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mc09LSUhDd0toU3BpSU5RTmQ1TFVhbUgycF9pTzFLb1AxNUN0UTJVMG1QRS1ZM3U3ZEhJM3A1RlM3SklRNjZCRWdYQzJZLVEtVWJ0QjNKbDBlUG5wbjZXMk40bHVjeGF4OTBEZ1EtNFVwZ3k3RGc?oc=5",
+   "source": {
+    "name": "YTN",
+    "type": "언론"
+   },
+   "published_at": "2026-12-23T07:29:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "성장률3.9%",
+    "반도체호황",
+    "경제정책방향",
+    "양극화",
+    "50조"
+   ],
+   "collector_opinion": "정부의 반도체 업황 낙관 확인(+ 반도체·장비). 3.9%는 정부 전망으로 민간 대비 높을 수 있어 과신 금물.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-017",
+   "title": "호남권 반도체 클러스터 조성 가시화…정부 내년 경제정책방향에 일정 담겨",
+   "summary": "전남로컬미디어(22일)가 정부 내년 경제정책방향에 호남권 반도체 클러스터 조성 일정이 담겼다고 보도했으나 원문(기재부 PDF 텍스트 추출 실패)에서 문구 미확인. 별도로 2027년 예산안에 서남권 반도체클러스터 통합재정지원 1.5조원(2027~2030 총 6조원 중 첫해) 편성 보도(SBS Biz).",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pdlIxcGxtTEZZNFdzNkczUlR6bV9wODZZQkczbjVlYkI4VmFBTm5Fd2gybGtrZnR1ZTBuVUVSdlJTYnVyREdDT25FUWY?oc=5",
+   "source": {
+    "name": "전남로컬미디어",
+    "type": "언론"
+   },
+   "published_at": "2026-12-22T18:36:00+09:00",
+   "category": "산업",
+   "keywords": [
+    "호남반도체클러스터",
+    "경제정책방향",
+    "반도체",
+    "지역균형",
+    "산업단지"
+   ],
+   "collector_opinion": "반도체 후공정·소부장 및 지방 산업단지 수혜 기대(+). 경제정책방향 내 일정 문구는 미확인, 예산 근거만 확인되어 장기 테마.",
+   "self_confidence": 4,
+   "round": 2
+  },
+  {
+   "id": "COL-1-018",
+   "title": "중소기업 지원 방식 변화…정책금융·창투·AI 관련주 눈여겨 봐라",
+   "summary": "핀포인트뉴스(22일): 정부의 중소기업 지원 방식 개편(정책금융·창투·AI 관련)에 관련주를 주목하라는 보도. 구체 내용은 확인 불가, 투자 권유성 매체.",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tanozZmQ4Q1RPbDEyeUJEMDFFN0gxLUozNV9wNGFUa3FVd0NScGt6WThRSVp5SGZTb1VlRm9PcXlOY0hNcF9tVDZWNjhoM0xuc19QQUVieWNVSEhCaDhKM3Atc0t1Z2U5dTl3S1E3U2Iyam1yYWpF0gF3QVVfeXFMTy1qejNmZDhDVE9sMTJ5QkQwMUU3SDEtSjM1X3A0YVRrcVV3Q1Jwa3pZOFFJWnlIZlNvVWVGb09xeU5jSE1wX21UNlY2OGgzTG5zX1BBRWJ5Y1VISEJoOEozcC1zS3VnZTl1OXdLUTdTYjJqbXJhakU?oc=5",
+   "source": {
+    "name": "핀포인트뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-22T18:41:58+09:00",
+   "category": "정책",
+   "keywords": [
+    "중소기업지원",
+    "정책금융",
+    "창업투자",
+    "AI",
+    "경제정책방향"
+   ],
+   "collector_opinion": "창투·정책금융 관련주 단기 관심 가능(+). 매체 성격상 신뢰도 낮아 검증 필요.",
+   "self_confidence": 3,
+   "round": 1
+  },
+  {
+   "id": "COL-1-019",
+   "title": "소상공인연합회 '경제정책방향' 환영…소상공인특별위원회 설치 촉구",
+   "summary": "소상공인연합회가 2027년 경제정책방향을 환영하며 소상공인특별위원회 설치를 촉구했다고 이투데이가 23일 보도. 라운드2 검색에서 성명 원문·타 매체 보도는 확인 불가(소공연은 대통령 직속 소상공인위원회 설치를 연말 행사에서 요구한 사실만 확인).",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVT0p3eTR0Sm1oNVlHRXJYZEY1SzFHQ21BWGM2WU5OUWNPQkZkc2pXNks5SUV0d0lITkJMeTFybTQtUEFnZVd4bjI3VmtiVGpnYTBVeA?oc=5",
+   "source": {
+    "name": "이투데이",
+    "type": "언론"
+   },
+   "published_at": "2026-12-23T16:06:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "소상공인",
+    "경제정책방향",
+    "소상공인연합회",
+    "내수",
+    "특별위원회"
+   ],
+   "collector_opinion": "내수·소상공인 지원 확대 기대, 개별 종목 영향 미미(중립). 성명 원문 미확인.",
+   "self_confidence": 3,
+   "round": 2
+  },
+  {
+   "id": "COL-1-020",
+   "title": "산업용 전기료 깎는 대신 가정용 조정하나…지역별 차등요금제 논란",
+   "summary": "매일경제(22일): 산업용 전기료 인하 대신 가정용 요금 조정 가능성 제기. 라운드2 검색에서 공식 안(기후에너지환경부·한전 8월 설계안: 산업용 지역별 kWh당 0~18원 인하)에 가정용 조정 내용은 확인되지 않음. 007과 동일 사안, 007에 통합 가능.",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45a0VKMUx6Mkp6MDZPUlBRdlJIWExYN0hYd2JSMWtuWnFqR2ZnWmVwOE4yTmxFb0MtUGRKV1NmWTZvRHpwdlJkNlRycnctOC14VWJPMA?oc=5",
+   "source": {
+    "name": "매일경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-22T17:39:14+09:00",
+   "category": "정책",
+   "keywords": [
+    "전기요금",
+    "산업용",
+    "가정용",
+    "한국전력",
+    "지역요금제"
+   ],
+   "collector_opinion": "가정용 인상은 추측성 보도로 공식 확인 불가, 한국전력 재무 부담이 쟁점(±). 007에 통합하고 단독 근거로 쓰지 말 것.",
+   "self_confidence": 3,
+   "round": 2
+  }
+ ]
+}

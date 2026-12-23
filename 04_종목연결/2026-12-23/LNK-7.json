@@ -1,0 +1,454 @@
+{
+  "meta": {
+    "agent": "lnk-screen",
+    "team": "LNK-7",
+    "date": "2026-12-23",
+    "round": 1
+  },
+  "screens": [
+    {
+      "ticker": "357780",
+      "verdict": "통과",
+      "risk_score": 7.5,
+      "flags": [
+        {
+          "id": "S1",
+          "severity": "low",
+          "note": "2025년 3분기 누적 수익성 둔화 보도, 적자 아님",
+          "url": "https://newstomato.com/ReadNews.aspx?no=1289076"
+        },
+        {
+          "id": "S2",
+          "severity": "low",
+          "note": "900억대 CB 발행(2026-01 보도), 최근 6개월 밖",
+          "url": "https://news.bizwatch.co.kr/article/industry/2026/01/15/0002"
+        },
+        {
+          "id": "S3",
+          "severity": "low",
+          "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S4",
+          "severity": "low",
+          "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S8",
+          "severity": "low",
+          "note": "T12 연관 부인 공시 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        }
+      ],
+      "comment": "high·mid 없음. 거래대금 44.6억·5일 -4.9%로 S7 해당 없음. T01 상충은 연결 타당성 영역(LNK-6)"
+    },
+    {
+      "ticker": "005290",
+      "verdict": "통과",
+      "risk_score": 7.5,
+      "flags": [
+        {
+          "id": "S1",
+          "severity": "low",
+          "note": "재무 상태 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S2",
+          "severity": "low",
+          "note": "증자·CB 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S3",
+          "severity": "low",
+          "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S4",
+          "severity": "low",
+          "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S8",
+          "severity": "low",
+          "note": "T12 연관 부인 공시 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        }
+      ],
+      "comment": "검색에서 개별 이슈 미발견, 대부분 확인 불가. 거래대금 74억·5일 -4.8%"
+    },
+    {
+      "ticker": "034020",
+      "verdict": "통과",
+      "risk_score": 7.5,
+      "flags": [
+        {
+          "id": "S2",
+          "severity": "low",
+          "note": "1조원 규모 주식 담보 제공(SK실트론 차입, 그룹), 증자 가능성은 리서치가 부인",
+          "url": "https://dealsite.co.kr/articles/174728"
+        },
+        {
+          "id": "S3",
+          "severity": "low",
+          "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S4",
+          "severity": "low",
+          "note": "6195억 공시 기재정정 이력 1건(LNK-2 기재), 반복 여부 확인 불가",
+          "url": ""
+        },
+        {
+          "id": "S5",
+          "severity": "low",
+          "note": "한수원 입찰제재 소송은 최종 승소",
+          "url": "https://biz.sbs.co.kr/amp/article/20000299190"
+        },
+        {
+          "id": "S7",
+          "severity": "low",
+          "note": "12-23 +7.7%, 거래량 3.2배, 5일 +14.55%로 mid 기준(+15%) 직전",
+          "url": ""
+        }
+      ],
+      "comment": "high·mid 없음. 5일 상승률 기준선 근접, 12-24 추격 주의"
+    },
+    {
+      "ticker": "267260",
+      "verdict": "통과",
+      "risk_score": 8.5,
+      "flags": [
+        {
+          "id": "S3",
+          "severity": "low",
+          "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S4",
+          "severity": "low",
+          "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S5",
+          "severity": "low",
+          "note": "한전 입찰참가 제한 처분 대상 9개사 포함 보도, 처분 일자·현 상태 확인 불가",
+          "url": "https://v.daum.net/v/46kTonQ9yo"
+        }
+      ],
+      "comment": "high·mid 없음. 거래대금 474억, 5일 -0.2%"
+    },
+    {
+      "ticker": "010120",
+      "verdict": "통과",
+      "risk_score": 8.5,
+      "flags": [
+        {
+          "id": "S3",
+          "severity": "low",
+          "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S4",
+          "severity": "low",
+          "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S5",
+          "severity": "low",
+          "note": "한전 입찰참가 제한 처분 대상 9개사 포함 보도, 처분 일자·현 상태 확인 불가",
+          "url": "https://v.daum.net/v/46kTonQ9yo"
+        }
+      ],
+      "comment": "high·mid 없음. 거래대금 644억, 5일 +2.9%"
+    },
+    {
+      "ticker": "105560",
+      "verdict": "통과",
+      "risk_score": 8.5,
+      "flags": [
+        {
+          "id": "S3",
+          "severity": "low",
+          "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S4",
+          "severity": "low",
+          "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S5",
+          "severity": "low",
+          "note": "ELS 불완전판매 과징금 제재 2월 확정, 충당부채 선반영·12월 신규 소송 미발견",
+          "url": "https://newstomato.com/ReadNews.aspx?no=1288580"
+        }
+      ],
+      "comment": "high·mid 없음. 대형 우량, 5일 상승 4~6%대"
+    },
+    {
+      "ticker": "055550",
+      "verdict": "통과",
+      "risk_score": 8.5,
+      "flags": [
+        {
+          "id": "S3",
+          "severity": "low",
+          "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S4",
+          "severity": "low",
+          "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S5",
+          "severity": "low",
+          "note": "ELS 불완전판매 과징금 제재 2월 확정, 충당부채 선반영·12월 신규 소송 미발견",
+          "url": "https://newstomato.com/ReadNews.aspx?no=1288580"
+        }
+      ],
+      "comment": "high·mid 없음. 대형 우량, 5일 상승 4~6%대"
+    },
+    {
+      "ticker": "086790",
+      "verdict": "통과",
+      "risk_score": 8.5,
+      "flags": [
+        {
+          "id": "S3",
+          "severity": "low",
+          "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S4",
+          "severity": "low",
+          "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S5",
+          "severity": "low",
+          "note": "ELS 불완전판매 과징금 제재 2월 확정, 충당부채 선반영·12월 신규 소송 미발견",
+          "url": "https://newstomato.com/ReadNews.aspx?no=1288580"
+        }
+      ],
+      "comment": "high·mid 없음. 대형 우량, 5일 상승 4~6%대"
+    },
+    {
+      "ticker": "272210",
+      "verdict": "통과",
+      "risk_score": 9.0,
+      "flags": [
+        {
+          "id": "S3",
+          "severity": "low",
+          "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S4",
+          "severity": "low",
+          "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        }
+      ],
+      "comment": "개별 이슈 미발견, 5일 +8.1%, 거래대금 283억"
+    },
+    {
+      "ticker": "012450",
+      "verdict": "통과",
+      "risk_score": 6.0,
+      "flags": [
+        {
+          "id": "S7",
+          "severity": "mid",
+          "note": "5일 +17.03%(기준 +15%), 거래대금 1149억",
+          "url": ""
+        },
+        {
+          "id": "S2",
+          "severity": "low",
+          "note": "2025년 유상증자(2.3조) 6개월 초과",
+          "url": "https://ceoscoredaily.com/page/view/2026091010372192596"
+        },
+        {
+          "id": "S5",
+          "severity": "low",
+          "note": "유증·오너 승계 논란 보도(2026-09), 사실 확정 아님",
+          "url": "https://ceoscoredaily.com/page/view/2026091010372192596"
+        },
+        {
+          "id": "S3",
+          "severity": "low",
+          "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S4",
+          "severity": "low",
+          "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        }
+      ],
+      "comment": "mid 1개로 통과. 과열 구간 근접, 추격 주의"
+    },
+    {
+      "ticker": "329180",
+      "verdict": "통과",
+      "risk_score": 7.0,
+      "flags": [
+        {
+          "id": "S5",
+          "severity": "mid",
+          "note": "KDDX 기본설계 관련 한화오션 상대 가처분 신청 등 분쟁 진행(2026-03 보도), 현 상태 확인 불가",
+          "url": "https://www.ddaily.co.kr/page/view/2026032609041782779"
+        },
+        {
+          "id": "S3",
+          "severity": "low",
+          "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S4",
+          "severity": "low",
+          "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        }
+      ],
+      "comment": "mid 1개로 통과. 5일 +9.1%"
+    },
+    {
+      "ticker": "042660",
+      "verdict": "통과",
+      "risk_score": 7.0,
+      "flags": [
+        {
+          "id": "S5",
+          "severity": "mid",
+          "note": "KDDX 기본설계 분쟁 당사자(HD현대 가처분 신청 대상, 2026-03 보도), 현 상태 확인 불가",
+          "url": "https://www.ddaily.co.kr/page/view/2026032609041782779"
+        },
+        {
+          "id": "S3",
+          "severity": "low",
+          "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S4",
+          "severity": "low",
+          "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        }
+      ],
+      "comment": "mid 1개로 통과. 5일 +2.3%"
+    },
+    {
+      "ticker": "277810",
+      "verdict": "통과",
+      "risk_score": 6.5,
+      "flags": [
+        {
+          "id": "S1",
+          "severity": "mid",
+          "note": "2026 3분기 영업손실 18억(전년 동기 7억), 연간 흑자 여부·자본잠식 확인 불가",
+          "url": "https://zdnet.co.kr/view/?no=20261117142241"
+        },
+        {
+          "id": "S2",
+          "severity": "low",
+          "note": "증자·CB 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S3",
+          "severity": "low",
+          "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S4",
+          "severity": "low",
+          "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        }
+      ],
+      "comment": "mid 1개로 통과. 거래대금 426억, 5일 -4.9%"
+    },
+    {
+      "ticker": "454910",
+      "verdict": "제외",
+      "risk_score": 4.0,
+      "flags": [
+        {
+          "id": "S1",
+          "severity": "high",
+          "note": "6년 연속 적자 보도(2026-02), 2026 3분기도 영업손실 134억",
+          "url": "https://v.daum.net/v/20260219151524516"
+        },
+        {
+          "id": "S3",
+          "severity": "low",
+          "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S4",
+          "severity": "low",
+          "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        }
+      ],
+      "comment": "2년 연속 영업적자 기준 high 충족, 제외"
+    },
+    {
+      "ticker": "348340",
+      "verdict": "제외",
+      "risk_score": 2.0,
+      "flags": [
+        {
+          "id": "S2",
+          "severity": "high",
+          "note": "약 1,500억 주주배정 유증(발행주식 24.12%, 이후 1,226억으로 정정), 2026-07~08 진행으로 6개월 이내. 시총 대비 비율은 확인 불가이나 주식수 기준 24%",
+          "url": "https://v.daum.net/v/Verr0G4q1j?f=p"
+        },
+        {
+          "id": "S1",
+          "severity": "mid",
+          "note": "2025 영업손실 149억, 2026 3분기 매출 감소·판관비 급증, 2년 연속 여부 확인 불가",
+          "url": "https://zdnet.co.kr/view/?no=20261117142241"
+        },
+        {
+          "id": "S3",
+          "severity": "low",
+          "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        },
+        {
+          "id": "S4",
+          "severity": "low",
+          "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+          "url": ""
+        }
+      ],
+      "comment": "유증 24%(주식수) high 충족, 제외"
+    }
+  ]
+}

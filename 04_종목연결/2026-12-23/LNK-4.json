@@ -1,0 +1,102 @@
+{
+ "meta": {
+  "agent": "lnk-finance-consumer",
+  "team": "LNK-4",
+  "date": "2026-12-23",
+  "round": 1,
+  "basis": "2026-12-23 확정 테마 T08·T10 연결, 기준 거래일 12-24",
+  "note": "T08 밸류업(PB-VALUEUP 대두) 대표 금융지주 3종목 연결. T10 금리·PCE 경계는 방향 상충이라 감점 요인으로만 반영, T09 기촉법은 건설 부담·은행 영향 불명확해 직접 연결 제외. 유통·음식료·엔터·게임 등 해당 테마 없음. 시세는 야후 일봉 12/23 종가(잠정), 수급 세부는 확인 불가"
+ },
+ "candidates": [
+  {
+   "ticker": "105560",
+   "name": "KB금융",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T08",
+    "T10"
+   ],
+   "item_ids": [
+    "COL-1-004",
+    "COL-2-07",
+    "COL-4-12"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 8,
+    "recognition": 9,
+    "timing": 5,
+    "market": 6,
+    "risk": 6
+   },
+   "rationale": "impact: 주가 누르기 방지·배당 분리과세 주주환원형 추가로 저PBR 재평가 기대; biz_link: 국내 최대 금융지주, 주주환원 핵심; recognition: PB-VALUEUP 대표주; timing: 12/23 종가 142,700원(+1.9%), 5거래일 상승 이어짐으로 미반영 여지 제한; market: 코스피 +0.97%, 기관·외인 미래기금 매수, 거래량 54만주; risk: 임시값, 관리·증자·소송 미확인",
+   "risks": [
+    "미 PCE 발표·1월 금리 인상 경계 시 금융주 조정",
+    "한은 세종 이전·정책금융 확대 부담",
+    "외국인 차익실현"
+   ],
+   "invalidation": "코스피 하락 전환 또는 주주환원 정책 후퇴 보도 시"
+  },
+  {
+   "ticker": "055550",
+   "name": "신한지주",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T08",
+    "T10"
+   ],
+   "item_ids": [
+    "COL-1-004",
+    "COL-2-07",
+    "COL-4-12"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 8,
+    "recognition": 8,
+    "timing": 5,
+    "market": 6,
+    "risk": 6
+   },
+   "rationale": "impact: 주가 누르기 방지·배당 분리과세 주주환원형 추가로 저PBR 재평가 기대; biz_link: 대형 금융지주, 주주환원 확대 기조; recognition: PB-VALUEUP 대표주; timing: 12/23 종가 85,700원(+2.1%), 5거래일 상승 이어짐으로 미반영 여지 제한; market: 코스피 +0.97%, 기관·외인 미래기금 매수, 거래량 63만주; risk: 임시값, 관리·증자·소송 미확인",
+   "risks": [
+    "미 PCE 발표·1월 금리 인상 경계 시 금융주 조정",
+    "한은 세종 이전·정책금융 확대 부담",
+    "외국인 차익실현"
+   ],
+   "invalidation": "코스피 하락 전환 또는 주주환원 정책 후퇴 보도 시"
+  },
+  {
+   "ticker": "086790",
+   "name": "하나금융지주",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T08",
+    "T10"
+   ],
+   "item_ids": [
+    "COL-1-004",
+    "COL-2-07",
+    "COL-4-12"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 8,
+    "recognition": 8,
+    "timing": 5,
+    "market": 5,
+    "risk": 6
+   },
+   "rationale": "impact: 주가 누르기 방지·배당 분리과세 주주환원형 추가로 저PBR 재평가 기대; biz_link: 대형 금융지주, 배당 성향 높음; recognition: PB-VALUEUP 대표주; timing: 12/23 종가 112,800원(+1.6%), 5거래일 상승 이어짐으로 미반영 여지 제한; market: 코스피 +0.97%, 기관·외인 미래기금 매수, 거래량 32만주; risk: 임시값, 관리·증자·소송 미확인",
+   "risks": [
+    "미 PCE 발표·1월 금리 인상 경계 시 금융주 조정",
+    "한은 세종 이전·정책금융 확대 부담",
+    "외국인 차익실현"
+   ],
+   "invalidation": "코스피 하락 전환 또는 주주환원 정책 후퇴 보도 시"
+  }
+ ]
+}

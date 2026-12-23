@@ -1,0 +1,1184 @@
+{
+  "meta": {
+    "agent": "ver-crosscheck",
+    "team": "VER-2",
+    "date": "2026-12-23",
+    "round": 2
+  },
+  "verdicts": [
+    {
+      "item_id": "COL-1-001",
+      "score": 86,
+      "reasons": [
+        "174곳 이전은 COL-1-002·COL-2-03·COL-3-02·COL-4-02 등 다수 일치. 감점: 수도권 대상 기관 수 약 350곳(본 항목) vs 340곳(COL-2-03) 불일치"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-002",
+      "score": 80,
+      "reasons": [
+        "yna 직접 열람 불가(차단). 한은 이전·한은법 개정 쟁점은 COL-2-03·2-05·3-02 서울경제·SBS Biz 등과 일치. 감점: 본 항목 자체는 연합 단일"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-003",
+      "score": 90,
+      "reasons": [
+        "금융위(COL-6-011)·연합(COL-3-03)·본 항목 3곳 일치. 감점: 일몰일 25일(본 항목) vs 26일(금융위 2026-12-26) 표기 차이"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-004",
+      "score": 82,
+      "reasons": [
+        "헤럴드·파이낸셜뉴스·아주경제 3곳이 주주환원형 신설 일치. 감점: 세율·보유기간 정부 원문 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-005",
+      "score": 66,
+      "reasons": [
+        "3.9% 성장률은 COL-1-016과 일치, 지방 40%는 국민성장펀드 한정으로 정정되어 금융위 기존 40% 목표와 부합. 감점: 678.3조원(633.7조 대비)은 아이뉴스24 중심, 재검색에서 독립 확인 못함"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "기재부 경제정책방향 원문에서 678.3조원 확인",
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-006",
+      "score": 76,
+      "reasons": [
+        "정책브리핑(공식)과 YTN(COL-1-016) 50조 일치. 감점: 발표일 22일/23일 혼재, 21만8천호·만39세 수치는 정책브리핑 단일"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-007",
+      "score": 80,
+      "reasons": [
+        "COL-1-020 매일경제, 정책브리핑, 연합뉴스TV·동아 보도 등 복수. 감점: 13.5원·포스코 400억은 단일 보도 인용"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-008",
+      "score": 65,
+      "reasons": [
+        "정책브리핑 단일(공식 출처). 감점: 독립 매체 교차 없음"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "과기정통부 보도자료 또는 타 매체에서 8,736억원 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-009",
+      "score": 62,
+      "reasons": [
+        "정책브리핑 단일. 감점: 독립 교차 없음"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "국방부·방사청 예산 자료에서 무인기 AI 70억원 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-010",
+      "score": 65,
+      "reasons": [
+        "정책브리핑 단일. 감점: 독립 교차 없음"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "복지부 보도자료 또는 타 매체에서 24일 정식 시행 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-011",
+      "score": 60,
+      "reasons": [
+        "정책브리핑 설명자료 단일, 상세 확인불가"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "산업부 설명자료 원문과 타 매체에서 25GW 목표 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-012",
+      "score": 85,
+      "reasons": [
+        "헌재 각하·재판소원 인용은 COL-3-04·3-06(웹검색 확인), COL-3-05와 일치. 감점: 국힘 취소결의안 제출은 연합 단일"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-013",
+      "score": 76,
+      "reasons": [
+        "COL-3-15 국방부 보도자료와 일치(2곳). 감점: 안건·수치 미확인. 대응 항목 COL-3-15"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-014",
+      "score": 90,
+      "reasons": [
+        "COL-6-004(조세일보·DART 공시), 본 항목 연합 일치. 대응 항목 COL-6-004"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-015",
+      "score": 45,
+      "reasons": [
+        "위키트리 단일, 발언 주체·표현이 타 매체에서 미확인(수집팀 재확인 동일). 금융권 반발 흐름 자체는 복수 보도"
+      ],
+      "flags": [
+        "single_source",
+        "rumor"
+      ],
+      "request": "발언 주체 확인 전 근거 제외, 반발 사실은 노조 집회 보도로 대체",
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-016",
+      "score": 68,
+      "reasons": [
+        "3.9%·50조 중 50조는 정책브리핑(COL-1-006)과 일치. 감점: 3.9% 성장률 전망은 YTN 단일 계열"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "기재부 경제정책방향 원문에서 2027 성장률 전망 3.9% 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-017",
+      "score": 55,
+      "reasons": [
+        "전남로컬미디어 단일, 기재부 원문 미확인. SBS Biz 1.5조 편성은 별건"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "기재부 원문 호남 클러스터 일정 확인",
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-018",
+      "score": 52,
+      "reasons": [
+        "핀포인트뉴스 단일, 내용 미확인, 투자 권유성"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "정부 중소기업 지원 개편 원문 확인, 종목 권유성 보도는 근거에서 제외",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-019",
+      "score": 55,
+      "reasons": [
+        "이투데이 단일, 성명 원문 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-020",
+      "score": 52,
+      "reasons": [
+        "매경 단일, 공식안에 가정용 조정 내용 없어 추측 수준(COL-1-007에 통합 가능)"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-01",
+      "score": 88,
+      "reasons": [
+        "뉴스1·글로벌이코노믹·신아일보 등 다수 일치(가계대출 연체율 1.01% 확인). 감점: FVI 46.7·가계대출 12.2조는 이번 검색에서 미확인, 한은 원문 미열람"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-02",
+      "score": 76,
+      "reasons": [
+        "뉴스1과 한경 내용 일치(보도 계열 동일). 감점: 한경 본문 미열람"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-03",
+      "score": 86,
+      "reasons": [
+        "COL-1-001·3-02·4-02와 174곳 일치. 감점: 대상 기관 340곳 vs COL-1-001 350곳"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-04",
+      "score": 72,
+      "reasons": [
+        "제목 수준. 한은 시기·범위 미정은 COL-1-002·2-05와 일치. 감점: 본문 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-05",
+      "score": 72,
+      "reasons": [
+        "한은 입장은 COL-1-002 등과 일치. 감점: 총재 인터뷰는 한경 재인용, 독립 확인 없음"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-06",
+      "score": 92,
+      "reasons": [
+        "이투데이(8.67% 장중)·스페셜타임스·JKN 등 일치, 마감 8.19%·8.55% 등 집계 시점별 차이. 대응 항목 COL-4-01"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-07",
+      "score": 85,
+      "reasons": [
+        "코스피 5,223.44(+0.97%)·코스닥 740.53(-0.50%) 다수 일치. 감점: 외국인 수급 -30억(뉴스1·한경) vs +69억(COL-3-01) 충돌"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-08",
+      "score": 80,
+      "reasons": [
+        "5,300 돌파(장중 5,312.77) 확인, 후티·호르무즈 COL-5-06과 일치. 감점: 삼성SDI -1.81%·두산에너빌 급등 사유 EU 자금 승인은 미확인(공시 계약 수주 6195억 동반)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-09",
+      "score": 90,
+      "reasons": [
+        "COL-5-03·5-17 법안 통과, COL-3-01 삼성전자 +1.06%·SK하이닉스 -0.42%, COL-6-013 희토류주 강세와 일치"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-10",
+      "score": 72,
+      "reasons": [
+        "이투데이 WTI 81.94 vs COL-5-06 역산(84.34-2.67=81.67) 소폭 불일치. 한경 수익률 1위 보도는 단일"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-11",
+      "score": 92,
+      "reasons": [
+        "3년물 3.463%(-1.2bp) SBS Biz·이투데이·스페셜타임스 일치, 환율 1,338.9원 병기 일치. yna 차단으로 원문 미열람"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-12",
+      "score": 80,
+      "reasons": [
+        "한은 목록·이투데이·뉴데일리 일치(PPI 129.27, -0.4%). 감점: 발표일 12-22 vs 목록 12-23 표기 차(COL-2-13 통합)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-13",
+      "score": 74,
+      "reasons": [
+        "COL-2-12와 방향 일치. 감점: 제목 기준, 본문 미열람"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-14",
+      "score": 60,
+      "reasons": [
+        "한은 게시물 제목만 확인, 수치·결론 없음"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "BOK 이슈노트 2026-40호 본문 요약 수치 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-15",
+      "score": 78,
+      "reasons": [
+        "한은 뉴욕사무소 자료를 SBS Biz·YTN·FN 3곳이 보도, 방향 일치. 감점: 성장률 수치 미확인, 연준 인상 건수 보도 불일치"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-16",
+      "score": 55,
+      "reasons": [
+        "한은 게시 제목만 확인, 수치 없음"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "12.22 금융시장 주요지표 실제 수치 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-01",
+      "score": 72,
+      "reasons": [
+        "정정 반영 확인: 외국인 -20억(이투데이)·-30억(글로벌이코노믹) 일치, 지수 5,223.44·740.53 다수 일치. 감점: 경제타임스 +69억·MTN +2,156억 상충, 거래소 최종치 미확인. 대응 COL-2-07·6-010"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-02",
+      "score": 84,
+      "reasons": [
+        "174곳은 COL-1-001·2-03·4-02와 일치. 감점: 3.5만명 1차 미확인. yna 직접 열람 불가"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-03",
+      "score": 92,
+      "reasons": [
+        "금융위(COL-6-011)·COL-1-003과 일치. 감점: 일몰 25/26일 표기 차"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-04",
+      "score": 92,
+      "reasons": [
+        "데일리안·이데일리·JKN 등 다수 일치, 결정문 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-05",
+      "score": 66,
+      "reasons": [
+        "탄핵 정국 맥락 COL-1-012와 일치. 감점: 판사 186명·집회 규모 연합 단일, 주최측 추산"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "판사 성명 인원 타 매체 교차",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-06",
+      "score": 80,
+      "reasons": [
+        "MBC·동아·경향 속보 일치, COL-1-012와 일치. 헌재 결정문 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-07",
+      "score": 52,
+      "reasons": [
+        "사망 20명은 조선일보 단일 보도, 세르비아 정부(18일)·AP 16명과 충돌. 라운드1 확인 근거가 이번 재검색에서 재현되지 않음(내무장관 추가 사망 4명 미분류 언급만 확인). 대응 COL-3-19"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "20명 출처(정부·AP) 확인 전까지 정부 발표 16명+추가 사망 미분류로 표기",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-08",
+      "score": 58,
+      "reasons": [
+        "동아 단일, 23일 통화·성탄 휴전 합의 독립 미확인(12/11 통화는 확인)"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-09",
+      "score": 70,
+      "reasons": [
+        "연합 단일 보도로 실무그룹 신설 영문 매체 미확인(수집팀 재확인). 라운드1 일부 확인과 합쳐 중간 평가"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-10",
+      "score": 68,
+      "reasons": [
+        "아프간 측 주장 단계, 연합 단일, 파키스탄 측 입장 없음(상반 주장 가능)"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-11",
+      "score": 55,
+      "reasons": [
+        "연합 단일, 23일 독일 정부 발언 원문 미확인(11월 유럽 인수 추진 배경은 확인)"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-12",
+      "score": 58,
+      "reasons": [
+        "연합 단일, DART 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-13",
+      "score": 58,
+      "reasons": [
+        "연합 단일, 급등 사유·시간외 자료 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-14",
+      "score": 72,
+      "reasons": [
+        "연합·농민신문 2곳 일치. 피해 규모 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-15",
+      "score": 76,
+      "reasons": [
+        "국방부 1차 자료와 COL-1-013 연합 일치. 안건 미게시. 대응 COL-1-013"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-16",
+      "score": 62,
+      "reasons": [
+        "새만금개발청 단일(COL-4-15와 동일 원본)"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-17",
+      "score": 62,
+      "reasons": [
+        "방통위 단일(COL-4-17과 동일 원본)"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-18",
+      "score": 70,
+      "reasons": [
+        "산업부 보도, COL-4-14와 일치. 수치 없음"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-19",
+      "score": 62,
+      "reasons": [
+        "세르비아 정부 18일 16명(14명 신원확인)은 1차 출처로 정확하나 수집 기간 이전 자료. 20명 보도와 시점·수치 차이 미해소. 대응 COL-3-07"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "이력 표기, 최신 사망자 수는 COL-3-07 확인 결과 따를 것",
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-20",
+      "score": 55,
+      "reasons": [
+        "행안부 단일, 규모 불명"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-01",
+      "score": 92,
+      "reasons": [
+        "이투데이·스페셜타임스·JKN 등에서 현대건설 8%대(장중 8.67%, 마감 8.19%) 확인. 감점: 집계 시점별 소수 차이. 대응 COL-2-06"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-02",
+      "score": 66,
+      "reasons": [
+        "174곳은 다수 일치. 감점: 울산 12·강원 18·충남 12·전남광주 16곳 등 지역별 수치는 연합 쇼츠 단일, 국토부 원문 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "국토교통부 보도자료 지역별 이전 기관 수 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-03",
+      "score": 66,
+      "reasons": [
+        "EU 최종 승인·EPC 부합은 한수원 계열 다수 일치. 감점: EC 원문 미확인, 전액 대출 vs 갭 보전 상충 미해소"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "EC 보도자료로 보조금 범위 확인",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-04",
+      "score": 80,
+      "reasons": [
+        "제주도 1차 자료와 다수 매체 일치. 감점: 모두 제주도 발표 계열, 2027~2032 기간 표기 차"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-05",
+      "score": 90,
+      "reasons": [
+        "CNBC(COL-5-08)와 일치. 감점: 날짜 1단 12/21·2단 12/22(미 현지)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-06",
+      "score": 50,
+      "reasons": [
+        "데이터투자 단일, 중국 정부의 실제 조치 근거 없음(가능성 언급 수준)"
+      ],
+      "flags": [
+        "single_source",
+        "rumor"
+      ],
+      "request": "실제 조치 확인 전 단정 금지",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-07",
+      "score": 46,
+      "reasons": [
+        "인텔 200만개·AI칩 주장은 로이터 계열이 서버 CPU 장기 공급계약으로 전해 품목 충돌, 200만개 미확인. 젠슨 황 임대 발언도 조선비즈 단일. 대응 COL-5-05"
+      ],
+      "flags": [
+        "contradicted",
+        "rumor"
+      ],
+      "request": "로이터 원문으로 품목(CPU/AI칩)·수량 확인, 확인 전 루머 표기",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-08",
+      "score": 55,
+      "reasons": [
+        "조선비즈 단일 해석 기사, 12월 컨센서스 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-09",
+      "score": 92,
+      "reasons": [
+        "뉴스1·서울경제·한경·블로터 등 일치(3,100억, 22일 이사회, 1월 주총). 감점: DART 원문 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-10",
+      "score": 55,
+      "reasons": [
+        "한경 단일, DART·타 매체 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-11",
+      "score": 68,
+      "reasons": [
+        "조선일보·지디넷 2곳. 감점: 제목 수준"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-12",
+      "score": 82,
+      "reasons": [
+        "연합·한경(COL-6-010)·뉴스1(COL-2-07)로 0.97% 상승·기관 순매수 일치. 감점: 미래기금 규모 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-13",
+      "score": 88,
+      "reasons": [
+        "산업부 1차 자료, 법안 3종 통과 COL-5-03·5-17과 일치"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-14",
+      "score": 84,
+      "reasons": [
+        "산업부 1차 자료, 1,400대·3,100억 한경(COL-6-014)과 일치. 5개사 1.2조 MOU 단일"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-15",
+      "score": 62,
+      "reasons": [
+        "새만금개발청 단일(COL-3-16 동일 원본)"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-16",
+      "score": 60,
+      "reasons": [
+        "산업부 제목만 확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-17",
+      "score": 62,
+      "reasons": [
+        "방통위 단일(COL-3-17 동일 원본)"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-18",
+      "score": 58,
+      "reasons": [
+        "삼성디스플레이 QD-OLED 한경 단일, 타 건은 근거 제외로 정리"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-01",
+      "score": 88,
+      "reasons": [
+        "국내 마감 정정 확인: 코스피 5,223.44(+0.97%)·코스닥 740.53(-0.50%)이 다수 매체와 일치, -1.26%는 상해종합으로 정리. 미국 12/22 종가는 investing.com 등과 일치. 감점: 닛케이·상해 수치 개별 미교차"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-02",
+      "score": 52,
+      "reasons": [
+        "CreditWatch 편입(11/25)까지만 독립 확인(StockAnalysis·TheNextWeb·Bloomberg Tax), 12/22 AA-강등 확정은 한경 단일로 재검색에서 미확인. 라운드1 다수 확인 판단 철회"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "S&P 공식 발표로 강등 확정 여부 확인, 확인 전 '관찰대상 편입'으로 표기",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-03",
+      "score": 94,
+      "reasons": [
+        "TheNextWeb·AP(COL-5-17)·국내 다수 일치. 서명 여부 미확정"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-04",
+      "score": 72,
+      "reasons": [
+        "MATCH법 동맹국 정렬 조항은 웹검색과 일치. 감점: 제재금 4배·CXMT -5.7%는 한경 단일"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-05",
+      "score": 52,
+      "reasons": [
+        "로이터 단독 인용 한경 단일, 인텔 CEO 22억달러 발언과 금액 단위 차. 루머 표기 적정"
+      ],
+      "flags": [
+        "single_source",
+        "rumor"
+      ],
+      "request": "로이터 원문 확인 전 루머 유지",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-06",
+      "score": 76,
+      "reasons": [
+        "브렌트 93.90·WTI 84.34는 라운드1에서 다수 일치. 감점: 수집팀 재검색은 한경 단일로 보고, 유조선 피격은 당사자 주장"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-07",
+      "score": 78,
+      "reasons": [
+        "CME FedWatch 83%대(Briefs·Coinpaper)와 한경 85% 근접, 매체별 70~85% 분산"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-08",
+      "score": 90,
+      "reasons": [
+        "CNBC·Space.com 등 일치, COL-4-05 대응"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-09",
+      "score": 60,
+      "reasons": [
+        "연합 제목 기준 단일, 본문 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-10",
+      "score": 62,
+      "reasons": [
+        "일본 예산 140조 초과(교도) vs 연합 150조 vs 라운드1 151.7조 확인 사이 수치 분산, 신규국채 40조엔 안팎 일치"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "각의 확정안 확인",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-11",
+      "score": 50,
+      "reasons": [
+        "연합 제목 단일, 표준화 조직 2025.11 출범 이력과 충돌 소지"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-12",
+      "score": 52,
+      "reasons": [
+        "연합 제목 단일, 도요타 공식 발표 없음(2026 생산 약 9.9백만대, 8월 닛케이 10.5백만대 목표)"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-13",
+      "score": 66,
+      "reasons": [
+        "연합 6.3위안 전망, 36kr가 골드만 12개월 6.3위안 보도로 2곳 부합. 골드만 원문 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-14",
+      "score": 70,
+      "reasons": [
+        "연준 1차 자료로 사실 신뢰. 12/9 발표로 수집 기간 이전"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-15",
+      "score": 68,
+      "reasons": [
+        "BEA 일정·10월 수치 1차 자료. 11월 PCE 결과 미반영"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "11월 PCE 발표 결과로 갱신",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-16",
+      "score": 72,
+      "reasons": [
+        "COL-5-07과 83% 일치, 12/20 기준 247wallst 등 부합. Briefs 계열"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-17",
+      "score": 90,
+      "reasons": [
+        "AP 기사, COL-5-03과 일치"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-18",
+      "score": 62,
+      "reasons": [
+        "AP 장중 12/21 기준으로 수집 기간 이전, 종가 아님"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "COL-5-01의 12/22 수치 사용",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-001",
+      "score": 72,
+      "reasons": [
+        "DART 제출 확인, 300억 제3자배정·DB증권 배정은 연합. 감점: 세부 수치 확인불가"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-002",
+      "score": 80,
+      "reasons": [
+        "DART 정정공시와 세이프머니 578억 일치. 감점: 정정 사유 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-003",
+      "score": 94,
+      "reasons": [
+        "DART 접수번호와 이투데이·디지털투데이 등 6,195억 일치"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-004",
+      "score": 90,
+      "reasons": [
+        "조세일보·연합(COL-1-014)·DART 공시 일치. 대응 COL-1-014"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-005",
+      "score": 88,
+      "reasons": [
+        "3,958억(13.71%) 와이드경제·한스경제 등 다수 일치, 마감 +10.99%. 감점: DART 원문 링크 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-006",
+      "score": 60,
+      "reasons": [
+        "산경투데이·한스경제 정정 보도, DART 원문 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-007",
+      "score": 62,
+      "reasons": [
+        "자본시장뉴스 등 개장 전 보도, DART 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-008",
+      "score": 60,
+      "reasons": [
+        "파이낸스투데이 단일, DART 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-009",
+      "score": 52,
+      "reasons": [
+        "신규 단일판매 공시 아닌 수주잔고 해설 기사로 근거 약함, 한스경제 단일"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-010",
+      "score": 82,
+      "reasons": [
+        "뉴스1(COL-2-07)과 일치. 감점: 외국인 순매도 14거래일 연속은 KET(COL-3-01)와 충돌"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-011",
+      "score": 94,
+      "reasons": [
+        "금융위 1차 자료, 연합(COL-1-003·3-03)과 일치"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-012",
+      "score": 68,
+      "reasons": [
+        "금융위 단일 1차 자료. 감점: 독립 교차 없음"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "타 매체로 2027 국민성장펀드 40조원 목표 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-013",
+      "score": 78,
+      "reasons": [
+        "COL-2-09 희토류주 강세와 일치. 감점: 오전 9:18 기준 시세, 마감 수치 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-014",
+      "score": 88,
+      "reasons": [
+        "산업부(COL-4-14)와 일치"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-015",
+      "score": 62,
+      "reasons": [
+        "연합 단일, 공시 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "쏘카 공시로 배당 확대·자기주식 계획 확인",
+      "round": 1
+    }
+  ]
+}

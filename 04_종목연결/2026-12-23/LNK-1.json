@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "agent": "lnk-semi-it",
+  "team": "LNK-1",
+  "date": "2026-12-23",
+  "round": 1
+ },
+ "candidates": [
+  {
+   "ticker": "357780",
+   "name": "솔브레인",
+   "market": "KOSDAQ",
+   "theme_ids": [
+    "T12"
+   ],
+   "item_ids": [
+    "COL-5-03",
+    "COL-5-17",
+    "COL-4-13",
+    "COL-6-013"
+   ],
+   "link_type": "공급망",
+   "rationale": "impact: 수출통제 강화 시 국산 소재 대체 기대(연상 개연성 7), 단 T01 부담과 상충·강도 +4 / biz_link: 반도체 식각액·전구체 소재 공급, 국산화 직접 수혜 불확실 / recognition: 선례 PB-SUPPLY 대표주 / timing: 12/23 0.0%, 5일 -4.9%로 미반영 / market: 거래대금 44.6억·거래량 0.49배, 매수 흐름 약함, KOSDAQ -2.46%·SOX -4.57% / risk: 임시값",
+   "risks": [
+    "미 장비 규제 동맹국 정렬 시 韓 반도체 업황 부담",
+    "SOX -4.57% 12/24 갭 하락",
+    "트럼프 서명 불투명",
+    "거래대금 저조"
+   ],
+   "invalidation": "수출통제법이 韓 소재 공급 제한으로 확대되거나 12/24 반도체 급락 지속 시",
+   "scores": {
+    "impact": 4,
+    "biz_link": 6,
+    "recognition": 7,
+    "timing": 6,
+    "market": 3,
+    "risk": 6
+   }
+  },
+  {
+   "ticker": "005290",
+   "name": "동진쎄미켐",
+   "market": "KOSDAQ",
+   "theme_ids": [
+    "T12"
+   ],
+   "item_ids": [
+    "COL-5-03",
+    "COL-5-17",
+    "COL-4-13",
+    "COL-6-013"
+   ],
+   "link_type": "공급망",
+   "rationale": "impact: 소재 국산 대체 기대(연상 개연성 7), T01 부담과 상충 / biz_link: 반도체 포토레지스트·식각 소재 공급 / recognition: 선례 PB-SUPPLY 대표주 / timing: 12/23 -1.32%, 5일 -4.8%, 미반영 / market: 거래대금 74억, 거래량 0.97배, 테마 3종목 상승비율 0% / risk: 임시값",
+   "risks": [
+    "수출통제로 韓 반도체 설비투자 위축 가능",
+    "SOX 급락 동조",
+    "테마 동반 상승 부재"
+   ],
+   "invalidation": "12/24 소부장 동반 약세 지속 및 국산화 수혜 보도 부재 시",
+   "scores": {
+    "impact": 4,
+    "biz_link": 6,
+    "recognition": 7,
+    "timing": 6,
+    "market": 3,
+    "risk": 6
+   }
+  }
+ ],
+ "note": "담당 직접 테마 T01(-7 악재)은 피해 유형이라 연결 제외, 연상 T12만 저강도 2종목. 삼성전자·SK하이닉스는 통제 피해 직접당사자로 제외. 원익IPS는 장비 동맹국 정렬 조항 피해·5일 -9%로 제외. T12 동반상승 0%로 시장 미인식, 낮은 확신."
+}

@@ -1,0 +1,1836 @@
+{
+  "meta": {
+    "agent": "ver-source",
+    "team": "VER-1",
+    "date": "2026-12-23",
+    "round": 2
+  },
+  "verdicts": [
+    {
+      "item_id": "COL-1-001",
+      "score": 62,
+      "reasons": [
+        "포커스온경제 RSS 2차, 매일경제 인용 표기, 정부 원문 미제시, COL-2-03·COL-4-02 동일 사건에서 연합 보도로 교차 가능"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-002",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-003",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-004",
+      "score": 56,
+      "reasons": [
+        "인더뉴스 단독 인용, 기재부 경제정책방향 원문 미제시, 웹 검색으로 교차 확인 실패"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "기재부·금융위 경제정책방향 원문(보도자료) URL 또는 2개 이상 주요 매체 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-005",
+      "score": 56,
+      "reasons": [
+        "정책금융 678조 수치 인더뉴스 단독, 웹 검색으로 확인 실패(검색에는 2025 국민성장펀드 150조만 나옴)"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "기재부 경제정책방향 원문 또는 타 주요 매체에서 678조 수치 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-006",
+      "score": 84,
+      "reasons": [
+        "1차 공공기관 게시물이나 google RSS 경유, 원문 URL 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-007",
+      "score": 84,
+      "reasons": [
+        "1차 공공기관 게시물이나 google RSS 경유, 원문 URL 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-008",
+      "score": 84,
+      "reasons": [
+        "1차 공공기관 게시물이나 google RSS 경유, 원문 URL 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-009",
+      "score": 84,
+      "reasons": [
+        "1차 공공기관 게시물이나 google RSS 경유, 원문 URL 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-010",
+      "score": 84,
+      "reasons": [
+        "1차 공공기관 게시물이나 google RSS 경유, 원문 URL 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-011",
+      "score": 84,
+      "reasons": [
+        "1차 공공기관 게시물이나 google RSS 경유, 원문 URL 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-012",
+      "score": 78,
+      "reasons": [
+        "연합 보도(yna 차단으로 원문 미확인), 사건 COL-3-05와 동일 판정"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-013",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-014",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-015",
+      "score": 58,
+      "reasons": [
+        "위키트리 2차, 금융권 발언 인용 출처 불명"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "금융노조·금융권 발언 원출처 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-016",
+      "score": 74,
+      "reasons": [
+        "YTN 주요 매체, google RSS 경유, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-017",
+      "score": 52,
+      "reasons": [
+        "전남로컬미디어 2차 매체, 1차 인용 불명, google RSS 경유"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-018",
+      "score": 48,
+      "reasons": [
+        "핀포인트뉴스 소규모, 종목 의견성 기사"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-019",
+      "score": 74,
+      "reasons": [
+        "이투데이 주요 매체, google RSS 경유, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-020",
+      "score": 74,
+      "reasons": [
+        "매일경제 주요 매체, google RSS 경유, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-01",
+      "score": 84,
+      "reasons": [
+        "1차 공공기관 게시물이나 google RSS 경유, 원문 URL 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-02",
+      "score": 80,
+      "reasons": [
+        "한국경제 주요 매체 직접 URL, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-03",
+      "score": 80,
+      "reasons": [
+        "서울경제 주요 매체 직접 URL, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-04",
+      "score": 80,
+      "reasons": [
+        "이데일리 주요 매체 직접 URL, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-05",
+      "score": 80,
+      "reasons": [
+        "SBS Biz 주요 매체 직접 URL, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-06",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-07",
+      "score": 80,
+      "reasons": [
+        "뉴스1 주요 매체 직접 URL, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-08",
+      "score": 80,
+      "reasons": [
+        "아시아경제 주요 매체 직접 URL, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-09",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-10",
+      "score": 65,
+      "reasons": [
+        "이투데이 12-22 07:30 기사, 수집 기간 시작(12-22 10:05) 이전 발행, 12-23 시세 반영 여부 불명"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "12-23 기준 WTI 종가 확인 가능한 최신 기사 또는 수치 출처 제시",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-11",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-12",
+      "score": 84,
+      "reasons": [
+        "1차 공공기관 게시물이나 google RSS 경유, 원문 URL 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-13",
+      "score": 62,
+      "reasons": [
+        "뉴데일리 URL 날짜 12-21, 기사 12-22 09:00 수집 기간 이전, 한은 PPI 원문(COL-2-12)과 대조 필요"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "한은 11월 PPI 원문(COL-2-12) 수치와 대조하고 12-23 이후 기사로 교체",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-14",
+      "score": 84,
+      "reasons": [
+        "1차 공공기관 게시물이나 google RSS 경유, 원문 URL 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-15",
+      "score": 84,
+      "reasons": [
+        "1차 공공기관 게시물이나 google RSS 경유, 원문 URL 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-2-16",
+      "score": 84,
+      "reasons": [
+        "1차 공공기관 게시물이나 google RSS 경유, 원문 URL 아님"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-01",
+      "score": 58,
+      "reasons": [
+        "경제타임스 2차 매체, 1차 인용 불명"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-02",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-03",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-04",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-05",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-06",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-07",
+      "score": 74,
+      "reasons": [
+        "조선일보 주요 매체, google RSS 경유, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-08",
+      "score": 74,
+      "reasons": [
+        "동아일보 주요 매체, google RSS 경유, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-09",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-10",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-11",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-12",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-13",
+      "score": 68,
+      "reasons": [
+        "연합 보도(yna 차단 미확인), 애프터마켓 급등 사유 1차 미제시"
+      ],
+      "flags": [],
+      "request": "원문 URL 직접 제시 및 1차 출처(발표 주체·공시 원문) 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-14",
+      "score": 74,
+      "reasons": [
+        "연합뉴스 주요 매체, google RSS 경유, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-15",
+      "score": 94,
+      "reasons": [
+        "1차 공공기관 원문 URL 직접 확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-16",
+      "score": 94,
+      "reasons": [
+        "1차 공공기관 원문 URL 직접 확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-17",
+      "score": 94,
+      "reasons": [
+        "1차 공공기관 원문 URL 직접 확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-18",
+      "score": 94,
+      "reasons": [
+        "1차 공공기관 원문 URL 직접 확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-19",
+      "score": 80,
+      "reasons": [
+        "세르비아 정부 1차 출처이나 12-18 발행으로 수집 기간 이전, 사망자 16명은 COL-3-07(20명)과 불일치(시점 차)"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-3-20",
+      "score": 94,
+      "reasons": [
+        "1차 공공기관 원문 URL 직접 확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-01",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-02",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-03",
+      "score": 66,
+      "reasons": [
+        "비즈니스코리아가 한수원 입장 인용, EU 결정 원문 미제시"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "EU집행위 보도자료 원문 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-04",
+      "score": 94,
+      "reasons": [
+        "1차 공공기관 원문 URL 직접 확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-05",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-06",
+      "score": 52,
+      "reasons": [
+        "데이터투자 소규모, 중국 보복 시나리오 추정성"
+      ],
+      "flags": [
+        "rumor"
+      ],
+      "request": "로이터·블룸버그 등 원문 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-07",
+      "score": 52,
+      "reasons": [
+        "조선비즈 인용 200만개 약정은 로이터 원문 미확인, 웹 검색에서 확인 불가(7월 중국 서버 CPU 장기계약 보도만 확인), COL-5-05와 동일 판정"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "로이터 원문 URL 및 금액·품목(CPU/AI칩) 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-08",
+      "score": 74,
+      "reasons": [
+        "조선비즈 주요 매체, google RSS 경유, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-09",
+      "score": 80,
+      "reasons": [
+        "한국경제 주요 매체 직접 URL, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-10",
+      "score": 80,
+      "reasons": [
+        "한국경제 주요 매체 직접 URL, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-11",
+      "score": 74,
+      "reasons": [
+        "조선일보 주요 매체, google RSS 경유, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-12",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-13",
+      "score": 94,
+      "reasons": [
+        "1차 공공기관 원문 URL 직접 확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-14",
+      "score": 94,
+      "reasons": [
+        "1차 공공기관 원문 URL 직접 확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-15",
+      "score": 94,
+      "reasons": [
+        "1차 공공기관 원문 URL 직접 확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-16",
+      "score": 94,
+      "reasons": [
+        "1차 공공기관 원문 URL 직접 확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-17",
+      "score": 94,
+      "reasons": [
+        "1차 공공기관 원문 URL 직접 확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-4-18",
+      "score": 42,
+      "reasons": [
+        "URL이 한국경제 IT 섹션 링크(개별 기사 아님), 다수 기사 묶음, 개별 검증 불가"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-01",
+      "score": 70,
+      "reasons": [
+        "아주경제 google RSS 경유, 12-22 미국장 마감 수치 2차 인용"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-02",
+      "score": 72,
+      "reasons": [
+        "한경 기사에서 S&P 강등(AA-, 부정적 전망) 확인, 블룸버그 인용, S&P 원문 미확인, 11-25 신용감시 지정 이력은 웹 확인(강등 자체는 타 매체 미확인)"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-03",
+      "score": 72,
+      "reasons": [
+        "TheNextWeb 해외매체, 12-22 12:00, COL-5-17(AP)과 상호 확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-04",
+      "score": 80,
+      "reasons": [
+        "한국경제 주요 매체 직접 URL, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-05",
+      "score": 50,
+      "reasons": [
+        "한경 단일, 로이터 원문 미제시, 웹 검색에서 200만개·160~220억달러 확인 불가(AI가속기 아닌 서버 CPU 계약 보도만 존재), COL-4-07과 동일 판정"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "로이터 원문 URL 확인 및 약정 금액·품목 재확인, 확인 전 수치 단정 금지",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-06",
+      "score": 80,
+      "reasons": [
+        "한국경제 주요 매체 직접 URL, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-07",
+      "score": 80,
+      "reasons": [
+        "한국경제 주요 매체 직접 URL, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-08",
+      "score": 86,
+      "reasons": [
+        "CNBC 직접 URL, COL-4-05 연합과 동일 사건 교차"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-09",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-10",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-11",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-12",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-13",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-14",
+      "score": 90,
+      "reasons": [
+        "Fed 1차 출처, 12-09 발표로 수집 기간 이전이나 배경 정보"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-15",
+      "score": 84,
+      "reasons": [
+        "BEA 1차 출처이나 URL은 10월 지표 발표문, 11월 PCE 12/23 발표 예정은 별도 일정 확인 필요"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-16",
+      "score": 60,
+      "reasons": [
+        "Briefs(Dow Jones 인용) 2차 소규모 매체, 원 인용 불명"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "Dow Jones·CME FedWatch 원문 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-17",
+      "score": 82,
+      "reasons": [
+        "AP 배포 Inquirer, 직접 URL, COL-5-03과 동일 사건"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-5-18",
+      "score": 78,
+      "reasons": [
+        "AP 배포 코리아타임스, 12-22 01:44 수집 기간 이전"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-001",
+      "score": 92,
+      "reasons": [
+        "DART 1차 공시 확인(주요사항보고서 유상증자결정, 태영건설), 본문 금액(300억) 페이지에서 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-002",
+      "score": 92,
+      "reasons": [
+        "DART 1차 공시 확인(정정 단일판매 HJ중공업), 579억 본문 페이지에서 미확인, 정정 공시이므로 원 공시 대조 필요"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-003",
+      "score": 88,
+      "reasons": [
+        "DART 공시 존재 확인(두산에너빌리티 단일판매·공급계약), 6195억은 언론 인용이며 본문 미확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-004",
+      "score": 62,
+      "reasons": [
+        "조세일보 2차, COL-1-014(연합)과 동일 사건, 방사청·DART 원문 미제시"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "한화시스템 DART 공시 원문 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-005",
+      "score": 56,
+      "reasons": [
+        "현대경제신문 RSS 2차, 계룡건설 3958억 수주 DART 원문 미제시"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "계룡건설 단일판매 공시 DART 원문 링크 제시",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-006",
+      "score": 55,
+      "reasons": [
+        "산경투데이 소규모 2차, 삼성바이오 4289억 DART 원문 미제시"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "삼성바이오로직스 DART 공시 원문 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-007",
+      "score": 58,
+      "reasons": [
+        "자본시장뉴스 2차, 현대로템 2137억 DART 원문 미제시"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "현대로템 DART 공시 원문 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-008",
+      "score": 55,
+      "reasons": [
+        "파이낸스투데이 2차, 남광토건 1160억 DART 원문 미제시"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "남광토건 DART 공시 원문 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-009",
+      "score": 58,
+      "reasons": [
+        "한스경제 2차, SNT에너지 1853억·대표 주식 매입 DART 원문 미제시"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "request": "SNT에너지 DART 공시 원문 확인",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-010",
+      "score": 80,
+      "reasons": [
+        "한국경제 주요 매체 직접 URL, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-011",
+      "score": 94,
+      "reasons": [
+        "1차 공공기관 원문 URL 직접 확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-012",
+      "score": 94,
+      "reasons": [
+        "1차 공공기관 원문 URL 직접 확인"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-013",
+      "score": 80,
+      "reasons": [
+        "한국경제 주요 매체 직접 URL, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-014",
+      "score": 80,
+      "reasons": [
+        "한국경제 주요 매체 직접 URL, 1차 발표 인용 명확"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-6-015",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 주요 매체 직접 URL, 1차 발표 인용 명확 (yna.co.kr 차단으로 본문 미열람)"
+      ],
+      "flags": [],
+      "request": "",
+      "round": 1
+    },
+    {
+      "item_id": "COL-1-004",
+      "score": 78,
+      "reasons": [
+        "헤럴드·파이낸셜·아주 3개 매체 일치, 정부 원문 PDF 미확인"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-1-005",
+      "score": 72,
+      "reasons": [
+        "아이뉴스24 중심 '등' 표기, 정부 원문 미확인(수치 복수 매체 대조 부분 충족)"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-1-015",
+      "score": 40,
+      "reasons": [
+        "위키트리 단일, 발언 주체 타 매체 미확인. 수집팀 제외 권고 동의"
+      ],
+      "flags": [
+        "single_source",
+        "rumor"
+      ],
+      "round": 2,
+      "request": "제외 권고 유지 또는 원출처(공시·정부·외신) 확인 전까지 순위 반영 보류"
+    },
+    {
+      "item_id": "COL-1-017",
+      "score": 55,
+      "reasons": [
+        "전남로컬미디어 단일, 기재부 원문 문구 미확인(SBS Biz 예산 보도는 별건)"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "기재부 원문 또는 주요 매체에서 호남 반도체 클러스터 일정 문구 확인"
+    },
+    {
+      "item_id": "COL-1-019",
+      "score": 45,
+      "reasons": [
+        "이투데이 RSS 단일, 타 매체 미확인. 제외 권고 동의"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "제외 권고 유지 또는 원출처(공시·정부·외신) 확인 전까지 순위 반영 보류"
+    },
+    {
+      "item_id": "COL-1-020",
+      "score": 45,
+      "reasons": [
+        "매일경제 보도이나 정책 원문에 근거 없음, 관측성 기사. COL-1-007 통합 권고 동의"
+      ],
+      "flags": [
+        "single_source",
+        "rumor"
+      ],
+      "round": 2,
+      "request": "제외 권고 유지 또는 원출처(공시·정부·외신) 확인 전까지 순위 반영 보류"
+    },
+    {
+      "item_id": "COL-2-11",
+      "score": 82,
+      "reasons": [
+        "연합뉴스 직접 확인 불가(yna 차단), VER-2 대조치 반영"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-2-12",
+      "score": 88,
+      "reasons": [
+        "한은 1차 자료이나 Google RSS 경유 링크"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-2-15",
+      "score": 85,
+      "reasons": [
+        "한은 뉴욕사무소 1차 자료, RSS 경유 링크"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-3-01",
+      "score": 72,
+      "reasons": [
+        "경제타임스+글로벌이코노믹·MTN 대조로 복수 확인, KRX 원문 미제시"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-3-02",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 보도, korea.kr 원문 1차 확인 못함"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-3-03",
+      "score": 80,
+      "reasons": [
+        "연합뉴스 단독 인용, 국회 의안정보 미확인"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-3-04",
+      "score": 80,
+      "reasons": [
+        "연합뉴스, 헌재 결정문 원문 미확인"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-3-05",
+      "score": 80,
+      "reasons": [
+        "연합뉴스, 성명 원문 미확인"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-3-06",
+      "score": 80,
+      "reasons": [
+        "연합뉴스, 헌재 결정문 원문 미확인"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-3-07",
+      "score": 45,
+      "reasons": [
+        "사망 20명은 세르비아 정부 발표(COL-3-19: 16명, 14명 신원 확인)와 불일치, 20명 출처 미확인. 대응 항목 COL-3-19"
+      ],
+      "flags": [
+        "contradicted"
+      ],
+      "round": 2,
+      "request": "16명 공식 수치로 정정하거나 20명 1차 근거 제시"
+    },
+    {
+      "item_id": "COL-3-08",
+      "score": 62,
+      "reasons": [
+        "동아일보 RSS, 23일 통화·미사일 교환 타 매체 확인 불가"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "Kyiv Independent·Al Jazeera 등 23일자 대조"
+    },
+    {
+      "item_id": "COL-3-09",
+      "score": 75,
+      "reasons": [
+        "연합 보도, 타 매체(i24·Jewish Insider) 회담 확인, 이란 실무그룹 사안은 미확인"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-3-10",
+      "score": 68,
+      "reasons": [
+        "연합 단독, 출처 확인 불가 명시"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "아프간 정부·파키스탄 발표 또는 외신 대조"
+    },
+    {
+      "item_id": "COL-3-11",
+      "score": 70,
+      "reasons": [
+        "연합 보도, 독일 정부 발언 원출처 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-3-12",
+      "score": 72,
+      "reasons": [
+        "연합 보도, DART 공시 미확인"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-3-13",
+      "score": 70,
+      "reasons": [
+        "연합 보도, 급등 사유 미확인(애프터마켓)"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-3-14",
+      "score": 72,
+      "reasons": [
+        "연합 인용 RSS 경유, 정부 발표 원문 미확인"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-3-15",
+      "score": 94,
+      "reasons": [
+        "국방부 보도자료 korea.kr"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "없음(보강 불필요, 1차 출처 확인됨)"
+    },
+    {
+      "item_id": "COL-3-16",
+      "score": 94,
+      "reasons": [
+        "새만금개발청 보도자료. 대응 COL-4-15"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "없음(보강 불필요, 1차 출처 확인됨)"
+    },
+    {
+      "item_id": "COL-3-17",
+      "score": 94,
+      "reasons": [
+        "방미통위 보도자료. 대응 COL-4-17"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "없음(보강 불필요, 1차 출처 확인됨)"
+    },
+    {
+      "item_id": "COL-3-18",
+      "score": 94,
+      "reasons": [
+        "산업통상부 보도자료. 대응 COL-4-14"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "없음(보강 불필요, 1차 출처 확인됨)"
+    },
+    {
+      "item_id": "COL-3-19",
+      "score": 80,
+      "reasons": [
+        "세르비아 정부 1차 출처, 18일자 게시로 최신 수치 미반영. 대응 COL-3-07"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-3-20",
+      "score": 94,
+      "reasons": [
+        "행안부 보도자료"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "없음(보강 불필요, 1차 출처 확인됨)"
+    },
+    {
+      "item_id": "COL-4-03",
+      "score": 60,
+      "reasons": [
+        "비즈니스코리아(한수원 입장 인용) 단일, EC 보도자료 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "EU집행위 보도자료 원문 확인"
+    },
+    {
+      "item_id": "COL-4-04",
+      "score": 92,
+      "reasons": [
+        "제주도 보도자료 1차, 투자금액 공식 미확인"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "없음(보강 불필요, 1차 출처 확인됨)"
+    },
+    {
+      "item_id": "COL-4-06",
+      "score": 40,
+      "reasons": [
+        "중국 조치 근거 미확인, 데이터투자 단일. 제외 권고 동의"
+      ],
+      "flags": [
+        "rumor"
+      ],
+      "round": 2,
+      "request": "제외 권고 유지 또는 원출처(공시·정부·외신) 확인 전까지 순위 반영 보류"
+    },
+    {
+      "item_id": "COL-4-07",
+      "score": 45,
+      "reasons": [
+        "조선비즈 단일, 금액·품목 불명. 대응 COL-5-05. 제외 권고 동의"
+      ],
+      "flags": [
+        "single_source",
+        "rumor"
+      ],
+      "round": 2,
+      "request": "제외 권고 유지 또는 원출처(공시·정부·외신) 확인 전까지 순위 반영 보류"
+    },
+    {
+      "item_id": "COL-4-08",
+      "score": 66,
+      "reasons": [
+        "조선비즈 분석, 4분기 영업이익 전망치 원문 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "증권사 리포트 또는 컨센서스 원문 제시"
+    },
+    {
+      "item_id": "COL-4-10",
+      "score": 72,
+      "reasons": [
+        "한경 보도, DART 계약 공시 미확인"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-4-13",
+      "score": 94,
+      "reasons": [
+        "산업통상부 보도자료"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "없음(보강 불필요, 1차 출처 확인됨)"
+    },
+    {
+      "item_id": "COL-4-14",
+      "score": 94,
+      "reasons": [
+        "산업통상부 보도자료. 대응 COL-3-18"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "없음(보강 불필요, 1차 출처 확인됨)"
+    },
+    {
+      "item_id": "COL-4-15",
+      "score": 94,
+      "reasons": [
+        "새만금개발청 보도자료. 대응 COL-3-16"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "없음(보강 불필요, 1차 출처 확인됨)"
+    },
+    {
+      "item_id": "COL-4-16",
+      "score": 94,
+      "reasons": [
+        "산업통상부 보도자료"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "없음(보강 불필요, 1차 출처 확인됨)"
+    },
+    {
+      "item_id": "COL-4-17",
+      "score": 94,
+      "reasons": [
+        "방미통위 보도자료. 대응 COL-3-17"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "없음(보강 불필요, 1차 출처 확인됨)"
+    },
+    {
+      "item_id": "COL-4-18",
+      "score": 62,
+      "reasons": [
+        "URL 교체 한경 기사, 타 매체 근거 없음"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "삼성디스플레이 보도자료 또는 타 매체 확인"
+    },
+    {
+      "item_id": "COL-5-01",
+      "score": 68,
+      "reasons": [
+        "아주경제 RSS 단일, 12/22 수치 타 매체·거래소 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "AP·로이터 12/22 마감 수치 대조"
+    },
+    {
+      "item_id": "COL-5-02",
+      "score": 42,
+      "reasons": [
+        "한경 단일, S&P 강등은 외신에서 미확인(11/25 CreditWatch만 확인)"
+      ],
+      "flags": [
+        "single_source",
+        "rumor"
+      ],
+      "round": 2,
+      "request": "S&P 공식 발표 또는 외신 확인, 미확인 시 제외"
+    },
+    {
+      "item_id": "COL-5-03",
+      "score": 80,
+      "reasons": [
+        "TheNextWeb, AP·Inquirer 대조. 대응 COL-5-17"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-5-05",
+      "score": 45,
+      "reasons": [
+        "루머 강등, 로이터 원문 못 찾음. 대응 COL-4-07"
+      ],
+      "flags": [
+        "single_source",
+        "rumor"
+      ],
+      "round": 2,
+      "request": "제외 권고 유지 또는 원출처(공시·정부·외신) 확인 전까지 순위 반영 보류"
+    },
+    {
+      "item_id": "COL-5-06",
+      "score": 60,
+      "reasons": [
+        "한경 단일, 브렌트·피격 타 매체 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "로이터 등 12/22 피격·유가 대조"
+    },
+    {
+      "item_id": "COL-5-07",
+      "score": 72,
+      "reasons": [
+        "한경 인용 Dow Jones, 확률 83~85% 출처별 차이"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-5-08",
+      "score": 90,
+      "reasons": [
+        "CNBC 주요 외신 직접 확인"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "없음(보강 불필요, 1차 출처 확인됨)"
+    },
+    {
+      "item_id": "COL-5-09",
+      "score": 70,
+      "reasons": [
+        "연합 단독 인용, 로이터 원문 미확인"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-5-10",
+      "score": 68,
+      "reasons": [
+        "연합 단독, 150조엔 수치 타 매체 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "일본 정부·NHK 등 확인"
+    },
+    {
+      "item_id": "COL-5-11",
+      "score": 50,
+      "reasons": [
+        "연합 단독, 12/23 타 매체 못 찾음"
+      ],
+      "flags": [
+        "single_source",
+        "rumor"
+      ],
+      "round": 2,
+      "request": "신화·국무원 발표 확인"
+    },
+    {
+      "item_id": "COL-5-12",
+      "score": 52,
+      "reasons": [
+        "연합 단독, 1천만대 수치 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "도요타 발표 원문 확인"
+    },
+    {
+      "item_id": "COL-5-13",
+      "score": 62,
+      "reasons": [
+        "연합 인용 골드만 전망, 36kr만 확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "골드만 리포트 보도 대조"
+    },
+    {
+      "item_id": "COL-5-14",
+      "score": 90,
+      "reasons": [
+        "Fed 보도자료 1차, 12/9 과거 사안"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "round": 2,
+      "request": "없음(보강 불필요, 1차 출처 확인됨)"
+    },
+    {
+      "item_id": "COL-5-15",
+      "score": 84,
+      "reasons": [
+        "BEA 10월 자료 1차, 11월 수치 미발표 확인 불가"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-5-16",
+      "score": 70,
+      "reasons": [
+        "Briefs(Dow Jones) 인용, 12/20 83% 타 매체(247wallst) 대조"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-5-17",
+      "score": 85,
+      "reasons": [
+        "AP 인용 Inquirer, 대응 COL-5-03"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-5-18",
+      "score": 76,
+      "reasons": [
+        "AP 인용 코리아타임스, 12/21 자료로 시의성 낮음"
+      ],
+      "flags": [
+        "outdated"
+      ],
+      "round": 2,
+      "request": "1차 출처(정부·공시·IR 원문) 링크 보강 권장"
+    },
+    {
+      "item_id": "COL-6-003",
+      "score": 92,
+      "reasons": [
+        "DART 공시 링크 확인(접수번호 제시)"
+      ],
+      "flags": [],
+      "round": 2,
+      "request": "없음(보강 불필요, 1차 출처 확인됨)"
+    },
+    {
+      "item_id": "COL-6-005",
+      "score": 58,
+      "reasons": [
+        "현대경제신문 단일, DART 링크 미제시"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "DART 단일판매 공시 원문 링크"
+    },
+    {
+      "item_id": "COL-6-006",
+      "score": 55,
+      "reasons": [
+        "산경투데이 단일, DART 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "DART 공시 원문"
+    },
+    {
+      "item_id": "COL-6-007",
+      "score": 58,
+      "reasons": [
+        "자본시장뉴스 단일, DART 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "DART 공시 원문"
+    },
+    {
+      "item_id": "COL-6-008",
+      "score": 55,
+      "reasons": [
+        "파이낸스투데이 단일, DART 미확인"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "DART 공시 원문"
+    },
+    {
+      "item_id": "COL-6-009",
+      "score": 40,
+      "reasons": [
+        "신규 공시 아닌 기존 수주 잔고 기사, DART 미확인. 제외 권고 동의"
+      ],
+      "flags": [
+        "single_source"
+      ],
+      "round": 2,
+      "request": "제외 권고 유지 또는 원출처(공시·정부·외신) 확인 전까지 순위 반영 보류"
+    }
+  ]
+}

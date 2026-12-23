@@ -1,0 +1,311 @@
+{
+  "meta": {
+    "agent": "col-macro",
+    "team": "COL-2",
+    "date": "2026-12-23",
+    "round": 1
+  },
+  "items": [
+    {
+      "id": "COL-2-01",
+      "title": "한은 금융안정보고서(2026년 12월) 발간",
+      "summary": "한국은행이 23일 금융안정보고서(2026.12)를 발간. 뉴스1 등 보도 기준 금융시스템 '대체로 안정', 금융불안지수 '주의' 지속, FVI 46.7, 가계대출 연체율 1.01%, 10~11월 가계대출 12.2조원 증가. 원문 PDF 수치는 직접 미확인(보도 인용).",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWEdZTUdFRzd3VDN4c2NYS0FPZERUUFN3UnB0RTJ0dzhrUDctQklJRmhKNTFGeHNOWTBETkkySWlFcFFWdXVwVlA0VnRGX3BxVXhrS3JrR2JFQUhVTHhLQ0UtVDE0Yk02UU5sS1YyUHVyVzF0Yk84SEg1UW9ZZTdndjNNR0hPZ0ZDV2pHSHJUeDVKSFRlY2d0eHU1S3hkT1gxUW5JbExWTE9WT285b05MemNTbDhxVXBsNXZqSUJn?oc=5",
+      "source": {
+        "name": "한국은행",
+        "type": "공공"
+      },
+      "published_at": "2026-12-23T12:53:09+09:00",
+      "category": "거시",
+      "keywords": [
+        "금융안정보고서",
+        "가계대출",
+        "FVI",
+        "연체율",
+        "기준금리"
+      ],
+      "collector_opinion": "금리 인상 기조 유지 시사로 은행 순이자마진은 중립~소폭 우호, 취약 자영업·한계기업 부담은 내수·저신용 여신 업종에 부정적.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-2-02",
+      "title": "금리 3회 인상 시 서울 아파트 실거래가 1년 뒤 10.2% 하락 추정",
+      "summary": "한은 금융안정보고서 분석으로 금리 인상 1년 뒤 서울 아파트 실거래가 10.2%, 수도권 6.5% 하락 추정(뉴스1 보도 내용과 일치). 취약 자영업자 이자비용/소득 60.9%(전체 40.3%). 한경 기사 본문은 미열람, 제목·검색 요약 기준.",
+      "url": "https://www.hankyung.com/article/2026122388031",
+      "source": {
+        "name": "한국경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T17:42:00+09:00",
+      "category": "거시",
+      "keywords": [
+        "아파트",
+        "금리인상",
+        "가계부채",
+        "자영업자"
+      ],
+      "collector_opinion": "주택·건설 업황에는 부담 요인이나 정책 효과 추정치 성격. 건설·부동산 관련주 단기 변동성 확대 소지.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-2-03",
+      "title": "정부 2차 공공기관 지방이전 발표, 한은 세종행 공식화",
+      "summary": "정부가 23일 제2차 공공기관 지방이전 계획 발표: 수도권 340곳 중 174곳 이전, 한국은행·예금보험공사 등 세종 이전(세종 27개 기관), 산업·수출입·기업은행과 금감원은 서울 잔류. 이전은 내년 하반기 착수, 한은법 개정 필요(현행법상 주사무소 서울).",
+      "url": "https://m.sedaily.com/article/20130094",
+      "source": {
+        "name": "서울경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T11:00:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "공공기관 지방이전",
+        "한국은행",
+        "세종",
+        "한은법",
+        "국책은행"
+      ],
+      "collector_opinion": "통화정책 직접 변수는 아니나 한은법 개정 진통 불확실성. 건설·지방 인프라 수혜 기대, 금융권 영향은 제한적.",
+      "self_confidence": 7,
+      "round": 1
+    },
+    {
+      "id": "COL-2-04",
+      "title": "한은 세종행 명단 맨 앞에…시기·범위는 '빈칸'",
+      "summary": "이데일리 보도 제목 기준 한은 이전 시기·범위는 미정이며 정부는 통화정책·시장운영 안정성 위해 한은과 협의 후 결정한다는 입장. 본문 세부는 미확인.",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04536246645681472",
+      "source": {
+        "name": "이데일리",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T12:00:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "한국은행",
+        "세종이전",
+        "한은법 개정",
+        "국회"
+      ],
+      "collector_opinion": "법 개정 지연 시 이전 일정 불확실, 시장 영향은 중장기. 단기 금리 경로엔 중립.",
+      "self_confidence": 4,
+      "round": 1
+    },
+    {
+      "id": "COL-2-05",
+      "title": "한은 \"법 개정 과정에서 입장 설명…업무 차질 없이 수행\"",
+      "summary": "한은은 이전 방침에 대해 법 개정 과정에서 입장을 충실히 설명하고 업무는 차질 없이 수행하겠다고 밝힘. 금융기관과의 물리적 거리가 업무 수행에 중요하다고 거듭 강조(SBS Biz). 이창용 총재는 연합 인터뷰에서 '표를 얻을지는 모르지만' 국가 손실 크다며 재검토 요구(한경 인용).",
+      "url": "https://biz.sbs.co.kr/article/20000354610",
+      "source": {
+        "name": "SBS Biz",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T16:00:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "한국은행",
+        "이창용",
+        "지방이전",
+        "한은법"
+      ],
+      "collector_opinion": "정부-한은 갈등 부각은 정책 신뢰 이슈. 은행·증권 등 금융주 직접 영향은 작음.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-2-06",
+      "title": "건설주, 공공기관 지방이전 발표에 강세…현대건설 8%↑",
+      "summary": "연합뉴스 특징주: 23일 제2차 공공기관 지방이전 계획 발표로 건설 업종 강세, 현대건설 8%↑. 다른 종목 등락률은 본 수집에서 미확인(제목·요약 기준).",
+      "url": "https://www.yna.co.kr/view/AKR20261223119051008",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T16:16:39+09:00",
+      "category": "수급",
+      "keywords": [
+        "건설주",
+        "현대건설",
+        "지방이전",
+        "특징주"
+      ],
+      "collector_opinion": "지방 개발·청사 신축 기대의 테마성 수급. 건설주 단기 호재이나 실적 연결은 불확실, 과열 주의.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-2-07",
+      "title": "코스피 0.97% 상승 5,223.44 마감, 코스닥 0.50% 하락",
+      "summary": "23일 코스피 5,223.44(+50.03p, +0.97%), 코스닥 740.53(-0.50%), 원/달러 1,338.9원. 기관 약 9,596억원 순매수, 개인 9,839억원 순매도, 외국인 마감 무렵 30억원 순매도(뉴스1). 전일 2.21% 급락 후 반등.",
+      "url": "https://www.news1.kr/finance/market-exr/6396799",
+      "source": {
+        "name": "뉴스1",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T15:50:00+09:00",
+      "category": "수급",
+      "keywords": [
+        "코스피",
+        "기관 순매수",
+        "코스닥",
+        "반등"
+      ],
+      "collector_opinion": "기관 중심 반등으로 대형주 지지, 코스닥은 약세. 외국인 수급 전환 확인 전까지 변동성 유지.",
+      "self_confidence": 8,
+      "round": 1
+    },
+    {
+      "id": "COL-2-08",
+      "title": "코스피 장중 5,300 상회 후 상승폭 반납, 美 PCE 대기",
+      "summary": "아시아경제: 코스피 시가 5,200.64, 장중 5,300 상회 뒤 일부 반납. 트럼프 수출통제법 서명 불확실 발언으로 투심 일부 회복(KB증권). 후티 사우디 에너지시설 공격·호르무즈 유조선 피격으로 유가·인플레 우려 재부각, 미국 11월 PCE 발표 대기. 두산에너빌리티 체코 원전 EU 자금 승인에 급등, 삼성SDI -1.81%.",
+      "url": "https://view.asiae.co.kr/article/2026122316170084280",
+      "source": {
+        "name": "아시아경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T16:20:00+09:00",
+      "category": "해외시장",
+      "keywords": [
+        "PCE",
+        "유가",
+        "수출통제",
+        "두산에너빌리티",
+        "후티"
+      ],
+      "collector_opinion": "[부담당] [부담당] PCE 결과에 따라 금리 민감주(성장·2차전지) 변동. 원전 관련주는 EU 자금 승인 수혜.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-2-09",
+      "title": "美 반도체 수출통제법 의회 통과, 중국 희토류 보복 우려…삼성전자 1%대 상승",
+      "summary": "연합뉴스: 미 의회가 대중 반도체 수출통제법 통과, 중국의 희토류 수출 제한 보복 우려에 희토류 관련주 강세. 美 반도체주 급락에도 삼성전자 1%대 상승, SK하이닉스 0.4% 하락 마감. 미래대응기금 수급·투심 방어 분석 병기. 세부 수치는 제목·요약만 확인.",
+      "url": "https://www.yna.co.kr/view/AKR20261223048951008",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T15:52:53+09:00",
+      "category": "해외시장",
+      "keywords": [
+        "반도체 수출통제",
+        "희토류",
+        "삼성전자",
+        "SK하이닉스",
+        "미래대응기금"
+      ],
+      "collector_opinion": "[부담당] [부담당] 반도체 공급망 불확실성 확대, 희토류·소재주 단기 수혜. 트럼프 서명 여부가 핵심 분기점.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-2-10",
+      "title": "국제유가 공급 차질 우려 반등, WTI 81.94달러",
+      "summary": "이투데이: 21일(현지) WTI 1월물 0.85% 오른 81.94달러, 브렌트 2월물 0.66% 오른 90.61달러 마감. 중동 공급 차질 우려가 반등 요인. 한경은 올해 원유가 36개 자산 중 수익률 1위(18일 기준 +41.6%) 보도.",
+      "url": "https://www.etoday.co.kr/news/view/2663683",
+      "source": {
+        "name": "이투데이",
+        "type": "언론"
+      },
+      "published_at": "2026-12-22T07:30:00+09:00",
+      "category": "해외시장",
+      "keywords": [
+        "WTI",
+        "브렌트",
+        "중동",
+        "후티",
+        "유가"
+      ],
+      "collector_opinion": "[부담당] [부담당] 유가 80달러대 고착은 정유·항공·화학 원가 부담, 에너지 업종 상대 우호.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-2-11",
+      "title": "원/달러 1,338.9원, 국고채 3년물 최종 3.463%(-1.2bp)",
+      "summary": "연합뉴스: 23일 15:30 원/달러 0.4원 내린 1,338.9원. 국고채 3년물 최종 3.463%로 전일比 1.2bp 하락(VER-2 확정치 반영, 8개월 만에 최저 표현과 부합). 미래대응기금 수급 기대 병기.",
+      "url": "https://www.yna.co.kr/view/AKR20261223146600008",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T16:41:01+09:00",
+      "category": "거시",
+      "keywords": [
+        "원/달러",
+        "국고채",
+        "3년물",
+        "미래대응기금"
+      ],
+      "collector_opinion": "환율 안정·단기금리 하락은 내수·성장주에 우호, 은행 NIM엔 약한 부담.",
+      "self_confidence": 7,
+      "round": 2
+    },
+    {
+      "id": "COL-2-12",
+      "title": "한은 2026년 11월 생산자물가지수(잠정)",
+      "summary": "한은 보도자료 목록 12-23 게재. 이투데이 보도 기준 11월 PPI 129.27, 전월비 -0.4%(4개월 만 하락), 전년비 +6.6%, 나프타 -12%, 금융 매매수수료 -14.1%. 발표 12-22(전월 129.76 대비). 전년비 상승폭 3개월 연속 축소, DRAM·컴퓨터기억장치 급등 지속, 국내공급물가 -0.1%(뉴데일리, 구 COL-2-13 통합). 중동전쟁發 중간재·산업용 도시가스 상방 압력(한은 물가통계팀장 설명, 검색 요약).",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQUdpV2ljbnZaY2JHMms5XzhFTnllTktPQXp1RE44bEY3d050V2I3V21nWFFHV2dySlctVkhqeF96STc0QnQweG1xc1JLeGJHUVdSTmxkelRMQVVKblBMLS1faDlNMkNWYkdGYXRPbGhjTDFyaW5xR0VkNjdEQmplTDB2RWRwSENuZTNYeGdmalJzZ0lTZ3BMYVdndUdMcm92?oc=5",
+      "source": {
+        "name": "한국은행",
+        "type": "공공"
+      },
+      "published_at": "2026-12-23T09:56:55+09:00",
+      "category": "거시",
+      "keywords": [
+        "생산자물가",
+        "PPI",
+        "나프타",
+        "한국은행",
+        "DRAM",
+        "국내공급물가"
+      ],
+      "collector_opinion": "물가 압력 둔화는 금리 인상 속도 완화 근거이나 중간재 상승 지속. 화학 원가 완화, 메모리 강세는 반도체 우호, 내수 소비재 우호.",
+      "self_confidence": 7,
+      "round": 2
+    },
+    {
+      "id": "COL-2-14",
+      "title": "한은 BOK 이슈노트: 기업 대차대조표 통한 금리상승 파급효과(제2026-40호)",
+      "summary": "한은이 22일 발간한 제2026-40호 제목은 '기업 대차대조표를 통한 금리상승의 파급효과: 재무영향과 실물·금융 반응 중심'. 본문 수치·결론은 확인 불가(제목만).",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPQmx2VFVmNEFRZzJRTDdWQ2xoYlIwUThQSzV5V0FQTXZMWVVrQlA3U2xWU1lRM3I0bGliMGd0MkVFNENLMmtGX1dSOFVDTGVzOTV2eEFYeldjWnB2WmZLWVRseWJrNHdMQkxqMjZqR3FhakhyYVRJcFpPNHZFLWl2ZVBkSXdnV3NKVFZPOUhveDdJVFFhMHVqcGFUYXBiMTA5NVJEZ0t2ZW5ST2FLZndzTkdTSnF2TFRFbndWWEVxWlFpcVFGcjIzbHN2M0JQbVRXTlo5UzV5WHREX3plUzF2Q21CYzJnLUtTZ2RIWEV2VkhjanFnaW4zaWdfR25BSzlkUlJZeDEyVmlSdkpOOUJkVUJ1Q3JrTld5QkxwUDl6a3pXTkh1aW9KajVfVXI?oc=5",
+      "source": {
+        "name": "한국은행",
+        "type": "공공"
+      },
+      "published_at": "2026-12-22T16:30:44+09:00",
+      "category": "거시",
+      "keywords": [
+        "이슈노트",
+        "금리상승",
+        "기업재무",
+        "한국은행"
+      ],
+      "collector_opinion": "금리 인상이 기업 이자비용·투자에 미치는 영향 분석, 한계기업 비중 큰 업종(건설·소비재)에 부담 시사. 방향성 판단은 제한.",
+      "self_confidence": 3,
+      "round": 1
+    },
+    {
+      "id": "COL-2-15",
+      "title": "[현지정보] 2027년 미국경제 전망 및 주요 이슈(한은 뉴욕사무소)",
+      "summary": "한은 뉴욕사무소 2027 미국경제 전망(12/21 현지 발표, SBS Biz·YTN·FN 보도): 내년 미국 물가 둔화하나 연준 2% 목표 상당기간 상회, AI 투자가 핵심 동력(한국 대미 수출 요인), 주요 IB 다수 2027년 1·3월 연준 0.25%p 인상 전망(건수 보도 불일치). 2027 성장률 수치는 확인 불가.",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLTgwSGQtTjl6V3NINE5UNlhiN3oxVVhpV3paZEtuRWVnUTUya2syclRZdjlHaFdha0w4ckNleXZhT0MyZHJkUWw1ZUpFb0d2THNWN3pnX2FGbnoxSVNyemtiOFBsVEN5bldDV2wzRS1oampFbV9UYmhLR21BdjZEQUgxRFpOb2NCcU1JaktDdEVxaVhLZDlWaGlJQ1RoMFBpY0tmelM3Tmh0SVZWS2lwT0VHT1BMRHl5bjhSM0t6a2pSM2xZY1Fuc2t0czNMUm9BZXFvVw?oc=5",
+      "source": {
+        "name": "한국은행",
+        "type": "공공"
+      },
+      "published_at": "2026-12-23T12:21:18+09:00",
+      "category": "해외시장",
+      "keywords": [
+        "미국경제",
+        "2027 전망",
+        "AI투자",
+        "연준"
+      ],
+      "collector_opinion": "[부담당] AI 투자 지속은 반도체 수출주 우호, 미 추가 인상 전망은 성장주 밸류에이션 부담. 성장률 수치 미확인.",
+      "self_confidence": 4,
+      "round": 2
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"ts": "2026-12-23T18:49:29+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "GA-1", "agent": "ga-checklist", "event": "start", "msg": "report 단계 점검 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-23T18:51:55+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "GA-1", "agent": "ga-checklist", "event": "done", "msg": "report 점검 완료 90점, R-7 fail 시정 티켓 발행", "metrics": {"score": 90, "fails": 1}, "refs": []}
+{"ts": "2026-12-23T18:52:33+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "GA-1", "agent": "ga-checklist", "event": "start", "msg": "report 점검 시작 round 2", "metrics": {}, "refs": []}
+{"ts": "2026-12-23T18:53:55+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "GA-1", "agent": "ga-checklist", "event": "done", "msg": "보고서 재점검 round 2 완료 (TKT-007 시정 확인)", "metrics": {"score": 100, "fails": 0}, "refs": []}

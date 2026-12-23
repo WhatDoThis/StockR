@@ -1,0 +1,779 @@
+{
+  "date": null,
+  "generated_at": "2026-12-23T18:47:14+09:00",
+  "criteria": [
+    {
+      "id": "impact",
+      "name": "재료 강도",
+      "weight": 20
+    },
+    {
+      "id": "trust",
+      "name": "근거 신뢰도",
+      "weight": 15,
+      "knockout_below": 7
+    },
+    {
+      "id": "biz_link",
+      "name": "사업 연결",
+      "weight": 10
+    },
+    {
+      "id": "recognition",
+      "name": "시장 인식(테마 대표성)",
+      "weight": 10
+    },
+    {
+      "id": "timing",
+      "name": "시의성·선반영 여지",
+      "weight": 15
+    },
+    {
+      "id": "market",
+      "name": "시장 데이터(수급·추세·동반 상승)",
+      "weight": 10
+    },
+    {
+      "id": "risk",
+      "name": "기업 위험 안전도(LNK-7 선별)",
+      "weight": 20,
+      "knockout_below": 4
+    }
+  ],
+  "bands": {
+    "adopt": 75,
+    "conditional": 65
+  },
+  "top": [
+    "272210"
+  ],
+  "watch": [
+    "034020",
+    "105560",
+    "055550",
+    "086790",
+    "010120"
+  ],
+  "ranked": [
+    {
+      "ticker": "272210",
+      "name": "한화시스템",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-5"
+      ],
+      "item_ids": [
+        "COL-6-004",
+        "COL-1-014",
+        "COL-4-04",
+        "COL-4-05"
+      ],
+      "theme_ids": [
+        "T04",
+        "T05"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-5] impact: 레이저 대공무기 1653억 양산계약+제주 우주 1조 투자+스페이스X 회수(4건), biz_link: 계약·투자 당사자, recognition: 우주·방산 대표(PB-SPACE/DEFENSE), timing: 공시·협약 15:28~16:30 장 마감 후 8, market: 종가 반응 확인 불가 5, risk: 임시 5"
+      ],
+      "risks": [
+        "제주 투자는 2027~2032 장기, 단기 실적 제한",
+        "같은 날 필리조선소 지분 처분 정정공시",
+        "시장 반응 미확인"
+      ],
+      "invalidation": [
+        "방산 바스켓 동반 하락 또는 계약 정정"
+      ],
+      "valid_item_ids": [
+        "COL-6-004",
+        "COL-1-014",
+        "COL-4-04",
+        "COL-4-05"
+      ],
+      "scores": {
+        "impact": 8.0,
+        "biz_link": 9.0,
+        "recognition": 8.0,
+        "timing": 6,
+        "market": 5,
+        "risk": 9.0,
+        "trust": 8.15
+      },
+      "total": 77.22,
+      "verdict": "채택",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 16.0,
+        "trust": 12.22,
+        "biz_link": 9.0,
+        "recognition": 8.0,
+        "timing": 9.0,
+        "market": 5.0,
+        "risk": 18.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S3",
+            "severity": "low",
+            "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+            "url": ""
+          },
+          {
+            "id": "S4",
+            "severity": "low",
+            "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+            "url": ""
+          }
+        ],
+        "comment": "개별 이슈 미발견, 5일 +8.1%, 거래대금 283억"
+      },
+      "review": "공시·협약은 장 마감 후라 직접 재료는 미반영이나 5일 +8.08%로 일부 선반영, T05 상승비율 0.5. 당일 -0.98%로 반응이 엇갈림. 필리조선소 지분 처분 정정공시 병존"
+    },
+    {
+      "ticker": "034020",
+      "name": "두산에너빌리티",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-2",
+        "LNK-5"
+      ],
+      "item_ids": [
+        "COL-6-003",
+        "COL-1-011",
+        "COL-1-007"
+      ],
+      "theme_ids": [
+        "T07"
+      ],
+      "link_types": [
+        "직접",
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-2] impact: 한동평대해상풍력 6195억 단일판매 공시(+해상풍력 2035년 25GW 목표) / biz_link: 풍력터빈 직접 공급사, 공시 당사자 / recognition: 풍력·원전 주기기 대표주, PB 선례 대표 / timing: 공시 16:24로 장 마감 후, 12-23 종가 미반영 가능성 / market: 종목별 전일 등락률·거래대금·수급 웹 확인 불가(12-23 종가 미조회) / risk: 임시값, 대형주 변동성, DART 본문 계약처·기간 미확인",
+        "[LNK-5] impact: 한동평대해상풍력 6195억 공시+보급목표 차질없음(3건), biz_link: 풍력터빈 공급 당사자, recognition: 풍력·원전·전력설비 대표주, timing: 공시 16:24 장 마감 후 첫 반영 8, market: 당일 등락·거래대금 확인 불가 5, risk: 임시 5"
+      ],
+      "risks": [
+        "공시 본문 계약처·기간 직접 확인 불가",
+        "6195억은 VER-2 확정이나 정정공시 이력(기재정정) 있음",
+        "종목별 전일 등락률·거래대금·수급 웹 확인 불가(12-23 종가 미조회)",
+        "DART 본문(계약처·기간) 직접 확인 불가",
+        "고PER 밸류에이션 부담",
+        "당일 종가 등락률 미확인"
+      ],
+      "invalidation": [
+        "공시 정정·계약 해지 또는 해상풍력 보급목표 후퇴",
+        "풍력·전력설비 동반 약세 또는 계약 정정·해지 공시"
+      ],
+      "valid_item_ids": [
+        "COL-6-003",
+        "COL-1-011",
+        "COL-1-007"
+      ],
+      "scores": {
+        "impact": 8.0,
+        "biz_link": 9.0,
+        "recognition": 8.0,
+        "timing": 4,
+        "market": 6,
+        "risk": 7.5,
+        "trust": 8.03
+      },
+      "total": 72.04,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 16.0,
+        "trust": 12.04,
+        "biz_link": 9.0,
+        "recognition": 8.0,
+        "timing": 6.0,
+        "market": 6.0,
+        "risk": 15.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S2",
+            "severity": "low",
+            "note": "1조원 규모 주식 담보 제공(SK실트론 차입, 그룹), 증자 가능성은 리서치가 부인",
+            "url": "https://dealsite.co.kr/articles/174728"
+          },
+          {
+            "id": "S3",
+            "severity": "low",
+            "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+            "url": ""
+          },
+          {
+            "id": "S4",
+            "severity": "low",
+            "note": "6195억 공시 기재정정 이력 1건(LNK-2 기재), 반복 여부 확인 불가",
+            "url": ""
+          },
+          {
+            "id": "S5",
+            "severity": "low",
+            "note": "한수원 입찰제재 소송은 최종 승소",
+            "url": "https://biz.sbs.co.kr/amp/article/20000299190"
+          },
+          {
+            "id": "S7",
+            "severity": "low",
+            "note": "12-23 +7.7%, 거래량 3.2배, 5일 +14.55%로 mid 기준(+15%) 직전",
+            "url": ""
+          }
+        ],
+        "comment": "high·mid 없음. 5일 상승률 기준선 근접, 12-24 추격 주의"
+      },
+      "review": "당일 +7.71%·5일 +14.55%·거래량 3.21배·거래대금 3545억으로 이미 급등. 공시(16:24)가 장 마감 후여도 12-23 종가에 상당 선반영 가능성이 커 timing 하향. 직접성(biz_link 9)은 유지. LNK-5와 중복 후보라 순위 단계에서 1건으로 합산 필요"
+    },
+    {
+      "ticker": "105560",
+      "name": "KB금융",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-4"
+      ],
+      "item_ids": [
+        "COL-1-004",
+        "COL-2-07",
+        "COL-4-12"
+      ],
+      "theme_ids": [
+        "T08",
+        "T10"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-4] impact: 주가 누르기 방지·배당 분리과세 주주환원형 추가로 저PBR 재평가 기대; biz_link: 국내 최대 금융지주, 주주환원 핵심; recognition: PB-VALUEUP 대표주; timing: 12/23 종가 142,700원(+1.9%), 5거래일 상승 이어짐으로 미반영 여지 제한; market: 코스피 +0.97%, 기관·외인 미래기금 매수, 거래량 54만주; risk: 임시값, 관리·증자·소송 미확인"
+      ],
+      "risks": [
+        "미 PCE 발표·1월 금리 인상 경계 시 금융주 조정",
+        "한은 세종 이전·정책금융 확대 부담",
+        "외국인 차익실현"
+      ],
+      "invalidation": [
+        "코스피 하락 전환 또는 주주환원 정책 후퇴 보도 시"
+      ],
+      "valid_item_ids": [
+        "COL-1-004",
+        "COL-2-07",
+        "COL-4-12"
+      ],
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 8.0,
+        "recognition": 9.0,
+        "timing": 4,
+        "market": 5,
+        "risk": 8.5,
+        "trust": 8.08
+      },
+      "total": 69.12,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 12.0,
+        "trust": 12.12,
+        "biz_link": 8.0,
+        "recognition": 9.0,
+        "timing": 6.0,
+        "market": 5.0,
+        "risk": 17.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S3",
+            "severity": "low",
+            "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+            "url": ""
+          },
+          {
+            "id": "S4",
+            "severity": "low",
+            "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+            "url": ""
+          },
+          {
+            "id": "S5",
+            "severity": "low",
+            "note": "ELS 불완전판매 과징금 제재 2월 확정, 충당부채 선반영·12월 신규 소송 미발견",
+            "url": "https://newstomato.com/ReadNews.aspx?no=1288580"
+          }
+        ],
+        "comment": "high·mid 없음. 대형 우량, 5일 상승 4~6%대"
+      },
+      "review": "5일 +3.93%·당일 +1.86% 상승 이어짐, 거래량 0.52배로 거래 동반 약함. T08 과거 패턴 5일 중앙 -0.21%·상승확률 48%로 평소(53%)보다 낮음. 미 PCE 변수"
+    },
+    {
+      "ticker": "055550",
+      "name": "신한지주",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-4"
+      ],
+      "item_ids": [
+        "COL-1-004",
+        "COL-2-07",
+        "COL-4-12"
+      ],
+      "theme_ids": [
+        "T08",
+        "T10"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-4] impact: 주가 누르기 방지·배당 분리과세 주주환원형 추가로 저PBR 재평가 기대; biz_link: 대형 금융지주, 주주환원 확대 기조; recognition: PB-VALUEUP 대표주; timing: 12/23 종가 85,700원(+2.1%), 5거래일 상승 이어짐으로 미반영 여지 제한; market: 코스피 +0.97%, 기관·외인 미래기금 매수, 거래량 63만주; risk: 임시값, 관리·증자·소송 미확인"
+      ],
+      "risks": [
+        "미 PCE 발표·1월 금리 인상 경계 시 금융주 조정",
+        "한은 세종 이전·정책금융 확대 부담",
+        "외국인 차익실현"
+      ],
+      "invalidation": [
+        "코스피 하락 전환 또는 주주환원 정책 후퇴 보도 시"
+      ],
+      "valid_item_ids": [
+        "COL-1-004",
+        "COL-2-07",
+        "COL-4-12"
+      ],
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 8.0,
+        "recognition": 8.0,
+        "timing": 4,
+        "market": 5,
+        "risk": 8.5,
+        "trust": 8.08
+      },
+      "total": 68.12,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 12.0,
+        "trust": 12.12,
+        "biz_link": 8.0,
+        "recognition": 8.0,
+        "timing": 6.0,
+        "market": 5.0,
+        "risk": 17.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S3",
+            "severity": "low",
+            "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+            "url": ""
+          },
+          {
+            "id": "S4",
+            "severity": "low",
+            "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+            "url": ""
+          },
+          {
+            "id": "S5",
+            "severity": "low",
+            "note": "ELS 불완전판매 과징금 제재 2월 확정, 충당부채 선반영·12월 신규 소송 미발견",
+            "url": "https://newstomato.com/ReadNews.aspx?no=1288580"
+          }
+        ],
+        "comment": "high·mid 없음. 대형 우량, 5일 상승 4~6%대"
+      },
+      "review": "5일 +4.51%·당일 +2.15%, 거래량 0.52배. T08 패턴 5일 중앙 -0.21%·상승확률 48%. 은행 동반 상승으로 선반영 여지 제한"
+    },
+    {
+      "ticker": "086790",
+      "name": "하나금융지주",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-4"
+      ],
+      "item_ids": [
+        "COL-1-004",
+        "COL-2-07",
+        "COL-4-12"
+      ],
+      "theme_ids": [
+        "T08",
+        "T10"
+      ],
+      "link_types": [
+        "직접"
+      ],
+      "rationales": [
+        "[LNK-4] impact: 주가 누르기 방지·배당 분리과세 주주환원형 추가로 저PBR 재평가 기대; biz_link: 대형 금융지주, 배당 성향 높음; recognition: PB-VALUEUP 대표주; timing: 12/23 종가 112,800원(+1.6%), 5거래일 상승 이어짐으로 미반영 여지 제한; market: 코스피 +0.97%, 기관·외인 미래기금 매수, 거래량 32만주; risk: 임시값, 관리·증자·소송 미확인"
+      ],
+      "risks": [
+        "미 PCE 발표·1월 금리 인상 경계 시 금융주 조정",
+        "한은 세종 이전·정책금융 확대 부담",
+        "외국인 차익실현"
+      ],
+      "invalidation": [
+        "코스피 하락 전환 또는 주주환원 정책 후퇴 보도 시"
+      ],
+      "valid_item_ids": [
+        "COL-1-004",
+        "COL-2-07",
+        "COL-4-12"
+      ],
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 8.0,
+        "recognition": 8.0,
+        "timing": 4,
+        "market": 5.0,
+        "risk": 8.5,
+        "trust": 8.08
+      },
+      "total": 68.12,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 12.0,
+        "trust": 12.12,
+        "biz_link": 8.0,
+        "recognition": 8.0,
+        "timing": 6.0,
+        "market": 5.0,
+        "risk": 17.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S3",
+            "severity": "low",
+            "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+            "url": ""
+          },
+          {
+            "id": "S4",
+            "severity": "low",
+            "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+            "url": ""
+          },
+          {
+            "id": "S5",
+            "severity": "low",
+            "note": "ELS 불완전판매 과징금 제재 2월 확정, 충당부채 선반영·12월 신규 소송 미발견",
+            "url": "https://newstomato.com/ReadNews.aspx?no=1288580"
+          }
+        ],
+        "comment": "high·mid 없음. 대형 우량, 5일 상승 4~6%대"
+      },
+      "review": "5일 +5.52%로 3사 중 가장 많이 오름, 거래량 0.27배로 거래 부진. T08 패턴 하향 근거. market 5 유지"
+    },
+    {
+      "ticker": "010120",
+      "name": "LS ELECTRIC",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-2"
+      ],
+      "item_ids": [
+        "COL-3-16",
+        "COL-1-007"
+      ],
+      "theme_ids": [
+        "T07"
+      ],
+      "link_types": [
+        "공급망"
+      ],
+      "rationales": [
+        "[LNK-2] impact: 데이터센터 전력 수요·차등 전기요금 우호 / biz_link: 배전·전력기기, 직접 수주 확인 불가 / recognition: PB-POWER 대표주 / timing: 중립 / market: 종목별 전일 등락률·거래대금·수급 웹 확인 불가(12-23 종가 미조회) / risk: 임시값, 고점 대비 조정 이력"
+      ],
+      "risks": [
+        "수혜 직접성 불확실",
+        "종목별 전일 등락률·거래대금·수급 웹 확인 불가(12-23 종가 미조회)"
+      ],
+      "invalidation": [
+        "AI 데이터센터 전력투자 축소"
+      ],
+      "valid_item_ids": [
+        "COL-3-16",
+        "COL-1-007"
+      ],
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 6.0,
+        "recognition": 7.0,
+        "timing": 6.0,
+        "market": 5.0,
+        "risk": 8.5,
+        "trust": 7.77
+      },
+      "total": 67.65,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 12.0,
+        "trust": 11.65,
+        "biz_link": 6.0,
+        "recognition": 7.0,
+        "timing": 9.0,
+        "market": 5.0,
+        "risk": 17.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S3",
+            "severity": "low",
+            "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+            "url": ""
+          },
+          {
+            "id": "S4",
+            "severity": "low",
+            "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+            "url": ""
+          },
+          {
+            "id": "S5",
+            "severity": "low",
+            "note": "한전 입찰참가 제한 처분 대상 9개사 포함 보도, 처분 일자·현 상태 확인 불가",
+            "url": "https://v.daum.net/v/46kTonQ9yo"
+          }
+        ],
+        "comment": "high·mid 없음. 거래대금 644억, 5일 +2.9%"
+      },
+      "review": "T07 상승비율 0.6, 과거 패턴 5일 중앙 +2.06%·상승확률 62%로 평소보다 우호. 5일 +2.91%로 과열 아님. 단 직접 수혜는 간접 수준이라 점수 그대로 중립"
+    },
+    {
+      "ticker": "042660",
+      "name": "한화오션",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-5"
+      ],
+      "item_ids": [
+        "COL-1-013",
+        "COL-3-15"
+      ],
+      "theme_ids": [
+        "T04"
+      ],
+      "link_types": [
+        "간접"
+      ],
+      "rationales": [
+        "[LNK-5] impact: 핵잠 TF 3차(2건), biz_link: 잠수함 건조 사업 보유, 사업자 미정, recognition: 핵잠 후보로 자주 거론 7, timing: 장 마감 후 보도 7, market: 확인 불가 5, risk: 임시 5"
+      ],
+      "risks": [
+        "사업자 미정",
+        "재료 중기"
+      ],
+      "invalidation": [
+        "핵잠 일정 지연 또는 조선주 약세"
+      ],
+      "valid_item_ids": [
+        "COL-1-013",
+        "COL-3-15"
+      ],
+      "scores": {
+        "impact": 5.0,
+        "biz_link": 7.0,
+        "recognition": 7.0,
+        "timing": 6,
+        "market": 6,
+        "risk": 7.0,
+        "trust": 8.12
+      },
+      "total": 65.18,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 10.0,
+        "trust": 12.18,
+        "biz_link": 7.0,
+        "recognition": 7.0,
+        "timing": 9.0,
+        "market": 6.0,
+        "risk": 14.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S5",
+            "severity": "mid",
+            "note": "KDDX 기본설계 분쟁 당사자(HD현대 가처분 신청 대상, 2026-03 보도), 현 상태 확인 불가",
+            "url": "https://www.ddaily.co.kr/page/view/2026032609041782779"
+          },
+          {
+            "id": "S3",
+            "severity": "low",
+            "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+            "url": ""
+          },
+          {
+            "id": "S4",
+            "severity": "low",
+            "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+            "url": ""
+          }
+        ],
+        "comment": "mid 1개로 통과. 5일 +2.3%"
+      },
+      "review": "5일 +2.33%로 과열 아님, T04 동반 상승 0.88. 단 사업자 미정·중기 재료라 timing 소폭 하향"
+    },
+    {
+      "ticker": "267260",
+      "name": "HD현대일렉트릭",
+      "market": "KOSPI",
+      "teams": [
+        "LNK-2"
+      ],
+      "item_ids": [
+        "COL-3-16",
+        "COL-1-007"
+      ],
+      "theme_ids": [
+        "T07"
+      ],
+      "link_types": [
+        "공급망"
+      ],
+      "rationales": [
+        "[LNK-2] impact: AI 데이터센터(새만금 165MW 허가)·지역 차등 전기요금으로 전력 인프라 투자 우호 / biz_link: 변압기 등 전력설비, 해당 프로젝트 직접 수주 확인 불가 / recognition: PB-POWER 대표주 / timing: 신규 재료 약함, 중립 / market: 종목별 전일 등락률·거래대금·수급 웹 확인 불가(12-23 종가 미조회) / risk: 임시값, 과열 후 급반락 이력"
+      ],
+      "risks": [
+        "수혜 직접성 불확실",
+        "AI 투자 속도조절론 재부각 시 부정적",
+        "종목별 전일 등락률·거래대금·수급 웹 확인 불가(12-23 종가 미조회)"
+      ],
+      "invalidation": [
+        "AI 데이터센터 전력투자 축소"
+      ],
+      "valid_item_ids": [
+        "COL-3-16",
+        "COL-1-007"
+      ],
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 6.0,
+        "recognition": 7.0,
+        "timing": 5,
+        "market": 4,
+        "risk": 8.5,
+        "trust": 7.77
+      },
+      "total": 65.15,
+      "verdict": "조건부",
+      "knocked_out": false,
+      "knockout_items": [],
+      "breakdown": {
+        "impact": 12.0,
+        "trust": 11.65,
+        "biz_link": 6.0,
+        "recognition": 7.0,
+        "timing": 7.5,
+        "market": 4.0,
+        "risk": 17.0
+      },
+      "basis": "직접",
+      "chains": [],
+      "screen": {
+        "verdict": "통과",
+        "flags": [
+          {
+            "id": "S3",
+            "severity": "low",
+            "note": "투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+            "url": ""
+          },
+          {
+            "id": "S4",
+            "severity": "low",
+            "note": "감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)",
+            "url": ""
+          },
+          {
+            "id": "S5",
+            "severity": "low",
+            "note": "한전 입찰참가 제한 처분 대상 9개사 포함 보도, 처분 일자·현 상태 확인 불가",
+            "url": "https://v.daum.net/v/46kTonQ9yo"
+          }
+        ],
+        "comment": "high·mid 없음. 거래대금 474억, 5일 -0.2%"
+      },
+      "review": "신규 재료 약하고 해당 프로젝트 직접 수주 확인 불가. 당일 -0.72%, 거래량 0.44배로 수급 약함. 테마 대표주 지위는 유지"
+    }
+  ],
+  "excluded": [
+    {
+      "ticker": "357780",
+      "name": "솔브레인",
+      "reason": "교차검토 기각: T12 소부장 상승비율 0%·5일 평균 -6.26%, SOX -4.57%로 12/24 갭 하락 예상. 수출통제 국산 대체 사슬은 T01(업황 부담)과 상충하고 직접 수혜 근거 약함. 거래량 0.49배·거래대금 44.6억으로 매수세 부재 (quotes.json, pattern.json)"
+    },
+    {
+      "ticker": "005290",
+      "name": "동진쎄미켐",
+      "reason": "교차검토 기각: 당일 -1.32%·5일 -4.8%, T12 상승 비율 0%, SOX 급락 동조 위험. 국산화 수혜는 개연성 수준이며 업황 부담이 우세 (quotes.json)"
+    },
+    {
+      "ticker": "012450",
+      "name": "한화에어로스페이스",
+      "reason": "총점 60.89 < 65"
+    },
+    {
+      "ticker": "329180",
+      "name": "HD현대중공업",
+      "reason": "총점 63.68 < 65"
+    },
+    {
+      "ticker": "277810",
+      "name": "레인보우로보틱스",
+      "reason": "총점 62.39 < 65"
+    },
+    {
+      "ticker": "454910",
+      "name": "두산로보틱스",
+      "reason": "정밀 선별 제외: S1 6년 연속 적자 보도(2026-02), 2026 3분기도 영업손실 134억; S3 투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견); S4 감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)"
+    },
+    {
+      "ticker": "348340",
+      "name": "뉴로메카",
+      "reason": "정밀 선별 제외: S2 약 1,500억 주주배정 유증(발행주식 24.12%, 이후 1,226억으로 정정), 2026-07~08 진행으로 6개월 이내. 시총 대비 비율은 확인 불가이나 주식수 기준 24%; S1 2025 영업손실 149억, 2026 3분기 매출 감소·판관비 급증, 2년 연속 여부 확인 불가; S3 투자경고·관리종목·거래정지 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견); S4 감사의견·회계 위반 여부 확인 불가(웹 검색 12-23 기준 해당 사실 미발견)"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-23",
+  "published_at": "2026-12-23T18:54:06+09:00",
+  "top": [
+    {
+      "ticker": "272210",
+      "name": "한화시스템",
+      "market": "KOSPI",
+      "total": 77.22,
+      "verdict": "채택",
+      "scores": {
+        "impact": 8.0,
+        "biz_link": 9.0,
+        "recognition": 8.0,
+        "timing": 6,
+        "market": 5,
+        "risk": 9.0,
+        "trust": 8.15
+      },
+      "teams": [
+        "LNK-5"
+      ],
+      "theme_ids": [
+        "T04",
+        "T05"
+      ],
+      "item_ids": [
+        "COL-6-004",
+        "COL-1-014",
+        "COL-4-04",
+        "COL-4-05"
+      ],
+      "risks": [
+        "제주 투자는 2027~2032 장기, 단기 실적 제한",
+        "같은 날 필리조선소 지분 처분 정정공시",
+        "시장 반응 미확인"
+      ],
+      "invalidation": [
+        "방산 바스켓 동반 하락 또는 계약 정정"
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "ticker": "034020",
+      "name": "두산에너빌리티",
+      "market": "KOSPI",
+      "total": 72.04,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 8.0,
+        "biz_link": 9.0,
+        "recognition": 8.0,
+        "timing": 4,
+        "market": 6,
+        "risk": 7.5,
+        "trust": 8.03
+      },
+      "teams": [
+        "LNK-2",
+        "LNK-5"
+      ],
+      "theme_ids": [
+        "T07"
+      ],
+      "item_ids": [
+        "COL-6-003",
+        "COL-1-011",
+        "COL-1-007"
+      ],
+      "risks": [
+        "공시 본문 계약처·기간 직접 확인 불가",
+        "6195억은 VER-2 확정이나 정정공시 이력(기재정정) 있음",
+        "종목별 전일 등락률·거래대금·수급 웹 확인 불가(12-23 종가 미조회)",
+        "DART 본문(계약처·기간) 직접 확인 불가",
+        "고PER 밸류에이션 부담",
+        "당일 종가 등락률 미확인"
+      ],
+      "invalidation": [
+        "공시 정정·계약 해지 또는 해상풍력 보급목표 후퇴",
+        "풍력·전력설비 동반 약세 또는 계약 정정·해지 공시"
+      ]
+    },
+    {
+      "ticker": "105560",
+      "name": "KB금융",
+      "market": "KOSPI",
+      "total": 69.12,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 8.0,
+        "recognition": 9.0,
+        "timing": 4,
+        "market": 5,
+        "risk": 8.5,
+        "trust": 8.08
+      },
+      "teams": [
+        "LNK-4"
+      ],
+      "theme_ids": [
+        "T08",
+        "T10"
+      ],
+      "item_ids": [
+        "COL-1-004",
+        "COL-2-07",
+        "COL-4-12"
+      ],
+      "risks": [
+        "미 PCE 발표·1월 금리 인상 경계 시 금융주 조정",
+        "한은 세종 이전·정책금융 확대 부담",
+        "외국인 차익실현"
+      ],
+      "invalidation": [
+        "코스피 하락 전환 또는 주주환원 정책 후퇴 보도 시"
+      ]
+    },
+    {
+      "ticker": "055550",
+      "name": "신한지주",
+      "market": "KOSPI",
+      "total": 68.12,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 8.0,
+        "recognition": 8.0,
+        "timing": 4,
+        "market": 5,
+        "risk": 8.5,
+        "trust": 8.08
+      },
+      "teams": [
+        "LNK-4"
+      ],
+      "theme_ids": [
+        "T08",
+        "T10"
+      ],
+      "item_ids": [
+        "COL-1-004",
+        "COL-2-07",
+        "COL-4-12"
+      ],
+      "risks": [
+        "미 PCE 발표·1월 금리 인상 경계 시 금융주 조정",
+        "한은 세종 이전·정책금융 확대 부담",
+        "외국인 차익실현"
+      ],
+      "invalidation": [
+        "코스피 하락 전환 또는 주주환원 정책 후퇴 보도 시"
+      ]
+    },
+    {
+      "ticker": "086790",
+      "name": "하나금융지주",
+      "market": "KOSPI",
+      "total": 68.12,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 8.0,
+        "recognition": 8.0,
+        "timing": 4,
+        "market": 5.0,
+        "risk": 8.5,
+        "trust": 8.08
+      },
+      "teams": [
+        "LNK-4"
+      ],
+      "theme_ids": [
+        "T08",
+        "T10"
+      ],
+      "item_ids": [
+        "COL-1-004",
+        "COL-2-07",
+        "COL-4-12"
+      ],
+      "risks": [
+        "미 PCE 발표·1월 금리 인상 경계 시 금융주 조정",
+        "한은 세종 이전·정책금융 확대 부담",
+        "외국인 차익실현"
+      ],
+      "invalidation": [
+        "코스피 하락 전환 또는 주주환원 정책 후퇴 보도 시"
+      ]
+    },
+    {
+      "ticker": "010120",
+      "name": "LS ELECTRIC",
+      "market": "KOSPI",
+      "total": 67.65,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 6.0,
+        "biz_link": 6.0,
+        "recognition": 7.0,
+        "timing": 6.0,
+        "market": 5.0,
+        "risk": 8.5,
+        "trust": 7.77
+      },
+      "teams": [
+        "LNK-2"
+      ],
+      "theme_ids": [
+        "T07"
+      ],
+      "item_ids": [
+        "COL-3-16",
+        "COL-1-007"
+      ],
+      "risks": [
+        "수혜 직접성 불확실",
+        "종목별 전일 등락률·거래대금·수급 웹 확인 불가(12-23 종가 미조회)"
+      ],
+      "invalidation": [
+        "AI 데이터센터 전력투자 축소"
+      ]
+    }
+  ],
+  "excluded_by_main": [],
+  "disclaimer": "본 자료는 공개 정보를 자동 분석한 투자 참고용 정보이며 투자 권유가 아닙니다. 매매 판단과 책임은 이용자 본인에게 있으며, 본 시스템은 매매를 실행하지 않습니다."
+}

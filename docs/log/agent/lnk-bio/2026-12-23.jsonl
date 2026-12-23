@@ -1,0 +1,2 @@
+{"ts": "2026-12-23T18:43:58+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "LNK-3", "agent": "lnk-bio", "event": "start", "msg": "연결 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-23T18:44:52+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "LNK-3", "agent": "lnk-bio", "event": "done", "msg": "0종목 (T11 선반영)", "metrics": {"candidates": 0, "themes_used": 1}, "refs": []}

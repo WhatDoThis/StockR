@@ -1,0 +1,448 @@
+{
+  "meta": {
+    "agent": "col-breaking",
+    "team": "COL-3",
+    "date": "2026-12-23",
+    "round": 3
+  },
+  "items": [
+    {
+      "id": "COL-3-01",
+      "title": "코스피 5223.44 마감(+0.97%)·코스닥 740.53(-0.50%), 외국인 순매도 약 20~30억원 소폭(장 마감 후 잠정치 +69억 순매수는 정정)",
+      "summary": "경제타임스(23일 16:34)는 15:45 집계로 외국인 +69억(14거래일 만의 순매수 전환) 보도. 그러나 이투데이는 외국인 -20억·기관 +9558억·개인 -9812억(12/4부터 14거래일 연속 순매도 지속), 글로벌이코노믹(15:57)은 외국인 -30억·기관 +9596억·개인 -9838억 보도. MTN은 외국인 +2156억 순매수로 상이. 거래소 최종치는 직접 조회 못함. 코스피 5223.44(+50.03p), 코스닥 740.53(-3.74p), 원/달러 1338.9원(15:30), 삼성전자 +1.06%.",
+      "url": "https://www.ket.kr/news/article.html?no=42844",
+      "source": {
+        "name": "경제타임스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T16:34:10+09:00",
+      "category": "수급",
+      "keywords": [
+        "코스피",
+        "코스닥",
+        "외국인",
+        "기관",
+        "마감"
+      ],
+      "collector_opinion": "외국인 수급은 -20~-30억 순매도 소폭(마감 후 집계 차이)으로 정정, 순매수 전환은 미확정. 기관 약 1조 순매수가 상승 주도(+). 추세 전환 단정 어려움(±). 코스닥 소부장은 부진.",
+      "self_confidence": 6,
+      "round": 3
+    },
+    {
+      "id": "COL-3-02",
+      "title": "제2차 공공기관 지방이전 계획 발표, 174곳 이전…한국은행 세종 포함 보도에 금융권·노조 반발",
+      "summary": "23일 정부 발표로 수도권 공공기관 174곳(약 3.5만명) 지방이전 확정, 내년 하반기 착수 보도. 연합뉴스는 한국은행이 대상에 포함돼 한은법 개정이 선결 과제라고 전함. 한은 노조는 삭발·청와대 행진 예고. 정책브리핑(국토부 9/4 원칙 발표)·연합 12/16 예고 기사로 23일 발표·2027년 이전 착수 일정 확인. 174곳 수치는 본문 1차 확인 못함(korea.kr 관련기사 제목 수준).",
+      "url": "https://www.yna.co.kr/view/AKR20261223146200001",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T17:08:13+09:00",
+      "category": "정책",
+      "keywords": [
+        "공공기관이전",
+        "한국은행",
+        "세종",
+        "균형발전",
+        "한은법"
+      ],
+      "collector_opinion": "지방 이전 수혜 지역 건설·부동산 테마(+) 부각(장중 현대건설·경동건설 등 강세). 한은 이전·한은법 개정은 입법·노조 갈등으로 불확실, 금융권 반발 지속(±).",
+      "self_confidence": 6,
+      "round": 3
+    },
+    {
+      "id": "COL-3-03",
+      "title": "기촉법 연장안 국회 본회의 통과…워크아웃 2030년 말까지 유지",
+      "summary": "국민의힘 필리버스터 종료 후 23일 본회의에서 기업구조조정촉진법 연장안 통과(일몰 이틀 전). 워크아웃 제도 법적 근거가 2030년 말까지 4년 연장(연합뉴스 17:01 보도).",
+      "url": "https://www.yna.co.kr/view/AKR20261223148700002",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T17:01:25+09:00",
+      "category": "정책",
+      "keywords": [
+        "기촉법",
+        "워크아웃",
+        "구조조정",
+        "본회의",
+        "필리버스터"
+      ],
+      "collector_opinion": "일몰 공백 우려 해소로 채권단·구조조정 대상 기업 불확실성 완화(+). 은행·증권 등 금융업종에는 중립~소폭 긍정.",
+      "self_confidence": 8,
+      "round": 3
+    },
+    {
+      "id": "COL-3-04",
+      "title": "헌재, 재판소원 첫 인용…심리불속행 기각 대법 판결 취소(녹십자 사건 등)",
+      "summary": "헌법재판소가 23일 재판소원 첫 인용 결정으로 대법원 확정판결 취소, '심리불속행 자의적 판단은 재판청구권 침해' 판시(연합뉴스TV·KBS·조선 15:25~15:35 속보). 같은 날 압수수색 영장 사본 교부 관련 재판소원도 인용. 헌재 홈페이지에서는 결정문 미확인.",
+      "url": "https://www.yna.co.kr/view/AKR20261223138851004",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T17:33:56+09:00",
+      "category": "정책",
+      "keywords": [
+        "헌법재판소",
+        "재판소원",
+        "대법원",
+        "심리불속행",
+        "녹십자"
+      ],
+      "collector_opinion": "사법 불확실성 확대 요인이나 개별 기업 수혜는 제한적(±). 해당 사건 당사자 제약·바이오(녹십자)에 재심리 가능성 재료이며, 재심리 결과 불확실.",
+      "self_confidence": 6,
+      "round": 3
+    },
+    {
+      "id": "COL-3-05",
+      "title": "조희대 대법원장 탄핵소추·직무정지 정국 격화…서울중앙지법 판사 186명 우려 성명, 대학생 집회 2500명",
+      "summary": "서울중앙지법 판사 186명이 초유의 대법원장 탄핵소추·직무정지에 우려·유감 표명(23일 16:48~18:10 보도). 국민의힘은 탄핵소추 취소 결의안 제출, 대학생 집회는 17:30 기준 주최측 2500명·18:00 2800명 집결 주장(주최측 추산).",
+      "url": "https://www.yna.co.kr/view/AKR20261223157300001",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T17:34:16+09:00",
+      "category": "정책",
+      "keywords": [
+        "대법원장",
+        "탄핵소추",
+        "서울중앙지법",
+        "대학생집회",
+        "정국불안"
+      ],
+      "collector_opinion": "[부담당] 정치 불확실성 확대로 증시 전반 단기 변동성 요인(±). 현재까지 시장 직접 반응 확인 안 됨.",
+      "self_confidence": 6,
+      "round": 3
+    },
+    {
+      "id": "COL-3-06",
+      "title": "헌재, 국힘 '대법관 재제청 요구 무효' 권한쟁의 각하",
+      "summary": "헌재가 23일 14시대 국민의힘이 낸 이재명 대통령의 대법관 후보자 재제청 요구 무효 확인 권한쟁의를 각하(MBC·동아·경향 속보). 민주당은 '국힘, 결정 존중하라' 논평(연합 18:11).",
+      "url": "https://www.yna.co.kr/view/AKR20261223158400001",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T18:11:11+09:00",
+      "category": "정책",
+      "keywords": [
+        "헌재",
+        "권한쟁의",
+        "대법관",
+        "각하",
+        "여야"
+      ],
+      "collector_opinion": "[부담당] 사법 인사 갈등 지속 요인이나 시장 직접 영향은 제한적(±).",
+      "self_confidence": 6,
+      "round": 3
+    },
+    {
+      "id": "COL-3-07",
+      "title": "세르비아 방산 화약공장 폭발 사망 20명으로 증가…러시아 배후설 부인, 보안카메라에 드론 포착 보도",
+      "summary": "조선일보(23일 14:35)는 12일 바리치 Prva Iskra 공장 폭발 사망 20명으로 증가 보도. 그러나 세르비아 내무부(정부 포털, 18일)는 사망 16명(신원 확인 14명)으로 발표, AP·알자지라도 16명 이하. 20명은 독립 출처에서 확인 못함. 러시아 연루 증거 없음, 원인 조사 중.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ3lEWnF1dktXMWh4N184M2RaaUVxbVdBUVJGMG1TcjBsbUZZMEdSajFfN2I1TTkwUmYtQ1RfN1hSdnl3dDh3T0liVzF5UWk2d3ZpdG1VMjZKSmpYTVdMX2ZJOW9QeFdqLTJvUUhoaGJBWjY2ZDdhd0RCQnZjdTZpQmc3ODFDOHJNTUxsc1JqWXVPVzdGZjlWMTdGa0RHQQ?oc=5",
+      "source": {
+        "name": "조선일보",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T14:35:59+09:00",
+      "category": "속보",
+      "keywords": [
+        "세르비아",
+        "폭발",
+        "방산",
+        "러시아",
+        "유럽긴장"
+      ],
+      "collector_opinion": "사망자 20명은 정부 공식 16명과 불일치해 정정 위험 큼. 러시아 배후설도 미확정이라 방산(+) 연상은 약함(±). 공식 수치 우선 사용.",
+      "self_confidence": 5,
+      "round": 3
+    },
+    {
+      "id": "COL-3-08",
+      "title": "러시아·우크라, 성탄 휴전 앞두고 탄도미사일 교환…젤렌스키 '트럼프와 통화, 요격미사일 곧 도착'",
+      "summary": "동아일보(23일 15:08): 성탄 휴전 앞두고도 러·우크라 탄도미사일 공방, 크림대교 열차 운행 일부 재개(뉴시스). 젤렌스키는 트럼프와 통화했다며 요격미사일 조만간 도착 예상(연합). 휴전 성사 여부 미확인. 보강 검색(round3): Kyiv Independent·Al Jazeera 등으로 12/11 젤렌스키-트럼프 50분 통화 후 12/24~26·12/31~1/2 등 휴전 지지 확인, 러시아는 전면 휴전엔 거부 입장. 23일 통화 자체는 독립 확인 못함, 성탄 휴전 합의 여부 미확정.",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aMkhnaUU0RnE0UkkzbDZZaUZ0YkxxMkxmR05pZmcyNkNhVDdlZ0ViMkRqVDcteWxGRzRZOVZ2Y2lDSmV4d3dGMVFUZDluR2F5Q1FpLTA0ejZVaVVMX3h0OE1HTUJ3SDVqcVg1TmVTdjd0UE3SAWZBVV95cUxPM0FubEpZQlNDQ2dfM0VxdFE0NkUwdU56OG9oR1hhQUlSVC14bG9GcVBsTkdrSGZzbEc5eEFWbUd1ZDh1MEl5YVMzbC1YZDUyaldhaWdMaUdrQm096cV9WRlZvc01KLUE?oc=5",
+      "source": {
+        "name": "동아일보",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T15:08:00+09:00",
+      "category": "속보",
+      "keywords": [
+        "러시아",
+        "우크라이나",
+        "성탄휴전",
+        "미사일",
+        "방산"
+      ],
+      "collector_opinion": "휴전은 부분 합의 단계로 불발 시 방산·에너지 변동성(±). 23일 통화 미확인으로 신뢰 낮음.",
+      "self_confidence": 5,
+      "round": 3
+    },
+    {
+      "id": "COL-3-09",
+      "title": "아이젠코트, 트럼프 만나 '이란 핵무기 저지 공동 실무그룹 신설'",
+      "summary": "연합뉴스(23일 17:56): 아이젠코트 이스라엘 총리가 취임 2주 만에 미국을 방문해 트럼프와 첫 정상회담, 이란 핵무기 저지 공동 실무그룹 신설 합의. 세부 내용은 본문 확인 못함(영문 매체에서는 별도 확인 못함). 보강 검색: 영문 매체(i24·Jewish Insider)는 사전 보도로 이란 핵 저지·가자 의제 확인, 회담 결과문·실무그룹은 미확인.",
+      "url": "https://www.yna.co.kr/view/AKR20261223161700079",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T17:56:33+09:00",
+      "category": "속보",
+      "keywords": [
+        "이스라엘",
+        "이란",
+        "핵",
+        "미국",
+        "중동"
+      ],
+      "collector_opinion": "중동 긴장 재부각 시 유가·방산·해운 변동성(±). 정정 가능성 있어 후속 확인 필요.",
+      "self_confidence": 4,
+      "round": 3
+    },
+    {
+      "id": "COL-3-10",
+      "title": "아프간 '파키스탄 공습으로 12명 사망'…양국 무력 충돌 지속",
+      "summary": "연합뉴스(23일 17:56): 아프가니스탄이 파키스탄 공습으로 어린이 포함 12명 사망 주장. 파키스탄 측 입장은 확인 못함. 보강 검색에서 12월 23일자 독립 출처 확인 못함(검색된 영문 보도는 6월 공습 건). 아프간 측 주장 단계.",
+      "url": "https://www.yna.co.kr/view/AKR20261223161400104",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T17:56:46+09:00",
+      "category": "속보",
+      "keywords": [
+        "아프가니스탄",
+        "파키스탄",
+        "공습",
+        "분쟁"
+      ],
+      "collector_opinion": "국내 업종 직접 영향 제한적(±), 주장 단계로 정정 가능성 있음.",
+      "self_confidence": 3,
+      "round": 3
+    },
+    {
+      "id": "COL-3-11",
+      "title": "유럽도 틱톡 사업권 인수 추진…독일 정부 '협상 안 하면 정치적 대응'",
+      "summary": "연합뉴스(베를린, 23일 17:35): 유럽 당국·업계가 중국계 틱톡 유럽 내 사업권 확보를 논의 중이라고 독일 정부가 밝힘. 협상 불발 시 정치적 대응 언급. 규모·일정은 확인 불가. 보강 검색(round3): 독일·오스트리아가 11/18 틱톡 유럽 사업 유럽 소유 추진 발표, 최대 250억 유로·75~80% 지분 투자자 언급(11/20)은 해외 매체로 확인. 틱톡은 '터무니없다' 반응. 23일 독일 정부 발언 원문은 확인 못함.",
+      "url": "https://www.yna.co.kr/view/AKR20261223158900082",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T17:35:16+09:00",
+      "category": "속보",
+      "keywords": [
+        "틱톡",
+        "유럽",
+        "독일",
+        "중국",
+        "플랫폼"
+      ],
+      "collector_opinion": "중국계 플랫폼 규제 확대 흐름이나 11월부터 이어진 사안으로 신규성 낮음(±). 국내 업종 직접 영향 제한적.",
+      "self_confidence": 4,
+      "round": 3
+    },
+    {
+      "id": "COL-3-12",
+      "title": "씨메스로보틱스, 50억원 제3자배정 유상증자 결정",
+      "summary": "연합뉴스(23일 17:29): 코스닥 상장사 씨메스로보틱스(475400)가 운영자금 등 약 50억원 조달 목적의 제3자배정 유상증자를 공시. 배정 대상·발행가는 확인 불가(DART 원문 미확인).",
+      "url": "https://www.yna.co.kr/view/AKR20261223158200008",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T17:29:13+09:00",
+      "category": "공시",
+      "keywords": [
+        "씨메스로보틱스",
+        "유상증자",
+        "제3자배정",
+        "로봇",
+        "코스닥"
+      ],
+      "collector_opinion": "소규모 자금조달로 희석 우려와 투자유치 기대 혼재(±). 다음 거래일 반응 확인 필요.",
+      "self_confidence": 5,
+      "round": 3
+    },
+    {
+      "id": "COL-3-13",
+      "title": "DB증권 애프터마켓서 15%대 급등",
+      "summary": "연합뉴스(23일 18:16): 코스피 상장사 DB증권(016610)이 애프터마켓에서 15%대 급등 중. 사유는 확인 불가. 보강 검색(round3): 급등 사유 공시·보도 확인 못함, 태영건설 배정 등 공시와의 연결도 확인 못함. 거래소 시간외 자료 직접 조회 못함.",
+      "url": "https://www.yna.co.kr/view/AKR20261223164700008",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T18:16:06+09:00",
+      "category": "수급",
+      "keywords": [
+        "DB증권",
+        "애프터마켓",
+        "급등",
+        "증권"
+      ],
+      "collector_opinion": "사유 불명 단기 수급(±). 정규장 반영은 24일 확인. 증권업종 파급 제한적.",
+      "self_confidence": 4,
+      "round": 3
+    },
+    {
+      "id": "COL-3-14",
+      "title": "이재명 대통령, 호우·우박 피해 제주 서귀포 3개 읍·면 특별재난지역 선포",
+      "summary": "연합뉴스·농민신문(23일 15:33~15:50): 이재명 대통령이 호우 피해를 입은 제주 서귀포 3개 읍·면을 특별재난지역으로 선포. 피해 규모·지원액 확인 불가.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9weDlxN0lfdDZQS1FBeHp3b2NHbG53cUtpaE5tV3dBeDVaVklwVk1aZHVXVm4yZXhQWmRYZ3ppUXhrMUE3dDByNG1HRmd1cldUbVJCSGVZMkZtWjjSAWBBVV95cUxPWXhXaUtjZ1QtWHVJR25VTGRDNlVmZTdGUG9SOHNaVjJZalRMTEJtN2luOFlkYk1RVkRSNEpFV1lFeWUwbjhhak5obU1BdHRSZ2dtYzd3RU1qNVBqNmNPZEg?oc=5",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T15:33:06+09:00",
+      "category": "속보",
+      "keywords": [
+        "특별재난지역",
+        "제주",
+        "호우",
+        "우박",
+        "농업피해"
+      ],
+      "collector_opinion": "피해 복구·농업 보험 수요 소폭 영향(±), 시장 파급은 미미.",
+      "self_confidence": 5,
+      "round": 3
+    },
+    {
+      "id": "COL-3-15",
+      "title": "국방부, 핵추진잠수함 범정부협의체(TF) 제3차 전체회의 개최",
+      "summary": "국방부 보도자료(23일 정책브리핑): 핵추진잠수함 범정부 TF 제3차 전체회의 개최. 본문 미게시로 안건·수치는 확인 불가(첨부파일만 확인). 2차 회의는 6월 10일(핵잠 특별법·원자력안전규제·IAEA 협의 논의).",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795219",
+      "source": {
+        "name": "국방부",
+        "type": "공공"
+      },
+      "published_at": "2026-12-23T00:00:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "핵추진잠수함",
+        "국방부",
+        "TF",
+        "조선",
+        "방산"
+      ],
+      "collector_opinion": "[부담당] 핵잠 추진 지속 신호로 조선·방산(+) 재료 연상 가능하나 안건 미확인이라 영향 불확실(±).",
+      "self_confidence": 5,
+      "round": 3
+    },
+    {
+      "id": "COL-3-16",
+      "title": "새만금개발청, 현대차그룹 AI 데이터센터(165MW) 건축허가",
+      "summary": "새만금개발청 보도자료(23일): 현대차그룹 AI 데이터센터 165MW 건축허가. 투자액·착공·준공 일정은 본문 미게시로 확인 불가.",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795214",
+      "source": {
+        "name": "새만금개발청",
+        "type": "공공"
+      },
+      "published_at": "2026-12-23T00:00:00+09:00",
+      "category": "공시",
+      "keywords": [
+        "현대차",
+        "AI데이터센터",
+        "새만금",
+        "165MW",
+        "건축허가"
+      ],
+      "collector_opinion": "현대차그룹 AI 인프라 투자 구체화(+). 전력기기·건설·데이터센터 부품 업종에 중장기 수요 재료, 시점 불확실.",
+      "self_confidence": 6,
+      "round": 3
+    },
+    {
+      "id": "COL-3-17",
+      "title": "방송미디어통신위, 부정개통 알뜰폰 8개사 과징금 등 제재",
+      "summary": "방송미디어통신위원회(23일 보도자료): 전기통신사업법 위반(부정개통 등) 알뜰폰 8개 사에 과징금 등 제재 의결. 사업자명·금액은 본문 미게시로 확인 불가.",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795228",
+      "source": {
+        "name": "방송미디어통신위원회",
+        "type": "공공"
+      },
+      "published_at": "2026-12-23T00:00:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "알뜰폰",
+        "방미통위",
+        "과징금",
+        "부정개통",
+        "통신"
+      ],
+      "collector_opinion": "알뜰폰 규제 강화로 통신 3사 자회사·알뜰폰 사업자 비용 부담(-) 가능, 대상사 확인 전이라 영향 제한적(±).",
+      "self_confidence": 5,
+      "round": 3
+    },
+    {
+      "id": "COL-3-18",
+      "title": "산업통상부 장관, 대구 로봇산업 현장행보('5극3특' 10번째)",
+      "summary": "산업통상부(23일 보도자료): 5극3특 권역별 현장행보 10번째로 대구 방문, 로봇산업 핵심축 육성 강조. 구체 수치·기업명은 본문 미게시로 확인 불가.",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795238",
+      "source": {
+        "name": "산업통상부",
+        "type": "공공"
+      },
+      "published_at": "2026-12-23T00:00:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "로봇",
+        "대구",
+        "산업통상부",
+        "5극3특",
+        "지역성장"
+      ],
+      "collector_opinion": "[부담당] 정부 로봇 육성 기조 재확인(+). 로봇 테마 심리 재료이나 신규 예산·정책 수치 없어 제한적(±).",
+      "self_confidence": 5,
+      "round": 3
+    },
+    {
+      "id": "COL-3-19",
+      "title": "세르비아 내무부 '바리치 폭발 사망 16명, 14명 신원 확인'",
+      "summary": "세르비아 정부 포털(18일): 12일 Prva Iskra 공장 폭발 사망 16명, 14명 신원 확인·2명 확인 중. 조직범죄 검찰 지휘하 원인 수사 진행. 20명 증가 보도는 정부 발표에서 미확인.",
+      "url": "https://www.srbija.gov.rs/vest/en/292353/identities-of-14-victims-of-baric-tragedy-confirmed.php",
+      "source": {
+        "name": "세르비아 정부",
+        "type": "공공"
+      },
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "category": "속보",
+      "keywords": [
+        "세르비아",
+        "바리치",
+        "폭발",
+        "Prva Iskra",
+        "내무부"
+      ],
+      "collector_opinion": "공식 수치(16명) 기준으로 07번 정정 필요. 원인 미확정이라 방산 직접 영향은 제한적(±). 기간 이전(18일) 발행 보강 근거.",
+      "self_confidence": 7,
+      "round": 3
+    },
+    {
+      "id": "COL-3-20",
+      "title": "행정안전부, 서천군 지진 발생에 따른 전문가 회의 개최",
+      "summary": "행정안전부 지진방재관리과 보도자료(23일 17시 기준): 서천군 지진 관련 전문가 회의 개최. 지진 규모·피해는 본문 미게시로 확인 불가.",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795224",
+      "source": {
+        "name": "행정안전부",
+        "type": "공공"
+      },
+      "published_at": "2026-12-23T00:00:00+09:00",
+      "category": "속보",
+      "keywords": [
+        "서천",
+        "지진",
+        "행안부",
+        "재난",
+        "전문가회의"
+      ],
+      "collector_opinion": "규모·피해 미확인으로 시장 영향 판단 불가(±). 피해 확인 시 보험·건설 소폭 영향 가능, 후속 확인 필요.",
+      "self_confidence": 4,
+      "round": 3
+    }
+  ]
+}

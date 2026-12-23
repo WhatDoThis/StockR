@@ -1,0 +1,339 @@
+{
+  "meta": {
+    "agent": "col-disclosure",
+    "team": "COL-6",
+    "date": "2026-12-23",
+    "round": 2
+  },
+  "items": [
+    {
+      "id": "COL-6-001",
+      "title": "태영건설, 300억 규모 제3자배정 유상증자 결정 (12/23 공시)",
+      "summary": "태영건설(009410)이 12/23 17:00 DART에 주요사항보고서(유상증자결정) 제출. 연합뉴스는 약 300억원 규모 제3자배정이며 DB증권 등이 배정 대상이라고 보도. 증자방식·발행가·납입일 등 세부 수치는 DART 본문 로딩 실패로 확인 불가.",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000698",
+      "source": {
+        "name": "DART 전자공시시스템",
+        "type": "공공"
+      },
+      "published_at": "2026-12-23T17:00:00+09:00",
+      "category": "공시",
+      "keywords": [
+        "태영건설",
+        "유상증자",
+        "제3자배정",
+        "DB증권",
+        "건설"
+      ],
+      "collector_opinion": "자금 조달은 재무 안정에 긍정이나 지분 희석·신주 물량 부담 병존, 건설. 세부 조건은 원문 미확인이라 영향 판단 유보.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-6-002",
+      "title": "HJ중공업, 서부산 행정복합타운 건립공사 약 579억 수주 (12/23 단일판매 정정공시)",
+      "summary": "HJ중공업이 12/23 단일판매·공급계약체결([기재정정] 4건, 17:07~17:31)을 DART에 제출. 언론은 서부산 행정복합타운 건립공사 약 578.94억원 수주로 보도. DART 본문(계약상대·매출액 대비·정정사유)은 확인 불가.",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800827",
+      "source": {
+        "name": "DART 전자공시시스템",
+        "type": "공공"
+      },
+      "published_at": "2026-12-23T17:31:00+09:00",
+      "category": "공시",
+      "keywords": [
+        "HJ중공업",
+        "단일판매",
+        "서부산 행정복합타운",
+        "정정공시",
+        "건설"
+      ],
+      "collector_opinion": "공공 건축 수주는 건설·조선 중 건설 쪽 단기 재료. 정정공시 반복이라 최종 계약금액 확인이 선행돼야 함.",
+      "self_confidence": 5,
+      "round": 1
+    },
+    {
+      "id": "COL-6-003",
+      "title": "두산에너빌리티, 한동평대해상풍력 6195억 단일판매·공급계약 공시",
+      "summary": "두산에너빌리티가 12/23 16:19 [기재정정], 16:24 단일판매·공급계약체결을 DART에 제출(접수 20261223800588). 6195억원 규모는 VER-2가 한동평대해상풍력 건으로 확정(제주 해상풍력 공공주도 1호 보도와 일치). DART 본문 계약처·기간은 직접 확인 불가.",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800588",
+      "source": {
+        "name": "DART 전자공시시스템",
+        "type": "공공"
+      },
+      "published_at": "2026-12-23T16:24:00+09:00",
+      "category": "공시",
+      "keywords": [
+        "두산에너빌리티",
+        "해상풍력",
+        "제주",
+        "수주",
+        "단일판매"
+      ],
+      "collector_opinion": "해상풍력 수주 확대는 풍력·전력설비 긍정. 금액은 VER-2 확정 반영.",
+      "self_confidence": 6,
+      "round": 2
+    },
+    {
+      "id": "COL-6-004",
+      "title": "한화시스템, 방사청과 1653억 레이저 대공무기 추가 양산 계약",
+      "summary": "한화시스템이 방위사업청과 1,653억원 규모 레이저 대공무기(블록-Ⅰ) 추가 물량 양산 계약을 12/23 공시. 연합뉴스·조세일보 보도(드론 격추 레이저). 같은 날 필리조선소 지분 처분 관련 기재정정(16:04)도 제출.",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13MEF1Rk1qaXBVY3EtcXhQOTYzcXBjV0VIc2RicXhINFUyTkxvTlV1MzA2cFRsd1RzaUtSOURpQWhtbkxfMDBWT2JLZmlsYTFFZW14MDI4cjZudTdoYWhv?oc=5",
+      "source": {
+        "name": "조세일보",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T15:42:00+09:00",
+      "category": "공시",
+      "keywords": [
+        "한화시스템",
+        "레이저 대공무기",
+        "방위사업청",
+        "양산계약",
+        "방산"
+      ],
+      "collector_opinion": "방산 중 대드론·레이저 체계 수주 확인, 방산 업종 단기 긍정. 계약기간·매출 대비 비율은 미확인.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-6-005",
+      "title": "계룡건설, 삼성전자 기흥 사무2동 신축 3958억 수주 + 공공기관 2차 지방이전 겹쳐 급등",
+      "summary": "계룡건설산업이 12/23 삼성전자 기흥캠퍼스 사무동 신축공사 3,958억원(매출액 대비 13.71%) 수주를 공시(와이드경제 특징주 13:34 보도). 같은 날 2차 공공기관 지방이전 발표가 겹쳐 마감 +10.99%(29,800원, 재경일보 마감분석), 건설업종 +4.87%. DART 원문 링크·접수번호는 R2에서도 확인 불가, 12/24 연속성은 수집 기간 밖이라 확인 불가.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80QkVmSUIteHg4NW1jMm5EM0Vja3RzYU5PQzNoR0lHUTlBZ0RKc1hvY0hNSHhXTHR5MVVCZXppRkxvRVlHZGFYSzZ6ckNNMXJZYjlsaWNLS1dfYkRIeVlqMW01OEd0WS1q0gFrQVVfeXFMT2hfMFZRNDhqQWVRUXg3cGlkakFGUEUtSG02T0FyWW5UTHh3UmpXbllkRVliWC1PU2xxTUFtRlJ0WW5hOTFNU3pRMTB3bllZOFFNY3FiNl9rLWVlRWo1MHcwT1JlUk5HeFpTbGs?oc=5",
+      "source": {
+        "name": "현대경제신문",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T10:38:00+09:00",
+      "category": "공시",
+      "keywords": [
+        "계룡건설",
+        "삼성전자",
+        "수주공시",
+        "지방이전",
+        "건설"
+      ],
+      "collector_opinion": "수주+정책 재료가 당일 종가에 이미 반영된 선반영 재료로 분류. 12/24 이후 연속성은 근거 없음. 건설. 원문 미확인으로 신뢰 제한.",
+      "self_confidence": 5,
+      "round": 2
+    },
+    {
+      "id": "COL-6-006",
+      "title": "삼성바이오로직스, 유럽 제약사 위탁생산 계약 4289억원으로 확대",
+      "summary": "삼성바이오로직스가 유럽 제약사 위탁생산 계약 규모를 4,289억원으로 확대한다고 정정 공시(산경투데이 11:24, 한스경제 09:10는 일주일 새 +1,077억 증가로 보도 → 직전 약 3,212억 추정). 증분은 신규 계약이 아닌 기존 계약 증액. 당일 +2.49%(한국경제 마감). DART 원문은 확인 불가.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96RFY5WkllaUkxSEdJQ0E4QlZneHJtSWRZWFNJX21GdDd6NVlsZFlDX3oxWmtrcTMxQmYyM2h6NnJ4bERnZldlN1V6ZEdlbzhaYnh0WmwzYXEtdktXRFl4d0JKUU1laFVxZ3RMaWExeWnSAXRBVV95cUxQaW5xTXZvTFM3MVRBT0tNTEZsclFJWWozb2ZQbGZJd3ZVU0dHcEQ2NmZzYktYaVJTc2RqSG5uaG9UalNzNVZNdXRDZEVlLWtCR2dFUGRjU3RBdXhwU016SXZmNXFsRUZyLUJQdm43SWFoalZrTw?oc=5",
+      "source": {
+        "name": "산경투데이",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T11:24:00+09:00",
+      "category": "공시",
+      "keywords": [
+        "삼성바이오로직스",
+        "위탁생산",
+        "계약 확대",
+        "CMO",
+        "수주"
+      ],
+      "collector_opinion": "기존 계약 증액이라 신규 모멘텀 제한적, 당일 +2.49%로 일부 선반영. 바이오 CDMO 중립~소폭 긍정.",
+      "self_confidence": 5,
+      "round": 2
+    },
+    {
+      "id": "COL-6-007",
+      "title": "현대로템, 2137억 K1 전차 두 번째 개량 양산 수주",
+      "summary": "현대로템이 12/23 개장 전(07:30~08:49 보도) K1E2(K1 전차 두 번째 개량) 양산 계약 2,137억원을 공시. 개장 전 공시이므로 당일 장중 반응 대상이나, 종목 등락률·종가는 확인 불가. DART 원문·계약기간 확인 불가.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BZDhhMGNEbmFXTk1ZMDUzM2FqdjVSSzFhaDRodFRxYTA4YXZBNExQeUpPVVJtZmdMQ2EwZzdGa2pQd3dVbzkxR0ttaHFVWWhxWktid3BLQ3pFTS1oTEFveDNGU19oZFdh?oc=5",
+      "source": {
+        "name": "자본시장뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T08:49:00+09:00",
+      "category": "공시",
+      "keywords": [
+        "현대로템",
+        "K1E2",
+        "전차",
+        "양산",
+        "방산"
+      ],
+      "collector_opinion": "방산 내수 수주 유지 재료, 개장 전 공시라 당일 선반영 가능성. 12/24 연속성 근거 없어 선반영 재료로 분류. 방산.",
+      "self_confidence": 5,
+      "round": 2
+    },
+    {
+      "id": "COL-6-008",
+      "title": "남광토건, 화성동탄 공공주택 공사 1160억 수주",
+      "summary": "남광토건이 화성동탄 공공주택 공사 1,160억원(매출액 대비 32.47%) 수주를 12/23 공시(파이낸스투데이 16:22, 장 마감 후 시점). 당일 주가 반응은 마감 후 공시라 12/24 장에서 반영될 가능성이 있으나 반응 수치는 확인 불가. DART 원문 확인 불가.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kUnZWamxSQzRRdi12UTBybERBR2tLLVVZWkUxaFdoOXI2TlA5eUF4anZQWFRkMVB5Ym84XzBuSDRjMFlZeV9ETW9uUHhsTlo3TWotWUVLeHlwMHg2emt2X203dzZlYmpjTEJqNQ?oc=5",
+      "source": {
+        "name": "파이낸스투데이",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T16:22:00+09:00",
+      "category": "공시",
+      "keywords": [
+        "남광토건",
+        "공공주택",
+        "수주",
+        "화성동탄",
+        "건설"
+      ],
+      "collector_opinion": "매출 대비 32.47%로 비중 큰 소형 건설 재료, 마감 후 공시라 12/24 반영 여지. 원문 미확인으로 보수적 판단. 건설.",
+      "self_confidence": 5,
+      "round": 2
+    },
+    {
+      "id": "COL-6-009",
+      "title": "SNT에너지, 1853억 수주 잔고 쌓아…대표 주식 매입",
+      "summary": "한스경제(12/23 10:00 지분View)가 SNT에너지 1,853억 수주 잔고와 대표이사 주식 매입을 보도. 이는 신규 단일판매 공시가 아니라 수주 잔고·임원 매입 해설 기사로, 신규 공시는 확인되지 않음(12/18 HRSG 단일판매 공시 존재만 확인, 금액 불명). DART 원문 확인 불가.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aT3ZTcWU4REczbmh6bmpmLXRSWXBxSHlJc2dZWHRTY0poMnQ5YUt4MWMtZ0NCTTdqd0otcVA2WW05NHNlUmdNWXd0SHNxakJ2STJRWHU4SS15R1NCWTZ6ZWI2a0d4N2psMVFzUw?oc=5",
+      "source": {
+        "name": "한스경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T10:00:00+09:00",
+      "category": "공시",
+      "keywords": [
+        "SNT에너지",
+        "수주",
+        "임원 주식매입",
+        "전력기기"
+      ],
+      "collector_opinion": "신규 공시 근거 없는 해설 기사라 단기 재료성 낮음, 참고용. 전력기기 중립. 최종 선별에서 제외 권고.",
+      "self_confidence": 3,
+      "round": 2
+    },
+    {
+      "id": "COL-6-010",
+      "title": "코스피 5,223.44(+0.97%) 마감, 기관 9,596억 순매수·외국인 30억 순매도(14거래일째)",
+      "summary": "12/23 코스피 5,223.44(+0.97%), 코스닥 740.53(-0.50%). 코스피 기관 9,596억 순매수, 개인 9,839억 순매도, 외국인 30억 순매도(14거래일 연속, 오전 순매수였다 전환). 코스닥은 개인 1,293억 순매수, 외국인 863억 순매도, 기관 533억 순매도. 미래대응기금 투자 개시. 공매도·신용 수치는 확인 불가.",
+      "url": "https://www.hankyung.com/article/2026122382436",
+      "source": {
+        "name": "한국경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T15:43:00+09:00",
+      "category": "수급",
+      "keywords": [
+        "기관 순매수",
+        "외국인 순매도",
+        "코스피 5200",
+        "미래대응기금",
+        "코스닥"
+      ],
+      "collector_opinion": "기관 주도 수급으로 코스피 대형주 방어, 코스닥은 수급 열위. 외국인 매도 규모 축소는 완화 신호. 종목별 순매수 상위 표는 본문 미확인.",
+      "self_confidence": 7,
+      "round": 1
+    },
+    {
+      "id": "COL-6-011",
+      "title": "기촉법 2030년 말까지 연장…국회 본회의 통과 (금융위)",
+      "summary": "금융위원회: 기업구조조정촉진법이 12/23 국회 본회의 통과, 유효기간을 2030-12-31까지 연장(기존 2026-12-26 일몰). C·D등급 부실징후기업 워크아웃 제도 유지, 공포 즉시 시행 예정.",
+      "url": "https://www.fsc.go.kr/no010101/88459",
+      "source": {
+        "name": "금융위원회",
+        "type": "공공"
+      },
+      "published_at": "2026-12-23T17:01:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "기촉법",
+        "워크아웃",
+        "금융위원회",
+        "구조조정",
+        "부실징후기업"
+      ],
+      "collector_opinion": "제도 공백 해소로 부실기업 정리 안정성 확보, 금융·건설 등 한계기업 노출 업종에 중립~완화. 종목 직접 재료 아님.",
+      "self_confidence": 8,
+      "round": 1
+    },
+    {
+      "id": "COL-6-012",
+      "title": "제6차 생산적 금융 협의체: 2026 실적·2027 계획 (금융위)",
+      "summary": "금융위원회 12/22 협의체. 5개년(2026~2030) 공급계획 1,564조원 중 9월말 332.9조원 공급, 국민성장펀드 32.3조원 승인, 2027년 목표 40조원(+10조, 우주항공·양자 신규). 금융지주 AI·데이터센터·첨단산업 지원 확대.",
+      "url": "https://www.fsc.go.kr/no010101/88450",
+      "source": {
+        "name": "금융위원회",
+        "type": "공공"
+      },
+      "published_at": "2026-12-22T19:59:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "생산적 금융",
+        "국민성장펀드",
+        "금융지주",
+        "AI 데이터센터",
+        "우주항공"
+      ],
+      "collector_opinion": "[부담당] 첨단전략산업·AI인프라·우주항공·양자 자금 공급 확대 기조, 해당 테마 중장기 우호. 금융지주 직접 수혜는 불확실.",
+      "self_confidence": 7,
+      "round": 1
+    },
+    {
+      "id": "COL-6-013",
+      "title": "미 반도체 수출통제법 통과 → 중국 희토류 보복 우려, 희토류주 급등",
+      "summary": "미 하원의 대중 반도체 수출통제 강화 법안 가결 여파로 12/23 오전 유니온머티리얼 상한가(4,225원, +975원), LS에코에너지 +20.83%, 고려아연 +9.39%(오전 9:18 기준). LS에코에너지는 오후에도 상한가 보도. 중국 희토류 수출제한 맞불 관측이 재료.",
+      "url": "https://www.hankyung.com/article/2026122370296",
+      "source": {
+        "name": "한국경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T09:26:00+09:00",
+      "category": "수급",
+      "keywords": [
+        "희토류",
+        "반도체 수출통제",
+        "유니온머티리얼",
+        "LS에코에너지",
+        "고려아연"
+      ],
+      "collector_opinion": "[부담당] 희토류·핵심광물 단기 테마 급등, 반면 반도체 업종은 규제 불확실성. 추격 시 변동성 큼, 관측 단계 재료.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-6-014",
+      "title": "정부, 내년 국산 로봇 1400대(약 3100억) 공공구매 발표",
+      "summary": "정부가 내년 약 3,100억원으로 국산 로봇 1,400대를 직접 구매하고 국산 부품 사용을 조건으로 명시. 기사는 레인보우로보틱스·로보티즈를 직접 관련으로 거론. 개별 주가 수치는 확인 불가.",
+      "url": "https://www.hankyung.com/article/202612238244i",
+      "source": {
+        "name": "한국경제",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T15:36:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "로봇 공공구매",
+        "국산 로봇",
+        "레인보우로보틱스",
+        "로보티즈",
+        "국산 부품"
+      ],
+      "collector_opinion": "[부담당] 로봇·부품 업종 단기 기대. 매출화는 생산능력에 달림. 규모 대비 시장 영향은 제한적.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-6-015",
+      "title": "쏘카, 3년간 주당배당금 매년 20% 이상 확대·자사주 매입소각 추진",
+      "summary": "쏘카가 12/23 올해 결산부터 2028년 결산까지 3년간 주당배당금을 매년 20% 이상 높이고 자사주 매입·소각을 지속 추진한다고 공시. 같은 날 자회사 나인투원 주식 250억원 추가취득(지분 100%) 공시.",
+      "url": "https://www.yna.co.kr/view/AKR20261223115900030",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-23T14:58:00+09:00",
+      "category": "공시",
+      "keywords": [
+        "쏘카",
+        "배당확대",
+        "자사주 소각",
+        "나인투원",
+        "주주환원"
+      ],
+      "collector_opinion": "주주환원 강화는 긍정, 모빌리티·플랫폼. 배당 절대 수준·소각 규모는 확인 불가로 영향 제한적.",
+      "self_confidence": 5,
+      "round": 1
+    }
+  ]
+}

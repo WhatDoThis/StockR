@@ -1,0 +1,4 @@
+{"ts": "2026-12-23T18:25:52+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "COL-2", "agent": "col-macro", "event": "start", "msg": "수집 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-23T18:28:14+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "COL-2", "agent": "col-macro", "event": "done", "msg": "COL-2 round 1 수집 완료", "metrics": {"items": 15, "sources": 10, "primary_ratio": 0.33, "secondary_items": 4}, "refs": []}
+{"ts": "2026-12-23T18:37:43+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "COL-2", "agent": "col-macro", "event": "start", "msg": "보완 시작 round 2", "metrics": {}, "refs": []}
+{"ts": "2026-12-23T18:38:20+09:00", "date": "2026-12-23", "run_id": "2026-12-23", "level": "info", "team": "COL-2", "agent": "col-macro", "event": "done", "msg": "round2 보완 완료", "metrics": {"items": 14, "sources": 13, "primary_ratio": 0.29, "secondary_items": 3}, "refs": []}
