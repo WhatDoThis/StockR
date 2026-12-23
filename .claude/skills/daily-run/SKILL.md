@@ -82,6 +82,8 @@ description: StockR 일일 실행 (매일 07:00 예약 작업 또는 사용자�
 ## 7. G6 배포·정리 (07:57, 3분)
 
 1) `python tools/publish.py` (메인 판단으로 제외할 종목: `--exclude <코드…>`, 사유는 G5 note)
+   - 이 도구가 보고서 메타 표 `| 발행 |` 칸을 실제 시작·발행 시각, 총무부 점수, G5 판정으로 자동 확정한다 (편집실이 결재 전에 쓴 "점검·결재 대기" 문구 교체). 출력의 "발행 칸:" 줄을 확인하고, "없음"이면 보고서 메타 표를 확인해 시정
+   - 휴장일 등 종목순위가 없는 날: `python tools/publish.py --stamp-only`
 2) `python tools/init_day.py --finish ok` (실패 종료 시 `--finish fail`)
 3) `python tools/metrics.py`
 4) `python tools/board.py --gate G6 --status 통과 --note "발행 완료"`

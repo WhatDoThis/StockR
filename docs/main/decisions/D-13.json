@@ -1,0 +1,6 @@
+{"decision_id":"D-13","title":"보고서 발행 칸 확정 방식","gate":"설계","decided_by":"main",
+ "criteria":[{"id":"acc","name":"정확성","weight":35,"knockout_below":5},{"id":"robust","name":"누락 방지","weight":35},{"id":"cost","name":"시간·비용","weight":15},{"id":"simple","name":"단순성","weight":15}],
+ "options":[
+  {"id":"A","name":"publish.py 가 G6 에서 run.json·GA 점수·G5 판정으로 발행 칸 자동 덮어쓰기","scores":{"acc":10,"robust":9,"cost":9,"simple":8},"notes":"기록 파일 기준이라 재현 가능, 메인이 잊어도 실행됨"},
+  {"id":"B","name":"daily-run 스킬에 '메인이 발행 칸 수정' 문장 단계만 추가","scores":{"acc":7,"robust":4,"cost":10,"simple":10},"notes":"3회 중 2회 누락된 방식과 같음"},
+  {"id":"C","name":"편집실이 G5 후 재배차되어 발행 칸 수정","scores":{"acc":8,"robust":6,"cost":4,"simple":5},"notes":"에이전트 1회 추가 배차 비용, 생성·평가 분리 원칙상 편집실이 결재 결과를 쓰는 구조"}]}

@@ -1,0 +1,6 @@
+{"decision_id":"D-14","title":"사후검증 기준가 (늦은 발행 대응)","gate":"설계","decided_by":"main",
+ "criteria":[{"id":"valid","name":"성과 측정 타당성","weight":40,"knockout_below":5},{"id":"repro","name":"재현성","weight":30},{"id":"cost","name":"시간·비용","weight":15},{"id":"simple","name":"단순성","weight":15}],
+ "options":[
+  {"id":"A","name":"발행 시각 기준: 개장 전·장중 → 직전 종가(장중은 표시), 장 마감 후 → 추천일 종가","scores":{"valid":9,"repro":10,"cost":10,"simple":8},"notes":"18:54 발행이 당일 등락을 성과로 가져가는 오류 제거, 일봉만으로 계산"},
+  {"id":"B","name":"현행 유지: 항상 추천일 직전 거래일 종가","scores":{"valid":4,"repro":10,"cost":10,"simple":10},"notes":"지연 발행 시 이미 일어난 등락을 성과로 계산"},
+  {"id":"C","name":"발행 시각의 분봉 가격을 기준가로","scores":{"valid":10,"repro":5,"cost":4,"simple":4},"notes":"분봉 이력 보존 기간 짧아 재현 불가 위험, 수집 비용 큼"}]}

@@ -409,6 +409,28 @@ class TestTrackCalc(unittest.TestCase):
         self.assertAlmostEqual(r["ret_pct"], 6.0)
         self.assertEqual(r["days"], 2)
 
+    def test_after_close_publish_uses_same_day_close(self):
+        # 장 마감(15:30) 후 발행이면 추천일 당일 등락은 추천 성과가 아님 → 기준가 = 추천일 종가
+        from tools import track_performance as tp
+        closes = [("2026-12-22", 100.0), ("2026-12-23", 110.0), ("2026-12-24", 121.0)]
+        r = tp.calc_return(closes, "2026-12-23", published_at="2026-12-23T18:54:07+09:00")
+        self.assertAlmostEqual(r["base"], 110.0)
+        self.assertAlmostEqual(r["ret_pct"], 10.0)
+        self.assertEqual(r["days"], 1)
+        self.assertEqual(r["basis"], "추천일 종가 (장 마감 후 발행)")
+
+    def test_after_close_no_next_day_yet(self):
+        from tools import track_performance as tp
+        closes = [("2026-12-22", 100.0), ("2026-12-23", 110.0)]
+        self.assertIsNone(tp.calc_return(closes, "2026-12-23", published_at="2026-12-23T18:54:07+09:00"))
+
+    def test_intraday_publish_flagged(self):
+        from tools import track_performance as tp
+        closes = [("2026-12-21", 100.0), ("2026-12-22", 103.0)]
+        r = tp.calc_return(closes, "2026-12-22", published_at="2026-12-22T10:24:00+09:00")
+        self.assertAlmostEqual(r["base"], 100.0)
+        self.assertEqual(r["basis"], "직전 거래일 종가 (장중 발행, 당일 시가 이후 등락 일부 포함)")
+
 
 if __name__ == "__main__":
     unittest.main()

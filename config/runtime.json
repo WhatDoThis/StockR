@@ -7,6 +7,7 @@
   "parallel_limit": 6,
   "max_supplement_rounds": 2,
   "time_limits_min": {"G0": 5, "G1": 12, "VERIFY": 10, "G2": 8, "G3": 5, "LINK": 7, "G4": 3, "G5": 7, "G6": 3},
+  "schedule": "06:50",
   "deadline": "08:00",
   "gate_criteria": [
     {"id": "complete", "name": "완결성", "weight": 35, "knockout_below": 5},

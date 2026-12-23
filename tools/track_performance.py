@@ -1,6 +1,7 @@
 """사후검증: 지난 추천 종목의 실제 등락 추적 → 06_사후검증/<날짜>/성과.json, 성과.md
 
-기준가 = 추천일 직전 거래일 종가 (07:00 추천 → 당일 시가 전 정보)
+기준가 = 추천일 직전 거래일 종가 (개장 전 발행). 장 마감(15:30) 후 발행이면 추천일 종가 (2026-12-23 정정),
+장중 발행은 직전 종가를 쓰되 basis 로 표시
 수익률 = 최근 종가 / 기준가 - 1,   초과수익 = 수익률 - KOSPI 수익률
 대상: 최근 lookback(기본 10)일 이내 보고서의 추천(top)·관심(watch) 종목
 
@@ -19,14 +20,27 @@ if __package__ in (None, ""):
 from tools.common import STAGES, load_json, now_kst, root, save_json, stage_dir, today, utf8_console
 
 
-def calc_return(closes: list[tuple[str, float]], rec_date: str) -> dict | None:
-    before = [c for c in closes if c[0] < rec_date]
-    after = [c for c in closes if c[0] >= rec_date]
+MARKET_OPEN, MARKET_CLOSE = "09:00", "15:30"  # KRX 정규장 (KST)
+
+
+def calc_return(closes: list[tuple[str, float]], rec_date: str, published_at: str | None = None) -> dict | None:
+    """기준가: 개장 전 발행 → 직전 거래일 종가 / 장 마감 후 발행 → 추천일 종가 / 장중 발행 → 직전 종가(표시)."""
+    hm = published_at[11:16] if published_at and published_at[:10] == rec_date else None
+    after_close = hm is not None and hm >= MARKET_CLOSE
+    if after_close:
+        before = [c for c in closes if c[0] <= rec_date]
+        after = [c for c in closes if c[0] > rec_date]
+        basis = "추천일 종가 (장 마감 후 발행)"
+    else:
+        before = [c for c in closes if c[0] < rec_date]
+        after = [c for c in closes if c[0] >= rec_date]
+        basis = ("직전 거래일 종가 (장중 발행, 당일 시가 이후 등락 일부 포함)"
+                 if hm is not None and hm >= MARKET_OPEN else "직전 거래일 종가")
     if not before or not after:
         return None
     base, last = before[-1][1], after[-1][1]
     return {"base": base, "last": last, "last_date": after[-1][0],
-            "ret_pct": round((last / base - 1) * 100, 2), "days": len(after)}
+            "ret_pct": round((last / base - 1) * 100, 2), "days": len(after), "basis": basis}
 
 
 def _yahoo_symbol(p: dict) -> str:
@@ -51,11 +65,12 @@ def run(date=None, lookback=10) -> dict:
     bench = fetch_quote({"symbol": "^KS11", "name": "KOSPI"}, cfg)
     rows = []
     for rd, picks in reports:
-        b = calc_return(bench["closes"], rd)
+        pub = picks.get("published_at")
+        b = calc_return(bench["closes"], rd, pub)
         for grade in ("top", "watch"):
             for pk in picks.get(grade, []):
                 q = fetch_quote({"symbol": _yahoo_symbol(pk), "name": pk.get("name", "")}, cfg)
-                r = calc_return(q["closes"], rd)
+                r = calc_return(q["closes"], rd, pub)
                 rows.append({"rec_date": rd, "grade": "추천" if grade == "top" else "관심",
                              "ticker": pk["ticker"], "name": pk.get("name", ""), "score": pk.get("total"),
                              **(r or {"ret_pct": None}),
@@ -86,13 +101,14 @@ def to_markdown(res: dict) -> str:
     lines = [f"# 사후검증 {res['date']}", "",
              f"- 평가 대상(추천): {s['evaluated']}건 / 적중률: {s['hit_rate_pct'] if s['hit_rate_pct'] is not None else '-'}%",
              f"- 평균 수익률: {_fmt(s['avg_ret_pct'])} / 평균 초과수익(KOSPI 대비): {_fmt(s['avg_excess_pct'])}", "",
-             "| 추천일 | 등급 | 종목 | 점수 | 수익률 | 초과수익 | 경과일 |",
-             "|---|:---:|---|---:|---:|---:|---:|"]
+             "| 추천일 | 등급 | 종목 | 점수 | 수익률 | 초과수익 | 경과일 | 기준가 |",
+             "|---|:---:|---|---:|---:|---:|---:|---|"]
     for r in res["rows"]:
         lines.append(f"| {r['rec_date']} | {r['grade']} | {r['name']}({r['ticker']}) | {r.get('score') or '-'} | "
-                     f"{_fmt(r.get('ret_pct'))} | {_fmt(r.get('excess_pct'))} | {r.get('days', '-')} |")
+                     f"{_fmt(r.get('ret_pct'))} | {_fmt(r.get('excess_pct'))} | {r.get('days', '-')} | "
+                     f"{r.get('basis', '-')} |")
     if not res["rows"]:
-        lines.append("| - | - | 추적 대상 없음 | - | - | - | - |")
+        lines.append("| - | - | 추적 대상 없음 | - | - | - | - | - |")
     lines += ["", "> 과거 성과는 미래 수익을 보장하지 않음. 투자 판단 참고용 기록"]
     return "\n".join(lines) + "\n"
 
