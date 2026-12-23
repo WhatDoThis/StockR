@@ -5,8 +5,8 @@
 ## 현재 상태
 
 - 단계: 정규 운영 (2026-12-21 첫 예약 실행부터 평일 일일 실행, 자동 커밋·푸시)
-- 예약 실행: 평일 06:50 (`stockr-daily-run`, 앱 지연 9분 6초를 반영해 cron 06:41 등록, 첫 실행 2026-12-21 월 06:50, 앱 실행 중일 때만 동작)
-- 다음 할 일: 06:50 정시 실행 확보 (PC 절전·종료로 12-22 10:05, 12-23 18:25 지연 시작. 절전 해제 또는 Windows 깨우기 예약 필요), 이슈 대두 지표 판정 (비교 기간 누적 후)
+- 예약 실행: 평일 06:50 (`stockr-daily-run`, 앱 지연 9분 6초를 반영해 cron 06:41 등록, 앱 실행 중일 때만 동작). Windows 예약 작업 `StockR-Wake` 가 평일 06:35 PC 를 절전에서 깨우고 85분 절전 방지 (2026-12-23 사용자 승인, `tools/wake/`, 해제: `Unregister-ScheduledTask -TaskName StockR-Wake`). PC 전원이 꺼져 있으면 못 깨움
+- 다음 할 일: 2026-12-24 06:35 깨우기 → 06:50 정시 실행 확인 (`tools/wake/wake.log`), 이슈 대두 지표 판정 (비교 기간 누적 후)
 - 미결: Q-01 해외 종목 추천 여부, Q-02 휴장일 실행 여부, Q-03 DART API 키, Q-04 알림 방식 (`docs/main/01_PRD.md` 10절)
 - 자동 커밋·푸시: 켜짐 (2026-12-20 사용자 결정, G6 완료·실패 시 `tools/autocommit.py` 가 확인 없이 커밋 후 origin main 푸시, `config/runtime.json` auto_commit·auto_push)
 
