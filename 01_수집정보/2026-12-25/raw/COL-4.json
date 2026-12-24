@@ -1,0 +1,296 @@
+{
+  "team": "COL-4",
+  "window": [
+    "2026-12-24T17:41:20+09:00",
+    "2026-12-25T06:45:42+09:00"
+  ],
+  "count": 26,
+  "items": [
+    {
+      "title": "인천시, e스포츠 구단 젠지와 'e스포츠 활성화' 업무협약",
+      "url": "https://www.yna.co.kr/view/AKR20261224155000065",
+      "summary": "(인천=연합뉴스) 천정인 기자 = 인천시는 e스포츠 산업 생태계 활성화를 위해 e스포츠 구단 젠지 이스포츠와 업무협약을 체결했다고 24일 밝혔다...",
+      "published_at": "2026-12-24T17:42:43+09:00",
+      "source_name": "",
+      "feed_id": "yna-industry",
+      "feed_name": "연합뉴스 산업",
+      "source_grade": "B",
+      "raw_id": "COL-4-R001"
+    },
+    {
+      "title": "GPT-에이다, '편집 가능' 애니메이션·게임 공개...\"제작 방식 바뀔 것\" - AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVeUVOV243SXBENHhKb2JjbjJXbHRBUlh1YVg4UnRsVDQ1OVpwTm5tRmVIcklPME5zWTg4eV91alJtSmlGZTdZVlRvTGZLSWE4aWlGeXBlNFFkTVVGNHpQTzFDdEJsSWF2a2c?oc=5",
+      "summary": "GPT-에이다, '편집 가능' 애니메이션·게임 공개...\"제작 방식 바뀔 것\"  AI타임스",
+      "published_at": "2026-12-24T17:50:00+09:00",
+      "source_name": "AI타임스",
+      "feed_id": "gn-tech",
+      "feed_name": "Google 뉴스 기술",
+      "source_grade": "B",
+      "raw_id": "COL-4-R002"
+    },
+    {
+      "title": "직내괴 징계 임원이 협업상 수상조직 대표자로…네이버 '시끌'",
+      "url": "https://www.yna.co.kr/view/AKR20261224155800017",
+      "summary": "(서울=연합뉴스) 한상용 기자 = 네이버에서 직장 내 괴롭힘으로 감봉 징계를 받은 임원이 사내에 징계 사실이 공지된 지 한 달여 만에 협업 문화...",
+      "published_at": "2026-12-24T17:53:14+09:00",
+      "source_name": "",
+      "feed_id": "yna-industry",
+      "feed_name": "연합뉴스 산업",
+      "source_grade": "B",
+      "raw_id": "COL-4-R003"
+    },
+    {
+      "title": "암 치료받으려 비행기까지 탔는데…제주도민에 새해 '희소식'",
+      "url": "https://www.hankyung.com/article/2026122413471",
+      "summary": "",
+      "published_at": "2026-12-24T17:59:51+09:00",
+      "source_name": "",
+      "feed_id": "hk-it",
+      "feed_name": "한국경제 IT",
+      "source_grade": "B",
+      "raw_id": "COL-4-R004"
+    },
+    {
+      "title": "석유 최고가, 2주 더 동결…국제유가 보며 단계적 종료 수순",
+      "url": "https://www.yna.co.kr/view/AKR20261224116100003",
+      "summary": "(세종=연합뉴스) 김동호 기자 = 정부가 석유 최고가격을 앞으로 2주간 더 동결하기로 했다. 산업부는 국제유가 안정에 따라 제도 시행 종료를 검...",
+      "published_at": "2026-12-24T18:00:02+09:00",
+      "source_name": "",
+      "feed_id": "yna-industry",
+      "feed_name": "연합뉴스 산업",
+      "source_grade": "B",
+      "raw_id": "COL-4-R005"
+    },
+    {
+      "title": "[퇴근길시황] 비트코인 4만8000달러 돌파…산타랠리, 성탄절 오후 5시가 분수령 - 블록미디어",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kY2c4dUdfZ202d0M4MVlPVHNPZDd6MURtV1pnbXNHTjcyR191QWd3VUdmNFRIZG9LaEV3QnR6czBWbU5NN1k1ZVMtSnBBSjE0RG1DNDNBOXQ?oc=5",
+      "summary": "[퇴근길시황] 비트코인 4만8000달러 돌파…산타랠리, 성탄절 오후 5시가 분수령  블록미디어",
+      "published_at": "2026-12-24T18:00:09+09:00",
+      "source_name": "블록미디어",
+      "feed_id": "gn-tech",
+      "feed_name": "Google 뉴스 기술",
+      "source_grade": "B",
+      "raw_id": "COL-4-R006"
+    },
+    {
+      "title": "[단독] 카카오 손뗄때…네이버, 헬스케어 공격 앞으로",
+      "url": "https://www.hankyung.com/article/2026122414271",
+      "summary": "",
+      "published_at": "2026-12-24T18:15:10+09:00",
+      "source_name": "",
+      "feed_id": "hk-it",
+      "feed_name": "한국경제 IT",
+      "source_grade": "B",
+      "raw_id": "COL-4-R007"
+    },
+    {
+      "title": "동해 묵호항 선어판매장 화재 16일 만에 다시 문 연다",
+      "url": "https://www.yna.co.kr/view/AKR20261224159800062",
+      "summary": "(동해=연합뉴스) 이재현 기자 = 화재로 영업이 중단됐던 강원 동해시 묵호항 선어판매장이 대게 조업 성수기에 맞춰 오는 25일 다시 문을 연다....",
+      "published_at": "2026-12-24T18:35:28+09:00",
+      "source_name": "",
+      "feed_id": "yna-industry",
+      "feed_name": "연합뉴스 산업",
+      "source_grade": "B",
+      "raw_id": "COL-4-R008"
+    },
+    {
+      "title": "중국, 비트코인 채굴기 생산·수리까지 막는 규제안 발표 - 블록미디어",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5OW5oOGZKTUhjVjNsZl9FdUlJRWhXRXBrOVRFWkhWWXd0Vkg4bVkyeTR4U3RWN25zV1lXWUtTSzJTTDdOZTRTcDMyNHpSYTBTMGtkVGN2MFE?oc=5",
+      "summary": "중국, 비트코인 채굴기 생산·수리까지 막는 규제안 발표  블록미디어",
+      "published_at": "2026-12-24T18:40:00+09:00",
+      "source_name": "블록미디어",
+      "feed_id": "gn-tech",
+      "feed_name": "Google 뉴스 기술",
+      "source_grade": "B",
+      "raw_id": "COL-4-R009"
+    },
+    {
+      "title": "\"내년 AI 서버 출하량 증가율 전망치 28∼29%로 하향 조정\"",
+      "url": "https://www.yna.co.kr/view/AKR20261224164100003",
+      "summary": "(서울=연합뉴스) 송정은 기자 = 대만 시장조사업체 트렌드포스는 내년 인공지능(AI) 서버 출하량 증가율 전망치를 28∼29% 수준으로 하향 조...",
+      "published_at": "2026-12-24T18:52:49+09:00",
+      "source_name": "",
+      "feed_id": "yna-industry",
+      "feed_name": "연합뉴스 산업",
+      "source_grade": "B",
+      "raw_id": "COL-4-R010"
+    },
+    {
+      "title": "'갑질' 이해욱 DL 회장, 이사회서 사과…노조, 경찰 고소 예정(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261224115251003",
+      "summary": "(서울=연합뉴스) 오예진 기자 = 직원 심야 소집으로 '갑질' 논란을 일으킨 이해욱 DL그룹 회장이 25일 만에 이사회에서 사과했다.",
+      "published_at": "2026-12-24T19:15:56+09:00",
+      "source_name": "",
+      "feed_id": "yna-industry",
+      "feed_name": "연합뉴스 산업",
+      "source_grade": "B",
+      "raw_id": "COL-4-R011"
+    },
+    {
+      "title": "비트코인 채굴 수익 지표, 4년 만의 최저치… “과거엔 한 달 뒤 반등” - 블록미디어",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40dWJrNHd0bC1MNXA5RUVWbEl4MFptMGN4dzlqWnVhdjB4VEMwU0pFc1FIc3hndVliYUxOb2l5VW1scU44Z01zTXBKdWFkNkdvUHRYcnhlU20?oc=5",
+      "summary": "비트코인 채굴 수익 지표, 4년 만의 최저치… “과거엔 한 달 뒤 반등”  블록미디어",
+      "published_at": "2026-12-24T19:42:25+09:00",
+      "source_name": "블록미디어",
+      "feed_id": "gn-tech",
+      "feed_name": "Google 뉴스 기술",
+      "source_grade": "B",
+      "raw_id": "COL-4-R012"
+    },
+    {
+      "title": "저랑 같이 일하는(?) Codex(OpenAI)가 글을 한편 썼습니다 \"때론 30바이트면 충분하다\" - GeekNews",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5Y3hXakV2VmFkX0FoRTNIeko2RjQ4RUpZNjl2VFB4ZVQyUEJKeUtDY1VhSGs4RXk1eDhSak9oS2NaS3ZhUHduWkJQMA?oc=5",
+      "summary": "저랑 같이 일하는(?) Codex(OpenAI)가 글을 한편 썼습니다 \"때론 30바이트면 충분하다\"  GeekNews",
+      "published_at": "2026-12-24T20:00:48+09:00",
+      "source_name": "GeekNews",
+      "feed_id": "gn-tech",
+      "feed_name": "Google 뉴스 기술",
+      "source_grade": "B",
+      "raw_id": "COL-4-R013"
+    },
+    {
+      "title": "경찰, 올해 관세사 시험 수석 합격자 'AI 부정행위' 의혹 수사",
+      "url": "https://www.yna.co.kr/view/AKR20261224170100004",
+      "summary": "(서울=연합뉴스) 양수연 기자 = 올해 관세사 자격시험 수석 합격자가 인공지능(AI)을 활용해 부정행위를 했다는 의혹에 대해 경찰이 수사에 나섰...",
+      "published_at": "2026-12-24T20:12:36+09:00",
+      "source_name": "",
+      "feed_id": "yna-industry",
+      "feed_name": "연합뉴스 산업",
+      "source_grade": "B",
+      "raw_id": "COL-4-R014"
+    },
+    {
+      "title": "비트코인, 성탄절 90억달러 옵션 만기⋯시장 긴장 - 블록미디어",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uLVBsNDVLVy1UR0RIU1hVckhNbU1Rclg0RjNDU2xDSVg3NXhmTlBDcE1uTFpxSEt3Q2lDT2NxUlUwZnRfeGJoaVYybkFUb19Ka3hhczJFQkY?oc=5",
+      "summary": "비트코인, 성탄절 90억달러 옵션 만기⋯시장 긴장  블록미디어",
+      "published_at": "2026-12-24T20:18:08+09:00",
+      "source_name": "블록미디어",
+      "feed_id": "gn-tech",
+      "feed_name": "Google 뉴스 기술",
+      "source_grade": "B",
+      "raw_id": "COL-4-R015"
+    },
+    {
+      "title": "국가자격시험 AI부정 검증대상 8천901명 추려…\"의심단계 아냐\"",
+      "url": "https://www.yna.co.kr/view/AKR20261224170600530",
+      "summary": "(서울=연합뉴스) 옥성구 기자 = 정부가 국가자격시험에서 인공지능(AI)을 활용한 부정행위가 있었는지 전수조사하는 가운데 본격적인 검증 대상 8...",
+      "published_at": "2026-12-24T20:44:22+09:00",
+      "source_name": "",
+      "feed_id": "yna-industry",
+      "feed_name": "연합뉴스 산업",
+      "source_grade": "B",
+      "raw_id": "COL-4-R016"
+    },
+    {
+      "title": "\"삼전 주식 샀다\" 한마디에…'직장 내 괴롭힘' 신고 당했다 [리멤버 오피스워]",
+      "url": "https://www.hankyung.com/article/202612240463g",
+      "summary": "",
+      "published_at": "2026-12-24T21:00:02+09:00",
+      "source_name": "",
+      "feed_id": "hk-it",
+      "feed_name": "한국경제 IT",
+      "source_grade": "B",
+      "raw_id": "COL-4-R017"
+    },
+    {
+      "title": "[부고] 임형욱(교촌에프앤비 커뮤니케이션본부장)씨 장모상",
+      "url": "https://www.yna.co.kr/view/AKR20261224173200030",
+      "summary": "▲ 오효님 씨 별세, 변승호·변용철·변윤하·변희·변준영 씨 모친상, 이점숙 씨 시모상, 김영대·김광열·임형욱(교촌에프앤비 커뮤니케이션본부장)씨 ...",
+      "published_at": "2026-12-24T21:50:21+09:00",
+      "source_name": "",
+      "feed_id": "yna-industry",
+      "feed_name": "연합뉴스 산업",
+      "source_grade": "B",
+      "raw_id": "COL-4-R018"
+    },
+    {
+      "title": "세계 로봇 97% 장악한 中, 핵심기술 수출 막았다 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzZoZkkwRnJWVXp5Xy1HbHhrVzEyREVfbV8tQjN0S2w2VGh2Q0VMTmFwWDJHb2hFRG1KYVF6MGJ6ZEliaWd4Z3NSU0g4bEczaFlfQnh4bEs0Q1FWMnk5Z0F4RDBsMGtxNHY5bUt0TloyeFJ5THB4RnRTWUVwM2RQZkVJdw?oc=5",
+      "summary": "세계 로봇 97% 장악한 中, 핵심기술 수출 막았다  조선일보",
+      "published_at": "2026-12-25T00:39:00+09:00",
+      "source_name": "조선일보",
+      "feed_id": "gn-tech",
+      "feed_name": "Google 뉴스 기술",
+      "source_grade": "B",
+      "raw_id": "COL-4-R019"
+    },
+    {
+      "title": "혁신형 제약 57개사 시대…내년 35곳 ‘생존 테스트’ 분수령 - 데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oR1lpNWNaWjVVMmZxNkI3VklYaElzOG1ZN2FnT1BtTUNLRnNsNEtFRUlaRDN1VG5CYkVianpNTFh4WnA5ZVN0ek1WTHBzZDNt?oc=5",
+      "summary": "혁신형 제약 57개사 시대…내년 35곳 ‘생존 테스트’ 분수령  데일리팜",
+      "published_at": "2026-12-25T04:15:26+09:00",
+      "source_name": "데일리팜",
+      "feed_id": "gn-tech",
+      "feed_name": "Google 뉴스 기술",
+      "source_grade": "B",
+      "raw_id": "COL-4-R020"
+    },
+    {
+      "title": "[AI프리즘] 인터넷 누비는 'AI 학습용 봇'…검색 봇에 1%P차 추격",
+      "url": "https://www.yna.co.kr/view/AKR20261224133400017",
+      "summary": "(서울=연합뉴스) 김미정 기자 = 올해 인공지능(AI) 모델 학습을 위한 인터넷 데이터 수집 규모가 검색엔진들의 정보 수집량과 맞먹는 수준에 이...",
+      "published_at": "2026-12-25T06:00:00+09:00",
+      "source_name": "",
+      "feed_id": "yna-industry",
+      "feed_name": "연합뉴스 산업",
+      "source_grade": "B",
+      "raw_id": "COL-4-R021"
+    },
+    {
+      "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
+      "url": "https://www.yna.co.kr/view/AKR20261223142600055",
+      "summary": "[※ 편집자 주 = 1991년 첫 삽을 뜬 새만금 개발사업이 정권 교체와 예산 삭감, 대기업 투자 무산 등 35년간의 부침을 딛고 새 전환점을 ...",
+      "published_at": "2026-12-25T06:01:01+09:00",
+      "source_name": "",
+      "feed_id": "yna-industry",
+      "feed_name": "연합뉴스 산업",
+      "source_grade": "B",
+      "raw_id": "COL-4-R022"
+    },
+    {
+      "title": "[새만금 새도약] ② 피지컬AI가 그릴 새 미래…'하늘길' 숙제",
+      "url": "https://www.yna.co.kr/view/AKR20261223142700055",
+      "summary": "(군산=연합뉴스) 김진방 임채두 기자 = 내년 3월 착공하는 현대자동차그룹 인공지능(AI) 데이터센터가 2029년 완공되면 새만금의 산업·생활 ...",
+      "published_at": "2026-12-25T06:01:12+09:00",
+      "source_name": "",
+      "feed_id": "yna-industry",
+      "feed_name": "연합뉴스 산업",
+      "source_grade": "B",
+      "raw_id": "COL-4-R023"
+    },
+    {
+      "title": "재계, 종무식 없이 차분한 연말 모드…재충전 후 신년 집중",
+      "url": "https://www.yna.co.kr/view/AKR20261222060500003",
+      "summary": "(서울=연합뉴스) 장하나 김동호 김민지 기자 = 미중 무역 갈등과 중동 전쟁 등 전 세계 경제 불확실성이 이어지는 가운데 재계는 올해도 별도의 ...",
+      "published_at": "2026-12-25T06:05:00+09:00",
+      "source_name": "",
+      "feed_id": "yna-industry",
+      "feed_name": "연합뉴스 산업",
+      "source_grade": "B",
+      "raw_id": "COL-4-R024"
+    },
+    {
+      "title": "손목에서 손가락으로…이어폰·워치 주춤하고 스마트링 67%↑",
+      "url": "https://www.yna.co.kr/view/AKR20261224155400017",
+      "summary": "(서울=연합뉴스) 오지은 기자 = 글로벌 웨어러블 기기 시장에서 무선 이어폰과 스마트워치 수요는 둔화했지만, 스마트링이 나홀로 가파른 성장세를 ...",
+      "published_at": "2026-12-25T06:16:00+09:00",
+      "source_name": "",
+      "feed_id": "yna-industry",
+      "feed_name": "연합뉴스 산업",
+      "source_grade": "B",
+      "raw_id": "COL-4-R025"
+    },
+    {
+      "title": "'버터떡 10일·두쫀쿠 17일'…올해 디저트 유행 수명 짧았다",
+      "url": "https://www.yna.co.kr/view/AKR20261224149600030",
+      "summary": "(서울=연합뉴스) 김수연 기자 = 연초 품절 대란을 빚은 두바이쫀득쿠키(두쫀쿠)부터 연말 머랭롤까지 올 한 해에는 소비자들의 입맛을 사로잡은 디...",
+      "published_at": "2026-12-25T06:20:00+09:00",
+      "source_name": "",
+      "feed_id": "yna-industry",
+      "feed_name": "연합뉴스 산업",
+      "source_grade": "B",
+      "raw_id": "COL-4-R026"
+    }
+  ]
+}

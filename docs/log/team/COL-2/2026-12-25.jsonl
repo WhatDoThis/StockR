@@ -1,0 +1,2 @@
+{"ts": "2026-12-25T06:46:23+09:00", "date": "2026-12-25", "run_id": "2026-12-25", "level": "info", "team": "COL-2", "agent": "col-macro", "event": "start", "msg": "수집 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-25T06:49:23+09:00", "date": "2026-12-25", "run_id": "2026-12-25", "level": "info", "team": "COL-2", "agent": "col-macro", "event": "done", "msg": "COL-2 10건 수집 (휴장일)", "metrics": {"items": 10, "sources": 10, "primary_ratio": 0.3, "secondary_items": 3}, "refs": []}

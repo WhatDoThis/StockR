@@ -1,0 +1,2 @@
+{"ts": "2026-12-25T06:46:23+09:00", "date": "2026-12-25", "run_id": "2026-12-25", "level": "info", "team": "COL-6", "agent": "col-disclosure", "event": "start", "msg": "수집 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-25T06:50:22+09:00", "date": "2026-12-25", "run_id": "2026-12-25", "level": "info", "team": "COL-6", "agent": "col-disclosure", "event": "done", "msg": "COL-6 12건 저장 (출처 7곳: 휴장 전야 기간 협소, 주간 수급표 본문 확인 불가)", "metrics": {"items": 12, "sources": 7, "primary_ratio": 0.33, "secondary_items": 2}, "refs": []}

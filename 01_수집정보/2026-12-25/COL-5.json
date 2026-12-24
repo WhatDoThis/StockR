@@ -1,0 +1,293 @@
+{
+ "meta": {
+  "agent": "col-global",
+  "team": "COL-5",
+  "date": "2026-12-25",
+  "round": 1
+ },
+ "items": [
+  {
+   "id": "COL-5-001",
+   "title": "뉴욕증시 성탄 전야 조기폐장 상승 마감, 다우 +0.9%",
+   "summary": "12/24(현지, 13시 조기폐장) 다우 50,539.15(+0.86%), S&P500 7,430.93(+0.71%), 나스닥 25,187.15(+0.63%). 주간 S&P +1.8%, 다우 +1.9%. 12/25 휴장.",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html",
+   "source": {
+    "name": "AP(Yahoo Finance)",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-25T03:26:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "뉴욕증시",
+    "산타랠리",
+    "조기폐장",
+    "다우",
+    "나스닥"
+   ],
+   "collector_opinion": "긍정(위험선호, VIX 14.82). 국내는 12/25 휴장이라 12/28 개장에 반영되며 그 전 미국 12/28 장 전 변수 재확인 필요.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-5-002",
+   "title": "S&P500 11개 업종 모두 상승, 반도체만 소외",
+   "summary": "12/24 S&P500 11개 업종 전부 상승, 금융주 전 종목 상승. 마벨 -3.0%, 테라다인 -2.9%, AMAT -1.5%, 인텔 -1.5%. SOX -0.90%(9,743.25), 12/18 대비 -4.4%(지표 계산).",
+   "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
+   "source": {
+    "name": "investingLive",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-25T04:56:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "SOX",
+    "반도체장비",
+    "데이터센터",
+    "금융",
+    "업종"
+   ],
+   "collector_opinion": "국내 반도체 장비·AI 인프라(전력·광통신) 부정, 금융·카지노 긍정 참고. 발행 시각은 페이지 표기(19:56)를 GMT로 본 추정.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-5-003",
+   "title": "트럼프, 대중 반도체 수출통제법안 '서명하겠다'",
+   "summary": "12/24 트럼프 대통령이 NBC에 '문제가 많을 수 있지만 서명하겠다'고 발언. 의회는 Export Controls Modernization Act를 만장일치 통과. 서명 자체는 아직 확인되지 않음.",
+   "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013",
+   "source": {
+    "name": "UPI",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-25T05:27:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "수출통제",
+    "반도체",
+    "엔비디아",
+    "장비",
+    "트럼프"
+   ],
+   "collector_opinion": "부정: 삼성전자·SK하이닉스 중국 팹과 HBM·장비 공급망 불확실성. 중국 국산화 지연 시 국내 메모리 반사효과는 양면. 중국 팹 장비 연간 허가의 연말 만료 관련 갱신 발표는 확인하지 못함.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-5-004",
+   "title": "중국 외교부, 반도체 수출통제법에 '반드시 반격' 경고",
+   "summary": "12/24 궈자쿤 대변인: 법안이 양국 정상 합의에 심각하게 위배, 시행하면 반드시 반격하겠다며 추진 중단 요구. 구체적 대응 수단은 미공개.",
+   "url": "https://us.china-embassy.gov.cn/lcbt/wjbfyrbt/202612/t20261224_12085866.htm",
+   "source": {
+    "name": "중국 외교부 정례브리핑(주미 중국대사관 게시)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-24T19:00:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "중국",
+    "수출통제",
+    "보복조치",
+    "희토류",
+    "미중"
+   ],
+   "collector_opinion": "부정(불확실성): 희토류·핵심소재 통제 확대 시 2차전지·반도체·모터 원가 위험, 국내 희토류·영구자석 대체 테마 관심. 희토류 연결은 추론.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-5-005",
+   "title": "암스테르담 법원, 메타 AI안경 네덜란드 판매 중지 명령",
+   "summary": "12/24 가처분: 카메라 탑재 메타 안경 판매 즉시 중단, 네덜란드 거주자 녹화물의 AI 학습 사용 금지. 불이행 시 1/18부터 하루 10만유로(최대 1천만유로). 메타는 항소 예정.",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12601",
+   "source": {
+    "name": "암스테르담 지방법원(ECLI:NL:RBAMS:2026:12601)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-24T20:54:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "메타",
+    "AI안경",
+    "개인정보",
+    "웨어러블",
+    "법원"
+   ],
+   "collector_opinion": "소폭 부정: 국내 AI안경·카메라모듈·광학 테마의 규제 위험. 법원 원문은 직접 열람 실패(403), 검색 요약과 RTE 보도(rte.ie/news/2026/1224/1603985-meta-dutch-ban/)로 확인. 발행 시각은 추정.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-5-006",
+   "title": "앤트로픽 상장 후 최고가, 시총 약 2.1조달러",
+   "summary": "12/24 장중 160.86달러로 최고가, 시총 약 2.1조달러로 한때 스페이스X 추월. 장 후반 약 157달러(공식 종가 미확인).",
+   "url": "https://huggingnews.com/us-markets/anthropic-shares-hit-record-16086-to-pass-spacex-as-worlds-6th-most-valu-f9f73c3f",
+   "source": {
+    "name": "HuggingNews",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-25T00:14:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "앤트로픽",
+    "AI",
+    "시가총액",
+    "나스닥",
+    "SK텔레콤"
+   ],
+   "collector_opinion": "긍정(AI 투자심리). 앤트로픽 투자 이력이 있는 SK텔레콤 연상 가능하나 현재 보유 지분은 미확인.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-5-007",
+   "title": "대만, 'AI 보너스' 전 국민 1만대만달러 지급",
+   "summary": "대만 입법원이 2,357억대만달러 예산 처리, 1인당 1만대만달러를 2027년 1월 26일부터 지급. 2027년 GDP 성장률 전망 6.51%(보너스 효과 0.35%p 포함).",
+   "url": "https://www.hankyung.com/article/2026122416197",
+   "source": {
+    "name": "한국경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T21:56:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "대만",
+    "AI",
+    "현금지급",
+    "내수",
+    "GDP"
+   ],
+   "collector_opinion": "중립: AI 수출 호황의 내수 파급 사례. 국내 직접 수혜 업종은 제한적.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-5-008",
+   "title": "중국 인민은행·증감회 수장 회담, 증시 안정기제 논의",
+   "summary": "12/24 판궁성 총재·우칭 주석이 증시 지원 2대 도구 활용, 중앙후이진의 유사 평준기금 기능 강화와 유동성 확보를 논의. 신규 자금 규모는 미제시.",
+   "url": "https://stock.10jqka.com.cn/20261224/c683244989.shtml",
+   "source": {
+    "name": "同花顺(10jqka)",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-24T19:00:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "중국증시",
+    "인민은행",
+    "증감회",
+    "후이진",
+    "증시부양"
+   ],
+   "collector_opinion": "소폭 긍정: 중국 증시 하방 방어 신호, 중국 소비·화학 노출주 심리에 우호적. 중국 증시 12/25 마감은 수집 기간 이후.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-5-009",
+   "title": "중국, 휘발유·경유 가격 톤당 275·270위안 인하",
+   "summary": "국가발전개혁위: 12/24 24시부터 휘발유 톤당 275위안, 경유 270위안 인하. 직전 조정 기간 대비 국제유가 평균 하락 반영.",
+   "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html",
+   "source": {
+    "name": "중국 국가발전개혁위원회",
+    "type": "공공"
+   },
+   "published_at": "2026-12-24T18:00:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "중국",
+    "성품유",
+    "유가",
+    "정유",
+    "운송"
+   ],
+   "collector_opinion": "중립: 중국 운송비 완화. 국내 정유 직접 영향은 작음. 발행 시각은 날짜만 확인되어 추정.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-5-010",
+   "title": "국제유가 혼조, WTI 80.93달러(-0.4%)",
+   "summary": "12/24 WTI 80.93달러(-0.44%), 브렌트 90.80달러(+0.17%). 트럼프의 대이란 즉각 행동 배제 발언으로 전일 3%대 급락 후 보합. 모건스탠리는 내년 4분기 브렌트 75달러 전망(한경 12/24).",
+   "url": "https://www.yna.co.kr/view/AKR20261225006100072",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-25T05:32:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "WTI",
+    "브렌트",
+    "이란",
+    "유가전망",
+    "정유"
+   ],
+   "collector_opinion": "유가 안정은 항공·해운·화학 원가 긍정, 정유 재고평가 부정. 수치는 thecircuitry.to 기사와 지표로 교차 확인.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-5-011",
+   "title": "[거시] 미 국채 10년물 5.04%, 2년물 4.85%",
+   "summary": "12/24 재무부 고시: 10년 5.04%(+1bp), 2년 4.85%(-1bp), 30년 5.43%(+1bp). 10년-2년 격차 19bp.",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": {
+    "name": "미국 재무부",
+    "type": "공공"
+   },
+   "published_at": "2026-12-25T05:00:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "미국채",
+    "10년물",
+    "장단기금리차",
+    "금리"
+   ],
+   "collector_opinion": "[부담당] 5%대 장기금리 지속은 성장주·바이오·리츠 밸류에이션 부담, 보험·은행에는 우호적. 고시 시각은 추정.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-5-012",
+   "title": "[거시] 미 30년 모기지 금리 7.21%로 상승",
+   "summary": "프레디맥 12/24 조사: 30년 고정 7.21%(전주 7.15%, 1년 전 6.18%), 15년 6.59%(전주 6.55%).",
+   "url": "https://www.freddiemac.com/pmms",
+   "source": {
+    "name": "Freddie Mac",
+    "type": "기업"
+   },
+   "published_at": "2026-12-25T02:00:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "모기지",
+    "금리",
+    "주택",
+    "프레디맥"
+   ],
+   "collector_opinion": "[부담당] 부정: 미국 주택경기 둔화로 국내 건자재·가전·전력기기 중 미국 주택 노출 품목에 부담.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-5-013",
+   "title": "[거시] 중국 인민은행, 12/25 MLF 2,000억위안 공급 예고",
+   "summary": "12/24 밤 인민은행이 12/25 1년물 MLF 2,000억위안 실시를 공고(차이롄서 인용 보도).",
+   "url": "https://longbridge.com/en/news/309695213",
+   "source": {
+    "name": "Longbridge(차이롄서 인용)",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-24T22:53:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "인민은행",
+    "MLF",
+    "유동성",
+    "중국통화정책"
+   ],
+   "collector_opinion": "[부담당] 중립: 만기 대비 순공급 여부는 확인하지 못해 완화 신호로 해석하지 않음.",
+   "self_confidence": 6,
+   "round": 1
+  }
+ ]
+}

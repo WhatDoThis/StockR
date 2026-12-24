@@ -1,0 +1,208 @@
+{
+ "meta": {
+  "agent": "col-politics",
+  "team": "COL-1",
+  "date": "2026-12-25",
+  "round": 1
+ },
+ "items": [
+  {
+   "id": "COL-1-001",
+   "title": "14차 석유 최고가격 동결…정유사 3분기 손실보전 1조78억원 확정",
+   "summary": "산업부(12-24), 25일 0시부터 2주간 정유사 공급가 상한 동결(휘발유 1,724원·경유 1,713원·등유 1,320원/L). 5개 정유사 3분기 손실보전 1조78억원 확정·연내 지급(누적 2조752억원). 단계적 정상화 검토(아시아경제 교차확인).",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlBmdmZRTUFrM1pDbXFpTW1ka3pJSkthNjc2bm1vRnh0NG9pMmxobFNuYkpPT01jMUpuWHF1QWdYdWdubF91Q0J6WjItZXc2dDRXcFYxOHhNX2dwU2FZWjdQUHE1dEpORWRDYkRPTm9EZ3I0cmNDOEVQcXYxN1VkWWR6OUV3T0k5Y29V?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-24T18:15:12+09:00",
+   "category": "정책",
+   "keywords": [
+    "석유최고가격",
+    "정유",
+    "손실보전",
+    "산업통상부",
+    "유가"
+   ],
+   "collector_opinion": "(±) 정유: 보전금 확정은 불확실성 해소(+), 상한 유지와 업계 추산 손실(약 5.7조)과의 차이는 부담(-).",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-002",
+   "title": "2차 이전 공공기관 종전부지 주택·개발 활용…LH 매입 법안 발의",
+   "summary": "한경(12-24 18:02): 이전 대상 174곳 중 145곳이 서울 소재, 수도권 이전 부지 5곳에 2,800가구 공급 계획. 국회에 종전부지를 원칙적으로 LH가 매입하는 혁신도시법 개정안 발의. 정부는 내년 2분기까지 처리·재원 방안 확정.",
+   "url": "https://www.hankyung.com/article/2026122414201",
+   "source": {
+    "name": "한국경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T18:02:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "공공기관이전",
+    "종전부지",
+    "LH",
+    "주택공급",
+    "오피스"
+   ],
+   "collector_opinion": "(±) 건설·주택·부동산/리츠: 도심 부지 공급 기대, 오피스 매물 증가 가능성. 실제 착공까지 장기라 단기 영향 제한.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-003",
+   "title": "메가특구법 등 경제 5법 연내 처리 무산",
+   "summary": "파이낸셜뉴스(12-24): 경제6단체가 요청한 6개 법안 중 기업구조조정촉진법만 본회의 통과. 메가특구법(R&D 주52시간 예외 쟁점)·서비스산업발전법·노란봉투법 보완·중대재해법 개정안 등 5건은 해를 넘김.",
+   "url": "https://www.fnnews.com/news/202612241825481196",
+   "source": {
+    "name": "파이낸셜뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T18:25:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "메가특구법",
+    "주52시간",
+    "노란봉투법",
+    "중대재해처벌법",
+    "국회"
+   ],
+   "collector_opinion": "(-) 반도체·첨단산업·제조: 노동특례·규제완화 입법 지연. 기존 상태 유지라 주가 영향은 약함.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-004",
+   "title": "대통령 주재 대미 현안 점검회의…'무역흑자, 불공정 관행 탓 아니다'",
+   "summary": "경향(12-24 21:37): 이 대통령이 청와대에서 대미 안보·통상 연계 압박 대응 회의. 정부는 대미 흑자 원인이 반도체 수출 증가라고 설명, 외교장관 1월 방미 예정. 연합(12-25 06:30)도 '무역적자' 변수 지적.",
+   "url": "https://www.khan.co.kr/article/202612242137015/",
+   "source": {
+    "name": "경향신문",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T21:37:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "대미통상",
+    "무역적자",
+    "한미동맹",
+    "반도체",
+    "관세"
+   ],
+   "collector_opinion": "(-) 자동차·반도체 등 대미 수출주 통상 불확실성, 안보(핵잠·원자력) 협의 지연 변수.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-005",
+   "title": "[부담당] 트럼프 '대중 칩 수출통제 법안 서명'…중국 '단호 대응' 경고",
+   "summary": "뉴스핌(12-25 02:58): 트럼프가 NBC 인터뷰에서 첨단 반도체·장비 대중 수출통제 법안에 거부권 없이 서명하겠다고 발언. 중국 외교부는 입법 중단 없으면 대응하겠다고 경고. 서명 완료는 미확인.",
+   "url": "https://www.newspim.com/news/view/20261225000007",
+   "source": {
+    "name": "뉴스핌",
+    "type": "언론"
+   },
+   "published_at": "2026-12-25T02:58:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "수출통제",
+    "반도체",
+    "트럼프",
+    "중국",
+    "희토류"
+   ],
+   "collector_opinion": "[부담당] (-) 반도체·장비 대중 매출 규제 우려, 희토류 보복 시 2차전지·전장 원료 리스크. 국내 대체수요는 불확실.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-006",
+   "title": "[부담당] 뉴욕증시 산타랠리 첫날 상승…필라델피아 반도체지수는 0.90% 하락",
+   "summary": "12-24(현지) 다우 50,539.15(+0.86%), S&P500 7,430.93(+0.71%), 나스닥 25,187.15(+0.63%). 미중 무역휴전 6개월 연장이 호재, 반도체지수는 수출통제 법안 우려로 -0.90%. 조기 폐장.",
+   "url": "https://m.news.nate.com/view/20261225n00726",
+   "source": {
+    "name": "머니투데이",
+    "type": "언론"
+   },
+   "published_at": "2026-12-25T03:49:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "뉴욕증시",
+    "산타랠리",
+    "필라델피아반도체",
+    "무역휴전",
+    "나스닥"
+   ],
+   "collector_opinion": "[부담당] (±) 위험선호는 우호적이나 반도체 약세는 12-28 국내 반도체주에 부담 가능. 국내 휴장 중 추가 변동 확인 필요.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-007",
+   "title": "특허 300만호 달성·제4차 국가지식재산 기본계획(2027~2031) 확정",
+   "summary": "국무총리 12-24 국가지식재산위원회 주재. 특허 300만호는 리벨리온의 AI 반도체 설계 기술. 제4차 기본계획에 심사인력 확충, AI 활용 발명 권리 기준 마련 포함.",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VWmVXUVpack1LSlhYMmhLZ2pudEI2YnJuSU1YdjdoLWt2MjBZSkN2T2F0bjNLMURCRDZIZU04aklSUjQ1cXV0N29EelA0U1BpNGk1VjFsOEJqaEZXUHZmVHlFTE9ycEpFUmM2QkJOUWUwellS?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-24T17:54:17+09:00",
+   "category": "정책",
+   "keywords": [
+    "지식재산",
+    "특허",
+    "AI반도체",
+    "리벨리온",
+    "기본계획"
+   ],
+   "collector_opinion": "(+) AI 반도체·IP 서비스 관심 요인이나 상징적 성격이 커 실적 영향은 제한적.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-008",
+   "title": "제주 '공공기관 1곳 이전' 반발에 정부 제주발전 TF 출범",
+   "summary": "연합(12-24 18:11): 2차 이전에서 제주 배정 1곳에 반발하자 정부·제주도가 범부처 TF 발표. 국조실 2차장 주재·국토부 주관, 30일 첫 회의(헤럴드경제 교차확인).",
+   "url": "https://www.yna.co.kr/view/AKR20261224158051001",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T18:11:34+09:00",
+   "category": "정책",
+   "keywords": [
+    "공공기관이전",
+    "제주",
+    "지역발전",
+    "TF",
+    "국토부"
+   ],
+   "collector_opinion": "(±) 직접 수혜 업종 불분명. 이전 계획의 지역 갈등·수정 가능성 지표, 시장 영향 미미.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-009",
+   "title": "약사회, 안전상비약 품목 확대 철회·공공심야약국 확충 요구",
+   "summary": "데일리팜(12-25 03:50): 약사회가 편의점 안전상비약 확대 철회를 요구. 정부는 12-22 품목을 11개에서 최대 20개로 늘리고 판매 요건을 완화하는 방침을 발표(약사회 성명은 12-24).",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2Vk50djZaeERvV0lubWlqMHprZjhRVzZiUW0xbGhkUlNzSXE5QUk3MmtsajNIS2s3UlRiMzN3a2tFU2NBbGdrUHp1dU5VeXpQ?oc=5",
+   "source": {
+    "name": "데일리팜",
+    "type": "언론"
+   },
+   "published_at": "2026-12-25T03:50:22+09:00",
+   "category": "산업",
+   "keywords": [
+    "안전상비약",
+    "편의점",
+    "약사회",
+    "일반의약품",
+    "복지부"
+   ],
+   "collector_opinion": "(+) 편의점·일반의약품 제약사에 중기 우호 요인이나 2027년 고시 개정 과정의 반발로 시행 내용은 유동적.",
+   "self_confidence": 6,
+   "round": 1
+  }
+ ]
+}
