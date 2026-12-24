@@ -1,0 +1,2 @@
+{"ts": "2026-12-24T17:57:51+09:00", "date": "2026-12-24", "run_id": "2026-12-24", "level": "info", "team": "LNK-6", "agent": "lnk-crossreview", "event": "start", "msg": "교차검토 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-24T17:59:57+09:00", "date": "2026-12-24", "run_id": "2026-12-24", "level": "info", "team": "LNK-6", "agent": "lnk-crossreview", "event": "done", "msg": "교차검토 완료 26종목: 유지 1, 수정 21, 기각 4", "metrics": {"reviewed": 26, "kept": 1, "adjusted": 21, "rejected": 4}, "refs": []}

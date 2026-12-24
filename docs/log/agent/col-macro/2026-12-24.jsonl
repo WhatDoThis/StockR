@@ -1,0 +1,2 @@
+{"ts": "2026-12-24T17:42:00+09:00", "date": "2026-12-24", "run_id": "2026-12-24", "level": "info", "team": "COL-2", "agent": "col-macro", "event": "start", "msg": "수집 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-24T17:44:48+09:00", "date": "2026-12-24", "run_id": "2026-12-24", "level": "info", "team": "COL-2", "agent": "col-macro", "event": "done", "msg": "COL-2 16건 저장 round 1", "metrics": {"items": 16, "sources": 15, "primary_ratio": 0.31, "secondary_items": 4}, "refs": []}

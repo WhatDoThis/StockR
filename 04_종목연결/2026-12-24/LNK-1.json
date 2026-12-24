@@ -1,0 +1,193 @@
+{
+ "meta": {
+  "agent": "lnk-semi-it",
+  "team": "LNK-1",
+  "date": "2026-12-24",
+  "round": 1
+ },
+ "candidates": [
+  {
+   "ticker": "440110",
+   "name": "파두",
+   "market": "KOSDAQ",
+   "theme_ids": [
+    "T01"
+   ],
+   "item_ids": [
+    "COL-4-05",
+    "COL-6-005"
+   ],
+   "link_type": "직접",
+   "rationale": "impact: 472억 SSD 컨트롤러 수주, 2025년 매출의 51% (DART) / biz_link: 당사자, 주력 제품 매출 / recognition: AI 저장장치 팹리스로 거론되나 선례 사전 대표주는 아님 / timing: 공시 당일 12-24 +1.48%, 5일 +2.24%로 반영 제한적 / market: 거래대금 185억, 거래량 0.95배로 중립 / risk: 임시값, 상장 관련 형사재판 진행",
+   "risks": [
+    "상장 관련 경영진 형사재판 진행",
+    "계약 상대방 비공개",
+    "공급 기간 2027-09-30까지 분산 인식",
+    "과거 거래정지 이력"
+   ],
+   "invalidation": "계약 정정·해지 공시 또는 재판 관련 중대 악재 발생",
+   "scores": {
+    "impact": 8,
+    "biz_link": 9,
+    "recognition": 6,
+    "timing": 8,
+    "market": 5,
+    "risk": 4
+   }
+  },
+  {
+   "ticker": "000660",
+   "name": "SK하이닉스",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T02",
+    "T01"
+   ],
+   "item_ids": [
+    "COL-1-014",
+    "COL-2-14",
+    "COL-6-013",
+    "COL-4-01"
+   ],
+   "link_type": "직접",
+   "rationale": "impact: 휴전 6개월 연장·서명 유보로 불확실성 완화, 법은 미발효로 방향 양면 / biz_link: 메모리 당사자, 대중 사업 노출 / recognition: AI 메모리 대표주 / timing: 12-24 +0.08%, 5일 -3.84%로 선반영 작음 / market: 기관 4577억 순매수, 외국인 1603억 순매도, 거래량 0.68배 / risk: 임시값",
+   "risks": [
+    "휴장 중 수출통제 강화법 서명 시 방향 반전",
+    "외국인 순매도",
+    "100억달러 펀드 출자에 따른 현금 유출 부담"
+   ],
+   "invalidation": "12-28 개장 전 수출통제 강화법 서명·발효 또는 중국의 보복 조치",
+   "scores": {
+    "impact": 6,
+    "biz_link": 8,
+    "recognition": 9,
+    "timing": 6,
+    "market": 5,
+    "risk": 7
+   }
+  },
+  {
+   "ticker": "005930",
+   "name": "삼성전자",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T02"
+   ],
+   "item_ids": [
+    "COL-1-014",
+    "COL-2-14",
+    "COL-6-013",
+    "COL-6-015"
+   ],
+   "link_type": "직접",
+   "rationale": "impact: 휴전 연장·서명 유보로 불확실성 완화, 법은 미발효 / biz_link: 메모리·파운드리 당사자 / recognition: 반도체 대표주 / timing: 12-24 +1.6%, 5일 +3.14%로 일부 반영 / market: 기관 5540억 순매수·공매도 급감, 외국인 958억 순매도, 거래량 0.74배 / risk: 임시값",
+   "risks": [
+    "휴장 중 수출통제 강화법 서명 시 방향 반전",
+    "외국인 순매도",
+    "연말 거래대금 감소"
+   ],
+   "invalidation": "12-28 개장 전 수출통제 강화법 서명·발효 또는 중국의 보복 조치",
+   "scores": {
+    "impact": 6,
+    "biz_link": 8,
+    "recognition": 9,
+    "timing": 5,
+    "market": 6,
+    "risk": 8
+   }
+  },
+  {
+   "ticker": "053800",
+   "name": "안랩",
+   "market": "KOSDAQ",
+   "theme_ids": [
+    "T10"
+   ],
+   "item_ids": [
+    "COL-3-10",
+    "COL-4-11",
+    "COL-6-018",
+    "COL-3-11"
+   ],
+   "link_type": "간접",
+   "rationale": "impact: 은행연합회 유출 등 보안 투자 기대, 개별 수주 근거 없음 / biz_link: 보안 SW·서비스 본업 / recognition: 선례 PB-SEC 대표주 / timing: 12-24 +0.85%이나 5일 +10.15%, 장기 급등으로 선반영 큼 / market: 거래대금 1771억이나 거래량 0.49배 / risk: 임시값, 정치 테마 성격·투자경고 이력",
+   "risks": [
+    "12월 투자경고·거래정지 예고 이력",
+    "정치 테마 연동 변동성",
+    "실제 수주 근거 없음",
+    "장기 급등 후 반락 위험"
+   ],
+   "invalidation": "보안주 동반 급락 또는 시장경보 재지정",
+   "scores": {
+    "impact": 4,
+    "biz_link": 8,
+    "recognition": 9,
+    "timing": 4,
+    "market": 5,
+    "risk": 4
+   }
+  },
+  {
+   "ticker": "042510",
+   "name": "라온시큐어",
+   "market": "KOSDAQ",
+   "theme_ids": [
+    "T10"
+   ],
+   "item_ids": [
+    "COL-3-10",
+    "COL-4-11",
+    "COL-6-018",
+    "COL-3-11"
+   ],
+   "link_type": "간접",
+   "rationale": "impact: 해킹 사고·양자내성암호 전환 기대, 수주 근거 없음 / biz_link: 인증·PQC 보안 본업(12-23 PQC 솔루션 출시 보도) / recognition: 선례 PB-SEC 대표주 / timing: 12-24 +0.89%, 5일 +1.98%로 동종 대비 덜 반영 / market: 거래대금 622억, 거래량 1.09배로 중립 / risk: 임시값",
+   "risks": [
+    "실제 수주 근거 없음",
+    "낮은 수익성 지적",
+    "전환사채 잔액 확인 불가(정밀 선별 필요)",
+    "테마 과열 후 급반락 위험"
+   ],
+   "invalidation": "보안 테마 동반 급락 또는 CB 전환 물량 공시",
+   "scores": {
+    "impact": 4,
+    "biz_link": 7,
+    "recognition": 7,
+    "timing": 6,
+    "market": 5,
+    "risk": 5
+   }
+  },
+  {
+   "ticker": "263860",
+   "name": "지니언스",
+   "market": "KOSDAQ",
+   "theme_ids": [
+    "T10"
+   ],
+   "item_ids": [
+    "COL-3-10",
+    "COL-4-11",
+    "COL-6-018",
+    "COL-3-11"
+   ],
+   "link_type": "간접",
+   "rationale": "impact: 보안 투자 확대 기대, 개별 수주 근거 없음 / biz_link: NAC·EDR 본업 / recognition: 선례 PB-SEC 대표주, 12-24 테마 내 최대 상승 / timing: 12-24 +13.98%, 5일 +15.56%로 급등 선반영 / market: 거래대금 1940억, 거래량 1.52배 / risk: 임시값, 투자경고종목",
+   "risks": [
+    "투자경고종목, 추가 급등 시 거래정지 가능",
+    "뚜렷한 개별 공시 없는 급등",
+    "차익 실현 급반락 위험"
+   ],
+   "invalidation": "투자경고 유지·거래정지 또는 보안주 동반 급락",
+   "scores": {
+    "impact": 4,
+    "biz_link": 8,
+    "recognition": 8,
+    "timing": 3,
+    "market": 7,
+    "risk": 4
+   }
+  }
+ ],
+ "note": "담당 테마 T01·T02·T10. 시세는 12-24 종가(Yahoo). T02는 휴장 중 법안 서명 시 방향 반전. 보안 3종목은 수주 근거 없는 테마 연결이며 근거는 업종 수준. 제외: 혜인(검증 근거 1건), LG CNS·삼성SDS(테마 직접 근거 부족), 장비주(직접 근거 없음·5일 약세), 파수(보안 종목 중복). T06은 현대차·로봇 업체로 타 팀 몫, COL-1-004 유료방송은 확정 테마 없음."
+}

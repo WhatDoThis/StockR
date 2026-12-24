@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-24",
+  "quotes": {
+    "440110.KQ": {
+      "name": "파두",
+      "date": "2026-12-24",
+      "close": 34250.0,
+      "turnover_eok": 185.08,
+      "chg_1d": 1.48,
+      "chg_5d": 2.24,
+      "vol_ratio": 0.95,
+      "yahoo_name": "FADU Inc."
+    },
+    "000660.KS": {
+      "name": "SK하이닉스",
+      "date": "2026-12-24",
+      "close": 1178000.0,
+      "turnover_eok": 22349.73,
+      "chg_1d": 0.08,
+      "chg_5d": -3.84,
+      "vol_ratio": 0.68,
+      "yahoo_name": "SK hynix Inc."
+    },
+    "005930.KS": {
+      "name": "삼성전자",
+      "date": "2026-12-24",
+      "close": 183700.0,
+      "turnover_eok": 23450.19,
+      "chg_1d": 1.6,
+      "chg_5d": 3.14,
+      "vol_ratio": 0.74,
+      "yahoo_name": "Samsung Electronics Co., Ltd."
+    },
+    "053800.KQ": {
+      "name": "안랩",
+      "date": "2026-12-24",
+      "close": 358000.0,
+      "turnover_eok": 1771.14,
+      "chg_1d": 0.85,
+      "chg_5d": 10.15,
+      "vol_ratio": 0.49,
+      "yahoo_name": "AhnLab, Inc."
+    },
+    "042510.KQ": {
+      "name": "라온시큐어",
+      "date": "2026-12-24",
+      "close": 28350.0,
+      "turnover_eok": 621.69,
+      "chg_1d": 0.89,
+      "chg_5d": 1.98,
+      "vol_ratio": 1.09,
+      "yahoo_name": "Raonsecure Co., Ltd."
+    },
+    "263860.KQ": {
+      "name": "지니언스",
+      "date": "2026-12-24",
+      "close": 75000.0,
+      "turnover_eok": 1940.15,
+      "chg_1d": 13.98,
+      "chg_5d": 15.56,
+      "vol_ratio": 1.52,
+      "yahoo_name": "Genians, Inc."
+    },
+    "267260.KS": {
+      "name": "HD현대일렉트릭",
+      "date": "2026-12-24",
+      "close": 552000.0,
+      "turnover_eok": 381.1,
+      "chg_1d": 0.36,
+      "chg_5d": 0.55,
+      "vol_ratio": 0.38,
+      "yahoo_name": "HD Hyundai Electric Co., Ltd."
+    },
+    "298040.KS": {
+      "name": "효성중공업",
+      "date": "2026-12-24",
+      "close": 2196000.0,
+      "turnover_eok": 370.9,
+      "chg_1d": -0.63,
+      "chg_5d": 0.32,
+      "vol_ratio": 0.49,
+      "yahoo_name": "Hyosung Heavy Industries Corporation"
+    },
+    "010120.KS": {
+      "name": "LS ELECTRIC",
+      "date": "2026-12-24",
+      "close": 156100.0,
+      "turnover_eok": 445.91,
+      "chg_1d": 0.26,
+      "chg_5d": 0.77,
+      "vol_ratio": 0.58,
+      "yahoo_name": "LS ELECTRIC Co., Ltd."
+    },
+    "062040.KS": {
+      "name": "산일전기",
+      "date": "2026-12-24",
+      "close": 136800.0,
+      "turnover_eok": 112.36,
+      "chg_1d": -0.73,
+      "chg_5d": -3.25,
+      "vol_ratio": 0.48,
+      "yahoo_name": "Sanil Electric Co., Ltd."
+    },
+    "005380.KS": {
+      "name": "현대차",
+      "date": "2026-12-24",
+      "close": 326500.0,
+      "turnover_eok": 4268.94,
+      "chg_1d": 3.16,
+      "chg_5d": 19.82,
+      "vol_ratio": 1.54,
+      "yahoo_name": "Hyundai Motor Company"
+    },
+    "012330.KS": {
+      "name": "현대모비스",
+      "date": "2026-12-24",
+      "close": 460500.0,
+      "turnover_eok": 1736.31,
+      "chg_1d": 3.6,
+      "chg_5d": 11.77,
+      "vol_ratio": 0.78,
+      "yahoo_name": "Hyundai Mobis Co.,Ltd"
+    },
+    "000640.KS": {
+      "name": "동아제약",
+      "date": "2026-12-24",
+      "close": 113200.0,
+      "turnover_eok": 19.46,
+      "chg_1d": 0.18,
+      "chg_5d": 3.85,
+      "vol_ratio": 0.81,
+      "yahoo_name": "Dong-A Pharmaceutical Co.,Ltd."
+    },
+    "402340.KS": {
+      "name": "SK스퀘어",
+      "date": "2026-12-24",
+      "close": 714000.0,
+      "turnover_eok": 2000.29,
+      "chg_1d": 2.88,
+      "chg_5d": 0.28,
+      "vol_ratio": 0.56,
+      "yahoo_name": "SK Square Co., Ltd."
+    },
+    "034730.KS": {
+      "name": "SK",
+      "date": "2026-12-24",
+      "close": 531000.0,
+      "turnover_eok": 618.25,
+      "chg_1d": -0.75,
+      "chg_5d": 0.0,
+      "vol_ratio": 0.72,
+      "yahoo_name": "SK Inc."
+    },
+    "105560.KS": {
+      "name": "KB금융",
+      "date": "2026-12-24",
+      "close": 143500.0,
+      "turnover_eok": 388.83,
+      "chg_1d": 0.56,
+      "chg_5d": 4.36,
+      "vol_ratio": 0.27,
+      "yahoo_name": "KB Financial Group Inc."
+    },
+    "086790.KS": {
+      "name": "하나금융지주",
+      "date": "2026-12-24",
+      "close": 113600.0,
+      "turnover_eok": 241.04,
+      "chg_1d": 0.71,
+      "chg_5d": 3.65,
+      "vol_ratio": 0.19,
+      "yahoo_name": "Hana Financial Group Inc."
+    },
+    "079550.KS": {
+      "name": "LIG D&A",
+      "date": "2026-12-24",
+      "close": 430500.0,
+      "turnover_eok": 311.63,
+      "chg_1d": -1.49,
+      "chg_5d": 10.38,
+      "vol_ratio": 0.74,
+      "yahoo_name": "LIG Defense&Aerospace Co., Ltd."
+    },
+    "012450.KS": {
+      "name": "한화에어로스페이스",
+      "date": "2026-12-24",
+      "close": 737000.0,
+      "turnover_eok": 510.79,
+      "chg_1d": -0.67,
+      "chg_5d": 17.54,
+      "vol_ratio": 0.44,
+      "yahoo_name": "Hanwha Aerospace Co., Ltd."
+    },
+    "064350.KS": {
+      "name": "현대로템",
+      "date": "2026-12-24",
+      "close": 73000.0,
+      "turnover_eok": 214.73,
+      "chg_1d": 0.14,
+      "chg_5d": 7.99,
+      "vol_ratio": 0.69,
+      "yahoo_name": "Hyundai Rotem Company"
+    },
+    "006360.KS": {
+      "name": "GS건설",
+      "date": "2026-12-24",
+      "close": 32800.0,
+      "turnover_eok": 298.25,
+      "chg_1d": 2.34,
+      "chg_5d": 10.44,
+      "vol_ratio": 1.57,
+      "yahoo_name": "GS Engineering & Construction Corporation"
+    },
+    "028260.KS": {
+      "name": "삼성물산",
+      "date": "2026-12-24",
+      "close": 321000.0,
+      "turnover_eok": 695.79,
+      "chg_1d": 0.78,
+      "chg_5d": 8.63,
+      "vol_ratio": 0.85,
+      "yahoo_name": "Samsung C&T Corporation"
+    },
+    "002990.KS": {
+      "name": "금호건설",
+      "date": "2026-12-24",
+      "close": 9990.0,
+      "turnover_eok": 38.67,
+      "chg_1d": -1.38,
+      "chg_5d": -1.87,
+      "vol_ratio": 0.62,
+      "yahoo_name": "KUMHO Engineering & Construction Co., Ltd."
+    },
+    "277810.KQ": {
+      "name": "레인보우로보틱스",
+      "date": "2026-12-24",
+      "close": 536000.0,
+      "turnover_eok": 488.62,
+      "chg_1d": 2.1,
+      "chg_5d": 1.71,
+      "vol_ratio": 0.43,
+      "yahoo_name": "Rainbow Robotics Co.,Ltd."
+    },
+    "454910.KS": {
+      "name": "두산로보틱스",
+      "date": "2026-12-24",
+      "close": 57600.0,
+      "turnover_eok": 166.16,
+      "chg_1d": -0.52,
+      "chg_5d": 2.67,
+      "vol_ratio": 0.79,
+      "yahoo_name": "Doosan Robotics Inc."
+    },
+    "003490.KS": {
+      "name": "대한항공",
+      "date": "2026-12-24",
+      "close": 29500.0,
+      "turnover_eok": 356.98,
+      "chg_1d": -1.01,
+      "chg_5d": 0.0,
+      "vol_ratio": 0.47,
+      "yahoo_name": "Korean Airlines Co.,Ltd."
+    },
+    "150900.KQ": {
+      "name": "파수",
+      "date": "2026-12-24",
+      "close": 12520.0,
+      "turnover_eok": 255.32,
+      "chg_1d": 7.1,
+      "chg_5d": 13.82,
+      "vol_ratio": 1.77,
+      "yahoo_name": "FASOO AI Co.,Ltd."
+    },
+    "047810.KS": {
+      "name": "한국항공우주",
+      "date": "2026-12-24",
+      "close": 108300.0,
+      "turnover_eok": 177.89,
+      "chg_1d": -1.01,
+      "chg_5d": 12.34,
+      "vol_ratio": 0.53,
+      "yahoo_name": "Korea Aerospace Industries, Ltd."
+    },
+    "099320.KQ": {
+      "name": "쎄트렉아이",
+      "date": "2026-12-24",
+      "close": 98500.0,
+      "turnover_eok": 72.85,
+      "chg_1d": 5.57,
+      "chg_5d": 4.12,
+      "vol_ratio": 0.7,
+      "yahoo_name": "Satrec Initiative Co., Ltd."
+    }
+  },
+  "themes": {
+    "T01": {
+      "n": 2,
+      "avg_1d": 0.78,
+      "avg_5d": -0.8,
+      "breadth_1d": 1.0
+    },
+    "T02": {
+      "n": 2,
+      "avg_1d": 0.84,
+      "avg_5d": -0.35,
+      "breadth_1d": 1.0
+    },
+    "T10": {
+      "n": 4,
+      "avg_1d": 5.71,
+      "avg_5d": 10.38,
+      "breadth_1d": 1.0
+    },
+    "T03": {
+      "n": 4,
+      "avg_1d": -0.18,
+      "avg_5d": -0.4,
+      "breadth_1d": 0.5
+    },
+    "T06": {
+      "n": 4,
+      "avg_1d": 2.08,
+      "avg_5d": 8.99,
+      "breadth_1d": 0.75
+    },
+    "T07": {
+      "n": 1,
+      "avg_1d": 0.18,
+      "avg_5d": 3.85,
+      "breadth_1d": 1.0
+    },
+    "T11": {
+      "n": 4,
+      "avg_1d": 0.85,
+      "avg_5d": 2.07,
+      "breadth_1d": 0.75
+    },
+    "T09": {
+      "n": 3,
+      "avg_1d": 0.09,
+      "avg_5d": 2.67,
+      "breadth_1d": 0.67
+    },
+    "T04": {
+      "n": 3,
+      "avg_1d": -0.67,
+      "avg_5d": 11.97,
+      "breadth_1d": 0.33
+    },
+    "T05": {
+      "n": 4,
+      "avg_1d": 0.47,
+      "avg_5d": 6.3,
+      "breadth_1d": 0.75
+    },
+    "T12": {
+      "n": 3,
+      "avg_1d": 1.3,
+      "avg_5d": 11.33,
+      "breadth_1d": 0.33
+    }
+  },
+  "members": {
+    "T01": [
+      "440110.KQ",
+      "000660.KS"
+    ],
+    "T02": [
+      "000660.KS",
+      "005930.KS"
+    ],
+    "T10": [
+      "053800.KQ",
+      "042510.KQ",
+      "263860.KQ",
+      "053800.KQ",
+      "263860.KQ",
+      "150900.KQ",
+      "042510.KQ"
+    ],
+    "T03": [
+      "267260.KS",
+      "298040.KS",
+      "010120.KS",
+      "062040.KS"
+    ],
+    "T06": [
+      "005380.KS",
+      "012330.KS",
+      "277810.KQ",
+      "454910.KS",
+      "277810.KQ",
+      "454910.KS"
+    ],
+    "T07": [
+      "000640.KS"
+    ],
+    "T11": [
+      "402340.KS",
+      "034730.KS",
+      "105560.KS",
+      "086790.KS"
+    ],
+    "T09": [
+      "105560.KS",
+      "086790.KS",
+      "003490.KS"
+    ],
+    "T04": [
+      "079550.KS",
+      "012450.KS",
+      "064350.KS"
+    ],
+    "T05": [
+      "064350.KS",
+      "006360.KS",
+      "028260.KS",
+      "002990.KS"
+    ],
+    "T12": [
+      "047810.KS",
+      "099320.KQ",
+      "012450.KS"
+    ]
+  },
+  "failed": []
+}

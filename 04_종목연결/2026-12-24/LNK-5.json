@@ -1,0 +1,269 @@
+{
+ "meta": {
+  "agent": "lnk-industrial",
+  "team": "LNK-5",
+  "date": "2026-12-24",
+  "round": 1
+ },
+ "candidates": [
+  {
+   "ticker": "079550",
+   "name": "LIG D&A",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04"
+   ],
+   "item_ids": [
+    "COL-4-04",
+    "COL-6-002",
+    "COL-4-16"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 7,
+    "biz_link": 10,
+    "recognition": 8,
+    "timing": 6,
+    "market": 4,
+    "risk": 5
+   },
+   "rationale": "impact: 해양정보함 2179억+현궁 1088억 방사청 계약(합산 2025 매출 약 7.6%), biz_link: 계약 당사자·유도무기 주력, recognition: PB-DEFENSE 대표주(구 LIG넥스원), timing: 09:36 공시 후 12-24 -1.49%·5일 +10.38% 일부 선반영, market: 거래량 0.74배·거래대금 312억·장중 상승분 반납, risk: 임시 5",
+   "risks": [
+    "매출 인식 기간이 길다(2029·2033년)",
+    "방산주 차익실현",
+    "러·우 휴전 심리"
+   ],
+   "invalidation": "방산 대표주 동반 하락 지속 또는 계약 정정"
+  },
+  {
+   "ticker": "012450",
+   "name": "한화에어로스페이스",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04"
+   ],
+   "item_ids": [
+    "COL-3-03",
+    "COL-5-015",
+    "COL-5-014",
+    "COL-4-16"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 4,
+    "biz_link": 7,
+    "recognition": 10,
+    "timing": 5,
+    "market": 4,
+    "risk": 5
+   },
+   "rationale": "impact: ITAR 동맹국 재수출 면제 확대(완제품·천궁II 등 제외 보도, 2027-02 발효), biz_link: 방산 대표 사업자이나 직접 계약 없음, recognition: PB-DEFENSE 대장주, timing: 12-24 -0.67%·5일 +17.54% 선반영 큼, market: 거래량 0.44배, 당일 수급 확인 불가, risk: 임시 5",
+   "risks": [
+    "직접 수주 재료 없음",
+    "ITAR 재보도 성격",
+    "5일 급등 후 차익실현"
+   ],
+   "invalidation": "방산 대표주 동반 약세 또는 ITAR 수혜 범위 축소 확인"
+  },
+  {
+   "ticker": "064350",
+   "name": "현대로템",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04",
+    "T05"
+   ],
+   "item_ids": [
+    "COL-1-002",
+    "COL-1-003",
+    "COL-4-16",
+    "COL-5-014"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 4,
+    "biz_link": 7,
+    "recognition": 8,
+    "timing": 6,
+    "market": 4,
+    "risk": 5
+   },
+   "rationale": "impact: 철도안전 예산 3조·광역교통 149조(철도차량 수혜는 추론, 다년), biz_link: 철도차량·전차 보유, 이번 예산 직접 발주 아님, recognition: 방산 대표주(PB-DEFENSE), timing: 12-24 +0.14%(장중 +6.17% 보도 후 반납)·5일 +7.99%, market: 거래량 0.69배·윗꼬리, risk: 임시 5",
+   "risks": [
+    "직접 계약 없음",
+    "SOC 예산 집행 시차",
+    "방산 차익실현"
+   ],
+   "invalidation": "방산주 동반 약세 지속"
+  },
+  {
+   "ticker": "006360",
+   "name": "GS건설",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T05"
+   ],
+   "item_ids": [
+    "COL-4-03",
+    "COL-6-001"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 7,
+    "biz_link": 10,
+    "recognition": 6,
+    "timing": 5,
+    "market": 7,
+    "risk": 5
+   },
+   "rationale": "impact: 중계본동 재개발 1조4025억(매출 11.26%), biz_link: 계약 당사자, recognition: 대형 건설주이나 테마 대장 확인 없음, timing: 14:05 공시 당일 +2.34%·5일 +10.44% 및 2021년 시공사 선정 건의 본계약이라 선반영, market: 거래량 1.57배·거래대금 298억, risk: 임시 5",
+   "risks": [
+    "기선정 사업의 본계약",
+    "장기 매출 인식",
+    "서울 아파트값 4주 하락"
+   ],
+   "invalidation": "건설주 동반 약세 또는 계약 정정"
+  },
+  {
+   "ticker": "028260",
+   "name": "삼성물산",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T05"
+   ],
+   "item_ids": [
+    "COL-4-02",
+    "COL-6-003",
+    "COL-6-016"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 7,
+    "recognition": 5,
+    "timing": 6,
+    "market": 6,
+    "risk": 5
+   },
+   "rationale": "impact: 평택 P5 마감공사 2조3154억은 변경계약 총액(전액 신규 아님, 계열사 물량), 미국 투자 수주는 기대 단계, biz_link: 시공 당사자이나 복합기업이라 건설 매출 일부, recognition: 지주 성격이 강해 건설 테마 대표성 보통, timing: 17:06 장 마감 후 공시, 12-24 +0.78%·5일 +8.63%, market: 거래대금 696억·거래량 0.85배, risk: 임시 5",
+   "risks": [
+    "신규 증분 금액 불명확",
+    "계열사 내부 물량",
+    "지주 요인이 주가에 섞임"
+   ],
+   "invalidation": "삼성전자 팹 투자 일정 지연 또는 증분이 미미하다는 확인"
+  },
+  {
+   "ticker": "002990",
+   "name": "금호건설",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T05"
+   ],
+   "item_ids": [
+    "COL-6-004",
+    "COL-1-003"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 9,
+    "recognition": 4,
+    "timing": 5,
+    "market": 3,
+    "risk": 5
+   },
+   "rationale": "impact: 잠실 MICE 3690억(지분 10%분, 매출 18.28%), 광역교통 투자는 업종 배경(이 종목 직접 근거는 공시 1건), biz_link: 공사 계약 당사자, recognition: 중소형 건설주, timing: 17:01 장 마감 후 공시이나 알려진 민자사업이라 선반영 지적, 12-24 -1.38%, market: 거래대금 39억·거래량 0.62배·5일 -1.87%, risk: 임시 5",
+   "risks": [
+    "저유동성",
+    "공기 62개월 장기 인식",
+    "알려진 사업"
+   ],
+   "invalidation": "12-28 거래대금 증가 없이 약세 또는 계약 정정"
+  },
+  {
+   "ticker": "277810",
+   "name": "레인보우로보틱스",
+   "market": "KOSDAQ",
+   "theme_ids": [
+    "T06"
+   ],
+   "item_ids": [
+    "COL-1-011",
+    "COL-4-13"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 6,
+    "recognition": 9,
+    "timing": 6,
+    "market": 4,
+    "risk": 5
+   },
+   "rationale": "impact: 2027 AI 로봇 1400여대 공공구매·실증 5000억(배분 미정), biz_link: 로봇 제조, 수혜 매출 미확인, recognition: 로봇 대장주, timing: 12-22 발표 후속 보도, 12-24 +2.1%, market: 거래대금 489억이나 거래량 0.43배, risk: 임시 5",
+   "risks": [
+    "후속 보도라 신규성 낮음",
+    "예산 집행 2027년",
+    "고평가 부담"
+   ],
+   "invalidation": "로봇주 동반 약세 또는 CES 기대 소멸"
+  },
+  {
+   "ticker": "454910",
+   "name": "두산로보틱스",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T06"
+   ],
+   "item_ids": [
+    "COL-1-011",
+    "COL-4-13"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 4,
+    "biz_link": 6,
+    "recognition": 7,
+    "timing": 7,
+    "market": 4,
+    "risk": 5
+   },
+   "rationale": "impact: 공공구매 1400여대(배분 미정), biz_link: 협동로봇 제조, 수혜 매출 미확인, recognition: 로봇 주요주, timing: 12-24 -0.52%·5일 +2.67% 반영 적음(정책 신규성은 낮음), market: 거래대금 166억·거래량 0.79배, risk: 임시 5",
+   "risks": [
+    "수혜 배분 불확실",
+    "적자 여부 LNK-7 확인 필요"
+   ],
+   "invalidation": "로봇주 동반 약세"
+  },
+  {
+   "ticker": "003490",
+   "name": "대한항공",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T09"
+   ],
+   "item_ids": [
+    "COL-2-15",
+    "COL-2-08",
+    "COL-5-002"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 7,
+    "recognition": 6,
+    "timing": 7,
+    "market": 4,
+    "risk": 5
+   },
+   "rationale": "impact: WTI -3.6%·원/달러 하락은 유류비·외화비용 우호(폭 작고 방향성 약함), biz_link: 항공유 원가 직접 노출, recognition: 유가 하락 수혜 대표 항공주, timing: 12-24 -1.01%·5일 0.0% 반영 적음, market: 거래량 0.47배·거래대금 357억, risk: 임시 5",
+   "risks": [
+    "휴장 3일 중 이란 변수로 유가 반등 가능(COL-3-06)",
+    "T09 방향 ±"
+   ],
+   "invalidation": "12-28 개장 전 유가 급반등"
+  }
+ ],
+ "note": "기준 12-24 종가(야후 조회, 종목명으로 코드·시장 확인), 다음 거래일 12-28. T12 우주(개연성 4)는 검증 통과 근거 1건(COL-4-09)뿐이라 종목당 2건 미달, 연결 제외. 혜인(T01 데이터센터 295억, 12-24 거래량 11.6배)은 근거 1건뿐이라 제외. 삼성E&A는 미국 투자 수주 기대 1건뿐이라 제외. T03 전력설비는 LNK-2 담당. 종목별 12-24 외국인·기관 수급은 웹 검색에서 확인 불가, market 은 가격·거래량 기준. risk 는 임시값."
+}

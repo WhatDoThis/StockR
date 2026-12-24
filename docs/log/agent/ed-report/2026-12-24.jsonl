@@ -1,0 +1,2 @@
+{"ts": "2026-12-24T18:01:07+09:00", "date": "2026-12-24", "run_id": "2026-12-24", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "start", "msg": "보고서 작성 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-24T18:02:27+09:00", "date": "2026-12-24", "run_id": "2026-12-24", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "done", "msg": "추천 0·관심 5 보고서 작성 완료", "metrics": {"top": 0, "watch": 5, "links": 17}, "refs": []}

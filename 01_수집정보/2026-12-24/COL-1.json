@@ -1,0 +1,361 @@
+{
+ "meta": {
+  "agent": "col-politics",
+  "team": "COL-1",
+  "date": "2026-12-24",
+  "round": 1
+ },
+ "items": [
+  {
+   "id": "COL-1-001",
+   "title": "건보 검체검사 위·수탁 제도 27년 만에 개편",
+   "summary": "복지부(정책브리핑 12-24), 검체검사 위·수탁 제도 27년 만에 개편. 위탁검사관리료(10%) 폐지, 위탁·수탁기관 분리 지급, 2027년 1월 시행(메디게이트 11-17 기준 진단검사 위탁 25%·수탁 45%).",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVmRSRThvZU8wYlZSQnhKakpuYUxFUlBzVkMxMFBnUTc4WENvV3gyenpWSFROZUc4ZURQblg5bEg2WC1TUmVfVm5HcEdtOUpfMjZUWVNsUC05ZWYyeHBpd0dTeWdOWjl6WklpVVJzMFFOT3Nkd21vMjF6ZVE0S0l0TzkyVUkzU0R3blhR?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-24T13:25:18+09:00",
+   "category": "정책",
+   "keywords": [
+    "검체검사",
+    "수탁기관",
+    "건강보험",
+    "위탁검사관리료",
+    "진단"
+   ],
+   "collector_opinion": "검체 수탁기관·진단검사 업종의 수가·정산 구조 변화. 수가 조정 동반으로 방향은 (-) 우려·(±), 배분 비율 최종값은 확인 필요.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-002",
+   "title": "국토부 철도안전 강화 16대 과제…철도안전 예산 2.8조→3조",
+   "summary": "국토부 12-24 4개 분야 16개 과제 발표. 철도안전 예산 올해 2.8조→내년 3조원, 콘크리트 침목 교체 연 500억→1,000억원, 종합검측차 1→4대(2028), 오송~평택 노후시설 2031년까지 개량.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOERudk1tLXZVazN4ZW1MZ3RBbk5nTUtMX0tjU3liNU1uTWlKQWkzZGZ5RWtoVDR4Z2oxWWYxQXdGdGNmUkpVM0NxTFN4Wk1zWm5kTmlTZXZNSmNBZlN6SXRkbTVOWklWQ3k3eVA5dGxLV0ZnTGlsOFZhczNxOTFkWVhabklrVDJjUFdr?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-24T06:00:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "철도안전",
+    "국토교통부",
+    "침목",
+    "AI CCTV",
+    "유지보수"
+   ],
+   "collector_opinion": "(+) 철도 신호·검측·침목·영상감시 업종 수요. 다년 예산이라 단기 실적 반영은 제한적.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-003",
+   "title": "지방권 광역교통 투자 대폭 확대…2030년까지 178개 사업 149조 원",
+   "summary": "정책브리핑 12-24 게재: 지방권 광역교통 투자 확대. 제5차 광역교통시행계획은 6개 대도시권 178개 사업 총 149조원, 지방권 국비 1.7배(12-22 심의·의결, 29일 관보 고시 예정).",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBweER5WUxjMjNNV3JfdUxETENrVjdTYjhuR2pLWDFzUTF4UjJ1a0pRaDFVNmdwT3ZiOWNkLWs4OG9qMzYxOWpFaTlRczg0enJBcFJEelJTR3Z6NUhqa1VqS2xoM1J3NUNvN085Ymh6ZEtsMWdL?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-24T04:26:22+09:00",
+   "category": "정책",
+   "keywords": [
+    "광역교통",
+    "광역철도",
+    "GTX",
+    "지방권",
+    "SOC"
+   ],
+   "collector_opinion": "(+) 건설·철도차량·시멘트 업종 중장기. 12-22 선행 보도가 있어 신규성은 낮음.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-004",
+   "title": "방미통위 유료방송 경쟁력 강화 방안…점유율 1/3 규제 폐지·요금 신고제",
+   "summary": "방미통위 12-23 보고(정책브리핑 12-24 게재): SO·IPTV의 가입자 점유율 1/3 상한 폐지, 요금 승인제→신고제, 2027년 방송법·IPTV법 개정 추진.",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTFo5NEQzWl9BMEFWNy02TE01V09pRzV1NVhHU3hHR0tHS0xfOVNIUzVUcmR5MFBwUG1TaFExbEs3eGd3LTEzVGwwYUpMSms5bXN6THlSWDZnZUdDQVlqRlczY0xXVkFEVHdFSGl4TGQybWNKeXpPQ0FPdVRCUTN0MDBjQzhLTkV1bmc?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-24T14:29:17+09:00",
+   "category": "정책",
+   "keywords": [
+    "유료방송",
+    "방미통위",
+    "IPTV",
+    "케이블TV",
+    "점유율규제"
+   ],
+   "collector_opinion": "(+) 통신 3사·케이블TV의 M&A·요금 자율성 확대. 법 개정 필요해 실행은 2027년 이후.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-005",
+   "title": "3개월 이상 빈 공적임대, 소득·자산 무관 무주택자 입주 허용",
+   "summary": "정책브리핑 12-23 20:27: 3개월 이상 공실인 공적임대주택은 소득·자산과 관계없이 무주택자도 입주 가능.",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUThGeFhmQndnSS1WWWN2VWw1NFFIcU1PQVdpTzQtNmFyc1hiSkRRcjQzbDN6RlVXT3NTOVFHSzFqUzJOdXE1ZnlBclFQMEdiN2dfRzd1TmlESTN6VmlsUDZGVE1CM2hIc19vWldhUjdlT1c1YXVSLWZzdjlQWnRHTWpZQXlPenY4OUE?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-23T20:27:10+09:00",
+   "category": "정책",
+   "keywords": [
+    "공적임대",
+    "공실",
+    "무주택자",
+    "주거정책"
+   ],
+   "collector_opinion": "(±) 주거정책 완화로 상장사 직접 영향은 제한적. 임대 공실 해소 목적.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-006",
+   "title": "14차 석유 최고가격 24일 밤 발표 예정…단계적 해제 방침",
+   "summary": "산업부가 12-24 14차 석유 최고가격 발표 예정(올해 마지막). 현행(13차) 정유사 공급가 상한 휘발유 1,724원·경유 1,713원·등유 1,320원. 정부는 2027 경제정책방향에서 단계적 해제 방침.",
+   "url": "https://www.mediapen.com/news/view/1146954",
+   "source": {
+    "name": "미디어펜",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T11:36:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "석유최고가격",
+    "정유사",
+    "산업통상부",
+    "휘발유",
+    "가격상한"
+   ],
+   "collector_opinion": "(±) 정유 업종. 해제 방향은 (+)이나 14차 가격 결과는 수집 시점 미발표, 확인 필요.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-007",
+   "title": "일몰법안 8건 29일 본회의 일괄 처리 추진…국힘 필리버스터 예고",
+   "summary": "민주당이 12-29 본회의에서 일몰 법안 8건(예금자보호법·청년고용촉진특별법·지방세 관련 등) 일괄 처리 추진. 국민의힘 8건 모두 필리버스터 예고로 연내 처리 불투명.",
+   "url": "https://www.kukinews.com/article/view/kuk202612240108",
+   "source": {
+    "name": "쿠키뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T15:51:03+09:00",
+   "category": "정책",
+   "keywords": [
+    "일몰법",
+    "본회의",
+    "필리버스터",
+    "예금자보호법",
+    "국회"
+   ],
+   "collector_opinion": "(±) 예금자보호법 지연 시 금융권(저축은행·상호금융) 불확실성. 시장 전반은 정국 경색 부담.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-008",
+   "title": "'비급여 가격 상한제' 법안 발의에 의료계 반발",
+   "summary": "비급여 진료비의 가격 기준·상한을 정부가 정하도록 하는 법안이 발의, 의료계는 가격 결정권 침해·위헌 소지라며 반발(연합 12-24).",
+   "url": "https://www.yna.co.kr/view/AKR20261224128600530",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T16:29:14+09:00",
+   "category": "정책",
+   "keywords": [
+    "비급여",
+    "가격상한제",
+    "의료법안",
+    "실손보험",
+    "의료계"
+   ],
+   "collector_opinion": "(±) 손보(실손 손해율 +), 비급여 의료기기·시술 업종(-). 발의 단계라 통과 불확실.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-1-009",
+   "title": "호남 반도체 국가산단 토지거래허가구역 364㎢→21㎢ 조정",
+   "summary": "호남 반도체 첨단국가산단 토지거래허가구역을 364.19㎢(7월 지정)에서 21㎢로 조정 공고, 약 94% 해제(KBC·연합 보도 제목 기준, 12-24).",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50QmRtdXc3WEFITnl1cU1ENHpGUEJmUXB3c2VxaXhlS1NwajhWYl9vMzhreEZKOWxmZW1pUW5XS2I5cnVLYS1OcWYtMmNoZzY2dWF0aGFkWlptUzZzaFdFTFd3?oc=5",
+   "source": {
+    "name": "KBC광주방송",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T14:55:27+09:00",
+   "category": "정책",
+   "keywords": [
+    "호남반도체산단",
+    "토지거래허가구역",
+    "국가산단",
+    "광주",
+    "부동산"
+   ],
+   "collector_opinion": "(+) 호남 지역 토지 보유·건설 테마 제한적. 산단 7월 지정 일정 진행 신호.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-010",
+   "title": "여당, 한은 세종 이전용 한은법 개정안 발의…입법 본격화",
+   "summary": "강준현 의원 한국은행법 개정안 대표 발의(뉴시스 12-24), 한은 주사무소 서울 규정 개정이 쟁점. 이 대통령은 '공공기관 독립성은 소재지로 결정되지 않는다'고 발언, 한은 노조는 국정조사 요구.",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pZW9vUlRvTUt4ZXJpRkxnOWRJS3FfZ1ppWlp5b2ZTVGU5ZU0yX3dIbEpvenVCd3REbG01V3kzeGlDbzc3YWNCMzkzNkotYmV0Xzl1NldOXzVxTDlSaEEyWNIBeEFVX3lxTE9TWEl0NG5jRGlJZEQ1ZmNwUmlKbzU2V1RmMGRaSkJHZGtpbDNkTGc4eFJNSkY1UVRXY1NQZk9UWDBDWUNhaWlUVXpfcUVlYTJPVzNFdFR6RzhKVkY5QUNFZ19UVzd2aS1vR2dUaS1WVmZQYjF4aXpjVg?oc=5",
+   "source": {
+    "name": "뉴시스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T16:59:27+09:00",
+   "category": "정책",
+   "keywords": [
+    "한국은행",
+    "한은법",
+    "세종이전",
+    "공공기관이전",
+    "노조"
+   ],
+   "collector_opinion": "(±) 금융권 반발·정치 갈등 지속. 상장사 직접 영향은 제한적.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-011",
+   "title": "2027 경제정책방향: 내년 AI 로봇 1,400여 대 공공 구매",
+   "summary": "정부가 2027년 AI 로봇 1,400여 대를 구매하고 2030년까지 누적 1만5,000대 보급, 제조·농업·돌봄 실증에 내년 5,000억원 투입.",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OS2pCc3hTbllxZkR3Zk5mRnQ5RnlBZjYtZHlpYUFzaXdjU1F6RDJ5a0dmOGhXVFZOTmlvLUt3SmU3QnBfdnZaVEFBVGc4b3M?oc=5",
+   "source": {
+    "name": "와우테일",
+    "type": "언론"
+   },
+   "published_at": "2026-12-23T23:25:20+09:00",
+   "category": "정책",
+   "keywords": [
+    "AI로봇",
+    "피지컬AI",
+    "공공구매",
+    "실증",
+    "경제정책방향"
+   ],
+   "collector_opinion": "(+) 로봇·감속기·센서 업종의 초기 수요. 12-22 발표분의 후속 보도라 신규성은 낮음.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-012",
+   "title": "대통령 지지율 36%로 7%p 급락…대법원장 탄핵 정국 확산",
+   "summary": "NBS 12-24 발표: 대통령 지지율 36%(7%p 하락, 취임 후 최저), 헌재 탄핵 '기각' 56% vs '인용' 31%. 대학가 탄핵 규탄 총회·여야 대치 확산.",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmUUFyb01HdXhPTzhFQVZ4SDBlaEZ3WkFxVi1fNWxrN1oxTFZraDNnMWtZdkZfaGFvWThSR0JjVjlrQ29ZWm92UjZjenpRV0VIM0FKMV81NnJCUkZsYzBpYXJqdEs5Z3Vlb0JTaEtzTWs4cG41SW0w0gFmQVVfeXFMTjNaS29HTm1BcUNFaEFjS2pNZHRldzRGdVpXaW4wbmF2c3gwQy1kS2xqQm1ud0MxeldPWUxfekhBV3JyRTYzYnF1R3ZIZ0lsR2ZQUVdGZVEydFh2VWJBVWVTYVotYnZn?oc=5",
+   "source": {
+    "name": "동아일보",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T11:19:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "지지율",
+    "대법원장탄핵",
+    "NBS",
+    "정치불확실성",
+    "여야대치"
+   ],
+   "collector_opinion": "(-) 정치 불확실성으로 국회 입법 지연·정책 추진력 약화 가능. 업종 직접 영향은 제한적.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-013",
+   "title": "범정부 드론·대드론 표준·인증 로드맵…국산 드론 공공조달 우대",
+   "summary": "국조실 12-24 로드맵: 군용 드론 인증 2027년 7월, 공공용·대드론 인증 2028년 1월 시행. 공공부문 드론 68.7%가 수입산, 인증품은 조달 우선구매·가점.",
+   "url": "https://www.etoday.co.kr/news/view/2665106",
+   "source": {
+    "name": "이투데이",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T13:40:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "드론",
+    "대드론",
+    "인증",
+    "공공조달",
+    "국산화"
+   ],
+   "collector_opinion": "(+) 국산 드론·대드론·통신보안 부품 업종. 시행이 2027~2028년이라 단기는 테마성.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-014",
+   "title": "[속보·지정학] 미·중 무역휴전 내년 7월 10일까지 6개월 연장",
+   "summary": "美 재무장관이 중국과의 무역휴전을 2027년 7월 10일까지 6개월 연장 합의했다고 발표, 中도 확인(12-24 보도). 반도체·희토류 갈등은 지속.",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iWGNWaU5ObGNld0FFQjlaNXNiRDJyQ2xUMzZXOE5JLTBzRXZxUmRxVk5CcXFSZ004UVlvbUVWZVItVmZUNmxQR2l1VWZKSUxybVRGc2hORURtSkdfSGxCVngwZFJydElFODBYazdkcnpmNEZoN1HSAXZBVV95cUxPSHpsaVhoZXd6cTJoeDJiTW9MTVhERm16dWstTFNGNzFDREFucG1pRXE1Q29NZmNBVnVSQUtqYU5sdXRtM2hGSUNja0ZVaVhPdHZHQTR5d0JPZmtoRTRwamJtNEk4bDZReVJweENZT28yLS1nYXl3?oc=5",
+   "source": {
+    "name": "MBC",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T06:01:52+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "미중",
+    "무역휴전",
+    "관세",
+    "희토류",
+    "반도체"
+   ],
+   "collector_opinion": "[부담당] (+) 반도체·IT 하드웨어·수출주 불확실성 완화.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-015",
+   "title": "[속보·지정학] 中 외교부 '美 반도체 수출통제 법안, 무역합의 위배'",
+   "summary": "中 외교부가 12-24 미 의회의 반도체 수출통제 강화 입법이 무역휴전 합의에 어긋난다며 시행 중단 요구. 트럼프 대통령은 법안 서명을 유보(연합 마켓 12-24).",
+   "url": "https://www.yna.co.kr/view/AKR20261224144500083",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T16:59:50+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "반도체수출통제",
+    "MATCH법안",
+    "중국",
+    "미중갈등",
+    "반도체장비"
+   ],
+   "collector_opinion": "[부담당] (±) 국내 반도체 장비·메모리 업종 변동성. 서명 유보는 단기 (+), 법 확정 여부가 관건.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-016",
+   "title": "[속보·지정학] 美, 중국산 변압기·전력망 핵심장비 수입규제 가속",
+   "summary": "美 정부가 중국산 변압기·전력망 핵심장비의 수입 제한 방안을 추진(연합 12-24). 8월 전력망 행정명령의 후속 흐름(외신 기준), 적용 범위·시점은 확인 필요.",
+   "url": "https://www.yna.co.kr/view/AKR20261224073700009",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T11:28:16+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "변압기",
+    "전력망",
+    "중국산규제",
+    "전력기기",
+    "행정명령"
+   ],
+   "collector_opinion": "[부담당] (+) 국내 전력기기(변압기·차단기) 업종 반사이익 기대. 세부 규칙 확인 필요.",
+   "self_confidence": 6,
+   "round": 1
+  }
+ ]
+}

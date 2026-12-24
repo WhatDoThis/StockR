@@ -1,0 +1,2 @@
+{"ts": "2026-12-24T17:55:41+09:00", "date": "2026-12-24", "run_id": "2026-12-24", "level": "info", "team": "LNK-2", "agent": "lnk-battery-energy", "event": "start", "msg": "연결 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-24T17:56:59+09:00", "date": "2026-12-24", "run_id": "2026-12-24", "level": "info", "team": "LNK-2", "agent": "lnk-battery-energy", "event": "done", "msg": "LNK-2 6종목 연결(T03·T06)", "metrics": {"candidates": 6, "themes_used": 2}, "refs": []}

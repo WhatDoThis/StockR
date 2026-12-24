@@ -1,0 +1,2 @@
+{"ts": "2026-12-24T17:54:21+09:00", "date": "2026-12-24", "run_id": "2026-12-24", "level": "info", "team": "ANA-2", "agent": "ana-impact", "event": "start", "msg": "통합 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-24T17:55:17+09:00", "date": "2026-12-24", "run_id": "2026-12-24", "level": "info", "team": "ANA-2", "agent": "ana-impact", "event": "done", "msg": "ANA-3 확정 테마 12건(직접 11·연상 1)", "metrics": {"themes": 12, "inferred": 1, "covered_items": 80, "conflicts": 5}, "refs": []}

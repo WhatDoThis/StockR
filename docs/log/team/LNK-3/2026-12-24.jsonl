@@ -1,0 +1,2 @@
+{"ts": "2026-12-24T17:55:41+09:00", "date": "2026-12-24", "run_id": "2026-12-24", "level": "info", "team": "LNK-3", "agent": "lnk-bio", "event": "start", "msg": "연결 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-24T17:57:15+09:00", "date": "2026-12-24", "run_id": "2026-12-24", "level": "info", "team": "LNK-3", "agent": "lnk-bio", "event": "done", "msg": "연결 완료: 후보 1 (동아제약), 듀켐바이오 근거 부족 제외", "metrics": {"candidates": 1, "themes_used": 1}, "refs": []}

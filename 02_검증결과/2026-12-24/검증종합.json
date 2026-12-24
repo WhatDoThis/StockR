@@ -1,0 +1,2195 @@
+{
+  "date": null,
+  "round": 2,
+  "generated_at": "2026-12-24T17:53:15+09:00",
+  "weights": {
+    "VER-1": 40,
+    "VER-2": 35,
+    "VER-3": 25
+  },
+  "summary": {
+    "pass": 99,
+    "supplement": 0,
+    "drop": 2,
+    "pending": 0,
+    "missing": {},
+    "tickets": []
+  },
+  "items": [
+    {
+      "item_id": "COL-1-001",
+      "team": "COL-1",
+      "title": "건보 검체검사 위·수탁 제도 27년 만에 개편",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVmRSRThvZU8wYlZSQnhKakpuYUxFUlBzVkMxMFBnUTc4WENvV3gyenpWSFROZUc4ZURQblg5bEg2WC1TUmVfVm5HcEdtOUpfMjZUWVNsUC05ZWYyeHBpd0dTeWdOWjl6WklpVVJzMFFOT3Nkd21vMjF6ZVE0S0l0TzkyVUkzU0R3blhR?oc=5",
+      "category": "정책",
+      "scores": {
+        "VER-1": 84,
+        "VER-2": 90,
+        "VER-3": 66
+      },
+      "trust": 81.6,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] 수록 URL이 Google News 중계 링크라 정책브리핑 원문 미열람. 전문매체 다수가 12-24 고시 개정·25/45% 배분·2027-01-01 시행 확인",
+        "[VER-2] 데일리메디 등 의료전문지 다수와 위탁검사관리료 폐지·2027년 1월 시행 일치. 감점: '27년 만' 표현 미확인, 절감 규모는 매체별 상이(본문 미기재)",
+        "[VER-3] 위·수탁 개편 방향은 11월부터 보도(메디게이트 11-17), 시행 2027-01. 선반영 가능"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-002",
+      "team": "COL-1",
+      "title": "국토부 철도안전 강화 16대 과제…철도안전 예산 2.8조→3조",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOERudk1tLXZVazN4ZW1MZ3RBbk5nTUtMX0tjU3liNU1uTWlKQWkzZGZ5RWtoVDR4Z2oxWWYxQXdGdGNmUkpVM0NxTFN4Wk1zWm5kTmlTZXZNSmNBZlN6SXRkbTVOWklWQ3k3eVA5dGxLV0ZnTGlsOFZhczNxOTFkWVhabklrVDJjUFdr?oc=5",
+      "category": "정책",
+      "scores": {
+        "VER-1": 85,
+        "VER-2": 86,
+        "VER-3": 85
+      },
+      "trust": 85.35,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 수록 URL이 Google News 중계 링크라 정책브리핑 원문 미열람. 2.8조→3조·침목·검측차 수치는 복수 매체 일치. 대응 COL-3-17(정책브리핑 원문, 동일 사건)",
+        "[VER-2] 이투데이·헤럴드·파이낸셜뉴스 등 16대 과제, 침목 500억→1,000억, 검측차 1→4대 일치. 감점: 철도안전 예산 2.8조→3조는 독립 확인 못함. 대응 COL-3-17",
+        "[VER-3] 당일 발표, 예산은 중기 계획이라 종목 실적 연결 시점 먼 편. 대응 COL-1-002/3-17"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-003",
+      "team": "COL-1",
+      "title": "지방권 광역교통 투자 대폭 확대…2030년까지 178개 사업 149조 원",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBweER5WUxjMjNNV3JfdUxETENrVjdTYjhuR2pLWDFzUTF4UjJ1a0pRaDFVNmdwT3ZiOWNkLWs4OG9qMzYxOWpFaTlRczg0enJBcFJEelJTR3Z6NUhqa1VqS2xoM1J3NUNvN085Ymh6ZEtsMWdL?oc=5",
+      "category": "정책",
+      "scores": {
+        "VER-1": 84,
+        "VER-2": 93,
+        "VER-3": 62
+      },
+      "trust": 81.65,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] 수록 URL이 Google News 중계 링크라 정책브리핑 원문 미열람. 178개·149.1조·1.7배는 복수 매체 확인. 심의·의결은 12-22",
+        "[VER-2] 뉴시스·이투데이·SBS Biz·헤럴드 178개 사업 149조(1.7배) 일치. 감점: 일부 보도 180개·149.6조 표기",
+        "[VER-3] 12-22 심의·의결 사안의 재게재(수집 기간 전), 29일 고시 예정"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-004",
+      "team": "COL-1",
+      "title": "방미통위 유료방송 경쟁력 강화 방안…점유율 1/3 규제 폐지·요금 신고제",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTFo5NEQzWl9BMEFWNy02TE01V09pRzV1NVhHU3hHR0tHS0xfOVNIUzVUcmR5MFBwUG1TaFExbEs3eGd3LTEzVGwwYUpMSms5bXN6THlSWDZnZUdDQVlqRlczY0xXVkFEVHdFSGl4TGQybWNKeXpPQ0FPdVRCUTN0MDBjQzhLTkV1bmc?oc=5",
+      "category": "정책",
+      "scores": {
+        "VER-1": 85,
+        "VER-2": 93,
+        "VER-3": 68
+      },
+      "trust": 83.55,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] 수록 URL이 Google News 중계 링크라 정책브리핑 원문 미열람. 점유율 상한 폐지·신고제·2027 법 개정은 12-23 방미통위 회의 보도 다수로 확인",
+        "[VER-2] 디지털데일리·ZDNet·파이낸셜뉴스·아주경제 점유율 1/3 폐지·신고제 일치. 감점: 요금 승인제 전환 범위 보도 상이",
+        "[VER-3] 12-23 보고 사안의 게재, 법 개정은 2027년 추진으로 실현 불확실"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-005",
+      "team": "COL-1",
+      "title": "3개월 이상 빈 공적임대, 소득·자산 무관 무주택자 입주 허용",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUThGeFhmQndnSS1WWWN2VWw1NFFIcU1PQVdpTzQtNmFyc1hiSkRRcjQzbDN6RlVXT3NTOVFHSzFqUzJOdXE1ZnlBclFQMEdiN2dfRzd1TmlESTN6VmlsUDZGVE1CM2hIc19vWldhUjdlT1c1YXVSLWZzdjlQWnRHTWpZQXlPenY4OUE?oc=5",
+      "category": "정책",
+      "scores": {
+        "VER-1": 78,
+        "VER-2": 88,
+        "VER-3": 84
+      },
+      "trust": 83.0,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 수록 URL이 Google News 중계 링크라 정책브리핑 원문 미열람. 확인된 보도는 12-22 발표(수도권 LH 임대, 한시 적용) 중심이라 요약의 \"공적임대\" 범위·조건 일부 미확인",
+        "[VER-2] SBS Biz·머니투데이·비즈워치 일치(12-22 발표). 감점: '한시적', 수도권 LH 공실 대상이라는 범위가 요약에서 빠짐",
+        "[VER-3] 최신, 종목 영향 근거 약함"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-006",
+      "team": "COL-1",
+      "title": "14차 석유 최고가격 24일 밤 발표 예정…단계적 해제 방침",
+      "url": "https://www.mediapen.com/news/view/1146954",
+      "category": "정책",
+      "scores": {
+        "VER-1": 72,
+        "VER-2": 89,
+        "VER-3": 66
+      },
+      "trust": 76.45,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 미디어펜(2차 성격) 원문 확인, 수치 일치. 산업부 보도자료 미확인. 대응 COL-3-15",
+        "[VER-2] 13차 가격 1,724·1,713·1,320원은 아주경제·네이트(연합 계열)·미디어펜 일치, 24일 밤 발표 예정 확인. 감점: 단계적 해제 방침은 독립 확인 제한적. 대응 COL-3-15",
+        "[VER-3] 14차 최고가격 발표 전 예고 상태(12-24 밤 발표 예정)라 곧 대체될 정보. 검색에서 확정 발표는 미확인. 대응 COL-1-006/3-15"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-007",
+      "team": "COL-1",
+      "title": "일몰법안 8건 29일 본회의 일괄 처리 추진…국힘 필리버스터 예고",
+      "url": "https://www.kukinews.com/article/view/kuk202612240108",
+      "category": "정책",
+      "scores": {
+        "VER-1": 75,
+        "VER-2": 92,
+        "VER-3": 82
+      },
+      "trust": 82.7,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 쿠키뉴스 원문 확인(일몰법안 8건·필리버스터 예고). 국회·정당 1차 자료 미확인",
+        "[VER-2] 헤럴드·서울경제·전국매일 29일 일괄 처리 추진·필리버스터 예고 일치. 감점: 법안 수 8건/9건 표기 상이",
+        "[VER-3] 당일 최신, 필리버스터로 일정 유동적"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-008",
+      "team": "COL-1",
+      "title": "'비급여 가격 상한제' 법안 발의에 의료계 반발",
+      "url": "https://www.yna.co.kr/view/AKR20261224128600530",
+      "category": "정책",
+      "scores": {
+        "VER-1": 88,
+        "VER-2": 85,
+        "VER-3": 80
+      },
+      "trust": 84.95,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스 원문 확인, 발의자·의협 입장 명확. 의안 원문 미확인",
+        "[VER-2] 메디게이트·데일리메디가 비급여 가격 상한 법안(소병훈 의원 12-22 발의)과 반발 확인. 감점: 반발 보도 상당수는 11월 별도 법안 대상, 발의자 미기재",
+        "[VER-3] 당일 최신, 발의 단계로 통과 불확실·의료계 반발"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-009",
+      "team": "COL-1",
+      "title": "호남 반도체 국가산단 토지거래허가구역 364㎢→21㎢ 조정",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50QmRtdXc3WEFITnl1cU1ENHpGUEJmUXB3c2VxaXhlS1NwajhWYl9vMzhreEZKOWxmZW1pUW5XS2I5cnVLYS1OcWYtMmNoZzY2dWF0aGFkWlptUzZzaFdFTFd3?oc=5",
+      "category": "정책",
+      "scores": {
+        "VER-1": 84,
+        "VER-2": 94,
+        "VER-3": 80
+      },
+      "trust": 86.5,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] Google News 링크 미열람, 364.19→약 21㎢·94% 해제는 한경·MTN 등 보도로 확인. 국토부 공고 원문 미확인",
+        "[VER-2] 파이낸셜뉴스·뉴스1·진일보 364㎢→21㎢(94%) 일치. 감점: 12-29 적용 시점이 요약에 없음",
+        "[VER-3] 당일 조정 공고, 지정(7월) 후속. 원문 미열람"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-010",
+      "team": "COL-1",
+      "title": "여당, 한은 세종 이전용 한은법 개정안 발의…입법 본격화",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pZW9vUlRvTUt4ZXJpRkxnOWRJS3FfZ1ppWlp5b2ZTVGU5ZU0yX3dIbEpvenVCd3REbG01V3kzeGlDbzc3YWNCMzkzNkotYmV0Xzl1NldOXzVxTDlSaEEyWNIBeEFVX3lxTE9TWEl0NG5jRGlJZEQ1ZmNwUmlKbzU2V1RmMGRaSkJHZGtpbDNkTGc4eFJNSkY1UVRXY1NQZk9UWDBDWUNhaWlUVXpfcUVlYTJPVzNFdFR6RzhKVkY5QUNFZ19UVzd2aS1vR2dUaS1WVmZQYjF4aXpjVg?oc=5",
+      "category": "정책",
+      "scores": {
+        "VER-1": 82,
+        "VER-2": 92,
+        "VER-3": 78
+      },
+      "trust": 84.5,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] Google News 링크 미열람. 발의·대통령 발언은 복수 매체 확인. 의안 원문 미확인. 대응 COL-3-16",
+        "[VER-2] 아시아경제·서울경제·아주경제 개정안 발의, 복수 매체가 대통령 발언 확인. 감점: 발의일은 12-23, 노조 국정조사 요구는 미확인. 대응 COL-3-16",
+        "[VER-3] 당일 최신. 이전 방침은 기존 보도 반복, 노조 반발·법 개정 필요로 실행 불확실. 대응 COL-1-010/3-16"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-011",
+      "team": "COL-1",
+      "title": "2027 경제정책방향: 내년 AI 로봇 1,400여 대 공공 구매",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OS2pCc3hTbllxZkR3Zk5mRnQ5RnlBZjYtZHlpYUFzaXdjU1F6RDJ5a0dmOGhXVFZOTmlvLUt3SmU3QnBfdnZaVEFBVGc4b3M?oc=5",
+      "category": "정책",
+      "scores": {
+        "VER-1": 72,
+        "VER-2": 85,
+        "VER-3": 80
+      },
+      "trust": 78.55,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 와우테일(소형 매체)·링크 미열람. 1,400대·1만5,000대·5,000억은 복수 매체 확인. 12-22 발표의 후속 보도",
+        "[VER-2] 뉴시스·노컷뉴스 AI 로봇 1,400여대·누적 1.5만대 일치. 감점: 실증 5,000억원 미확인, 8월 예산안 기준 1,700여대 보도와 상이",
+        "[VER-3] 2027 경제정책방향 발표분, 예고성 정책이며 로봇주 기대 일부 선반영 가능"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-012",
+      "team": "COL-1",
+      "title": "대통령 지지율 36%로 7%p 급락…대법원장 탄핵 정국 확산",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmUUFyb01HdXhPTzhFQVZ4SDBlaEZ3WkFxVi1fNWxrN1oxTFZraDNnMWtZdkZfaGFvWThSR0JjVjlrQ29ZWm92UjZjenpRV0VIM0FKMV81NnJCUkZsYzBpYXJqdEs5Z3Vlb0JTaEtzTWs4cG41SW0w0gFmQVVfeXFMTjNaS29HTm1BcUNFaEFjS2pNZHRldzRGdVpXaW4wbmF2c3gwQy1kS2xqQm1ud0MxeldPWUxfekhBV3JyRTYzYnF1R3ZIZ0lsR2ZQUVdGZVEydFh2VWJBVWVTYVotYnZn?oc=5",
+      "category": "정책",
+      "scores": {
+        "VER-1": 84,
+        "VER-2": 96,
+        "VER-3": 88
+      },
+      "trust": 89.2,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] Google News 링크 미열람. NBS 36%·7%p·56/31은 다수 매체 확인. 조사기관 원자료 미확인",
+        "[VER-2] 경향·일요서울·시사저널 NBS 36%(-7%p)·기각 56%·인용 31% 일치. 감점: 대학가 동향은 별도 출처 결합",
+        "[VER-3] 당일 여론조사, 단일 조사 기준"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-013",
+      "team": "COL-1",
+      "title": "범정부 드론·대드론 표준·인증 로드맵…국산 드론 공공조달 우대",
+      "url": "https://www.etoday.co.kr/news/view/2665106",
+      "category": "정책",
+      "scores": {
+        "VER-1": 82,
+        "VER-2": 96,
+        "VER-3": 85
+      },
+      "trust": 87.65,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 이투데이 원문 확인, 국조실 발표 인용. 정부 원문 미확인",
+        "[VER-2] 이투데이·뉴스핌·SBS Biz·이데일리 일정·68.7% 일치. 감점: 정부 원문 직접 미확인",
+        "[VER-3] 당일 로드맵, 시행 2027~2028로 먼 일정"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-014",
+      "team": "COL-1",
+      "title": "[속보·지정학] 미·중 무역휴전 내년 7월 10일까지 6개월 연장",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iWGNWaU5ObGNld0FFQjlaNXNiRDJyQ2xUMzZXOE5JLTBzRXZxUmRxVk5CcXFSZ004UVlvbUVWZVItVmZUNmxQR2l1VWZKSUxybVRGc2hORURtSkdfSGxCVngwZFJydElFODBYazdkcnpmNEZoN1HSAXZBVV95cUxPSHpsaVhoZXd6cTJoeDJiTW9MTVhERm16dWstTFNGNzFDREFucG1pRXE1Q29NZmNBVnVSQUtqYU5sdXRtM2hGSUNja0ZVaVhPdHZHQTR5d0JPZmtoRTRwamJtNEk4bDZReVJweENZT28yLS1nYXl3?oc=5",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 82,
+        "VER-2": 95,
+        "VER-3": 76
+      },
+      "trust": 85.05,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] MBC 링크(중계) 미열람. 7-10 연장·중국 확인은 한경(신화 인용)·CNBC 등으로 확인. 대응 COL-2-13, COL-3-01, COL-5-005",
+        "[VER-2] 헤럴드·파이낸셜뉴스·노컷뉴스 7월 10일 연장 일치. 감점: 中 확인은 Global Times 등 간접. 대응 COL-2-13·3-01·5-005",
+        "[VER-3] 당일 확인(中 상무부 12/24). 06시경 개장 전 공개돼 12-24 장에 1차 반영, 만료(1/10) 전 연장은 기대된 사안. 대응 COL-1-014/2-13/3-01/5-005"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-015",
+      "team": "COL-1",
+      "title": "[속보·지정학] 中 외교부 '美 반도체 수출통제 법안, 무역합의 위배'",
+      "url": "https://www.yna.co.kr/view/AKR20261224144500083",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 86,
+        "VER-2": 90,
+        "VER-3": 76
+      },
+      "trust": 84.9,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스 원문 확인(외교부 대변인 24일 브리핑). 서명 유보 부분은 해당 기사에 없음. 대응 COL-5-006, COL-3-02",
+        "[VER-2] 연합·한경에 더해 点新闻의 12-24 외교부 발언(합의 위배, 반제 경고) 확인. 감점: 법안 서명 '유보'는 미결정 상태. 대응 COL-5-006·3-02",
+        "[VER-3] 최신, 서명·거부 모두 미정(검색 시점). 법안 통과(12/21~22)는 선반영, 삼성전자·SK하이닉스 12-24 상승 마감으로 서명 유보 일부 반영. 대응 COL-1-015/2-14/3-02/4-07/5-006"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-1-016",
+      "team": "COL-1",
+      "title": "[속보·지정학] 美, 중국산 변압기·전력망 핵심장비 수입규제 가속",
+      "url": "https://www.yna.co.kr/view/AKR20261224073700009",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 82,
+        "VER-2": 85,
+        "VER-3": 72
+      },
+      "trust": 80.55,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스 원문 확인(블룸버그 인용). DOE 1차 발표는 COL-5-012. 대응 COL-4-10, COL-6-017",
+        "[VER-2] DOE 12-23 규정안(Investing.com·DOE 원문)이 흐름 확인, 대응 COL-4-10·6-017은 같은 연합 기사로 독립 출처 아님. 감점: '중국산 수입규제'는 외국산 장비 위험심사 규정안이며 즉시 금지 아님",
+        "[VER-3] DOE 12/23 규정안 단계(즉시 금지 없음, 60일 의견수렴), 8월 행정명령 후속으로 방향은 기지. 12-24 외국인은 국내 전력기기 순매도. 대응 COL-1-016/4-10/5-012/6-017"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-01",
+      "team": "COL-2",
+      "title": "미 11월 근원 PCE 전년비 3.4%, 헤드라인 3.8%",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "category": "거시",
+      "scores": {
+        "VER-1": 98,
+        "VER-2": 92,
+        "VER-3": 80
+      },
+      "trust": 91.4,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] BEA 1차 원문 확인(3.8%·3.4%). 대응 COL-5-008",
+        "[VER-2] BEA 원문 직접 확인(PCE 3.8%·근원 3.4%·저축률 4.2%). 감점: 독립 보도 재확인은 제한적. 대응 COL-5-008",
+        "[VER-3] 12/23 22:30 KST 발표, 뉴욕장·국내 12-24 장에 반영. 대응 COL-2-01/5-008"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-02",
+      "team": "COL-2",
+      "title": "미 11월 내구재 신규주문 1.6% 감소",
+      "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 98,
+        "VER-2": 95,
+        "VER-3": 80
+      },
+      "trust": 92.45,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 센서스국 1차 원문 확인. 대응 COL-5-010",
+        "[VER-2] Advisor Perspectives·GSM 등 1.6% 감소·3,406억달러 일치. 감점: 센서스 원문 직접 미열람. 대응 COL-5-010",
+        "[VER-3] 12/23 발표로 시장 반영 완료. 대응 COL-2-02/5-010"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-03",
+      "team": "COL-2",
+      "title": "미 11월 신규주택 판매 56.2만건, 전월비 11.1% 감소",
+      "url": "https://www.census.gov/construction/nrs/current/index.html",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 98,
+        "VER-2": 92,
+        "VER-3": 78
+      },
+      "trust": 90.9,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 센서스국 1차 원문 확인. 대응 COL-5-011",
+        "[VER-2] 복수 매체 56.2만건·-11.1%·41.18만달러 일치. 감점: 오차범위 미확인. 대응 COL-5-011",
+        "[VER-3] 12/23 발표 반영 완료, 증감률 오차범위(±11.5%)가 커 해석 유보 필요. 대응 COL-2-03/5-011"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-04",
+      "team": "COL-2",
+      "title": "미 신규 실업수당 청구 18.1만건 (12/19주)",
+      "url": "https://www.dol.gov/ui/data.pdf",
+      "category": "거시",
+      "scores": {
+        "VER-1": 97,
+        "VER-2": 97,
+        "VER-3": 80
+      },
+      "trust": 92.75,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] DOL 12-23 보도자료 원문(PDF) 확인: 18.1만·4주평균 18.45만·계속청구 165.2만 일치",
+        "[VER-2] Investing·Yahoo·ANI 등 18.1만건·4주 평균 18.45만·계속청구 165.2만 일치. 감점: DOL 원문 직접 미열람",
+        "[VER-3] 12/23 발표, 시장 반영 완료"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-05",
+      "team": "COL-2",
+      "title": "12월 소비자심리지수 102.0, 석 달 연속 하락",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaGlJYzlWanJVZmtiUkIwTUtEci12c3YxSEdfNlJ5NnZWeHN6SHlyS3RyWm5iTURibUk5RDVXckFfODY5S0Q3TEZad1pPWG1NREk3Slg0Rkd2NXkwVmEzZmU1cmpnaFVIUlJWbFdSbWF2c3dZWXltYW81WWQ3MzZyWTJabHRCZUpmMFZ3d1YxQWNkYzZQemVMMDR6S2ppTHFKazlWOXRuRjdOZ0tDUzBfWEZKN2poNmNpeE9CNG5CVy1waUdlaWpGZmNxNTZBcjRXcFgzQg?oc=5",
+      "category": "거시",
+      "scores": {
+        "VER-1": 78,
+        "VER-2": 94,
+        "VER-3": 88
+      },
+      "trust": 86.1,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 한은 원문 미열람(링크는 Google News, 수집자도 2차 확인 명시). 102.0·2.7%·106은 복수 매체 일치",
+        "[VER-2] 이투데이·파이낸셜뉴스·중기이코노미 CCSI 102.0·주택전망 106 일치. 감점: 기대인플레 2.7%는 헤드라인 수준 확인",
+        "[VER-3] 당일 발표, 12-24 장에 반영"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-06",
+      "team": "COL-2",
+      "title": "내년 1월 국고채 15.5조원 경쟁입찰 발행",
+      "url": "https://www.etoday.co.kr/news/view/2665288",
+      "category": "정책",
+      "scores": {
+        "VER-1": 84,
+        "VER-2": 97,
+        "VER-3": 92
+      },
+      "trust": 90.55,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 이투데이 원문 확인, 재정경제부 발표 인용. 정부 원문 미확인",
+        "[VER-2] 이투데이·이데일리·아시아경제·아주경제 일치. 감점: 정부 원문 직접 미열람",
+        "[VER-3] 당일 장 마감 후 발표, 반대 증거 없음"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-07",
+      "team": "COL-2",
+      "title": "국고채 3년물 3.456%, 10년물 3.642%로 하락",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502265",
+      "category": "거시",
+      "scores": {
+        "VER-1": 68,
+        "VER-2": 68,
+        "VER-3": 88
+      },
+      "trust": 73.0,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 스페셜타임스 단독 2차 매체, 금투협 최종호가 등 1차 확인 없음",
+        "[VER-2] 마감치 3.456%·3.642%는 스페셜타임스 1곳(항목 출처)만 확인, 검색된 연합 보도는 장중치(3.469%)라 별도 마감 확인 없음",
+        "[VER-3] 당일 마감 수치, 배경 해석은 추정"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-08",
+      "team": "COL-2",
+      "title": "원/달러 1,335.4원, 3.5원 하락 (15:30 기준)",
+      "url": "https://www.yna.co.kr/view/AKR20261224121500002",
+      "category": "거시",
+      "scores": {
+        "VER-1": 86,
+        "VER-2": 96,
+        "VER-3": 88
+      },
+      "trust": 90.0,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스 원문 확인(1,335.4원). 서울외국환중개 원자료 미확인",
+        "[VER-2] 직썰·산경투데이·네이트 등 1,335.4원(-3.5원) 일치. 감점: 일부 통신 전재 포함",
+        "[VER-3] 15:30 기준 당일 수치"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-09",
+      "team": "COL-2",
+      "title": "서울 아파트값 -0.11%, 4주 연속 하락",
+      "url": "https://view.asiae.co.kr/article/2026122414264886792",
+      "category": "거시",
+      "scores": {
+        "VER-1": 85,
+        "VER-2": 96,
+        "VER-3": 86
+      },
+      "trust": 89.1,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 아시아경제 원문 확인, 한국부동산원 주간동향 인용. 부동산원 원자료 미확인",
+        "[VER-2] 헤럴드·아시아경제 -0.11%·송파 -0.73% 일치. 감점: 부동산원 원문 직접 미열람",
+        "[VER-3] 당일 공표, 12월 3주(21일 기준) 통계"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-10",
+      "team": "COL-2",
+      "title": "BOJ 총재 '금리 인상 지속', AI발 반도체가격 물가압력 주목",
+      "url": "https://www.newsis.com/view/NISX20261224_0003923182",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 85,
+        "VER-2": 94,
+        "VER-3": 85
+      },
+      "trust": 88.15,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 뉴시스 원문 확인. 일은 강연 1차 페이지는 COL-5-013",
+        "[VER-2] Reuters(Investing)·InvestingLive 등 게이단렌 강연·1.5% 일치. 감점: 일은 원문 미열람. 대응 COL-5-013",
+        "[VER-3] 당일 강연, 금리 방침 재확인으로 새 결정 없음. 대응 COL-2-10/5-013"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-11",
+      "team": "COL-2",
+      "title": "1~11월 외국인 관광 카드소비 19.9조원, 44.7% 증가",
+      "url": "https://www.hankyung.com/article/202612240030i",
+      "category": "산업",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 90,
+        "VER-3": 76
+      },
+      "trust": 82.5,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 한경 원문 확인(19조9,000억·54.9%). 통계 작성기관 원자료 미확인",
+        "[VER-2] 한경·아시아경제·뉴스1 19조9,056억·+44.7% 일치. 감점: 모두 동일 문체부 발표 기반",
+        "[VER-3] 1~11월 누적 집계로 방한 호조는 기지 재료"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-12",
+      "team": "COL-2",
+      "title": "[부담당] 뉴욕증시 반등: S&P 500 +0.82%, 나스닥 +1.14%",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 86,
+        "VER-2": 96,
+        "VER-3": 80
+      },
+      "trust": 88.0,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] Yahoo(AP) 원문 확인, 지수 마감치 market.json과 일치. 거래소 1차는 아님. 대응 COL-5-001",
+        "[VER-2] Yahoo·Motley Fool·TheStreet 계열 지수 종가 일치. 감점: 일부 집계 페이지 나스닥 상이. 대응 COL-5-001",
+        "[VER-3] 12/23 미 증시 마감, 12-24 국내 장에 반영. 대응 COL-2-12/5-001"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-13",
+      "team": "COL-2",
+      "title": "[부담당] 미중 무역휴전 6개월 연장 (2027-07-10까지)",
+      "url": "https://www.upi.com/Top_News/US/2026/12/23/china-agree-to-extend-trade-truce/2741798064945",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 82,
+        "VER-2": 94,
+        "VER-3": 76
+      },
+      "trust": 84.7,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] UPI 원문 확인(베선트·USTR 발표). 재무부 원문 미확인, 중국 확인은 이후 보도(COL-5-005)",
+        "[VER-2] 복수 국내외 매체가 7월 10일 연장 확인. 감점: '中 확인 없음'은 발표 시점 기준이며 이후 中 측 확인 보도 있음. 대응 COL-1-014·3-01·5-005",
+        "[VER-3] 당일 확인(中 상무부 12/24). 06시경 개장 전 공개돼 12-24 장에 1차 반영, 만료(1/10) 전 연장은 기대된 사안. 대응 COL-1-014/2-13/3-01/5-005"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-14",
+      "team": "COL-2",
+      "title": "[부담당] 트럼프, 대중 반도체 수출통제법 서명 유보",
+      "url": "https://www.fnnews.com/news/202612240003426730",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 82,
+        "VER-2": 94,
+        "VER-3": 76
+      },
+      "trust": 84.7,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 파이낸셜뉴스 원문 확인, 트럼프 발언 인용 명확. 백악관·WSJ 원문 미확인. 대응 COL-3-02",
+        "[VER-2] 이투데이·뉴스1·자유일보 서명 유보('두고 보자') 일치. 감점: 향후 자동발효 관측 등 미확정",
+        "[VER-3] 최신, 서명·거부 모두 미정(검색 시점). 법안 통과(12/21~22)는 선반영, 삼성전자·SK하이닉스 12-24 상승 마감으로 서명 유보 일부 반영. 대응 COL-1-015/2-14/3-02/4-07/5-006"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-15",
+      "team": "COL-2",
+      "title": "[부담당] 유가 급락: WTI 81.29달러(-3.6%), 브렌트 90.65달러",
+      "url": "https://investrade.com/market-review-december-23-2026/",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 62,
+        "VER-2": 93,
+        "VER-3": 76
+      },
+      "trust": 76.35,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] Investrade(2차 시황 리뷰) 1곳. WTI 81.29·브렌트 90.65는 원문 표기 일치하나 거래소·통신사 확인 없음, 브렌트는 타 기사(88.45, 월물 차이 가능)와 다름",
+        "[VER-2] EnergyNow·House of Saud 등 WTI 81.29·브렌트 90.65 일치. 감점: 일부 시세표 상이",
+        "[VER-3] 복수 출처로 12/23 정산가 확인. 호르무즈 유조선 피격·IRGC 주장 등으로 재반등 가능성(이견), 당일 장 반영"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-2-16",
+      "team": "COL-2",
+      "title": "한은, 1월 통화안정증권 최대 7.4조원 발행",
+      "url": "https://www.yna.co.kr/view/AKR20261224148600002",
+      "category": "정책",
+      "scores": {
+        "VER-1": 85,
+        "VER-2": 92,
+        "VER-3": 90
+      },
+      "trust": 88.7,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스 원문 확인(최대 7.4조). 한은 보도자료 원문 미확인",
+        "[VER-2] 이데일리·아시아경제·아주경제 7.4조 일치. 감점: 한은 원문 직접 미열람",
+        "[VER-3] 당일 발표, 정례 계획"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-01",
+      "team": "COL-3",
+      "title": "미중 무역휴전 6개월 연장, 2027년 7월 10일까지",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "category": "속보",
+      "scores": {
+        "VER-1": 85,
+        "VER-2": 95,
+        "VER-3": 76
+      },
+      "trust": 86.25,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] CNBC 원문 확인, 성명·중국 확인 인용. USTR·재무부 원문 미확인. 대응 COL-1-014, COL-2-13, COL-5-005",
+        "[VER-2] CNBC(항목)·헤럴드·파이낸셜뉴스·Global Times 일치. 감점: USTR·재무부 원문 미확인. 대응 COL-1-014·5-005",
+        "[VER-3] 당일 확인(中 상무부 12/24). 06시경 개장 전 공개돼 12-24 장에 1차 반영, 만료(1/10) 전 연장은 기대된 사안. 대응 COL-1-014/2-13/3-01/5-005"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-02",
+      "team": "COL-3",
+      "title": "美의회 반도체 수출통제법 통과에 中 '대응' 경고, 트럼프 서명 미정",
+      "url": "https://www.hankyung.com/article/202612241085i",
+      "category": "속보",
+      "scores": {
+        "VER-1": 70,
+        "VER-2": 90,
+        "VER-3": 76
+      },
+      "trust": 78.5,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 수록 한경 기사에서 MATCH법·중국 외교부 시행 중단 요구·희토류 통제 확대 검토가 확인되지 않음(외교부 발언은 COL-1-015 연합 기사로 확인). 대응 COL-5-006",
+        "[VER-2] 한경·澎湃·点新闻 등 中 반발·서명 미정 확인. 감점: 희토류 통제 확대 검토는 미확인. 대응 COL-1-015·5-006",
+        "[VER-3] 최신, 서명·거부 모두 미정(검색 시점). 법안 통과(12/21~22)는 선반영, 삼성전자·SK하이닉스 12-24 상승 마감으로 서명 유보 일부 반영. 대응 COL-1-015/2-14/3-02/4-07/5-006"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-03",
+      "team": "COL-3",
+      "title": "美 국무부, 한국 등 동맹국 ITAR 재수출 면제 확대·포괄허가 틀 신설",
+      "url": "https://www.hankyung.com/article/2026122413261",
+      "category": "속보",
+      "scores": {
+        "VER-1": 82,
+        "VER-2": 97,
+        "VER-3": 62
+      },
+      "trust": 82.25,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] 한경 원문 확인(면제 확대·2월22일 발효). 연방관보 원문 미확인. 대응 COL-5-015",
+        "[VER-2] 연방관보·Steptoe·서울경제 영문판 일치(2/22 발효, 의견 2/5). 감점: 개별 GL 상세는 관보 해석 의존. 대응 COL-5-015",
+        "[VER-3] 원 규칙은 12/22 관보 게재(수집 기간 시작 전), 12-24 국내 보도는 재보도. 발효 2027-02-22. 대응 COL-3-03/5-015"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-04",
+      "team": "COL-3",
+      "title": "한미 외교장관 통화, 대미 흑자 '불공정 관행 아니다' 설명",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795295",
+      "category": "속보",
+      "scores": {
+        "VER-1": 82,
+        "VER-2": 94,
+        "VER-3": 82
+      },
+      "trust": 86.2,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 정책브리핑에서 통화 사실 확인. 본문은 첨부파일이라 301조·USTR 15%·방미 내용은 원문 미확인",
+        "[VER-2] 헤럴드·파이낸셜뉴스·경향 통화 내용·1월 방미 일치. 감점: USTR 12/3 15% 제안은 단일 인용 수준",
+        "[VER-3] 당일 통화, 301조 흑자 설명은 관세 결정 미확정 사안"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-05",
+      "team": "COL-3",
+      "title": "외교부, EU 수입규제 안내서 발간",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795374",
+      "category": "정책",
+      "scores": {
+        "VER-1": 92,
+        "VER-2": 68,
+        "VER-3": 75
+      },
+      "trust": 79.35,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 정책브리핑 외교부 자료 게시 확인. 첨부 본문 미확인",
+        "[VER-2] korea.kr 원문에서 제목·12-24 게시 확인. 다른 매체의 독립 보도 확인 못함, 본문 미확인",
+        "[VER-3] 안내서 발간으로 새 규제 사건 없음"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-06",
+      "team": "COL-3",
+      "title": "이란 혁명수비대 '호르무즈서 美 무인정 파괴' 주장…트럼프 '타격 급하지 않다'",
+      "url": "https://tass.com/world/2240393",
+      "category": "속보",
+      "scores": {
+        "VER-1": 62,
+        "VER-2": 88,
+        "VER-3": 64
+      },
+      "trust": 71.6,
+      "action": "pass",
+      "flags": [
+        "rumor"
+      ],
+      "reasons": [
+        "[VER-1] TASS(러시아 국영) 원문 확인. 이란 혁명수비대 일방 주장으로 미 측 확인 없음, 봉쇄·원유수출 \"0\" 부분은 출처 미제시",
+        "[VER-2] Times of Israel·Arab News·ANI 등 IRGC 주장 보도 일치(모두 이란 측 발표가 원천, 美 확인 없음). 감점: 원유수출 '0' 부분 미확인",
+        "[VER-3] IRGC 일방 주장, 미국 확인 없음(10월 유사 주장을 CENTCOM이 부인한 전례). '원유수출 0' 별도 주장 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-07",
+      "team": "COL-3",
+      "title": "러·우크라 48시간 성탄 휴전 돌입, 새해·정교회 성탄에도 휴전 예정",
+      "url": "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296",
+      "category": "속보",
+      "scores": {
+        "VER-1": 86,
+        "VER-2": 90,
+        "VER-3": 82
+      },
+      "trust": 86.4,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] ABC News(AP) 원문 확인. 휴전 당사국 공식 발표 원문 미확인",
+        "[VER-2] France24·RFE/RL·PBS 휴전 발효·추가 휴전 일정 일치. 감점: 사망자 수 12~19명으로 매체별 상이",
+        "[VER-3] 휴전 개시 최신, 준수 여부 불확실(직전 공습)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-08",
+      "team": "COL-3",
+      "title": "WSJ '트럼프, 쿠바 지도부 제거·공습 방안 검토'",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-mulls-military-action-cuba-045055621.html",
+      "category": "속보",
+      "scores": {
+        "VER-1": 70,
+        "VER-2": 86,
+        "VER-3": 72
+      },
+      "trust": 76.1,
+      "action": "pass",
+      "flags": [
+        "rumor"
+      ],
+      "reasons": [
+        "[VER-1] 교체 URL(Yahoo, HuffPost 전재)에서 WSJ 인용·예비 검토·미결정·국방부 논평 거부 확인. WSJ 원문은 링크만 있고 미열람, 익명 소식통이며 백악관·국무부 성명 없음. '생포·제거·무기 파괴' 세부 문구는 재확인 안 됨",
+        "[VER-2] 교체 URL(Yahoo/HuffPost의 WSJ 인용) 내용·시각 확인. NYT도 공습 계획 검토 가속을 별도 보도(TRT World 인용분)해 WSJ·NYT 2곳 일치. 감점: 생포·제거 등 세부 방안은 WSJ 익명 인용 단일, NYT 원문 미열람, 결정 전 단계",
+        "[VER-3] 12-24 최신 보도, 백악관·국무부의 부인·정정은 검색 범위에서 확인 안 됨(국방부는 논평 거부)",
+        "[VER-3] WSJ 익명 인용의 검토 단계로 결정 전, WSJ 원문 미열람. collector_opinion의 왈츠 발언·직함은 교체된 Yahoo 기사에서 확인 안 되므로 인용 제외 권장"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-09",
+      "team": "COL-3",
+      "title": "中 산시성 화학공장 폭발, 5명 실종(사망 수치 상이)",
+      "url": "https://www.yna.co.kr/view/AKR20261224134600704",
+      "category": "속보",
+      "scores": {
+        "VER-1": 84,
+        "VER-2": 93,
+        "VER-3": 70
+      },
+      "trust": 83.65,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스 원문 확인(5명 실종, 최소 2명 사망). 중국 당국 발표 원문 미확인",
+        "[VER-2] 澎湃·腾讯 등 5명 실종·사망 2명 보도 확인. 감점: 사망 수치 발표 시점별 상이(항목에 명시)",
+        "[VER-3] 당일 사고이나 사상자 수치 상이, 생산 품목 미확인으로 시장 영향 판단 불가"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-10",
+      "team": "COL-3",
+      "title": "은행연합회 해킹, 대출모집인 약 5만9천명 개인정보 유출",
+      "url": "https://www.sedaily.com/article/20130858",
+      "category": "속보",
+      "scores": {
+        "VER-1": 86,
+        "VER-2": 96,
+        "VER-3": 84
+      },
+      "trust": 89.0,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 서울경제 원문 확인, 은행연합회 발표 인용. 연합회 원문 미확인",
+        "[VER-2] 파이낸셜뉴스·디지털투데이·서울경제 5.9만명 일치. 감점: 인지일 21/22일 상이",
+        "[VER-3] 당일 발표, 2차 피해 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-11",
+      "team": "COL-3",
+      "title": "개인정보위, 안전조치 위반 델인터내셔널에 과징금 6억3,400만원",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795314",
+      "category": "정책",
+      "scores": {
+        "VER-1": 97,
+        "VER-2": 96,
+        "VER-3": 85
+      },
+      "trust": 93.65,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 개인정보위 1차 보도자료(정책브리핑) 확인, 과징금액 일치. 첨부 본문 미열람",
+        "[VER-2] ZDNet·파이낸셜뉴스·PPSS 과징금 6.34억 일치. 감점: 일부 상세 본문 미확인",
+        "[VER-3] 당일 발표, 국내 상장사 영향 제한"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-12",
+      "team": "COL-3",
+      "title": "대법원, 최태원 SK 회장 재산분할 9,440억원 지급 확정",
+      "url": "https://biz.heraldcorp.com/article/10979655",
+      "category": "속보",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 97,
+        "VER-3": 85
+      },
+      "trust": 87.2,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 헤럴드경제 원문에서 9,440억 확정 확인. 주식 165만여주 처분·완납 내용은 해당 기사에서 확인 안 됨. 판결문 미확인",
+        "[VER-2] 머니투데이·경향·뉴스1·MBC 9,440억 확정 일치. 감점: 완납은 당사자 측 발표",
+        "[VER-3] 당일 확정 판결, 장기 소송이라 결과 일부 선반영(주식 처분 10월 보도)"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-13",
+      "team": "COL-3",
+      "title": "농식품부, 성탄절 한파·대설 대비 농업재해 점검…토요일 아침 -16도 예보",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795351",
+      "category": "속보",
+      "scores": {
+        "VER-1": 90,
+        "VER-2": 93,
+        "VER-3": 80
+      },
+      "trust": 88.55,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 정책브리핑 농식품부 자료 확인. 대설·기온 예보는 기상 보도 혼합으로 원문에 없음",
+        "[VER-2] 뉴스웍스·아주경제·뉴스1 점검회의·한파 확인. 감점: 동일 부처 보도자료 기반",
+        "[VER-3] 당일 점검회의, 계절성 정보"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-14",
+      "team": "COL-3",
+      "title": "해수부, 저수온 예·경보 '주의' 단계 발령",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795360",
+      "category": "속보",
+      "scores": {
+        "VER-1": 94,
+        "VER-2": 92,
+        "VER-3": 80
+      },
+      "trust": 89.8,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 정책브리핑 해수부 자료 확인. 대상 해역·기준은 첨부파일 미열람",
+        "[VER-2] 아주경제 등 저수온 '주의' 발령·14개 해역 확인. 감점: 동일 부처 발표 기반",
+        "[VER-3] 당일 발령, 해역·기준 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-15",
+      "team": "COL-3",
+      "title": "14차 석유 최고가격 발표 예정, 단계적 해제 방침",
+      "url": "https://www.mediapen.com/news/view/1146954",
+      "category": "정책",
+      "scores": {
+        "VER-1": 72,
+        "VER-2": 89,
+        "VER-3": 66
+      },
+      "trust": 76.45,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 미디어펜(2차 성격) 원문 확인, 수치 일치. 산업부 원문 미확인. 대응 COL-1-006",
+        "[VER-2] COL-1-006과 동일 사건: 13차 가격 3곳 일치, 24일 밤 발표 예정. 감점: 단계적 해제 방침 확인 제한적",
+        "[VER-3] 14차 최고가격 발표 전 예고 상태(12-24 밤 발표 예정)라 곧 대체될 정보. 검색에서 확정 발표는 미확인. 대응 COL-1-006/3-15"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-16",
+      "team": "COL-3",
+      "title": "李대통령 '공공기관 독립성은 소재지와 무관'…한은 세종 이전 강행 기조",
+      "url": "https://www.yna.co.kr/view/AKR20261224099500001",
+      "category": "정책",
+      "scores": {
+        "VER-1": 85,
+        "VER-2": 95,
+        "VER-3": 78
+      },
+      "trust": 86.75,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스 원문 확인. 대통령실 발언 원문 미확인. 대응 COL-1-010",
+        "[VER-2] 아시아투데이·경북도민·네이트 대통령 발언 일치, 법안 발의 확인. 감점: 지방 반발 세부 미확인. 대응 COL-1-010",
+        "[VER-3] 당일 최신. 이전 방침은 기존 보도 반복, 노조 반발·법 개정 필요로 실행 불확실. 대응 COL-1-010/3-16"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-17",
+      "team": "COL-3",
+      "title": "국토부 철도안전 강화 종합대책 발표, 선제 예방 체계로 전환",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795290",
+      "category": "정책",
+      "scores": {
+        "VER-1": 93,
+        "VER-2": 93,
+        "VER-3": 85
+      },
+      "trust": 91.0,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 정책브리핑 국토부 보도자료 원문 게시 확인. 세부는 첨부파일. 대응 COL-1-002",
+        "[VER-2] 이투데이·헤럴드·파이낸셜뉴스 종합대책 일치. 감점: 발표일 23/24 표기 혼재. 대응 COL-1-002",
+        "[VER-3] 당일 발표, 예산은 중기 계획이라 종목 실적 연결 시점 먼 편. 대응 COL-1-002/3-17"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-3-18",
+      "team": "COL-3",
+      "title": "조희대 대법원장 탄핵 정국, 대학가 총회·집회 확산",
+      "url": "https://www.yna.co.kr/view/AKR20261224077200001",
+      "category": "정책",
+      "scores": {
+        "VER-1": 70,
+        "VER-2": 85,
+        "VER-3": 78
+      },
+      "trust": 77.25,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스 원문 열람 시 \"정치학자 112명\" 요구 등이 해당 기사에서 확인되지 않음(수집자도 제목 기반 명시)",
+        "[VER-2] 데일리경제·이데일리·매일신문 기피 신청 보류·총회 확산 확인. 감점: 112명은 단일 매체, 28일 대학 일정·여당 지지율 연결 미확인",
+        "[VER-3] 당일 최신이나 원문 미열람, 정치 일정 유동적"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-01",
+      "team": "COL-4",
+      "title": "SK하이닉스, AI·반도체 펀드에 100억달러(13.4조원) 출자 결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
+      "category": "산업",
+      "scores": {
+        "VER-1": 98,
+        "VER-2": 96,
+        "VER-3": 76
+      },
+      "trust": 91.8,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] DART 공시 원문 확인(13.4조·2027년 분기 납입). 대응 COL-6-008",
+        "[VER-2] 이투데이·파이낸셜뉴스·ZDNet 13.4조 출자 일치(원천은 동일 공시). 감점: DART 원문 직접 미열람. 대응 COL-6-008",
+        "[VER-3] 개장 전 공시로 12-24 장에 반영(기관 매수), 금액·기간 변동 가능. 대응 COL-4-01/6-008"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-02",
+      "team": "COL-4",
+      "title": "삼성물산, 삼성전자 평택 P5 FAB1 마감공사 2조3154억원 수주(변경계약)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800810",
+      "category": "공시",
+      "scores": {
+        "VER-1": 98,
+        "VER-2": 92,
+        "VER-3": 72
+      },
+      "trust": 89.4,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] DART 공시 원문 확인(2조3,154억·5.68%). 대응 COL-6-003",
+        "[VER-2] 파이낸스투데이·톱스타뉴스 2조3154억·5.68% 일치. 감점: 원천 동일 공시. 대응 COL-6-003",
+        "[VER-3] 기존 9억원 계약의 변경, P5 투자는 기지 재료(12/15 삼성E&A 유사 변경공시). 장 마감 후 공시. 대응 COL-4-02/6-003"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-03",
+      "team": "COL-4",
+      "title": "GS건설, 중계본동 재개발 1조4025억원 수주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800267",
+      "category": "공시",
+      "scores": {
+        "VER-1": 98,
+        "VER-2": 92,
+        "VER-3": 62
+      },
+      "trust": 86.9,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] DART 공시 원문 확인(1조4,025억·11.26%). 대응 COL-6-001",
+        "[VER-2] 디지털투데이·세이프머니·파이낸스투데이 1조4025억 일치. 감점: '백사마을' 명칭·세대수는 2021년 자료와 차이. 대응 COL-6-001",
+        "[VER-3] GS건설 시공사 선정은 2021-12, 착공식 2025-12 로 알려진 사업. 본계약 금액 확정만 신규. 대응 COL-4-03/6-001"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-04",
+      "team": "COL-4",
+      "title": "LIG D&A, 해양정보함 정보수집체계 2179억원 + 현궁 양산 1088억원 방사청 계약",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800055",
+      "category": "공시",
+      "scores": {
+        "VER-1": 97,
+        "VER-2": 95,
+        "VER-3": 74
+      },
+      "trust": 90.55,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] DART 원문 확인(해양정보함 rcpNo 800055, 현궁 800132). 수록 URL은 1건만 연결. 대응 COL-6-002",
+        "[VER-2] SEN·한스경제·이코노믹리뷰 2179억·1088억 일치. 감점: 원천 동일 공시. 대응 COL-6-002",
+        "[VER-3] 신규 공시이나 장중 접수분으로 12-24 방산주 흐름(장중 강세 후 반납)에 반영 가능. 대응 COL-4-04/6-002"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-05",
+      "team": "COL-4",
+      "title": "파두, 해외 낸드 제조사에서 SSD 컨트롤러 472억원 수주(매출의 51%)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900125",
+      "category": "공시",
+      "scores": {
+        "VER-1": 96,
+        "VER-2": 93,
+        "VER-3": 80
+      },
+      "trust": 90.95,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] DART 원문 확인(472억·51.11%). 상대방 추정(샌디스크)은 업계 추정으로 미확인. 대응 COL-6-005",
+        "[VER-2] 이데일리·한경·리드경제 472억·51.11% 일치. 감점: 샌디스크 추정은 한경 단일. 대응 COL-6-005",
+        "[VER-3] 장중 신규 공시(매출 51%), 12-24 주가에 일부 반영 가능. 상대방 비공개. 대응 COL-4-05/6-005"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-06",
+      "team": "COL-4",
+      "title": "비티젠(동아제약 자회사), 글로벌 제약사 위탁생산 305억원 계약",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800151",
+      "category": "공시",
+      "scores": {
+        "VER-1": 98,
+        "VER-2": 93,
+        "VER-3": 85
+      },
+      "trust": 93.0,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] DART 원문 확인(305억·29.44%)",
+        "[VER-2] 비즈워치·브릿지경제·아이뉴스24 305억·29.4% 일치. 감점: 원천 동일 공시",
+        "[VER-3] 장중 신규 공시, 당일 일부 반영 가능, 상대방 비공개"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-07",
+      "team": "COL-4",
+      "title": "삼성전자·SK하이닉스, 트럼프의 대중 반도체 수출통제 강화법 서명 유보에 상승 마감",
+      "url": "https://www.hankyung.com/article/202612241085i",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 62,
+        "VER-2": 92,
+        "VER-3": 76
+      },
+      "trust": 76.0,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 수록 한경 URL은 무역휴전·법안 기사로 \"삼성전자·SK하이닉스 상승 마감\"과 \"서명 유보\" 상승 배경이 확인되지 않음. 요약이 인용한 연합뉴스 링크 없음",
+        "[VER-2] 스페셜타임스·마감시황 복수(삼성 +1.60%, 하이닉스 +0.08%)와 서명 유보 일치. 감점: 상승 원인 해석은 매체 판단",
+        "[VER-3] 최신, 서명·거부 모두 미정(검색 시점). 법안 통과(12/21~22)는 선반영, 삼성전자·SK하이닉스 12-24 상승 마감으로 서명 유보 일부 반영. 대응 COL-1-015/2-14/3-02/4-07/5-006"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-08",
+      "team": "COL-4",
+      "title": "[관측 보도] 스페이스X, 2027년 엔비디아 AI칩 약 2500억달러 구매 전망(NYT)",
+      "url": "https://www.hankyung.com/article/202612241019i",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 70,
+        "VER-2": 65,
+        "VER-3": 70
+      },
+      "trust": 68.25,
+      "action": "drop",
+      "flags": [
+        "rumor",
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 한국경제 원문에서 NYT 인용과 2500억달러 확인, NYT 원문 링크 첨부(미열람). 익명 소식통 전망이며 검색에서 양사 공식 확인 없음. 대응 COL-5-007",
+        "[VER-2] 핵심 수치 2,500억달러는 Tribune·Latin Times·한경 등 모두 NYT 단일 보도 전재이며 양사 공식 확인 없음. 미확정 표기는 반영됨. 대응 COL-5-007",
+        "[VER-3] 12-23 NYT 보도로 최신, 금액을 부인한 근거는 못 찾음. '관측 보도' 표기로 수정 반영",
+        "[VER-3] 익명 소식통 전망이며 SpaceX·Nvidia의 금액 확인 없음. Nvidia 특혜 제공 부인, 기존 리스 포함 여부 불명·자금 조달 우려 등 이견 존재(https://thedefiant.io/frontier/ai/spacex-on-track-for-250b-in-nvidia-chips-in-2027-nyt). 대응 COL-4-08/COL-5-007"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-09",
+      "team": "COL-4",
+      "title": "스페이스X 스타십 16차 비행, 부스터·상단 모두 첫 회수(유진투자증권)",
+      "url": "https://www.hankyung.com/article/2026122495976",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 75,
+        "VER-2": 85,
+        "VER-3": 60
+      },
+      "trust": 74.75,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] 한경이 유진투자증권 코멘트를 인용. 회수·위성 24기는 기사 확인, 스페이스X 공식 발표 미확인",
+        "[VER-2] 토큰포스트·JKN·SpaceQ 양단 회수·V3 24기 확인. 감점: '동시' 회수가 아니라 약 22시간 간격, 유진투자증권 인용분 미확인",
+        "[VER-3] 12/21~22 비행 성공(수집 기간 전)으로 기보도 사건의 증권사 해설"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-10",
+      "team": "COL-4",
+      "title": "美, 중국산 변압기·전력망 핵심장비 수입규제 추진",
+      "url": "https://www.yna.co.kr/view/AKR20261224073700009",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 82,
+        "VER-2": 85,
+        "VER-3": 72
+      },
+      "trust": 80.55,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스 원문 확인(블룸버그 인용). 요약에 1차 근거(DOE) 미반영, DOE 원문은 COL-5-012. 대응 COL-1-016, COL-6-017",
+        "[VER-2] COL-1-016·6-017과 같은 연합 기사(독립 아님). DOE·Investing(로이터) 규정안이 방향 확인. 감점: '중국산 수입 제한'은 외국산 장비 심사 규정안으로 즉시 금지 아님",
+        "[VER-3] DOE 12/23 규정안 단계(즉시 금지 없음, 60일 의견수렴), 8월 행정명령 후속으로 방향은 기지. 12-24 외국인은 국내 전력기기 순매도. 대응 COL-1-016/4-10/5-012/6-017"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-11",
+      "team": "COL-4",
+      "title": "AI 해킹 우려에 보안주 강세…엔키화이트햇 시총 1조 돌파",
+      "url": "https://www.hankyung.com/article/202612241082i",
+      "category": "산업",
+      "scores": {
+        "VER-1": 82,
+        "VER-2": 70,
+        "VER-3": 62
+      },
+      "trust": 72.8,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 한경 원문 확인, 종가·시총 일치. KRX 원자료 미확인. 대응 COL-6-018",
+        "[VER-2] 24일 종가·+6.10%·시총 1조874억은 한경 확인, 타 매체의 시총 1조249억은 기준일이 다른 값으로 추정. 감점: 당일 수치 독립 확인 1곳, AI 해킹 배경만 복수. 대응 COL-6-018",
+        "[VER-3] 주가 마감 기사로 당일 선반영(+6.10%), 신규 계약·정책 없는 기대감 테마. 대응 COL-4-11/6-018"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-12",
+      "team": "COL-4",
+      "title": "일라이릴리 치매 치료제 '키썬라' 국내 허가…레켐비와 경쟁",
+      "url": "https://www.hankyung.com/article/202612239095i",
+      "category": "산업",
+      "scores": {
+        "VER-1": 84,
+        "VER-2": 96,
+        "VER-3": 90
+      },
+      "trust": 89.7,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 한경 원문 확인(식약처 허가). 식약처 원문 미확인",
+        "[VER-2] 데일리팜·메디파나·라포르시안 키썬라 허가 일치. 감점: 허가일/발표일 표기 차이",
+        "[VER-3] 12-23 20:30 당일 허가 보도, 허가 임박은 10월부터 예고돼 일부 선반영"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-13",
+      "team": "COL-4",
+      "title": "현대차, 로봇·자율주행 기대에 12-24 32만6500원 마감…현대모비스 동반 강세",
+      "url": "https://www.hankyung.com/article/202612241066i",
+      "category": "산업",
+      "scores": {
+        "VER-1": 75,
+        "VER-2": 92,
+        "VER-3": 65
+      },
+      "trust": 78.45,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 한국경제에서 등락률, 파이낸셜뉴스에서 12-23 티저 영상 확인. 한경 본문의 종가 기준일 표기가 혼재하고 KRX 시세 직접 확인 없음. 상승 배경은 기사 해석",
+        "[VER-2] 현대차 +3.16%·32만6500원은 한경·JKN 마감분석, +3.16% 등락은 이투데이(2665223)로 3곳 일치. 감점: 현대모비스·기아 등락률은 독립 확인 제한적, KRX 직접 조회 없음",
+        "[VER-3] 12-24 종가 32만6500원(+3.16%)은 기사로 확인, 기준일 충돌은 해소(outdated 해제). KRX 직접 조회는 못 함",
+        "[VER-3] 5거래일 연속 상승 뒤의 주가 마감 기사로 CES 2027 기대는 선반영 성격, 12-23 티저 영상 외 신규 계약 근거 없음"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-14",
+      "team": "COL-4",
+      "title": "루닛, 의장·대표 312억원 블록딜 추진에 23% 급락",
+      "url": "https://www.hankyung.com/article/202612240843i",
+      "category": "수급",
+      "scores": {
+        "VER-1": 86,
+        "VER-2": 95,
+        "VER-3": 64
+      },
+      "trust": 83.65,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 한경 원문 확인(167만주·312억). 사전공시 DART 원문 미확인. 대응 COL-6-011",
+        "[VER-2] 의학신문·전자신문·아이뉴스24 312억·매도 일정 일치, 급락 확인. 감점: 하락률은 시점별 상이. 대응 COL-6-011",
+        "[VER-3] 사전공시 당일 23% 급락으로 이미 반영. 매도 실행은 2027-01~02. 대응 COL-4-14/6-011"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-15",
+      "team": "COL-4",
+      "title": "티맵모빌리티 최대주주, SK스퀘어에서 골드만삭스로 변경(6천억원 인수)",
+      "url": "https://www.yna.co.kr/view/AKR20261224137400017",
+      "category": "수급",
+      "scores": {
+        "VER-1": 84,
+        "VER-2": 96,
+        "VER-3": 66
+      },
+      "trust": 83.7,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스 원문 확인(6천억). 회사 공시·지분율 미확인",
+        "[VER-2] 이투데이·이데일리·ZDNet 골드만삭스 6000억 일치. 감점: 거래 완료 전(예정 구조)",
+        "[VER-3] 골드만삭스 인수 추진은 10월 말부터 보도(당시 7000억~8000억원 추정), 확정 단계만 신규"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-4-16",
+      "team": "COL-4",
+      "title": "방산주, 장중 강세 후 상승분 반납 마감",
+      "url": "https://www.yna.co.kr/view/AKR20261224041651008",
+      "category": "수급",
+      "scores": {
+        "VER-1": 88,
+        "VER-2": 75,
+        "VER-3": 58
+      },
+      "trust": 75.95,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스 원문 확인, KRX 시세 인용",
+        "[VER-2] 연합 계열(스페셜타임스·네이트) 종목별 마감 일치, 핀포인트뉴스가 상승 제동 확인. 감점: 동일 통신 전재 위주",
+        "[VER-3] 마감 시황으로 연일 상승분 반영 후 반납, 신규 재료 없음"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-001",
+      "team": "COL-5",
+      "title": "뉴욕증시 상승 마감, 다우 5만선 회복",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 96,
+        "VER-3": 80
+      },
+      "trust": 85.6,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] Motley Fool(2차 해설 매체) 원문 확인, 지수 수치 일치·market.json 정합. 대응 COL-2-12",
+        "[VER-2] Motley Fool·Yahoo 등 지수 종가 일치. 감점: 일부 집계 페이지 상이. 대응 COL-2-12",
+        "[VER-3] 12/23 미 증시 마감, 12-24 국내 장에 반영. 대응 COL-2-12/5-001"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-002",
+      "team": "COL-5",
+      "title": "미 반도체주 반발 매수, 필라델피아 반도체 +1.75%",
+      "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 64,
+        "VER-2": 93,
+        "VER-3": 78
+      },
+      "trust": 77.65,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] GSM Global(인지도 낮은 2차) 원문에 지수·개별주는 있으나 제목의 SOX 9,831.27·+1.75%가 없음, 발행 시각 추정",
+        "[VER-2] TechFlow·Company Chronicle 등 SOX +1.75%·엔비디아 +4.4% 확인. 감점: 항공주 등 일부 수치 미확인",
+        "[VER-3] 12/23 반등, 국내 12-24 장에 반영"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-003",
+      "team": "COL-5",
+      "title": "중국증시 소폭 상승, 거래대금 연중 최저권",
+      "url": "http://news.10jqka.com.cn/20261224/c683231872.shtml",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 72,
+        "VER-2": 90,
+        "VER-3": 88
+      },
+      "trust": 82.3,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 同花顺 원문 확인(지수·업종 일치). 페이지 스스로 AI 생성 요약이라 명시, 거래소 원자료 미확인",
+        "[VER-2] 시나·futunn·澎湃 계열 상하이 3,583.72·선전 10,478.06·거래대금 최저 확인. 감점: 업종 등락률 미확인",
+        "[VER-3] 당일 마감 수치"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-004",
+      "team": "COL-5",
+      "title": "닛케이 3일 만에 반등, 6만615엔(+0.70%)",
+      "url": "https://www.tokenpost.com/news/investing/81722",
+      "category": "해외시장",
+      "scores": {
+        "VER-1": 62,
+        "VER-2": 92,
+        "VER-3": 88
+      },
+      "trust": 79.0,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] TokenPost(가상자산 매체) 단신으로 지수만 확인. 33업종 중 28업종·닛산 기여는 해당 기사에 없음(검색 요약)",
+        "[VER-2] 가부탄·자이케이 60,615.39(+418.76) 일치. 감점: 28/33 업종은 미확인",
+        "[VER-3] 당일 마감 수치, 업종 설명은 검색 요약"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-005",
+      "team": "COL-5",
+      "title": "미중, 무역휴전 2027년 7월 10일까지 6개월 연장",
+      "url": "https://www.globaltimes.cn/page/202612/1376816.shtml",
+      "category": "정책",
+      "scores": {
+        "VER-1": 83,
+        "VER-2": 92,
+        "VER-3": 76
+      },
+      "trust": 84.4,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] Global Times(중국 관영 계열) 원문 확인, 상무부 성명 인용. 상무부 원문 미확인. 대응 COL-1-014, COL-3-01",
+        "[VER-2] Global Times 外 국내 다수·AFP 질문(点新闻) 연장 확인. 감점: 中 상무부 24일 성명 원문 재확인 못함. 대응 COL-1-014·3-01",
+        "[VER-3] 당일 확인(中 상무부 12/24). 06시경 개장 전 공개돼 12-24 장에 1차 반영, 만료(1/10) 전 연장은 기대된 사안. 대응 COL-1-014/2-13/3-01/5-005"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-006",
+      "team": "COL-5",
+      "title": "중국, 미 반도체 수출통제 법안에 '휴전 합의 위배' 반발",
+      "url": "https://www.yna.co.kr/view/AKR20261224144500083",
+      "category": "정책",
+      "scores": {
+        "VER-1": 86,
+        "VER-2": 90,
+        "VER-3": 76
+      },
+      "trust": 84.9,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스 원문 확인. 대응 COL-1-015, COL-3-02",
+        "[VER-2] 연합·点新闻·澎湃 中 외교부 반발 확인. 감점: 서명 여부 미정. 대응 COL-1-015·3-02",
+        "[VER-3] 최신, 서명·거부 모두 미정(검색 시점). 법안 통과(12/21~22)는 선반영, 삼성전자·SK하이닉스 12-24 상승 마감으로 서명 유보 일부 반영. 대응 COL-1-015/2-14/3-02/4-07/5-006"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-007",
+      "team": "COL-5",
+      "title": "스페이스X, 2027년 엔비디아 칩 2500억달러 구매 관측(NYT, 미확인)",
+      "url": "https://www.hankyung.com/article/202612241019i",
+      "category": "산업",
+      "scores": {
+        "VER-1": 70,
+        "VER-2": 65,
+        "VER-3": 70
+      },
+      "trust": 68.25,
+      "action": "drop",
+      "flags": [
+        "rumor",
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 한국경제 원문에서 NYT 인용, 2500억달러, 종가 154.90달러 확인, NYT 원문 링크 첨부(미열람). 익명 소식통 전망이며 양사 공식 확인 없음. 대응 COL-4-08",
+        "[VER-2] 핵심 수치 2,500억달러는 Tribune·Latin Times·한경 등 모두 NYT 단일 보도 전재이며 양사 공식 확인 없음. 미확정 표기는 반영됨. 종가 154.90달러(+3.0%)는 Yahoo Finance 계열 154.91달러(+3.03%)와 사실상 일치(0.01달러 차). 엔비디아 부인 언급은 독립 확인 못함. 대응 COL-4-08",
+        "[VER-3] 12-23 NYT 보도로 최신, 금액을 부인한 근거는 못 찾음. '관측 보도' 표기로 수정 반영",
+        "[VER-3] 익명 소식통 전망이며 SpaceX·Nvidia의 금액 확인 없음. Nvidia 특혜 제공 부인, 기존 리스 포함 여부 불명·자금 조달 우려 등 이견 존재(https://thedefiant.io/frontier/ai/spacex-on-track-for-250b-in-nvidia-chips-in-2027-nyt). 대응 COL-4-08/COL-5-007",
+        "[VER-3] 종가 154.90달러는 이번 검증에서 미확인"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-008",
+      "team": "COL-5",
+      "title": "[거시] 미 11월 PCE 물가 전년 3.8%, 근원 3.4%",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "category": "거시",
+      "scores": {
+        "VER-1": 98,
+        "VER-2": 92,
+        "VER-3": 80
+      },
+      "trust": 91.4,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] BEA 1차 원문 확인. 대응 COL-2-01",
+        "[VER-2] COL-2-01과 동일 사건: BEA 원문 직접 확인. 감점: 독립 보도 재확인 제한적",
+        "[VER-3] 12/23 22:30 KST 발표, 뉴욕장·국내 12-24 장에 반영. 대응 COL-2-01/5-008"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-009",
+      "team": "COL-5",
+      "title": "[거시] 미 3분기 GDP 확정치 연율 4.3%",
+      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "category": "거시",
+      "scores": {
+        "VER-1": 98,
+        "VER-2": 92,
+        "VER-3": 78
+      },
+      "trust": 90.9,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] BEA 1차 원문 확인(GDP 4.3%·PCE 2.2%)",
+        "[VER-2] BEA 3차 추정 원문 직접 확인(4.3%·민간 최종판매 5.5%·PCE 2.2%), 2차 추정 4.3%는 Fox Business·AA 일치. 감점: 3차치의 독립 보도 확인 못함",
+        "[VER-3] 3분기 확정치(과거 실적)이며 2차 추정과 동일, 새 정보 적음"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-010",
+      "team": "COL-5",
+      "title": "[거시] 미 11월 내구재 주문 -1.6%, 6개월 만에 감소",
+      "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html",
+      "category": "거시",
+      "scores": {
+        "VER-1": 98,
+        "VER-2": 95,
+        "VER-3": 80
+      },
+      "trust": 92.45,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 센서스국 1차 원문 확인. 대응 COL-2-02",
+        "[VER-2] COL-2-02와 동일 사건, 복수 일치. 감점: 센서스 원문 직접 미열람",
+        "[VER-3] 12/23 발표로 시장 반영 완료. 대응 COL-2-02/5-010"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-011",
+      "team": "COL-5",
+      "title": "[거시] 미 11월 신규주택 판매 -11.1%",
+      "url": "https://www.census.gov/construction/nrs/current/index.html",
+      "category": "거시",
+      "scores": {
+        "VER-1": 98,
+        "VER-2": 88,
+        "VER-3": 78
+      },
+      "trust": 89.5,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 센서스국 1차 원문 확인(56.2만·10.1개월). 대응 COL-2-03",
+        "[VER-2] COL-2-03과 동일 사건 56.2만·-11.1% 일치. 감점: 전년비 -25.8%는 일부 자료(26.9%)와 상이",
+        "[VER-3] 12/23 발표 반영 완료, 증감률 오차범위(±11.5%)가 커 해석 유보 필요. 대응 COL-2-03/5-011"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-012",
+      "team": "COL-5",
+      "title": "미 에너지부, 외국산 전력망 장비 거래 심사 규정안 발표",
+      "url": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
+      "category": "정책",
+      "scores": {
+        "VER-1": 97,
+        "VER-2": 97,
+        "VER-3": 72
+      },
+      "trust": 90.75,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] DOE 1차 발표 원문 확인(12-23, 60일 의견수렴). 대응 COL-1-016, COL-4-10, COL-6-017",
+        "[VER-2] DOE 원문·Investing(로이터)·IJR 일치. 감점: 의견수렴은 관보 게재 후 시작(일정 유동)",
+        "[VER-3] DOE 12/23 규정안 단계(즉시 금지 없음, 60일 의견수렴), 8월 행정명령 후속으로 방향은 기지. 12-24 외국인은 국내 전력기기 순매도. 대응 COL-1-016/4-10/5-012/6-017"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-013",
+      "team": "COL-5",
+      "title": "[거시] 우에다 BOJ 총재 'AI 수요가 물가 압력, 추가 인상 판단 요소'",
+      "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+      "category": "거시",
+      "scores": {
+        "VER-1": 90,
+        "VER-2": 94,
+        "VER-3": 85
+      },
+      "trust": 90.15,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 일은 1차 페이지에서 강연 제목·일자 확인. 발언 내용은 NHK 보도 기준, 전문 PDF 미열람. 대응 COL-2-10",
+        "[VER-2] COL-2-10과 동일 사건: Reuters 등 복수 일치. 감점: 일은 원문 미열람",
+        "[VER-3] 당일 강연, 금리 방침 재확인으로 새 결정 없음. 대응 COL-2-10/5-013"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-014",
+      "team": "COL-5",
+      "title": "일본 2027년도 예산안 151.7조엔 사상 최대, 12/25 각의 결정 예정",
+      "url": "https://www.jiji.com/jc/article?k=2026122400565&g=pol&m=rss",
+      "category": "정책",
+      "scores": {
+        "VER-1": 88,
+        "VER-2": 92,
+        "VER-3": 82
+      },
+      "trust": 87.9,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 지지통신 원문 확인(151.66조·국채 39.51조·방위 13.39조). 각의 결정 전, 정부 원문 없음. 기사 시각은 15:26으로 수집 표기 12:00과 다름",
+        "[VER-2] 닛케이·ANN·NHK 151.7조·39.5조·25일 각의 일치. 감점: 방위비 13.39조 미확인",
+        "[VER-3] 각의 결정 전(12/25) 예정안"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-015",
+      "team": "COL-5",
+      "title": "미 ITAR 개정, 한국 등 동맹국 방산부품 재수출 면제 확대",
+      "url": "https://www.hankyung.com/article/2026122413261",
+      "category": "정책",
+      "scores": {
+        "VER-1": 82,
+        "VER-2": 96,
+        "VER-3": 62
+      },
+      "trust": 81.9,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] 한경 원문 확인. 연방관보 원문 미확인. 대응 COL-3-03",
+        "[VER-2] COL-3-03과 동일 사건: 연방관보·Steptoe·서울경제 일치. 감점: 제외 품목 요약 단순화",
+        "[VER-3] 원 규칙은 12/22 관보 게재(수집 기간 시작 전), 12-24 국내 보도는 재보도. 발효 2027-02-22. 대응 COL-3-03/5-015"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-5-016",
+      "team": "COL-5",
+      "title": "AI 신약 기대에 글로벌 생명과학 장비주 시총 약 2700억달러 증가",
+      "url": "https://www.yna.co.kr/view/AKR20261224109800009",
+      "category": "산업",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 68,
+        "VER-3": 70
+      },
+      "trust": 73.3,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 연합뉴스 원문 확인(2,700억달러). FT 원문 미확인",
+        "[VER-2] Marginal Revolution·Longbridge 등 모두 FT 단일 분석 전재",
+        "[VER-3] FT 인용의 누적 시총 증가 분석으로 신규 사건 아님, 주가에 이미 반영된 내용"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-001",
+      "team": "COL-6",
+      "title": "GS건설, 중계본동 주택재개발 1조4025억 원 수주",
+      "url": "https://dealsite.co.kr/articles/175304",
+      "category": "공시",
+      "scores": {
+        "VER-1": 93,
+        "VER-2": 92,
+        "VER-3": 62
+      },
+      "trust": 84.9,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] 딜사이트 원문 확인, DART 원문(800267)으로 수치 일치. 수록 URL은 2차. 대응 COL-4-03",
+        "[VER-2] 디지털투데이·파이낸스투데이·세이프머니 일치. 감점: 원천 동일 공시. 대응 COL-4-03",
+        "[VER-3] GS건설 시공사 선정은 2021-12, 착공식 2025-12 로 알려진 사업. 본계약 금액 확정만 신규. 대응 COL-4-03/6-001"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-002",
+      "team": "COL-6",
+      "title": "LIG D&A, 해양정보함 2179억·현궁 1088억 계약 공시",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646843",
+      "category": "공시",
+      "scores": {
+        "VER-1": 95,
+        "VER-2": 95,
+        "VER-3": 74
+      },
+      "trust": 89.75,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] DART 원문 2건(800055·800132) 확인. 수록 서울파이낸스는 현궁 중심이라 해양정보함 수치 미기재. 대응 COL-4-04",
+        "[VER-2] SEN·한스경제·이코노믹리뷰 일치. 감점: 원천 동일 공시. 대응 COL-4-04",
+        "[VER-3] 신규 공시이나 장중 접수분으로 12-24 방산주 흐름(장중 강세 후 반납)에 반영 가능. 대응 COL-4-04/6-002"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-003",
+      "team": "COL-6",
+      "title": "삼성물산, 평택 P5 마감공사 계약 2조3154억 원으로 변경",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800810",
+      "category": "공시",
+      "scores": {
+        "VER-1": 98,
+        "VER-2": 92,
+        "VER-3": 72
+      },
+      "trust": 89.4,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] DART 원문 확인. 대응 COL-4-02",
+        "[VER-2] 파이낸스투데이·톱스타뉴스 일치. 감점: 원천 동일 공시. 대응 COL-4-02",
+        "[VER-3] 기존 9억원 계약의 변경, P5 투자는 기지 재료(12/15 삼성E&A 유사 변경공시). 장 마감 후 공시. 대응 COL-4-02/6-003"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-004",
+      "team": "COL-6",
+      "title": "금호건설, 잠실 스포츠·MICE 공사 3690억 원 수주",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800762",
+      "category": "공시",
+      "scores": {
+        "VER-1": 98,
+        "VER-2": 92,
+        "VER-3": 66
+      },
+      "trust": 87.9,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] DART 원문 확인(3,690억·18.28%)",
+        "[VER-2] 톱스타뉴스·파이낸스투데이 3690억·18.28%·지분 10% 일치. 감점: 총사업비는 보도 기준별 상이",
+        "[VER-3] 잠실 MICE 사업은 2026년 상반기 착공·7월 실시협약으로 이미 알려진 컨소시엄 사업의 지분분 계약. 장 마감 무렵 공시"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-005",
+      "team": "COL-6",
+      "title": "파두, 해외 낸드 제조사와 472억 원 SSD 컨트롤러 공급계약",
+      "url": "http://www.finomy.com/news/articleView.html?idxno=271033",
+      "category": "공시",
+      "scores": {
+        "VER-1": 93,
+        "VER-2": 93,
+        "VER-3": 80
+      },
+      "trust": 89.75,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 현대경제신문 원문 확인, DART(900125)로 수치 일치. 상대방 추정·형사재판 언급은 공시 외 사항. 대응 COL-4-05",
+        "[VER-2] 이데일리·한경·리드경제 일치. 감점: 원천 동일 공시. 대응 COL-4-05",
+        "[VER-3] 장중 신규 공시(매출 51%), 12-24 주가에 일부 반영 가능. 상대방 비공개. 대응 COL-4-05/6-005"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-006",
+      "team": "COL-6",
+      "title": "혜인, 카카오엔터프라이즈 데이터센터 295억 원 공급계약",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800171",
+      "category": "공시",
+      "scores": {
+        "VER-1": 98,
+        "VER-2": 93,
+        "VER-3": 82
+      },
+      "trust": 92.25,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] DART 원문 확인(294.9억·12.20%)",
+        "[VER-2] 뉴스핌·인공지능신문·뉴스타운 294.9억·12.2% 일치. 감점: 원천 동일 공시",
+        "[VER-3] 장중 신규 공시, 당일 일부 반영 가능"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-007",
+      "team": "COL-6",
+      "title": "에임드바이오, 올해 영업이익 전망 181억→31억 원 하향 정정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900638",
+      "category": "공시",
+      "scores": {
+        "VER-1": 98,
+        "VER-2": 90,
+        "VER-3": 90
+      },
+      "trust": 93.2,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] DART 정정공시 원문 확인(181→31억, 563→444억)",
+        "[VER-2] CBC·파이낸스투데이 181억→31억·563억→444억 일치. 감점: 2곳, DART 본문 미확인",
+        "[VER-3] 장 마감 무렵 신규 정정공시로 12-28 반영 예상. DART 본문 수치는 직접 확인 못함"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-008",
+      "team": "COL-6",
+      "title": "SK하이닉스, AI·반도체 펀드에 13.4조 원(100억 달러) 출자 결정",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/202612240817536284923c501012_1",
+      "category": "공시",
+      "scores": {
+        "VER-1": 94,
+        "VER-2": 96,
+        "VER-3": 76
+      },
+      "trust": 90.2,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 글로벌이코노믹 원문 확인, DART(800001)로 수치 일치. 대응 COL-4-01",
+        "[VER-2] COL-4-01과 동일 사건, 3곳 이상 일치. 감점: 원천 동일 공시",
+        "[VER-3] 개장 전 공시로 12-24 장에 반영(기관 매수), 금액·기간 변동 가능. 대응 COL-4-01/6-008"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-009",
+      "team": "COL-6",
+      "title": "에스텍 공개매수, 상장폐지 목적 주당 2만4000원",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000001",
+      "category": "공시",
+      "scores": {
+        "VER-1": 95,
+        "VER-2": 92,
+        "VER-3": 68
+      },
+      "trust": 87.2,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] DART 공개매수신고서 원문 확인(27.67%·2만4000원·12/24~1/22). 요약에 1차 공개매수(11/11~12/11, 612주 응모) 실패 사실 누락",
+        "[VER-2] 파이낸스투데이·비건뉴스·블로터 2만4000원·27.67%·상폐 목적 일치. 감점: 총액 724~725억 표기 차이",
+        "[VER-3] 개장 전 공개매수 공고, 가격 고정(2만4000원)이라 당일 주가에 반영돼 상승 여지 제한"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-010",
+      "team": "COL-6",
+      "title": "아이티엠반도체, 제3자배정 유증 완료로 최대주주 변경",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900904",
+      "category": "공시",
+      "scores": {
+        "VER-1": 91,
+        "VER-2": 92,
+        "VER-3": 64
+      },
+      "trust": 84.6,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] DART 최대주주변경 원문 확인(오메가7 40.0%·850억). CB 450억·신주 상장일 1/12는 해당 공시에 없음",
+        "[VER-2] 디지털투데이·파이낸스투데이·비건뉴스 최대주주 변경·850억 일치. 감점: 지분율 39.9/40.0% 기준 차이, CB 450억은 일부 보도",
+        "[VER-3] 기존 결정된 제3자배정 유증의 완료에 따른 변경으로 선반영"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-011",
+      "team": "COL-6",
+      "title": "루닛 의장·대표, 312억 원 규모 지분 매도 사전공시에 급락",
+      "url": "https://www.hankyung.com/article/2026122498976",
+      "category": "공시",
+      "scores": {
+        "VER-1": 86,
+        "VER-2": 95,
+        "VER-3": 64
+      },
+      "trust": 83.65,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 한경 원문 확인(312억·매도 기간). 사전공시 DART 원문 미확인. 대응 COL-4-14",
+        "[VER-2] COL-4-14와 동일 사건: 의학신문·전자신문·아이뉴스24 일치. 감점: 하락률 시점별 상이",
+        "[VER-3] 사전공시 당일 23% 급락으로 이미 반영. 매도 실행은 2027-01~02. 대응 COL-4-14/6-011"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-012",
+      "team": "COL-6",
+      "title": "코스피 +0.44% 5246.43, 기관 1조5442억 순매수·외국인 4067억 순매도",
+      "url": "https://www.hankyung.com/article/202612241060i",
+      "category": "수급",
+      "scores": {
+        "VER-1": 86,
+        "VER-2": 90,
+        "VER-3": 92
+      },
+      "trust": 88.9,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 한경 원문 확인, 수치 일치. KRX 원자료 미확인",
+        "[VER-2] 라이센스뉴스·위키트리·매일일보 5246.43 일치. 감점: 외국인·기관 금액은 매체·집계별 차이(3930~4075억)",
+        "[VER-3] 당일 마감 수급"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-013",
+      "team": "COL-6",
+      "title": "기관 삼성전자·SK하이닉스 집중 매수, 외국인은 두 종목 매도",
+      "url": "https://www.etoday.co.kr/news/view/2665257",
+      "category": "수급",
+      "scores": {
+        "VER-1": 74,
+        "VER-2": 66,
+        "VER-3": 90
+      },
+      "trust": 75.2,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 이투데이 원문 확인. 기관 순매수 1.79조가 COL-6-012(1.54조)와 달라 집계 기준 미확인",
+        "[VER-2] 기관 총액 1조7874억은 COL-6-012의 1조5442억과 다르고(집계 기준 불명), 한경은 1조7842억. 종목별 5540억·4577억은 다른 출처에서 확인 못함",
+        "[VER-3] 당일 수급, 사후 지표"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-014",
+      "team": "COL-6",
+      "title": "외국인 순매수 LG씨엔에스·SK스퀘어·삼성SDI, 순매도 반도체·전력기기",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517796",
+      "category": "수급",
+      "scores": {
+        "VER-1": 70,
+        "VER-2": 68,
+        "VER-3": 83
+      },
+      "trust": 72.55,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 이투데이에서 순매도 금액 3건 일치, 핀포인트뉴스(거래소 자료 인용)에서 순매수·순매도 종목 확인. 순매수 금액·전체 순위와 KRX 원자료 없음, 순매수 목록은 소형 매체 1곳. 전력기기는 LS ELECTRIC 순매수로 종목별 엇갈림",
+        "[VER-2] 순매도 SK하이닉스 1603억·삼성전자 958억·삼성전자우 533억은 이투데이(2665257)와 핀포인트 순위가 일치. 그러나 제목의 핵심인 순매수 상위(LG씨엔에스·SK스퀘어·삼성SDI)는 핀포인트 1곳만 확인, 금액 없음",
+        "[VER-3] 12-24 당일 마감 수급, 반대 증거 없음. 순매도 금액은 이투데이(https://www.etoday.co.kr/news/view/2665257)와 일치",
+        "[VER-3] 하루치 사후 수급 지표이며 순매수 금액·전체 순위는 미확인. 핀포인트뉴스 제목은 삼성SDI·LG에너지솔루션 매수를 강조"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-015",
+      "team": "COL-6",
+      "title": "삼성전자 공매도 거래대금 615억→190억 원 급감",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308753",
+      "category": "수급",
+      "scores": {
+        "VER-1": 72,
+        "VER-2": 68,
+        "VER-3": 80
+      },
+      "trust": 72.6,
+      "action": "pass",
+      "flags": [
+        "single_source"
+      ],
+      "reasons": [
+        "[VER-1] 톱스타뉴스(연예 중심 매체)지만 KRX 공매도 브리프 인용 수치 확인. KRX 원자료 미확인",
+        "[VER-2] 공매도 190.19억은 톱스타뉴스 1곳(전일치도 동일 매체)",
+        "[VER-3] 하루치 공매도 수치, 추세로 보기 어려움"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-016",
+      "team": "COL-6",
+      "title": "삼성전자 미국 투자 최대 1330억 달러 확대, 건설 수주 기대",
+      "url": "https://www.hankyung.com/article/202612240157i",
+      "category": "산업",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 93,
+        "VER-3": 50
+      },
+      "trust": 77.05,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] 한경 원문 확인. 삼성전자 12/16 발표 원문 미확인, 수주 기대는 매체 분석",
+        "[VER-2] 인베스팅·넥스트데일리·이포커스 1330억달러 일치. 감점: 발표는 12-16(수집 기간 이전 사건), 발주 기대는 분석 의견",
+        "[VER-3] 삼성전자 투자 확대 발표는 12/16(현지), 8일 전 사건의 재보도. 수주 기대는 분석 수준"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-017",
+      "team": "COL-6",
+      "title": "미국, 중국산 변압기·전력망 핵심장비 수입규제 추진",
+      "url": "https://www.yna.co.kr/view/AKR20261224073700009",
+      "category": "산업",
+      "scores": {
+        "VER-1": 80,
+        "VER-2": 85,
+        "VER-3": 72
+      },
+      "trust": 79.75,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 연합뉴스 원문 확인(수집자는 미열람 표기). 1차는 COL-5-012 DOE. 대응 COL-1-016, COL-4-10",
+        "[VER-2] COL-1-016·4-10과 같은 연합 기사(독립 아님). DOE 규정안 보도로 방향 확인. 감점: 범위·즉시 금지 아님 미기재",
+        "[VER-3] DOE 12/23 규정안 단계(즉시 금지 없음, 60일 의견수렴), 8월 행정명령 후속으로 방향은 기지. 12-24 외국인은 국내 전력기기 순매도. 대응 COL-1-016/4-10/5-012/6-017"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-018",
+      "team": "COL-6",
+      "title": "AI 해킹 우려에 보안주 랠리, 엔키화이트햇 시총 1조 돌파",
+      "url": "https://www.hankyung.com/article/202612241082i",
+      "category": "산업",
+      "scores": {
+        "VER-1": 82,
+        "VER-2": 70,
+        "VER-3": 62
+      },
+      "trust": 72.8,
+      "action": "pass",
+      "flags": [],
+      "reasons": [
+        "[VER-1] 한경 원문 확인, 종가·시총 일치. KRX 원자료 미확인. 대응 COL-4-11",
+        "[VER-2] COL-4-11과 동일 판정: 당일 수치 독립 확인 1곳(한경)",
+        "[VER-3] 주가 마감 기사로 당일 선반영(+6.10%), 신규 계약·정책 없는 기대감 테마. 대응 COL-4-11/6-018"
+      ],
+      "round": 2
+    },
+    {
+      "item_id": "COL-6-019",
+      "team": "COL-6",
+      "title": "자사주 소각분도 배당 분리과세 요건에 포함",
+      "url": "https://www.hankyung.com/article/2026122494536",
+      "category": "정책",
+      "scores": {
+        "VER-1": 78,
+        "VER-2": 93,
+        "VER-3": 52
+      },
+      "trust": 76.75,
+      "action": "pass",
+      "flags": [
+        "outdated"
+      ],
+      "reasons": [
+        "[VER-1] 한경 원문 확인. 개정 조특법 조문·국회 1차 자료 미확인, 12/2 통과 사안",
+        "[VER-2] 뉴시스·이투데이·네이트 조특법 개정 국회 통과·2027년 적용 일치. 감점: 일부 보도는 확정 전 표현",
+        "[VER-3] 조특법 개정 국회 통과 12/2, 3주 전 사건의 재보도"
+      ],
+      "round": 2
+    }
+  ]
+}

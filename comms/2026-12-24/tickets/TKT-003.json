@@ -1,0 +1,17 @@
+{
+  "id": "TKT-003",
+  "from_team": "VER",
+  "to_team": "COL-5",
+  "type": "보완_질",
+  "item_ids": [
+    "COL-5-007"
+  ],
+  "reason": "신뢰도 50~70 구간 1건",
+  "request": "[VER-1] 스페이스X·엔비디아 공식 언급 유무 확인, NYT 원문 링크 첨부; [VER-2] SpaceX·Nvidia 공식 입장 또는 별개 취재 출처 확인. 대응 COL-4-08; [VER-3] SpaceX·Nvidia 공식 확인 또는 공시 근거 확보",
+  "round": 2,
+  "priority": "보통",
+  "status": "done",
+  "created_at": "2026-12-24T17:50:06+09:00",
+  "closed_at": "2026-12-24T17:51:17+09:00",
+  "note": "COL-5-007 보강: NYT 원문 링크 첨부(Forbes 전재에서 확인, 원문 접속 불가). 양사의 2500억달러 공식 확인·공시·별개 취재는 확인 실패, 스페이스X IR의 400억달러 GPU 리스만 공식 확인. 관측 보도로 표기"
+}

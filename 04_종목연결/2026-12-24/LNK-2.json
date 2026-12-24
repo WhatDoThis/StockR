@@ -1,0 +1,190 @@
+{
+ "meta": {
+  "agent": "lnk-battery-energy",
+  "team": "LNK-2",
+  "date": "2026-12-24",
+  "round": 1,
+  "basis": "12-24 장 마감, 다음 거래일 2026-12-28",
+  "note": "T03 4종목·T06 2종목. T09 정유·화학 미연결(14차 최고가격 결과 미확인, 유가 하락은 정유 재고평가 부담이라 방향 불명; 항공은 섹터 밖). T01 혜인(003010)은 검증 근거가 COL-6-006 1건뿐이라 미연결. 시세는 야후 12-24, 종목별 외국인 수급은 핀포인트뉴스 12-24 기사 본문(금액·KRX 원자료 미확인), 기관 종목별 수급 확인 불가. risk 는 임시값(LNK-7 대체)"
+ },
+ "candidates": [
+  {
+   "ticker": "267260",
+   "name": "HD현대일렉트릭",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T03"
+   ],
+   "item_ids": [
+    "COL-5-012",
+    "COL-4-10",
+    "COL-1-016",
+    "COL-6-017",
+    "COL-6-014"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 8,
+    "recognition": 9,
+    "timing": 7,
+    "market": 3,
+    "risk": 7
+   },
+   "rationale": "impact: 美 중국산 전력망 장비 심사·제한 규정안(DOE)으로 대체 수요 기대, 금액 미정 / biz_link: 변압기 주력, 2025년 북미 매출 1조6149억원·앨라배마 생산(웹 확인) / recognition: PB-POWER 대표주 / timing: 12-24 +0.36%, 5일 +0.55%로 미반영, 8월 행정명령 후속이라 신규성 감점 / market: 외국인 순매도, 거래량 0.38배, 거래대금 381억 / risk: 임시값, 종목 악재 별도 조회 안 함",
+   "risks": [
+    "규정안·60일 의견수렴 단계로 즉시 금지 아님",
+    "국산 대체 수요는 추론이며 종목별 신규 계약 근거 없음",
+    "12-24 외국인 순매도"
+   ],
+   "invalidation": "DOE 규정안 후퇴·의견수렴에서 적용 범위 축소, 또는 미국의 한국산 포함 전력장비 규제·관세 확대"
+  },
+  {
+   "ticker": "298040",
+   "name": "효성중공업",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T03"
+   ],
+   "item_ids": [
+    "COL-5-012",
+    "COL-4-10",
+    "COL-1-016",
+    "COL-6-017",
+    "COL-6-014"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 8,
+    "recognition": 8,
+    "timing": 7,
+    "market": 3,
+    "risk": 7
+   },
+   "rationale": "impact: 중국산 배제 추진에 따른 초고압 변압기 대체 수요 기대 / biz_link: 변압기 주력, 멤피스 공장, 3분기 말 중공업 수주잔고 18.9조(웹 확인) / recognition: PB-POWER 대표주 / timing: 12-24 -0.63%, 5일 +0.32%로 미반영 / market: 외국인 순매도, 거래량 0.49배, 거래대금 371억 / risk: 임시값, 고가주 변동성",
+   "risks": [
+    "규정안·60일 의견수렴 단계로 즉시 금지 아님",
+    "국산 대체 수요는 추론이며 종목별 신규 계약 근거 없음",
+    "12-24 외국인 순매도"
+   ],
+   "invalidation": "DOE 규정안 후퇴·의견수렴에서 적용 범위 축소, 또는 미국의 한국산 포함 전력장비 규제·관세 확대"
+  },
+  {
+   "ticker": "010120",
+   "name": "LS ELECTRIC",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T03"
+   ],
+   "item_ids": [
+    "COL-5-012",
+    "COL-4-10",
+    "COL-1-016",
+    "COL-6-017",
+    "COL-6-014"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 7,
+    "recognition": 8,
+    "timing": 7,
+    "market": 5,
+    "risk": 7
+   },
+   "rationale": "impact: 전력기기 업종 반사이익, 변압기 외 품목 비중이 커 강도 낮춤 / biz_link: 전력기기 업체, 북미 사업·현지 생산 확대(웹 확인) / recognition: PB-POWER 대표주 / timing: 12-24 +0.26%, 5일 +0.77%로 미반영 / market: 외국인 순매수 언급, 거래량 0.58배, 거래대금 446억으로 중립 / risk: 임시값",
+   "risks": [
+    "규정안·60일 의견수렴 단계로 즉시 금지 아님",
+    "국산 대체 수요는 추론이며 종목별 신규 계약 근거 없음"
+   ],
+   "invalidation": "DOE 규정안 후퇴·의견수렴에서 적용 범위 축소, 또는 미국의 한국산 포함 전력장비 규제·관세 확대"
+  },
+  {
+   "ticker": "062040",
+   "name": "산일전기",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T03"
+   ],
+   "item_ids": [
+    "COL-5-012",
+    "COL-4-10",
+    "COL-1-016",
+    "COL-6-017"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 8,
+    "recognition": 5,
+    "timing": 8,
+    "market": 3,
+    "risk": 7
+   },
+   "rationale": "impact: 중국산 배제 시 변압기 대체 수요 기대 / biz_link: 특수변압기 업체, 12-02 美향 BESS·신재생용 변압기 253억 공급계약 보도(웹 검색, DART 원문 미확인) / recognition: 전력기기 동반주, PB 대표주 아님 / timing: 12-24 -0.73%, 5일 -3.25%로 미반영 / market: 거래량 0.48배, 거래대금 112억, 단기 약세 / risk: 임시값, 중형주 변동성",
+   "risks": [
+    "규정안·60일 의견수렴 단계로 즉시 금지 아님",
+    "국산 대체 수요는 추론이며 종목별 신규 계약 근거 없음",
+    "대형 3사 대비 유동성 낮음"
+   ],
+   "invalidation": "DOE 규정안 후퇴·의견수렴에서 적용 범위 축소, 또는 미국의 한국산 포함 전력장비 규제·관세 확대"
+  },
+  {
+   "ticker": "005380",
+   "name": "현대차",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T06"
+   ],
+   "item_ids": [
+    "COL-4-13",
+    "COL-1-011"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 4,
+    "biz_link": 6,
+    "recognition": 9,
+    "timing": 4,
+    "market": 6,
+    "risk": 7
+   },
+   "rationale": "impact: 로봇 공공구매(2027년 1400대)·CES 기대, 신규 계약 없음 / biz_link: 아틀라스·모셔널 보유 그룹 당사자이나 로봇 매출 비중 미미 / recognition: 로봇·자율주행 대장주로 12월 동반 급등 / timing: 12-24 +3.16%, 5일 +19.82%로 상당 부분 선반영 / market: 거래량 1.54배, 거래대금 4269억, 상승 추세 / risk: 임시값, 2026년 여름 파업 이력",
+   "risks": [
+    "CES 2027 전 기대 선반영 후 차익실현",
+    "신규 발표는 티저 영상 수준",
+    "PB-ROBOT 대표주(레인보우로보틱스·두산로보틱스)는 섹터 밖"
+   ],
+   "invalidation": "CES 2027 로봇 발표 실망 또는 기대 선반영 되돌림"
+  },
+  {
+   "ticker": "012330",
+   "name": "현대모비스",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T06"
+   ],
+   "item_ids": [
+    "COL-4-13",
+    "COL-1-011",
+    "COL-6-014"
+   ],
+   "link_type": "공급망",
+   "scores": {
+    "impact": 4,
+    "biz_link": 6,
+    "recognition": 7,
+    "timing": 4,
+    "market": 4,
+    "risk": 7
+   },
+   "rationale": "impact: 로봇 부품 공급 기대, 금액·시기 미공개 / biz_link: 아틀라스 액추에이터 공급 예정, 현재 매출 기여 확인 불가 / recognition: 그룹 로봇 테마 동반 대표 종목 / timing: 12-24 +3.60%, 5일 +11.77%로 선반영 / market: 외국인 순매도, 거래량 0.78배, 거래대금 1736억 / risk: 임시값",
+   "risks": [
+    "액추에이터 공급 금액·시기 미공개",
+    "12-24 외국인 순매도"
+   ],
+   "invalidation": "CES 2027에서 공급 계획 구체화 실패 또는 로봇 테마 냉각"
+  }
+ ]
+}

@@ -1,0 +1,1092 @@
+{
+ "meta": {
+  "agent": "ver-crosscheck",
+  "team": "VER-2",
+  "date": "2026-12-24",
+  "round": 2
+ },
+ "verdicts": [
+  {
+   "item_id": "COL-1-001",
+   "score": 90,
+   "reasons": [
+    "데일리메디 등 의료전문지 다수와 위탁검사관리료 폐지·2027년 1월 시행 일치. 감점: '27년 만' 표현 미확인, 절감 규모는 매체별 상이(본문 미기재)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-002",
+   "score": 86,
+   "reasons": [
+    "이투데이·헤럴드·파이낸셜뉴스 등 16대 과제, 침목 500억→1,000억, 검측차 1→4대 일치. 감점: 철도안전 예산 2.8조→3조는 독립 확인 못함. 대응 COL-3-17"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-003",
+   "score": 93,
+   "reasons": [
+    "뉴시스·이투데이·SBS Biz·헤럴드 178개 사업 149조(1.7배) 일치. 감점: 일부 보도 180개·149.6조 표기"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-004",
+   "score": 93,
+   "reasons": [
+    "디지털데일리·ZDNet·파이낸셜뉴스·아주경제 점유율 1/3 폐지·신고제 일치. 감점: 요금 승인제 전환 범위 보도 상이"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-005",
+   "score": 88,
+   "reasons": [
+    "SBS Biz·머니투데이·비즈워치 일치(12-22 발표). 감점: '한시적', 수도권 LH 공실 대상이라는 범위가 요약에서 빠짐"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-006",
+   "score": 89,
+   "reasons": [
+    "13차 가격 1,724·1,713·1,320원은 아주경제·네이트(연합 계열)·미디어펜 일치, 24일 밤 발표 예정 확인. 감점: 단계적 해제 방침은 독립 확인 제한적. 대응 COL-3-15"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-007",
+   "score": 92,
+   "reasons": [
+    "헤럴드·서울경제·전국매일 29일 일괄 처리 추진·필리버스터 예고 일치. 감점: 법안 수 8건/9건 표기 상이"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-008",
+   "score": 85,
+   "reasons": [
+    "메디게이트·데일리메디가 비급여 가격 상한 법안(소병훈 의원 12-22 발의)과 반발 확인. 감점: 반발 보도 상당수는 11월 별도 법안 대상, 발의자 미기재"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-009",
+   "score": 94,
+   "reasons": [
+    "파이낸셜뉴스·뉴스1·진일보 364㎢→21㎢(94%) 일치. 감점: 12-29 적용 시점이 요약에 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-010",
+   "score": 92,
+   "reasons": [
+    "아시아경제·서울경제·아주경제 개정안 발의, 복수 매체가 대통령 발언 확인. 감점: 발의일은 12-23, 노조 국정조사 요구는 미확인. 대응 COL-3-16"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-011",
+   "score": 85,
+   "reasons": [
+    "뉴시스·노컷뉴스 AI 로봇 1,400여대·누적 1.5만대 일치. 감점: 실증 5,000억원 미확인, 8월 예산안 기준 1,700여대 보도와 상이"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-012",
+   "score": 96,
+   "reasons": [
+    "경향·일요서울·시사저널 NBS 36%(-7%p)·기각 56%·인용 31% 일치. 감점: 대학가 동향은 별도 출처 결합"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-013",
+   "score": 96,
+   "reasons": [
+    "이투데이·뉴스핌·SBS Biz·이데일리 일정·68.7% 일치. 감점: 정부 원문 직접 미확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-014",
+   "score": 95,
+   "reasons": [
+    "헤럴드·파이낸셜뉴스·노컷뉴스 7월 10일 연장 일치. 감점: 中 확인은 Global Times 등 간접. 대응 COL-2-13·3-01·5-005"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-015",
+   "score": 90,
+   "reasons": [
+    "연합·한경에 더해 点新闻의 12-24 외교부 발언(합의 위배, 반제 경고) 확인. 감점: 법안 서명 '유보'는 미결정 상태. 대응 COL-5-006·3-02"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-016",
+   "score": 85,
+   "reasons": [
+    "DOE 12-23 규정안(Investing.com·DOE 원문)이 흐름 확인, 대응 COL-4-10·6-017은 같은 연합 기사로 독립 출처 아님. 감점: '중국산 수입규제'는 외국산 장비 위험심사 규정안이며 즉시 금지 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-01",
+   "score": 92,
+   "reasons": [
+    "BEA 원문 직접 확인(PCE 3.8%·근원 3.4%·저축률 4.2%). 감점: 독립 보도 재확인은 제한적. 대응 COL-5-008"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-02",
+   "score": 95,
+   "reasons": [
+    "Advisor Perspectives·GSM 등 1.6% 감소·3,406억달러 일치. 감점: 센서스 원문 직접 미열람. 대응 COL-5-010"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-03",
+   "score": 92,
+   "reasons": [
+    "복수 매체 56.2만건·-11.1%·41.18만달러 일치. 감점: 오차범위 미확인. 대응 COL-5-011"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-04",
+   "score": 97,
+   "reasons": [
+    "Investing·Yahoo·ANI 등 18.1만건·4주 평균 18.45만·계속청구 165.2만 일치. 감점: DOL 원문 직접 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-05",
+   "score": 94,
+   "reasons": [
+    "이투데이·파이낸셜뉴스·중기이코노미 CCSI 102.0·주택전망 106 일치. 감점: 기대인플레 2.7%는 헤드라인 수준 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-06",
+   "score": 97,
+   "reasons": [
+    "이투데이·이데일리·아시아경제·아주경제 일치. 감점: 정부 원문 직접 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-07",
+   "score": 68,
+   "reasons": [
+    "마감치 3.456%·3.642%는 스페셜타임스 1곳(항목 출처)만 확인, 검색된 연합 보도는 장중치(3.469%)라 별도 마감 확인 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "연합인포맥스·이데일리·금융투자협회 최종호가 등 다른 출처로 12-24 국고채 3·10년 마감금리 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-08",
+   "score": 96,
+   "reasons": [
+    "직썰·산경투데이·네이트 등 1,335.4원(-3.5원) 일치. 감점: 일부 통신 전재 포함"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-09",
+   "score": 96,
+   "reasons": [
+    "헤럴드·아시아경제 -0.11%·송파 -0.73% 일치. 감점: 부동산원 원문 직접 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-10",
+   "score": 94,
+   "reasons": [
+    "Reuters(Investing)·InvestingLive 등 게이단렌 강연·1.5% 일치. 감점: 일은 원문 미열람. 대응 COL-5-013"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-11",
+   "score": 90,
+   "reasons": [
+    "한경·아시아경제·뉴스1 19조9,056억·+44.7% 일치. 감점: 모두 동일 문체부 발표 기반"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-12",
+   "score": 96,
+   "reasons": [
+    "Yahoo·Motley Fool·TheStreet 계열 지수 종가 일치. 감점: 일부 집계 페이지 나스닥 상이. 대응 COL-5-001"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-13",
+   "score": 94,
+   "reasons": [
+    "복수 국내외 매체가 7월 10일 연장 확인. 감점: '中 확인 없음'은 발표 시점 기준이며 이후 中 측 확인 보도 있음. 대응 COL-1-014·3-01·5-005"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-14",
+   "score": 94,
+   "reasons": [
+    "이투데이·뉴스1·자유일보 서명 유보('두고 보자') 일치. 감점: 향후 자동발효 관측 등 미확정"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-15",
+   "score": 93,
+   "reasons": [
+    "EnergyNow·House of Saud 등 WTI 81.29·브렌트 90.65 일치. 감점: 일부 시세표 상이"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-16",
+   "score": 92,
+   "reasons": [
+    "이데일리·아시아경제·아주경제 7.4조 일치. 감점: 한은 원문 직접 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-01",
+   "score": 95,
+   "reasons": [
+    "CNBC(항목)·헤럴드·파이낸셜뉴스·Global Times 일치. 감점: USTR·재무부 원문 미확인. 대응 COL-1-014·5-005"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-02",
+   "score": 90,
+   "reasons": [
+    "한경·澎湃·点新闻 등 中 반발·서명 미정 확인. 감점: 희토류 통제 확대 검토는 미확인. 대응 COL-1-015·5-006"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-03",
+   "score": 97,
+   "reasons": [
+    "연방관보·Steptoe·서울경제 영문판 일치(2/22 발효, 의견 2/5). 감점: 개별 GL 상세는 관보 해석 의존. 대응 COL-5-015"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-04",
+   "score": 94,
+   "reasons": [
+    "헤럴드·파이낸셜뉴스·경향 통화 내용·1월 방미 일치. 감점: USTR 12/3 15% 제안은 단일 인용 수준"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-05",
+   "score": 68,
+   "reasons": [
+    "korea.kr 원문에서 제목·12-24 게시 확인. 다른 매체의 독립 보도 확인 못함, 본문 미확인"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "외교부 첨부 PDF에서 핵심 수치·품목 확인, 없으면 투자 관련성 낮음으로 표기",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-06",
+   "score": 88,
+   "reasons": [
+    "Times of Israel·Arab News·ANI 등 IRGC 주장 보도 일치(모두 이란 측 발표가 원천, 美 확인 없음). 감점: 원유수출 '0' 부분 미확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-07",
+   "score": 90,
+   "reasons": [
+    "France24·RFE/RL·PBS 휴전 발효·추가 휴전 일정 일치. 감점: 사망자 수 12~19명으로 매체별 상이"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-08",
+   "score": 80,
+   "reasons": [
+    "Al Jazeera·The Hill·Military.com 군사옵션 검토 보도. 감점: WSJ 원보도 인용 가능성이 있어 독립성 제한, 결정 전"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-09",
+   "score": 93,
+   "reasons": [
+    "澎湃·腾讯 등 5명 실종·사망 2명 보도 확인. 감점: 사망 수치 발표 시점별 상이(항목에 명시)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-10",
+   "score": 96,
+   "reasons": [
+    "파이낸셜뉴스·디지털투데이·서울경제 5.9만명 일치. 감점: 인지일 21/22일 상이"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-11",
+   "score": 96,
+   "reasons": [
+    "ZDNet·파이낸셜뉴스·PPSS 과징금 6.34억 일치. 감점: 일부 상세 본문 미확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-12",
+   "score": 97,
+   "reasons": [
+    "머니투데이·경향·뉴스1·MBC 9,440억 확정 일치. 감점: 완납은 당사자 측 발표"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-13",
+   "score": 93,
+   "reasons": [
+    "뉴스웍스·아주경제·뉴스1 점검회의·한파 확인. 감점: 동일 부처 보도자료 기반"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-14",
+   "score": 92,
+   "reasons": [
+    "아주경제 등 저수온 '주의' 발령·14개 해역 확인. 감점: 동일 부처 발표 기반"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-15",
+   "score": 89,
+   "reasons": [
+    "COL-1-006과 동일 사건: 13차 가격 3곳 일치, 24일 밤 발표 예정. 감점: 단계적 해제 방침 확인 제한적"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-16",
+   "score": 95,
+   "reasons": [
+    "아시아투데이·경북도민·네이트 대통령 발언 일치, 법안 발의 확인. 감점: 지방 반발 세부 미확인. 대응 COL-1-010"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-17",
+   "score": 93,
+   "reasons": [
+    "이투데이·헤럴드·파이낸셜뉴스 종합대책 일치. 감점: 발표일 23/24 표기 혼재. 대응 COL-1-002"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-18",
+   "score": 85,
+   "reasons": [
+    "데일리경제·이데일리·매일신문 기피 신청 보류·총회 확산 확인. 감점: 112명은 단일 매체, 28일 대학 일정·여당 지지율 연결 미확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-01",
+   "score": 96,
+   "reasons": [
+    "이투데이·파이낸셜뉴스·ZDNet 13.4조 출자 일치(원천은 동일 공시). 감점: DART 원문 직접 미열람. 대응 COL-6-008"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-02",
+   "score": 92,
+   "reasons": [
+    "파이낸스투데이·톱스타뉴스 2조3154억·5.68% 일치. 감점: 원천 동일 공시. 대응 COL-6-003"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-03",
+   "score": 92,
+   "reasons": [
+    "디지털투데이·세이프머니·파이낸스투데이 1조4025억 일치. 감점: '백사마을' 명칭·세대수는 2021년 자료와 차이. 대응 COL-6-001"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-04",
+   "score": 95,
+   "reasons": [
+    "SEN·한스경제·이코노믹리뷰 2179억·1088억 일치. 감점: 원천 동일 공시. 대응 COL-6-002"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-05",
+   "score": 93,
+   "reasons": [
+    "이데일리·한경·리드경제 472억·51.11% 일치. 감점: 샌디스크 추정은 한경 단일. 대응 COL-6-005"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-06",
+   "score": 93,
+   "reasons": [
+    "비즈워치·브릿지경제·아이뉴스24 305억·29.4% 일치. 감점: 원천 동일 공시"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-07",
+   "score": 92,
+   "reasons": [
+    "스페셜타임스·마감시황 복수(삼성 +1.60%, 하이닉스 +0.08%)와 서명 유보 일치. 감점: 상승 원인 해석은 매체 판단"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-08",
+   "score": 62,
+   "reasons": [
+    "Yahoo·Tribune 등 모두 NYT 단일 보도 전재이며 양사 확인 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "SpaceX·Nvidia 공식 입장 또는 NYT와 별개의 취재 출처 확인. 없으면 '관측 보도'로만 사용. 대응 COL-5-007",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-09",
+   "score": 85,
+   "reasons": [
+    "토큰포스트·JKN·SpaceQ 양단 회수·V3 24기 확인. 감점: '동시' 회수가 아니라 약 22시간 간격, 유진투자증권 인용분 미확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-10",
+   "score": 85,
+   "reasons": [
+    "COL-1-016·6-017과 같은 연합 기사(독립 아님). DOE·Investing(로이터) 규정안이 방향 확인. 감점: '중국산 수입 제한'은 외국산 장비 심사 규정안으로 즉시 금지 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-11",
+   "score": 70,
+   "reasons": [
+    "24일 종가·+6.10%·시총 1조874억은 한경 확인, 타 매체의 시총 1조249억은 기준일이 다른 값으로 추정. 감점: 당일 수치 독립 확인 1곳, AI 해킹 배경만 복수. 대응 COL-6-018"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-12",
+   "score": 96,
+   "reasons": [
+    "데일리팜·메디파나·라포르시안 키썬라 허가 일치. 감점: 허가일/발표일 표기 차이"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-13",
+   "score": 75,
+   "reasons": [
+    "CES·로봇 기대는 이투데이 등 복수 일치, 등락률은 23일 종가(31만6500원 등)와 산술상 부합하나 24일 종가를 직접 확인한 타 출처 없음. 감점: 기준일 혼재(항목에 명시)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-14",
+   "score": 95,
+   "reasons": [
+    "의학신문·전자신문·아이뉴스24 312억·매도 일정 일치, 급락 확인. 감점: 하락률은 시점별 상이. 대응 COL-6-011"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-15",
+   "score": 96,
+   "reasons": [
+    "이투데이·이데일리·ZDNet 골드만삭스 6000억 일치. 감점: 거래 완료 전(예정 구조)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-16",
+   "score": 75,
+   "reasons": [
+    "연합 계열(스페셜타임스·네이트) 종목별 마감 일치, 핀포인트뉴스가 상승 제동 확인. 감점: 동일 통신 전재 위주"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-001",
+   "score": 96,
+   "reasons": [
+    "Motley Fool·Yahoo 등 지수 종가 일치. 감점: 일부 집계 페이지 상이. 대응 COL-2-12"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-002",
+   "score": 93,
+   "reasons": [
+    "TechFlow·Company Chronicle 등 SOX +1.75%·엔비디아 +4.4% 확인. 감점: 항공주 등 일부 수치 미확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-003",
+   "score": 90,
+   "reasons": [
+    "시나·futunn·澎湃 계열 상하이 3,583.72·선전 10,478.06·거래대금 최저 확인. 감점: 업종 등락률 미확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-004",
+   "score": 92,
+   "reasons": [
+    "가부탄·자이케이 60,615.39(+418.76) 일치. 감점: 28/33 업종은 미확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-005",
+   "score": 92,
+   "reasons": [
+    "Global Times 外 국내 다수·AFP 질문(点新闻) 연장 확인. 감점: 中 상무부 24일 성명 원문 재확인 못함. 대응 COL-1-014·3-01"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-006",
+   "score": 90,
+   "reasons": [
+    "연합·点新闻·澎湃 中 외교부 반발 확인. 감점: 서명 여부 미정. 대응 COL-1-015·3-02"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-007",
+   "score": 62,
+   "reasons": [
+    "NYT 단일 보도 전재, 양사 공식 확인 없음. 스페이스X 종가 154.90달러 별도 확인 안 됨"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "SpaceX·Nvidia 공식 입장 또는 별개 취재 출처 확인. 대응 COL-4-08",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-008",
+   "score": 92,
+   "reasons": [
+    "COL-2-01과 동일 사건: BEA 원문 직접 확인. 감점: 독립 보도 재확인 제한적"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-009",
+   "score": 92,
+   "reasons": [
+    "BEA 3차 추정 원문 직접 확인(4.3%·민간 최종판매 5.5%·PCE 2.2%), 2차 추정 4.3%는 Fox Business·AA 일치. 감점: 3차치의 독립 보도 확인 못함"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-010",
+   "score": 95,
+   "reasons": [
+    "COL-2-02와 동일 사건, 복수 일치. 감점: 센서스 원문 직접 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-011",
+   "score": 88,
+   "reasons": [
+    "COL-2-03과 동일 사건 56.2만·-11.1% 일치. 감점: 전년비 -25.8%는 일부 자료(26.9%)와 상이"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-012",
+   "score": 97,
+   "reasons": [
+    "DOE 원문·Investing(로이터)·IJR 일치. 감점: 의견수렴은 관보 게재 후 시작(일정 유동)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-013",
+   "score": 94,
+   "reasons": [
+    "COL-2-10과 동일 사건: Reuters 등 복수 일치. 감점: 일은 원문 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-014",
+   "score": 92,
+   "reasons": [
+    "닛케이·ANN·NHK 151.7조·39.5조·25일 각의 일치. 감점: 방위비 13.39조 미확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-015",
+   "score": 96,
+   "reasons": [
+    "COL-3-03과 동일 사건: 연방관보·Steptoe·서울경제 일치. 감점: 제외 품목 요약 단순화"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-016",
+   "score": 68,
+   "reasons": [
+    "Marginal Revolution·Longbridge 등 모두 FT 단일 분석 전재"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "FT 원문 또는 거래소 데이터 등 별도 근거로 시총 증가 2,700억달러 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-001",
+   "score": 92,
+   "reasons": [
+    "디지털투데이·파이낸스투데이·세이프머니 일치. 감점: 원천 동일 공시. 대응 COL-4-03"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-002",
+   "score": 95,
+   "reasons": [
+    "SEN·한스경제·이코노믹리뷰 일치. 감점: 원천 동일 공시. 대응 COL-4-04"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-003",
+   "score": 92,
+   "reasons": [
+    "파이낸스투데이·톱스타뉴스 일치. 감점: 원천 동일 공시. 대응 COL-4-02"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-004",
+   "score": 92,
+   "reasons": [
+    "톱스타뉴스·파이낸스투데이 3690억·18.28%·지분 10% 일치. 감점: 총사업비는 보도 기준별 상이"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-005",
+   "score": 93,
+   "reasons": [
+    "이데일리·한경·리드경제 일치. 감점: 원천 동일 공시. 대응 COL-4-05"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-006",
+   "score": 93,
+   "reasons": [
+    "뉴스핌·인공지능신문·뉴스타운 294.9억·12.2% 일치. 감점: 원천 동일 공시"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-007",
+   "score": 90,
+   "reasons": [
+    "CBC·파이낸스투데이 181억→31억·563억→444억 일치. 감점: 2곳, DART 본문 미확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-008",
+   "score": 96,
+   "reasons": [
+    "COL-4-01과 동일 사건, 3곳 이상 일치. 감점: 원천 동일 공시"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-009",
+   "score": 92,
+   "reasons": [
+    "파이낸스투데이·비건뉴스·블로터 2만4000원·27.67%·상폐 목적 일치. 감점: 총액 724~725억 표기 차이"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-010",
+   "score": 92,
+   "reasons": [
+    "디지털투데이·파이낸스투데이·비건뉴스 최대주주 변경·850억 일치. 감점: 지분율 39.9/40.0% 기준 차이, CB 450억은 일부 보도"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-011",
+   "score": 95,
+   "reasons": [
+    "COL-4-14와 동일 사건: 의학신문·전자신문·아이뉴스24 일치. 감점: 하락률 시점별 상이"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-012",
+   "score": 90,
+   "reasons": [
+    "라이센스뉴스·위키트리·매일일보 5246.43 일치. 감점: 외국인·기관 금액은 매체·집계별 차이(3930~4075억)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-013",
+   "score": 66,
+   "reasons": [
+    "기관 총액 1조7874억은 COL-6-012의 1조5442억과 다르고(집계 기준 불명), 한경은 1조7842억. 종목별 5540억·4577억은 다른 출처에서 확인 못함"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "KRX 투자자별 매매동향으로 12-24 기관 총액(금융투자 포함 기준 명시)과 두 종목 순매수·외국인 순매도액 확정",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-014",
+   "score": 60,
+   "reasons": [
+    "종목별 순매수·순매도 상위는 핀포인트뉴스 1곳, 재검색에서 LG씨엔에스만 부분 언급(기준 시각 불명)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "KRX 또는 다른 마감 수급 기사로 12-24 외국인 순매수·순매도 상위 종목 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-015",
+   "score": 68,
+   "reasons": [
+    "공매도 190.19억은 톱스타뉴스 1곳(전일치도 동일 매체)"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "KRX 공매도 종합정보로 12-23·12-24 삼성전자 공매도 거래대금 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-016",
+   "score": 93,
+   "reasons": [
+    "인베스팅·넥스트데일리·이포커스 1330억달러 일치. 감점: 발표는 12-16(수집 기간 이전 사건), 발주 기대는 분석 의견"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-017",
+   "score": 85,
+   "reasons": [
+    "COL-1-016·4-10과 같은 연합 기사(독립 아님). DOE 규정안 보도로 방향 확인. 감점: 범위·즉시 금지 아님 미기재"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-018",
+   "score": 70,
+   "reasons": [
+    "COL-4-11과 동일 판정: 당일 수치 독립 확인 1곳(한경)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-019",
+   "score": 93,
+   "reasons": [
+    "뉴시스·이투데이·네이트 조특법 개정 국회 통과·2027년 적용 일치. 감점: 일부 보도는 확정 전 표현"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-08",
+   "score": 86,
+   "reasons": [
+    "교체 URL(Yahoo/HuffPost의 WSJ 인용) 내용·시각 확인. NYT도 공습 계획 검토 가속을 별도 보도(TRT World 인용분)해 WSJ·NYT 2곳 일치. 감점: 생포·제거 등 세부 방안은 WSJ 익명 인용 단일, NYT 원문 미열람, 결정 전 단계"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-08",
+   "score": 65,
+   "reasons": [
+    "핵심 수치 2,500억달러는 Tribune·Latin Times·한경 등 모두 NYT 단일 보도 전재이며 양사 공식 확인 없음. 미확정 표기는 반영됨. 대응 COL-5-007"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "SpaceX·Nvidia 공식 입장(IR·보도자료) 또는 NYT와 별개의 취재 출처로 2027년 약 2,500억달러 확인. 없으면 '관측 보도'로만 사용. 대응 COL-5-007",
+   "round": 2
+  },
+  {
+   "item_id": "COL-4-13",
+   "score": 92,
+   "reasons": [
+    "현대차 +3.16%·32만6500원은 한경·JKN 마감분석, +3.16% 등락은 이투데이(2665223)로 3곳 일치. 감점: 현대모비스·기아 등락률은 독립 확인 제한적, KRX 직접 조회 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-007",
+   "score": 65,
+   "reasons": [
+    "핵심 수치 2,500억달러는 Tribune·Latin Times·한경 등 모두 NYT 단일 보도 전재이며 양사 공식 확인 없음. 미확정 표기는 반영됨. 종가 154.90달러(+3.0%)는 Yahoo Finance 계열 154.91달러(+3.03%)와 사실상 일치(0.01달러 차). 엔비디아 부인 언급은 독립 확인 못함. 대응 COL-4-08"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "SpaceX·Nvidia 공식 입장(IR·보도자료) 또는 NYT와 별개의 취재 출처로 2027년 약 2,500억달러 확인. 없으면 '관측 보도'로만 사용. 대응 COL-4-08",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-014",
+   "score": 68,
+   "reasons": [
+    "순매도 SK하이닉스 1603억·삼성전자 958억·삼성전자우 533억은 이투데이(2665257)와 핀포인트 순위가 일치. 그러나 제목의 핵심인 순매수 상위(LG씨엔에스·SK스퀘어·삼성SDI)는 핀포인트 1곳만 확인, 금액 없음"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "KRX 투자자별 종목 순매수 또는 다른 매체의 12-24 마감 수급 기사로 LG씨엔에스·SK스퀘어·삼성SDI의 외국인 순매수 금액·순위 확인. 확인 불가 시 순매도 부분만 사용",
+   "round": 2
+  }
+ ]
+}

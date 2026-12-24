@@ -1,0 +1,349 @@
+{
+ "meta": {
+  "agent": "col-macro",
+  "team": "COL-2",
+  "date": "2026-12-24",
+  "round": 1
+ },
+ "items": [
+  {
+   "id": "COL-2-01",
+   "title": "미 11월 근원 PCE 전년비 3.4%, 헤드라인 3.8%",
+   "summary": "BEA 12/23(현지) 발표: 11월 PCE 물가 전월비 0.1%·전년비 3.8%, 근원 0.2%·3.4%. 개인소비지출 0.4%·개인소득 0.3% 증가, 저축률 4.2%.",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": {
+    "name": "미국 경제분석국(BEA)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-23T22:30:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "PCE",
+    "근원물가",
+    "미국",
+    "연준",
+    "소비"
+   ],
+   "collector_opinion": "근원 3.4%는 긴축 장기화 요인으로 성장주·장기금리 민감 업종에 부담. 당일 미 증시는 상승해 단기 반응은 제한적.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-2-02",
+   "title": "미 11월 내구재 신규주문 1.6% 감소",
+   "summary": "미 상무부 센서스국 12/23 발표: 11월 내구재 신규주문 3,406억달러로 전월비 1.6% 감소(5개월 증가 후), 운송 제외 -0.2%, 방산 제외 -2.1%.",
+   "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html",
+   "source": {
+    "name": "미국 센서스국(내구재)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-23T22:30:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "내구재주문",
+    "설비투자",
+    "미국",
+    "제조업"
+   ],
+   "collector_opinion": "미국 설비투자 모멘텀 둔화 신호로 기계·자본재 수출주에 소폭 부정적. 월간 변동성이 큰 지표.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-2-03",
+   "title": "미 11월 신규주택 판매 56.2만건, 전월비 11.1% 감소",
+   "summary": "센서스국·HUD 12/23 발표: 11월 신규주택 판매 연율 56.2만건(10월 63.2만건 대비 -11.1%, 오차범위 ±11.5%), 중간가격 41.18만달러.",
+   "url": "https://www.census.gov/construction/nrs/current/index.html",
+   "source": {
+    "name": "미국 센서스국(주택)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-24T00:00:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "신규주택판매",
+    "미국주택",
+    "고금리",
+    "건자재"
+   ],
+   "collector_opinion": "고금리의 주택 수요 압박 확인. 미국 주택 관련 건자재·가전 수출에 부정적. 오차범위가 커 단월 해석 주의.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-2-04",
+   "title": "미 신규 실업수당 청구 18.1만건 (12/19주)",
+   "summary": "미 노동부 12/23 발표: 12/19 마감주 신규 청구 18.1만건(전주와 동일), 4주 평균 18.45만건, 계속청구 165.2만건(12/12주).",
+   "url": "https://www.dol.gov/ui/data.pdf",
+   "source": {
+    "name": "미국 노동부(DOL)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-23T22:30:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "고용",
+    "실업수당",
+    "미국",
+    "노동시장"
+   ],
+   "collector_opinion": "해고가 낮은 수준이라 경기 급랭 우려는 완화되나 연준 완화 기대에는 비우호. 업종 영향 중립.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-2-05",
+   "title": "12월 소비자심리지수 102.0, 석 달 연속 하락",
+   "summary": "한은 12/24 발표: 12월 CCSI 102.0(-1.1p), 기대인플레이션 2.7%(+0.1p), 주택가격전망 106(-12p). 수치는 비즈니스포스트 보도로 확인(한은 원문 본문 미열람).",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaGlJYzlWanJVZmtiUkIwTUtEci12c3YxSEdfNlJ5NnZWeHN6SHlyS3RyWm5iTURibUk5RDVXckFfODY5S0Q3TEZad1pPWG1NREk3Slg0Rkd2NXkwVmEzZmU1cmpnaFVIUlJWbFdSbWF2c3dZWXltYW81WWQ3MzZyWTJabHRCZUpmMFZ3d1YxQWNkYzZQemVMMDR6S2ppTHFKazlWOXRuRjdOZ0tDUzBfWEZKN2poNmNpeE9CNG5CVy1waUdlaWpGZmNxNTZBcjRXcFgzQg?oc=5",
+   "source": {
+    "name": "한국은행",
+    "type": "공공"
+   },
+   "published_at": "2026-12-24T09:40:35+09:00",
+   "category": "거시",
+   "keywords": [
+    "소비자심리",
+    "기대인플레이션",
+    "주택가격전망",
+    "한은"
+   ],
+   "collector_opinion": "심리 둔화는 유통·의류 등 내수 소비주에 부정적, 기대인플레 상승은 금리 인하 기대를 제약.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-2-06",
+   "title": "내년 1월 국고채 15.5조원 경쟁입찰 발행",
+   "summary": "재정경제부 12/24 발표: 2027년 1월 국고채 15.5조원(3년 3.0조·10년 3.2조·30년 3.1조 등), 원화 외평채 1.3조원(+0.8조), 재정증권 미발행.",
+   "url": "https://www.etoday.co.kr/news/view/2665288",
+   "source": {
+    "name": "이투데이",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T17:19:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "국고채",
+    "발행계획",
+    "외평채",
+    "수급"
+   ],
+   "collector_opinion": "연초 국고채 공급 규모 확인. 예상 대비 증감은 확인 불가해 금리·금융주 영향은 중립으로 봄.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-2-07",
+   "title": "국고채 3년물 3.456%, 10년물 3.642%로 하락",
+   "summary": "12/24 서울 채권시장에서 국고채 3년물 0.7bp 내린 3.456%, 10년물 1.8bp 내린 3.642% 마감. 미래대응기금의 크레딧물 유입에 따른 수급 기대가 배경으로 거론.",
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502265",
+   "source": {
+    "name": "스페셜타임스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T17:05:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "국고채금리",
+    "채권",
+    "미래대응기금",
+    "수급"
+   ],
+   "collector_opinion": "금리 소폭 안정은 건설·성장주에 소폭 우호, 은행 NIM에는 영향 미미.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-2-08",
+   "title": "원/달러 1,335.4원, 3.5원 하락 (15:30 기준)",
+   "summary": "12/24 원/달러 환율은 전일 대비 3.5원 내린 1,335.4원(15:30 기준가). 성탄 연휴를 앞두고 1,330원대 중반으로 하락. 연합뉴스 피드 제목·요약 기준.",
+   "url": "https://www.yna.co.kr/view/AKR20261224121500002",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T15:46:55+09:00",
+   "category": "거시",
+   "keywords": [
+    "원달러",
+    "환율",
+    "원화강세"
+   ],
+   "collector_opinion": "원화 소폭 강세는 수입 원가 부담 업종(항공·음식료)에 우호, 수출주 환산이익에는 소폭 부정적. 변동 폭 작음.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-2-09",
+   "title": "서울 아파트값 -0.11%, 4주 연속 하락",
+   "summary": "한국부동산원 12월 3주(21일 기준): 서울 매매가 -0.11%(전주 -0.10%), 송파 -0.73%·강남 -0.46%, 전세 +0.03%.",
+   "url": "https://view.asiae.co.kr/article/2026122414264886792",
+   "source": {
+    "name": "아시아경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T14:26:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "아파트값",
+    "부동산원",
+    "주택시장",
+    "금리"
+   ],
+   "collector_opinion": "하락 확대는 주택 건설·건자재·가구와 부동산 익스포저가 큰 금융사에 부정적.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-2-10",
+   "title": "BOJ 총재 '금리 인상 지속', AI발 반도체가격 물가압력 주목",
+   "summary": "우에다 BOJ 총재가 12/24 게이단렌 강연에서 금리 인상 방침 지속을 재확인하고 AI 동향을 주요 점검 요소로 제시. BOJ는 12/17~18 회의에서 약 1.5%로 인상.",
+   "url": "https://www.newsis.com/view/NISX20261224_0003923182",
+   "source": {
+    "name": "뉴시스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T15:41:58+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "BOJ",
+    "엔화",
+    "금리인상",
+    "반도체가격"
+   ],
+   "collector_opinion": "일본 긴축 지속은 엔 캐리 청산 변동성 요인. 엔 강세 전환 시 자동차·기계 수출 경쟁에 우호.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-2-11",
+   "title": "1~11월 외국인 관광 카드소비 19.9조원, 44.7% 증가",
+   "summary": "한국경제 보도: 1~11월 외국인 관광 카드 소비 19조9,056억원(+44.7%), 쇼핑 7.26조원(+54.9%), 방한객 2,115만명(+21.4%).",
+   "url": "https://www.hankyung.com/article/202612240030i",
+   "source": {
+    "name": "한국경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T10:09:09+09:00",
+   "category": "산업",
+   "keywords": [
+    "인바운드",
+    "카드소비",
+    "유통",
+    "관광",
+    "의료"
+   ],
+   "collector_opinion": "백화점·면세·화장품·의료·음식료 등 인바운드 수혜 내수주에 우호.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-2-12",
+   "title": "[부담당] 뉴욕증시 반등: S&P 500 +0.82%, 나스닥 +1.14%",
+   "summary": "12/23(현지) S&P 500 7,378.44(+0.82%), 다우 50,106.46(+0.65%), 나스닥 25,028.96(+1.14%) 마감.",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html",
+   "source": {
+    "name": "Yahoo Finance(AP)",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-24T06:31:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "뉴욕증시",
+    "나스닥",
+    "반도체",
+    "위험선호"
+   ],
+   "collector_opinion": "[부담당] 필라델피아 반도체 +1.75%(market.json)로 국내 반도체 투자심리에 우호. 국내 24일 장에 일부 반영됨.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-2-13",
+   "title": "[부담당] 미중 무역휴전 6개월 연장 (2027-07-10까지)",
+   "summary": "베선트 미 재무장관이 12/23(현지) 무역휴전(부산 합의)을 1/10 만료에서 7/10까지 연장한다고 발표. 보도 시점 중국 측 확인은 없음.",
+   "url": "https://www.upi.com/Top_News/US/2026/12/23/china-agree-to-extend-trade-truce/2741798064945",
+   "source": {
+    "name": "UPI",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-24T06:36:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "미중",
+    "무역휴전",
+    "관세",
+    "희토류"
+   ],
+   "collector_opinion": "[부담당] 통상 불확실성 완화로 수출주(반도체·화학·기계)에 우호. 중국 공식 확인과 수출통제법 처리가 변수.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-2-14",
+   "title": "[부담당] 트럼프, 대중 반도체 수출통제법 서명 유보",
+   "summary": "트럼프 대통령이 의회를 통과한 대중 AI칩·장비 수출통제법에 무역전쟁 우려를 표하며 서명 여부에 '두고 보자'고 답변. 법은 아직 미발효.",
+   "url": "https://www.fnnews.com/news/202612240003426730",
+   "source": {
+    "name": "파이낸셜뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T00:08:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "수출통제",
+    "AI칩",
+    "반도체",
+    "트럼프",
+    "중국"
+   ],
+   "collector_opinion": "[부담당] 서명 유보는 반도체·장비주에 단기 우호이나 의회 재의결 가능성과 중국 희토류 보복 거론으로 변동성 지속.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-2-15",
+   "title": "[부담당] 유가 급락: WTI 81.29달러(-3.6%), 브렌트 90.65달러",
+   "summary": "12/23(현지) WTI 3.05달러(-3.62%) 내린 81.29달러, 브렌트 3.25달러 내린 90.65달러 정산. 보도상 트럼프의 대이란 즉각 군사행동 계획 부인이 배경.",
+   "url": "https://investrade.com/market-review-december-23-2026/",
+   "source": {
+    "name": "Investrade",
+    "type": "리서치"
+   },
+   "published_at": "2026-12-24T06:00:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "유가",
+    "WTI",
+    "브렌트",
+    "이란",
+    "원자재"
+   ],
+   "collector_opinion": "[부담당] 유가 하락은 항공·운송·화학 원가에 우호, 정유 재고평가에는 부담. 중동 변수로 되돌림 가능.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-2-16",
+   "title": "한은, 1월 통화안정증권 최대 7.4조원 발행",
+   "summary": "한국은행이 12/24 다음 달 최대 7조4천억원 규모의 통안증권 발행 계획을 발표. 연합뉴스 피드 요약 기준(원문 미열람).",
+   "url": "https://www.yna.co.kr/view/AKR20261224148600002",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-24T17:13:37+09:00",
+   "category": "정책",
+   "keywords": [
+    "통안증권",
+    "유동성",
+    "한은",
+    "단기금리"
+   ],
+   "collector_opinion": "통상적 유동성 조절 계획으로 증시 영향은 중립. 단기자금시장 수급 참고.",
+   "self_confidence": 6,
+   "round": 1
+  }
+ ]
+}

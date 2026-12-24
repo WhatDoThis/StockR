@@ -1,0 +1,2 @@
+{"ts": "2026-12-24T17:55:41+09:00", "date": "2026-12-24", "run_id": "2026-12-24", "level": "info", "team": "LNK-4", "agent": "lnk-finance-consumer", "event": "start", "msg": "연결 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-24T17:56:55+09:00", "date": "2026-12-24", "run_id": "2026-12-24", "level": "info", "team": "LNK-4", "agent": "lnk-finance-consumer", "event": "done", "msg": "LNK-4 연결 4종목 저장", "metrics": {"candidates": 4, "themes_used": 2}, "refs": []}

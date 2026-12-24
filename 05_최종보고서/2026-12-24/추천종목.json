@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-24",
+  "published_at": "2026-12-24T18:04:27+09:00",
+  "top": [],
+  "watch": [
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "market": "KOSPI",
+      "total": 68.13,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 5,
+        "biz_link": 8.0,
+        "recognition": 9.0,
+        "timing": 5,
+        "market": 5.0,
+        "risk": 8.0,
+        "trust": 8.42
+      },
+      "teams": [
+        "LNK-1"
+      ],
+      "theme_ids": [
+        "T02",
+        "T01"
+      ],
+      "item_ids": [
+        "COL-1-014",
+        "COL-2-14",
+        "COL-6-013",
+        "COL-4-01"
+      ],
+      "risks": [
+        "휴장 중 수출통제 강화법 서명 시 방향 반전",
+        "외국인 순매도",
+        "100억달러 펀드 출자에 따른 현금 유출 부담"
+      ],
+      "invalidation": [
+        "12-28 개장 전 수출통제 강화법 서명·발효 또는 중국의 보복 조치"
+      ]
+    },
+    {
+      "ticker": "005930",
+      "name": "삼성전자",
+      "market": "KOSPI",
+      "total": 66.91,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 5,
+        "biz_link": 8.0,
+        "recognition": 9.0,
+        "timing": 4,
+        "market": 6.0,
+        "risk": 8.0,
+        "trust": 7.94
+      },
+      "teams": [
+        "LNK-1"
+      ],
+      "theme_ids": [
+        "T02"
+      ],
+      "item_ids": [
+        "COL-1-014",
+        "COL-2-14",
+        "COL-6-013",
+        "COL-6-015"
+      ],
+      "risks": [
+        "휴장 중 수출통제 강화법 서명 시 방향 반전",
+        "외국인 순매도",
+        "연말 거래대금 감소"
+      ],
+      "invalidation": [
+        "12-28 개장 전 수출통제 강화법 서명·발효 또는 중국의 보복 조치"
+      ]
+    },
+    {
+      "ticker": "267260",
+      "name": "HD현대일렉트릭",
+      "market": "KOSPI",
+      "total": 66.62,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 5,
+        "biz_link": 8.0,
+        "recognition": 9.0,
+        "timing": 7.0,
+        "market": 3.0,
+        "risk": 7.0,
+        "trust": 8.08
+      },
+      "teams": [
+        "LNK-2"
+      ],
+      "theme_ids": [
+        "T03"
+      ],
+      "item_ids": [
+        "COL-5-012",
+        "COL-4-10",
+        "COL-1-016",
+        "COL-6-017",
+        "COL-6-014"
+      ],
+      "risks": [
+        "규정안·60일 의견수렴 단계로 즉시 금지 아님",
+        "국산 대체 수요는 추론이며 종목별 신규 계약 근거 없음",
+        "12-24 외국인 순매도"
+      ],
+      "invalidation": [
+        "DOE 규정안 후퇴·의견수렴에서 적용 범위 축소, 또는 미국의 한국산 포함 전력장비 규제·관세 확대"
+      ]
+    },
+    {
+      "ticker": "010120",
+      "name": "LS ELECTRIC",
+      "market": "KOSPI",
+      "total": 66.62,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 5.0,
+        "biz_link": 7.0,
+        "recognition": 8.0,
+        "timing": 7.0,
+        "market": 5.0,
+        "risk": 7.0,
+        "trust": 8.08
+      },
+      "teams": [
+        "LNK-2"
+      ],
+      "theme_ids": [
+        "T03"
+      ],
+      "item_ids": [
+        "COL-5-012",
+        "COL-4-10",
+        "COL-1-016",
+        "COL-6-017",
+        "COL-6-014"
+      ],
+      "risks": [
+        "규정안·60일 의견수렴 단계로 즉시 금지 아님",
+        "국산 대체 수요는 추론이며 종목별 신규 계약 근거 없음"
+      ],
+      "invalidation": [
+        "DOE 규정안 후퇴·의견수렴에서 적용 범위 축소, 또는 미국의 한국산 포함 전력장비 규제·관세 확대"
+      ]
+    },
+    {
+      "ticker": "298040",
+      "name": "효성중공업",
+      "market": "KOSPI",
+      "total": 65.62,
+      "verdict": "조건부",
+      "scores": {
+        "impact": 5,
+        "biz_link": 8.0,
+        "recognition": 8.0,
+        "timing": 7.0,
+        "market": 3.0,
+        "risk": 7.0,
+        "trust": 8.08
+      },
+      "teams": [
+        "LNK-2"
+      ],
+      "theme_ids": [
+        "T03"
+      ],
+      "item_ids": [
+        "COL-5-012",
+        "COL-4-10",
+        "COL-1-016",
+        "COL-6-017",
+        "COL-6-014"
+      ],
+      "risks": [
+        "규정안·60일 의견수렴 단계로 즉시 금지 아님",
+        "국산 대체 수요는 추론이며 종목별 신규 계약 근거 없음",
+        "12-24 외국인 순매도"
+      ],
+      "invalidation": [
+        "DOE 규정안 후퇴·의견수렴에서 적용 범위 축소, 또는 미국의 한국산 포함 전력장비 규제·관세 확대"
+      ]
+    }
+  ],
+  "excluded_by_main": [],
+  "disclaimer": "본 자료는 공개 정보를 자동 분석한 투자 참고용 정보이며 투자 권유가 아닙니다. 매매 판단과 책임은 이용자 본인에게 있으며, 본 시스템은 매매를 실행하지 않습니다."
+}
