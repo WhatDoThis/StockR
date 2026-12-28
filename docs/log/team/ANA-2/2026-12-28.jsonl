@@ -1,0 +1,4 @@
+{"ts": "2026-12-28T22:04:02+09:00", "date": "2026-12-28", "run_id": "2026-12-28", "level": "info", "team": "ANA-2", "agent": "ana-keyword", "event": "start", "msg": "키워드 분류 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-28T22:04:51+09:00", "date": "2026-12-28", "run_id": "2026-12-28", "level": "info", "team": "ANA-2", "agent": "ana-keyword", "event": "done", "msg": "키워드 테마 12개 저장(ANA-2.json)", "metrics": {"themes": 12, "covered_items": 86}, "refs": []}
+{"ts": "2026-12-28T22:05:04+09:00", "date": "2026-12-28", "run_id": "2026-12-28", "level": "info", "team": "ANA-2", "agent": "ana-impact", "event": "start", "msg": "통합 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-28T22:06:38+09:00", "date": "2026-12-28", "run_id": "2026-12-28", "level": "info", "team": "ANA-2", "agent": "ana-impact", "event": "done", "msg": "ANA-3 저장: 테마 12개(연상 2), 커버 96/103", "metrics": {"themes": 12, "inferred": 2, "covered_items": 96, "conflicts": 8}, "refs": []}

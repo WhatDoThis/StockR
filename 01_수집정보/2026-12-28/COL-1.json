@@ -1,0 +1,380 @@
+{
+ "meta": {
+  "agent": "col-politics",
+  "team": "COL-1",
+  "date": "2026-12-28",
+  "round": 2
+ },
+ "items": [
+  {
+   "id": "COL-1-001",
+   "title": "트럼프, 반도체 수출통제법 서명 거부·거부권도 미행사…자동 발효 수순",
+   "summary": "트럼프(27일 현지)가 수출통제 현대화법에 서명하지 않되 그대로 진행시키겠다고 게시. 송부 후 일요일 제외 10일 내 서명·거부가 없으면 자동 발효(12-21 송부 가정 시 시한 1-1, 송부일 미확인). 12-24 서명 예고를 번복, 서명은 없음.",
+   "url": "https://www.newsis.com/view/NISX20261228_0003926360",
+   "source": {
+    "name": "뉴시스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-28T17:51:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "반도체",
+    "수출통제",
+    "MATCH Act",
+    "자동발효",
+    "삼성전자",
+    "SK하이닉스"
+   ],
+   "collector_opinion": "(-) 반도체·장비: 서명 거부에도 발효 가능성은 유지, 중국 공장 장비 반입 불확실성 지속. 12-28 코스피 2.05% 하락(배당락 전 수급과 겹쳐 원인 단정 불가).",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-002",
+   "title": "국방부 2027년 2차 국방개혁 본격 추진…AI·드론 유무인 복합체계 전환",
+   "summary": "국방부(12-28) 정책자문위(위원 85명·12개 분과) 전체회의에서 2027년을 AI·첨단기술 기반 정예강군 원년으로 제시. 유무인 복합체계, 드론 군사 활용 확대, 전작권 전환 논의. 예산·물량 수치는 기사에 없음.",
+   "url": "https://www.hankyung.com/article/202612285664i",
+   "source": {
+    "name": "한국경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-28T13:58:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "자주국방",
+    "PB-DEFENSE",
+    "드론",
+    "AI",
+    "국방개혁"
+   ],
+   "collector_opinion": "(+) 방산·드론·국방AI: 자주국방 정책 방향 확인. 구체 발주·예산이 없어 단기 재료 강도는 제한적.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-003",
+   "title": "현대로템, 해병대용 K2 전차 4차 양산 계약 3,729억원",
+   "summary": "방사청-현대로템(12-28) 해병대용 K2 전차 4차 양산 계약 3,729억원(지난해 매출의 6.4%), 2030-12-31까지. 해병대 첫 K2 도입. 대수는 비공개.",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67428",
+   "source": {
+    "name": "디일렉",
+    "type": "언론"
+   },
+   "published_at": "2026-12-28T14:22:00+09:00",
+   "category": "산업",
+   "keywords": [
+    "K2전차",
+    "현대로템",
+    "방산수주",
+    "PB-DEFENSE",
+    "해병대"
+   ],
+   "collector_opinion": "(+) 방산(현대로템 064350): 확정 수주 공시성 재료. 장기 분할 매출.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-1-004",
+   "title": "이지스구축함 다산정약용함 취역…해군 전력 편입",
+   "summary": "해군(12-28 보도) 8,200톤급 이지스구축함 다산정약용함을 정식 전력으로 편입. 건조사 HD현대중공업이 12-22 인도한 함정. (인도: https://www.newsis.com/view/NISX20261222_0003918616)",
+   "url": "https://www.yna.co.kr/view/AKR20261228086100051",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-28T13:26:18+09:00",
+   "category": "산업",
+   "keywords": [
+    "이지스함",
+    "해군",
+    "HD현대중공업",
+    "방산"
+   ],
+   "collector_opinion": "(중립~+) 조선·방산: 인도는 12-22 선반영. 특수선 실적 이력 확인 수준.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-005",
+   "title": "중소조선 RG 특례보증 내년 1조원 이상으로 확대",
+   "summary": "산업부·해수부(12-28) 무역보험공사 중소조선 선수금환급보증 특례를 올해 7,356억→내년 1조원 이상. 미국 MRO 등 790억, 특수선 설계 240억, 국내 발주 해운사 LTV 80%·금리 0.2%p 우대 검토(파이낸셜뉴스 교차확인).",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tcGRvYU5EWXBFNjFhM0J5dWZ0NEp5d3ItTG5NRnVQZ1RwNjNMV3pTa0xiTzRuMGpkTllfQTR0VTJUWHFreXZfUjg4NlRkODA5OVdRMmdqOE5PUFVOMUo3dUdjZ284OU1oSDZpbg?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-28T18:50:21+09:00",
+   "category": "정책",
+   "keywords": [
+    "중소조선",
+    "RG",
+    "무역보험공사",
+    "조선해운상생",
+    "MRO"
+   ],
+   "collector_opinion": "(+) 중소형 조선·조선기자재: 보증 병목 완화로 수주 여력 확대. 대형 3사 영향은 제한적.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-1-006",
+   "title": "'주가 누르기' 방지 TF 착수…자·손회사 적용 명확화, 제외요건 정량화",
+   "summary": "재경부(12-28) TF 첫 회의. PBR 0.8배 미만 상장사 최대주주 지분 상속·증여 평가(순자산 80% 하한)의 제외요건을 배당·자사주 소각 등 정량 기준으로 엄격 설정. 시행 2028-01-01(파이낸셜뉴스 교차확인).",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PeDItb2NWRFRpOGM2bzg3NUJIVnJfakFkcDdVbVBLSzA4UjJGLWlaM2JxV1BMRDZGZUhJMnFzVXJyWmpLTnVUN1lzaldYWlVwcFJpRlBwc0dFTHVyMTdkZGZoWDFXdUQzYkdkaw?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-28T19:46:15+09:00",
+   "category": "정책",
+   "keywords": [
+    "주가누르기방지",
+    "PBR",
+    "상속세",
+    "밸류업",
+    "지주회사"
+   ],
+   "collector_opinion": "(+) 저PBR 지주·금융·자산주: 배당·자사주 소각 유인 강화. 수치 기준 미확정, 2028년 시행.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-1-007",
+   "title": "중소기업 수출바우처 내년 3,137억원…올해의 2배 이상",
+   "summary": "중기부(12-28 정책브리핑) 2027년 수출바우처 3,137억원(올해 1,502억원). 컨설팅·해외인증 등 수출 단계별 지원(뉴스1 교차확인).",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zVWR1OHFIWW96aEFFVk1ZTzd0RVF1NXUwZWg2TUh4VFVxM21ZVTBLNlNzRDFZcUNnUTM0OU1OdG5GYm1CdVdLdkhnLTV2UGg5eE5sREMyVTRnWG1GaW1odmhtZWdZVnBqNzFibQ?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-28T16:22:04+09:00",
+   "category": "정책",
+   "keywords": [
+    "수출바우처",
+    "중소기업",
+    "해외인증",
+    "수출지원"
+   ],
+   "collector_opinion": "(+) 수출 중소기업 전반: 특정 종목 재료로는 약함.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-008",
+   "title": "금융위, 금융권 양자내성암호(PQC) 전환 추진…내년 1월 민관 협의체",
+   "summary": "금융위(12-28) 금융·CD공동망, 인터넷뱅킹, 사이버트레이딩, 카드결제를 우선 전환. 대형사는 전담조직·예산 포함 전환계획 금감원 제출. 가상자산사업자는 2027년 4분기~2030년 단계 적용(미디어펜 등 교차확인).",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcTR6S0FVU0Fzb1dJY2tKN3B4bWw4aF9BU2tlNzNpVldPaWVXUEpoNFpnTzNlaDJ6Q2Y1LWFvcktPUFZZY1RCeGlLZG1CaEFyYjd6d1BHMWlaRXpMcE8xR3hmSTctQnM1TThOWjgtbi14SG10aGs2YjdLbEtRNUxQTHdycm03aGh5SldSb2hR?oc=5",
+   "source": {
+    "name": "금융위원회(fsc.go.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-28T15:20:24+09:00",
+   "category": "정책",
+   "keywords": [
+    "양자내성암호",
+    "PQC",
+    "PB-SEC",
+    "금융보안",
+    "정보보안"
+   ],
+   "collector_opinion": "(+) 정보보안·암호·양자 관련주: 정책 수요 신호. 로드맵·예산 미확정이라 테마성 반응 주의.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-009",
+   "title": "금융권 해킹 확산…교보증권 992명 유출, 토스 임직원 4,500여명 유출",
+   "summary": "교보증권(12-28) 고객 857·임직원 135명 정보 유출(12-25 접근). 미래에셋·삼성·대신·NH 등에 이은 사례(헤럴드경제). 토스는 美 보안업체 해킹으로 임직원 4,500여명 유출(한경 12-27, https://www.hankyung.com/article/202612273869i).",
+   "url": "https://biz.heraldcorp.com/article/10981893",
+   "source": {
+    "name": "헤럴드경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-28T16:09:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "해킹",
+    "개인정보유출",
+    "PB-SEC",
+    "증권사",
+    "토스"
+   ],
+   "collector_opinion": "(+) 정보보안: 연쇄 사고로 투자 확대 기대. (-) 해당 증권사: 과징금·평판 부담. 정부 12-18 보안 종합대책(과징금 강화)과 연결.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-010",
+   "title": "29일 본회의, 일몰법안 8건·파병연장안 처리 대치…필리버스터 예고",
+   "summary": "민주당은 29일 일몰법 8건(예금자보호법·지방세 관련법·청년고용촉진법 등)과 파병연장 4건 처리 추진. 국민의힘은 대법원장 탄핵 취소안 상정 시 필버 철회 입장(12-27 뉴스1). 28일 국힘 전 상정법안 필버 방침 속보(파병안 제외).",
+   "url": "https://www.news1.kr/politics/assembly/6399433",
+   "source": {
+    "name": "뉴스1",
+    "type": "언론"
+   },
+   "published_at": "2026-12-27T14:17:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "국회",
+    "일몰법",
+    "필리버스터",
+    "탄핵정국",
+    "예금자보호법"
+   ],
+   "collector_opinion": "(±) 시장 전반: 탄핵 정국 장기화로 경제 입법 지연. 업종 직접 영향은 작음.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-011",
+   "title": "李대통령 \"집값 경착륙해도 실질가치 이하 전까지 시장 개입 않는다\"",
+   "summary": "이 대통령(12-27 X) 집값 경착륙 시에도 실질가치 이하로 떨어질 때까지 개입하지 않겠다고 밝힘. 민간 건축 위축 시 미분양 전량 매입 확약·공공임대 활용, 중산층 공적주택 대량 공급 계획.",
+   "url": "https://www.khan.co.kr/article/202612272013001/",
+   "source": {
+    "name": "경향신문",
+    "type": "언론"
+   },
+   "published_at": "2026-12-27T20:13:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "부동산",
+    "집값",
+    "공공임대",
+    "미분양매입",
+    "건설"
+   ],
+   "collector_opinion": "(-) 건설·부동산·건자재: 가격 부양 기대 차단. 미분양 매입 확약은 일부 완충.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-1-012",
+   "title": "김민석 대표 '반도체 초과세수, 직접 정책수단 고민'…현금지원은 미확정",
+   "summary": "김민석 민주당 대표(12-28) 반도체 초과 세수 활용 민생 지원을 검토 중이며 현금지원 효율성 의문과 문제의식을 함께 언급. 지급 방식·시점 미정.",
+   "url": "https://www.yna.co.kr/view/AKR20261228133100001",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-28T18:06:32+09:00",
+   "category": "정책",
+   "keywords": [
+    "초과세수",
+    "현금지원",
+    "재정",
+    "소비",
+    "추경"
+   ],
+   "collector_opinion": "(±) 유통·소비재: 현금지원 구체화 시 (+), 현 단계는 논의 수준.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-013",
+   "title": "연말 증시 일정: 29일 배당락, 30일 폐장, 31일 휴장",
+   "summary": "올해 마지막 거래일 12-30, 31일 휴장, 29일 배당락(아시아경제 12-27). 2027년 첫 거래일 1-4 오전 10시 개장(MTN 12-17, https://news.mtn.co.kr/article/2026121710063167746). 28일 코스피 5,139.09(-2.05%)(아시아투데이, https://www.asiatoday.co.kr/kn/view.php?key=20261228010011042).",
+   "url": "https://view.asiae.co.kr/article/2026122716262428093",
+   "source": {
+    "name": "아시아경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-27T16:26:00+09:00",
+   "category": "수급",
+   "keywords": [
+    "배당락",
+    "폐장",
+    "휴장",
+    "연말수급",
+    "삼성전자"
+   ],
+   "collector_opinion": "(-) 지수: 29일 삼성전자 중심 배당락 하락 요인. 다음 거래일 12-29(화), 올해 남은 거래일 29·30일.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-1-014",
+   "title": "비대면진료 제도화 시행…초진 거주지 내 의원·최대 7일 처방",
+   "summary": "개정 의료법에 따라 12-24 정식 시행(뉴시스). 초진은 거주 시·도 의원, 처방 7일 원칙, 비만치료제·마약류 제외, 약국 수령 원칙(12-28 정책브리핑 안내).",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeEdxUDdoUWtZUDFKMGlCXzE5dVlzZG1ucUVBLUVmenAwLXRPYzBHMjcyWVV4UmN1R1RxZE9qRW1VX05YWWtnVWtJdllVMVBoMDA1LThja25rakNHUHFPNV92Y2VlZUttcFdua1I3T3hjVEJxM1ZBZndhS0RIMGY2cFh4eDhabEczOVE?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-28T15:19:36+09:00",
+   "category": "정책",
+   "keywords": [
+    "비대면진료",
+    "원격의료",
+    "플랫폼",
+    "의료법"
+   ],
+   "collector_opinion": "(±) 원격의료 플랫폼: 제도화는 (+)이나 초진 7일 제한은 (-). 시행은 기간 전이라 신규성 낮음.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-015",
+   "title": "공정위, 온라인몰 구매취소·회원탈퇴 방해 판단기준 구체화",
+   "summary": "공정위(12-28 정책브리핑) 전자상거래 취소·탈퇴 방해 행위 판단기준 구체화 발표. 세부 기준·시행일 원문은 확인 불가(제목 기준).",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wVlpqTzhSWi1oS0hBSHJGclBRYjhNOXNnVGRvVm53Zk5VWjVFbm1ZakRYNXIxU3hBaDhyTl9oZTJ3RmRCaVFnLW1GMURmRWdLUWFnSUdVSmNGUy1OVXI3ZFRYdkNGdWNHMUhFSA?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-28T18:25:34+09:00",
+   "category": "정책",
+   "keywords": [
+    "공정위",
+    "전자상거래",
+    "다크패턴",
+    "플랫폼규제"
+   ],
+   "collector_opinion": "(-) 이커머스·구독 플랫폼: 준수 부담 소폭 증가.",
+   "self_confidence": 5,
+   "round": 1
+  },
+  {
+   "id": "COL-1-016",
+   "title": "[부담당] 미국, 쿠바 아바나 군사시설·해군 조선소 공습",
+   "summary": "트럼프(12-28) 남부사령부가 아바나의 군 조선소·드론 시설을 정밀 타격했다고 발표, 지상군 미투입·보복 시 추가 타격 경고. 한국 외교부는 재외국민보호대책반 가동(연합뉴스TV).",
+   "url": "https://www.etoday.co.kr/news/view/2665984",
+   "source": {
+    "name": "이투데이",
+    "type": "언론"
+   },
+   "published_at": "2026-12-28T16:39:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "쿠바",
+    "공습",
+    "지정학",
+    "PB-DEFENSE",
+    "드론"
+   ],
+   "collector_opinion": "[부담당] (+) 방산·대드론 테마 트리거(공습), (-) 위험자산 심리. 제한적 타격이라 지속성은 낮을 수 있음.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-017",
+   "title": "[부담당] 트럼프 명의 백악관 문자(Axios 보도) \"칩 통제법으로 중국의 대만 공격 불가피\", 백악관 공식 확인 없음",
+   "summary": "[의원 문자] 12-27 Axios: 백악관이 트럼프 명의로 공화당 의원에게 \"대만 공격 불가피\" 문자 (원문 비공개).\n[트루스소셜] 12-27 트럼프: 수출통제법 서명·거부권 모두 안 함, \"칩 대부분 중국(대만!)산\".\n12-28 대만 외교부 반박, 중국 마오닝 대변인 \"하나의 중국\" 준수 촉구. 백악관은 논평 요청에 즉답 없음(로이터).",
+   "url": "https://www.gmanetwork.com/news/topstories/world/1013924/trump-calls-taiwan-part-of-china-in-social-media-post-about-ai-chips/story/",
+   "source": {
+    "name": "GMA News (Reuters)",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-28T16:40:00+08:00",
+   "category": "속보",
+   "keywords": [
+    "대만",
+    "중국",
+    "수출통제",
+    "지정학"
+   ],
+   "collector_opinion": "[부담당] (-) 반도체·공급망 수사적 위험. 문자 내용은 Axios 원천(https://www.axios.com/2026/12/27/trump-china-taiwan-invasion, 본문 403으로 직접 열람 못 함), 로이터는 Axios·WSJ 보도로 전함. 중앙데일리·아시아경제도 Axios 인용.\n대만 반박(뉴스1 14:53)은 장 마감 전, 중국 브리핑은 마감 후로 추정(뉴스핌 18:20). 추가 군사 동향은 확인 불가.",
+   "self_confidence": 7,
+   "round": 2
+  }
+ ]
+}

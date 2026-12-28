@@ -1,0 +1,358 @@
+{
+ "meta": {
+  "agent": "col-global",
+  "team": "COL-5",
+  "date": "2026-12-28",
+  "round": 2
+ },
+ "items": [
+  {
+   "id": "COL-5-001",
+   "title": "직전 미국장(12/24) S&P +0.71%, 필라델피아 반도체 -0.90%",
+   "summary": "12/24(현지, 단축장) S&P500 7,430.93(+0.71%), 나스닥 25,187.15(+0.63%), 다우 +0.86% 마감. 11개 업종 상승 보도 속에 SOX만 -0.90%. 12/25 휴장.",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+   "source": {
+    "name": "StockTitan",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-25T07:15:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "미국증시",
+    "S&P500",
+    "SOX",
+    "반도체",
+    "12/24마감"
+   ],
+   "collector_opinion": "중립~반도체 약세. market.json의 SOX -0.90%는 12/24 종가 기준이며, 당일 대중 반도체 법안 서명 방침 보도 이후의 후반 매도와 겹침(원인은 추정). 장중(오전) 업종은 통신 +1.13%, 에너지 +1.01%, 금융 +0.80% 상위, 유틸리티 +0.40% 하위(https://www.eoption.com/market-review-december-24-2026/ ).",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-5-002",
+   "title": "미 수출통제현대화법, 트럼프 서명 없이 법률화 수순",
+   "summary": "트럼프가 12/27(현지) 2026 수출통제현대화법에 서명도 거부권 행사도 않겠다고 발표. 엔비디아 블랙웰 대중 판매 금지, 위치확인 장치, 처벌 강화 포함. 국내 보도상 2027-01-01 발효(매체별 1/1~1/2 상이).",
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "source": {
+    "name": "CNBC",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-28T07:40:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "수출통제",
+    "반도체",
+    "중국",
+    "블랙웰",
+    "MATCH"
+   ],
+   "collector_opinion": "부정: 국내 반도체 장비·소부장(대중 매출), 메모리(중국 팹). 동맹국 상응조치 요구가 핵심 변수(국내 영향 상세: https://www.hankyung.com/article/2026122865561 ). 미·중 관세휴전 6개월 연장(12/23 발표, https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says )은 완충 요인.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-5-003",
+   "title": "미 선물 하락: 나스닥100 -1.1%, 엔비디아·마이크론 프리마켓 약세 (12/28 07:37 ET)",
+   "summary": "12/28 07:37 ET(21:37 KST) 갱신 기준 S&P500 선물 -0.6%, 나스닥100 선물 -1.1%, 다우 선물 -218p(-0.4%). 엔비디아 약 -3%, 마이크론 -3%대, 코어위브 약 -5%. 개장 전 수치.",
+   "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+   "source": {
+    "name": "CNBC 라이브",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-28T21:37:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "미국선물",
+    "나스닥",
+    "엔비디아",
+    "마이크론",
+    "프리마켓"
+   ],
+   "collector_opinion": "부정: 12/29 국내 반도체·AI 밸류체인. 개장 전 값이라 오늘 밤 정규장에서 달라질 수 있음. VIX 17.27(+16.53%, 12/24 대비 12/28 개장 전 장중값)은 쿠바 타격·반도체 규제가 원인으로 추정.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-5-004",
+   "title": "중국 상무부, 수출통제법에 '단호한 반제' 예고 (12/25)",
+   "summary": "상무부 대변인 12/25 19:51(베이징) 발표: 트럼프의 12/24 서명 방침에 반대, 법 시행 시 국제 산업·공급망에 큰 혼란이 생기며 책임은 미국에 있다고 밝히고 반제 조치 예고. 구체 수단은 미공개.",
+   "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html",
+   "source": {
+    "name": "중국 상무부",
+    "type": "공공"
+   },
+   "published_at": "2026-12-25T20:51:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "중국상무부",
+    "반제",
+    "희토류",
+    "공급망",
+    "수출통제"
+   ],
+   "collector_opinion": "리스크: 희토류 수출제한 가능성(CNBC 보도, 미확정). 2차전지·전기차 모터·반도체 소재에 부정, 희토류 대체 관련주는 테마성 관심 가능.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-5-005",
+   "title": "코스피 -2.05% 5,139.09 마감, 반도체 수출통제 우려 (12/28)",
+   "summary": "코스피 -107.34p(-2.05%, 직전 거래일 12/24 대비), 코스닥 737.70(+0.06%). 삼성전자 -2.72%, SK하이닉스 -3.74%, 현대차 -4.75%, 셀트리온 +4.72%. 개인 2조2,036억 순매도.",
+   "url": "https://www.newspim.com/news/view/20261228000911",
+   "source": {
+    "name": "뉴스핌",
+    "type": "언론"
+   },
+   "published_at": "2026-12-28T15:59:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "코스피",
+    "삼성전자",
+    "SK하이닉스",
+    "바이오",
+    "배당락"
+   ],
+   "collector_opinion": "market.json -2.05%의 기준일은 12/28이며 주 원인은 대중 반도체 규제 우려(대주주 회피 매물 등 연말 수급 병존). 반도체 종목 낙폭은 매체별 집계값이 다름. 쿠바 타격은 마감 후(16시경) 알려져 당일 종가에 미반영.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-5-006",
+   "title": "미국, 쿠바 아바나 군항 정밀타격 (12/28 새벽 현지)",
+   "summary": "트럼프가 아바나 항 군사시설·해군 조선소 타격 발표(유도폭탄 32발, 폭스뉴스 발언). 추가 공격은 예상하지 않는다는 보도. 타격 직후 유가 일시 급등 후 반납: 06:17 ET WTI 81.19달러(+0.3%).",
+   "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+   "source": {
+    "name": "ABC News",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-28T20:44:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "쿠바",
+    "공습",
+    "지정학",
+    "유가",
+    "방산"
+   ],
+   "collector_opinion": "단기 위험회피 요인이나 산유 영향이 작아 유가 파급은 제한적(https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html ). 금은 약 -1%로 안전자산 반응도 약함.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-5-007",
+   "title": "미 방산주 프리마켓 상승: LMT·RTX·NOC 약 +1%",
+   "summary": "쿠바 타격 직후 개장 전 록히드마틴 +1.05%, RTX +1.02%, 노스럽그러먼 +1.16%. 카니발·로열캐리비언 등 크루즈주는 약 -3% 보도.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-rtx-rise-us-120551039.html",
+   "source": {
+    "name": "Yahoo Finance(GuruFocus)",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-28T21:05:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "방산",
+    "록히드마틴",
+    "RTX",
+    "쿠바",
+    "프리마켓"
+   ],
+   "collector_opinion": "국내 방산에 심리적 긍정 가능성은 있으나 상승폭이 작고 국내 수주와 직접 연결 없음. 크루즈 수치는 다른 매체(Seeking Alpha) 검색 발췌.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-5-008",
+   "title": "중국 증시 약보합, 반도체주 급락: SMIC -5.15% (12/28)",
+   "summary": "상해종합 3,553.67(-0.11%), 선전성분 -0.34%, 창업판 +0.23%. SMIC A주 -5.15%, 푸단마이크로 -8.17%, 캠브리콘 -1.64%.",
+   "url": "https://longbridge.com/en/news/309854702",
+   "source": {
+    "name": "Longbridge(Bastille Post)",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-28T16:40:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "중국증시",
+    "SMIC",
+    "반도체",
+    "상해종합"
+   ],
+   "collector_opinion": "수출통제가 중국 반도체에 직접 부담. 화웨이 대체 가속(한국경제 12/28 보도)은 국내 메모리의 중장기 대중 수요에 변수.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-5-009",
+   "title": "중국 1~11월 공업이익 +14.8%, 11월 +4.9%로 둔화",
+   "summary": "국가통계국 12/27: 1~11월 규모이상 공업기업 이익 7.45조위안(+14.8%), 11월 +4.9%(10월 20.1%). 전자통신 +103.1%, 비철제련 +62.4%, 자동차 -28.5%.",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+   "source": {
+    "name": "중국 국가통계국",
+    "type": "공공"
+   },
+   "published_at": "2026-12-27T10:30:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "중국",
+    "공업이익",
+    "전자",
+    "자동차",
+    "비철"
+   ],
+   "collector_opinion": "전자·비철 호조는 국내 반도체·비철에 긍정 신호, 자동차 이익 급감과 11월 둔화는 중국 내수 민감 업종(화학·철강·자동차부품)에 부정.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-5-010",
+   "title": "닛케이 -0.49% 59,947, 반도체·AI주 약세 속 TOPIX 상승 (12/28)",
+   "summary": "닛케이225 -297.77엔. 소프트뱅크G·어드반테스트·도쿄일렉트론·키오시아 하락, 해운·은행·비철 상승. 프라임 상승종목 60.1%.",
+   "url": "https://www.zaikei.co.jp/article/20261228/884709.html",
+   "source": {
+    "name": "재경신문(일본)",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-28T16:03:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "일본증시",
+    "반도체장비",
+    "해운",
+    "은행",
+    "순환매"
+   ],
+   "collector_opinion": "AI·반도체에서 해운·은행·비철로 순환매. 국내 해운·은행·비철에도 상대 강세 가능성. 홍콩 항셍 -1.4%(AP).",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-5-011",
+   "title": "일본 11월 광공업생산 속보 +0.2%, 전자부품은 감산",
+   "summary": "경산성 12/28 08:50 발표: 생산 전월비 +0.2%(지수 102.6), 출하 -1.3%, 재고 +2.4%. 생산기계가 상승 기여, 전자부품·디바이스는 생산·출하 감소.",
+   "url": "https://www.meti.go.jp/english/statistics/tyo/iip/index.html",
+   "source": {
+    "name": "일본 경제산업성",
+    "type": "공공"
+   },
+   "published_at": "2026-12-28T08:50:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "일본",
+    "광공업생산",
+    "전자부품",
+    "생산기계"
+   ],
+   "collector_opinion": "영향 제한적. 전자부품 재고 증가는 IT 부품 업황 점검 신호. 원문 페이지는 직접 열람이 403으로 실패해 검색 발췌와 2차 매체(edgeconsultancykw)로 대조.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-5-012",
+   "title": "AI 거품 우려에 가치주, 성장주를 25.2%p 상회 (연초 이후)",
+   "summary": "FT 인용: 러셀1000 가치 +21.8%, 성장 -3.4%로 격차 25.2%p, 2000년 이후 최대. 고금리와 AI 투자 회의가 배경.",
+   "url": "https://www.hankyung.com/article/202612285733i",
+   "source": {
+    "name": "한국경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-28T14:07:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "가치주",
+    "성장주",
+    "AI거품",
+    "금리",
+    "순환매"
+   ],
+   "collector_opinion": "국내도 반도체·성장주에서 금융·제약 등 가치·방어 업종으로의 이동에 우호적. FT 원문은 미확인.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-5-013",
+   "title": "ETF 자금: 12/18~24 SOXX -51억달러 유출 (ETFIQ 추정)",
+   "summary": "ETFIQ 추정, 12/18~24 주간(12/24 기준): 전체 순유입 709억달러(당초 463억을 12/24 재집계), SOXX -51억 최대 유출. 업종별 헬스케어 +6.65억, 금융 -13억, 에너지 -1.17억달러.",
+   "url": "https://etfiq.com/flows/",
+   "source": {
+    "name": "ETFIQ",
+    "type": "리서치"
+   },
+   "published_at": "2026-12-27T12:00:00+09:00",
+   "category": "수급",
+   "keywords": [
+    "ETF",
+    "SOXX",
+    "자금흐름",
+    "헬스케어",
+    "반도체"
+   ],
+   "collector_opinion": "반도체 차익실현(부정), 헬스케어 유입(제약·바이오 긍정). [보완] 일간 대조로 방향만 확인: SOXX 12/21 -4.31억(ETF Action, https://www.etfaction.com/fixed-income-and-blend-equity-lead-as-growth-lags/ ), 12/22 -18.8억달러(ETF.com 검색 발췌, 원문 403). 주간 -51억과 총액은 타 집계 확인 불가. 수치 페이지는 etfiq.com/flows(매일 갱신).",
+   "self_confidence": 5,
+   "round": 2
+  },
+  {
+   "id": "COL-5-014",
+   "title": "일본은행 12월 회의 주요 의견: 추가 인상 지속 시사, 메모리 가격도 물가 요인",
+   "summary": "12/28 08:50 공개(12/17~18 회의, 0.25%p 인상 1.5%). 다수 의견이 지속 인상 필요, 속도는 선입견 없이 판단. 일부는 모멘텀 전환 시 인하도 언급. AI 수요發 메모리 가격 상승을 물가 요인으로 지적.",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+   "source": {
+    "name": "일본은행",
+    "type": "공공"
+   },
+   "published_at": "2026-12-28T08:50:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "일본은행",
+    "금리",
+    "엔화",
+    "메모리",
+    "AI"
+   ],
+   "collector_opinion": "[부담당] 글로벌 긴축 지속은 성장주 부담, 은행·보험 상대 우위. 엔약세(달러당 162엔대)는 국내 자동차·기계 수출 경쟁에 부담.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-5-015",
+   "title": "도쿄 12월 근원 CPI 3.1%, 2026년 최고",
+   "summary": "총무성 12/25 발표: 도쿄 23구 12월 중순 속보 종합·근원(신선식품 제외) 전년비 모두 3.1%(11월 모두 2.8%), 근원-에너지 제외 2.6%. 시장 예상 3.2% 하회(보도).",
+   "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf",
+   "source": {
+    "name": "일본 총무성 통계국",
+    "type": "공공"
+   },
+   "published_at": "2026-12-25T08:30:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "일본",
+    "CPI",
+    "에너지",
+    "금리"
+   ],
+   "collector_opinion": "[부담당] 일본 추가 인상 기대 유지. [보완] 총무성 원문 표1 확인 결과 11월 근원은 2.8%(종합도 2.8%)로 기존 값 유지, 정정 없음. 다수 매체의 11월 2.9%와 차이가 나는 이유는 확인 불가(속보치 수정 가능성은 추정). COL-2-013의 2.9%는 점검 필요.",
+   "self_confidence": 9,
+   "round": 2
+  },
+  {
+   "id": "COL-5-016",
+   "title": "미 10년물 5.02%, 12/30 FOMC 의사록·1월 인상 확률 87%",
+   "summary": "12/28 03:30 ET 기준 10년물 5.0175%, 2년물 4.845%, 30년물 5.428%. FOMC 의사록 12/30 공개. 1월 0.25%p 추가 인상 확률 약 87%(LSEG).",
+   "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
+   "source": {
+    "name": "CNBC",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-28T18:26:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "미국채",
+    "FOMC",
+    "금리",
+    "의사록"
+   ],
+   "collector_opinion": "[부담당] 5%대 금리는 고밸류 성장주·건설·리츠에 부담, 은행·보험에 상대 우호. market.json 10년물 5.03은 12/24 값.",
+   "self_confidence": 8,
+   "round": 1
+  }
+ ]
+}

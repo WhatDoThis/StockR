@@ -1,0 +1,1158 @@
+{
+ "meta": {
+  "agent": "ver-source",
+  "team": "VER-1",
+  "date": "2026-12-28",
+  "round": 2
+ },
+ "verdicts": [
+  {
+   "item_id": "COL-1-001",
+   "score": 86,
+   "reasons": [
+    "뉴시스 원문 확인, AP·트루스소셜 인용 명확. 동일 사건(수출통제법 서명 거부) 대응 COL-1-001·3-04·4-04·5-002·6-018. 트럼프 게시글 원문은 미열람. 12-21 송부는 가정(기사에 명시)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-002",
+   "score": 82,
+   "reasons": [
+    "한국경제 원문에서 85명·12개 분과·원년 확인. 국방부 보도자료 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-003",
+   "score": 92,
+   "reasons": [
+    "디일렉 확인, 동일 계약을 DART 원문(COL-4-11·6-003)으로 대조. 수록 URL은 2차"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-004",
+   "score": 87,
+   "reasons": [
+    "연합뉴스 원문에서 8천200t·12-22 인도 확인. 해군 발표 원문 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-005",
+   "score": 90,
+   "reasons": [
+    "수록 URL은 Google News 중계(429)라 미열람. 동일 발표를 정책브리핑 원문(COL-3-17)으로 확인, 7356억·1조·790억·LTV 80%·0.2%p 일치. 대응 COL-3-17·4-06"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-006",
+   "score": 58,
+   "reasons": [
+    "Google News 중계 링크만 있고 원문 미확인, 검색 2회 내 12-28 TF 보도를 찾지 못함. 제목만 피드로 확인. 대응 COL-3-18"
+   ],
+   "flags": [],
+   "request": "정책브리핑(korea.kr) 또는 재경부 보도자료 직접 URL과 제외요건·시행일이 적힌 본문 문장, 교차확인했다는 파이낸셜뉴스 기사 URL 첨부",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-007",
+   "score": 74,
+   "reasons": [
+    "중계 링크라 12-28 원문 미열람. 3137억·1502억은 연합뉴스 전재 기사로 확인되나 발표일이 12-10(수집 기간 이전 재게시). 대응 COL-3-19"
+   ],
+   "flags": [
+    "outdated"
+   ],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-008",
+   "score": 82,
+   "reasons": [
+    "중계 링크 미열람. 디지털타임스 원문(COL-4-08)으로 PQC 전환 내용 확인. 금융위 보도자료 미열람. 대응 COL-3-13·4-08·6-020"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-009",
+   "score": 82,
+   "reasons": [
+    "헤럴드경제 원문에서 992명(857·135) 확인, 토스 4507명은 한국경제 원문 확인. 회사 공시·신고 원문 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-010",
+   "score": 80,
+   "reasons": [
+    "뉴스1 원문 확인. 국회 의사일정 원문 없음, 28일 필리버스터 속보는 링크 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-011",
+   "score": 86,
+   "reasons": [
+    "경향신문이 대통령 X 게시글을 직접 인용. X 원문은 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-012",
+   "score": 85,
+   "reasons": [
+    "연합뉴스 원문 확인, 발언자 명확. 당 발표 원문 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-013",
+   "score": 80,
+   "reasons": [
+    "아시아경제에서 29일 배당락·30일 폐장·31일 휴장 확인. 거래소 공지 원문 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-014",
+   "score": 80,
+   "reasons": [
+    "중계 링크 미열람. 12-24 시행·초진 7일은 뉴시스·MTN 등 검색으로 확인. 시행일이 수집 기간 이전"
+   ],
+   "flags": [
+    "outdated"
+   ],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-015",
+   "score": 55,
+   "reasons": [
+    "제목만 확인. 중계 링크 미열람이며 검색에서는 11월 행정예고까지만 확인되고 12-28 확정 발표는 못 찾음"
+   ],
+   "flags": [],
+   "request": "공정위 12-28 보도자료 직접 URL(ftc.go.kr 또는 korea.kr)과 확정 고시 여부·시행일 확인",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-016",
+   "score": 80,
+   "reasons": [
+    "이투데이 원문 확인. 트럼프 발표 원문 미열람, 외교부 대책반은 본문에서 확인 못 함. 대응 COL-3-01·5-006"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-017",
+   "score": 66,
+   "reasons": [
+    "뉴시스가 액시오스 보도를 재인용, 의원 메시지 원문 없음(NBC도 관계자 전언으로 보도)"
+   ],
+   "flags": [
+    "rumor"
+   ],
+   "request": "액시오스 원기사 URL 또는 메시지 원문을 인용한 주요 매체 2곳 확보, 트루스소셜 게시글 발언과 의원 메시지 발언을 구분해 표기",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-001",
+   "score": 96,
+   "reasons": [
+    "한은 원문 페이지와 첨부 PDF 확인(목표 상회 오름세). 금리 수치 일부는 보도 인용"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-002",
+   "score": 97,
+   "reasons": [
+    "한은 보도참고자료에서 650억달러·2027년말 확인. 조정 기간 의결일 등 첨부 세부는 미대조"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-003",
+   "score": 98,
+   "reasons": [
+    "첨부 PDF로 1372.5·15.5·86.9·1218.2 대조. 전월 증가폭 23.2억은 검색 결과로 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-004",
+   "score": 97,
+   "reasons": [
+    "한은 일일동향 첨부 PDF에서 코스피 5139.1·코스닥 737.7 확인. 등락 원인 서술은 언론 인용"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-005",
+   "score": 80,
+   "reasons": [
+    "뉴스핌에서 1335.8·1340.5 확인. 21:49 시세 1339.92는 조회 출처 링크 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-006",
+   "score": 68,
+   "reasons": [
+    "재경일보(2차 매체)에서 수치 일치 확인. 금리 1차 출처 인용 없음, 미 10년물 5.04%는 링크 없음"
+   ],
+   "flags": [],
+   "request": "금융투자협회 채권정보센터 12-28 최종호가 수익률 링크 첨부",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-007",
+   "score": 60,
+   "reasons": [
+    "수록 기사에는 공습 직후 WTI +0.8%·브렌트 +0.5%만 있고 90.73·80.89·90.80 수치는 없음. Yahoo 조회값이라 링크 없음"
+   ],
+   "flags": [],
+   "request": "수치가 적힌 Reuters·CNBC 등 유가 기사 URL 또는 거래소 시세 링크 첨부(CNBC 12-28: WTI 81.19, 브렌트 90.97)",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-008",
+   "score": 82,
+   "reasons": [
+    "아시아경제 원문 수치 확인. 산업부 고시·오피넷 원문 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-009",
+   "score": 78,
+   "reasons": [
+    "한국경제 원문 수치 확인. 런던 시세 1차 출처 미제시, 고점 대비 35%는 제목 기준"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-010",
+   "score": 85,
+   "reasons": [
+    "한국경제가 산업부 발표를 명확히 인용, 수치 확인. 산업부 원문 미열람. 대응 COL-3-02"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-011",
+   "score": 96,
+   "reasons": [
+    "한은 원문·첨부 PDF에서 장비기업 경기 민감도 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-012",
+   "score": 93,
+   "reasons": [
+    "BOJ 의견 PDF 원문 확인. 7대2 표결·다음 회의일은 해당 문서에 없음. 대응 COL-5-014"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-013",
+   "score": 80,
+   "reasons": [
+    "investinglive(해외 2차)에서 3.1%·2.9% 확인, 총무성 공표 페이지는 COL-5-015 URL로 게시일만 확인. 대응 COL-5-015"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-014",
+   "score": 85,
+   "reasons": [
+    "FMT의 로이터 인용 확인, 동일 수치를 국가통계국 원문(COL-5-009)으로 대조. 대응 COL-5-009"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-2-015",
+   "score": 78,
+   "reasons": [
+    "한국경제TV에서 선물·달러 수치 확인. 장중값이며 시세 1차 출처 없음. 대응 COL-5-003"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-01",
+   "score": 82,
+   "reasons": [
+    "경향신문 원문 확인. 미 국방부·백악관 발표 원문 미열람. 대응 COL-1-016·5-006"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-02",
+   "score": 85,
+   "reasons": [
+    "한국경제가 산업부 발표 인용, 2800만달러 확인. 산업부 원문 미열람. 대응 COL-2-010"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-03",
+   "score": 80,
+   "reasons": [
+    "피드 요약만 확인했다고 했으나 연합뉴스 원문에서 1,340원 돌파 확인. 시세 1차 출처 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-04",
+   "score": 87,
+   "reasons": [
+    "NBC 원문에서 시한 1-1·서명 거부 게시 확인. 동일 사건(수출통제법 서명 거부) 대응 COL-1-001·3-04·4-04·5-002·6-018. 트럼프 게시글 원문은 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-05",
+   "score": 82,
+   "reasons": [
+    "연합뉴스 원문에서 코스피 2% 하락 확인. 희토류주 급등은 종목 시세 미대조. 대응 COL-5-005"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-06",
+   "score": 92,
+   "reasons": [
+    "디일렉 확인, DART 원문(COL-4-11·6-003)과 일치. 수록 URL은 2차"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-07",
+   "score": 90,
+   "reasons": [
+    "빅데이터뉴스(2차)이나 12조842억·94.5%가 DART 원문(COL-4-18·6-007)과 일치"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-08",
+   "score": 92,
+   "reasons": [
+    "토스 공지 원문 확인. 4507명은 공지가 아닌 언론 수치(한국경제 원문 확인)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-09",
+   "score": 80,
+   "reasons": [
+    "한국경제 원문에서 1625건 확인. 삼성·개인정보위 원문 미열람. 대응 COL-4-09"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-10",
+   "score": 78,
+   "reasons": [
+    "한국경제 원문 확인. 네이버클라우드 공지 원문 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-11",
+   "score": 83,
+   "reasons": [
+    "연합뉴스 원문에서 992명 확인. CU 4만8천·동원 5,168 병기 수치는 기사에서 확인 못 함"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-12",
+   "score": 88,
+   "reasons": [
+    "정책브리핑 원문의 제목·개요 확인. 첨부 본문 미열람으로 결정 사항 확인 불가"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-13",
+   "score": 80,
+   "reasons": [
+    "중계 링크 미열람, 제목만 확인. 디지털타임스(COL-4-08)에 디지털자산 보안 내용 있음. 대응 COL-1-008·6-020"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-14",
+   "score": 60,
+   "reasons": [
+    "중계 링크 미열람, 제목·피드만. 검색에서 12-27 리야드·제다 공격 보도를 확인 못 함(12-19·24 유사 주장만). 후티 주장"
+   ],
+   "flags": [
+    "rumor"
+   ],
+   "request": "MBC 원문 직접 URL 또는 AP·Reuters 12-27 보도 URL 확보, 사우디 연합군 확인 내용과 후티 주장 분리",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-15",
+   "score": 80,
+   "reasons": [
+    "한국경제 원문 확인, 핀란드 경찰 인용. 경찰 발표 원문 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-16",
+   "score": 85,
+   "reasons": [
+    "연합뉴스 원문 확인. 국회 원문 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-17",
+   "score": 94,
+   "reasons": [
+    "정책브리핑 원문에서 7356억·1조 확인. 게시 시각은 날짜만. 대응 COL-1-005·4-06"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-18",
+   "score": 58,
+   "reasons": [
+    "제목만 확인, 중계 링크 미열람, 검색 2회 내 12-28 보도 미발견. 대응 COL-1-006"
+   ],
+   "flags": [],
+   "request": "정책브리핑 또는 재경부 보도자료 직접 URL과 제외요건 본문 확보",
+   "round": 1
+  },
+  {
+   "item_id": "COL-3-19",
+   "score": 74,
+   "reasons": [
+    "제목 기준, 중계 링크 미열람. 3137억은 연합뉴스 전재로 확인되나 12-10 발표분. 대응 COL-1-007"
+   ],
+   "flags": [
+    "outdated"
+   ],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-01",
+   "score": 82,
+   "reasons": [
+    "아시아경제 원문 확인. SK하이닉스 뉴스룸 원문 미열람, 업계 최초는 회사 주장"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-02",
+   "score": 74,
+   "reasons": [
+    "비즈워치 원문 확인. 카운터포인트·트렌드포스 원자료 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-03",
+   "score": 74,
+   "reasons": [
+    "디지털데일리에서 29만원·-13%·22% 확인. 증권사 보고서 원문 미열람"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-04",
+   "score": 75,
+   "reasons": [
+    "재경일보(2차)를 열람해 331표·150일 확인, 핵심은 NBC와 일치. 동일 사건(수출통제법 서명 거부) 대응 COL-1-001·3-04·4-04·5-002·6-018. 트럼프 게시글 원문은 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-05",
+   "score": 80,
+   "reasons": [
+    "한국경제 원문 확인. 업계 전망이며 회사 발표 원문 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-06",
+   "score": 90,
+   "reasons": [
+    "파이낸셜뉴스 확인, 정책브리핑 원문(COL-3-17)과 수치 일치. 대응 COL-1-005·3-17"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-07",
+   "score": 82,
+   "reasons": [
+    "헤럴드경제 원문 확인. 과기정통부 원문 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-08",
+   "score": 84,
+   "reasons": [
+    "디지털타임스 원문 확인. 금융위 보도자료 미열람. 대응 COL-1-008·3-13·6-020"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-09",
+   "score": 76,
+   "reasons": [
+    "뉴데일리(2차)에서 1625건 확인, 토스 4507명은 한국경제로 확인. 당사 발표 원문 없음. 대응 COL-3-09"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-10",
+   "score": 82,
+   "reasons": [
+    "한국경제 원문 수치 확인. 거래소 투자경고 지정 공시 미열람. 대응 COL-6-017"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-11",
+   "score": 98,
+   "reasons": [
+    "DART 원문에서 3728.74억·6.4% 확인. 해병대 첫 도입은 공시 외 정보. 대응 COL-6-003"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-12",
+   "score": 99,
+   "reasons": [
+    "DART 원문에서 1173.2억·19.36%·2030-09-30 확인. 접수 시각은 원문 본문에 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-13",
+   "score": 98,
+   "reasons": [
+    "DART 원문 확인. 일부 조건(재실시 50%)은 상대 공시(COL-6-006)로 대조"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-14",
+   "score": 98,
+   "reasons": [
+    "DART 정정공시 원문 확인, 3508억 기사가 9-10 건임은 검색으로 확인"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-15",
+   "score": 80,
+   "reasons": [
+    "헤럴드경제 원문 확인. 발행 시각 추정(18:50)과 실제 입력 19:21 불일치, 회사 발표 원문 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-16",
+   "score": 99,
+   "reasons": [
+    "DART 원문에서 68.56억·13.07% 확인. 접수 시각 미대조"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-17",
+   "score": 98,
+   "reasons": [
+    "DART 원문에서 2017.52억·2.73% 확인. 모회사 DL 공시는 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-4-18",
+   "score": 99,
+   "reasons": [
+    "DART 생산중단·중대재해 공시 원문 확인. 접수 시각 미대조. 대응 COL-3-07·6-007"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-001",
+   "score": 68,
+   "reasons": [
+    "StockTitan(2차)에 등락률만 있고 지수 레벨은 없음(market.json 값과는 일치). 장중 업종 수치는 미대조"
+   ],
+   "flags": [],
+   "request": "지수 종가가 적힌 AP·Reuters·CNBC 12-24 마감 기사 URL 첨부",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-002",
+   "score": 86,
+   "reasons": [
+    "CNBC 원문 확인. 1-1 발효일은 국내 보도 인용. 동일 사건(수출통제법 서명 거부) 대응 COL-1-001·3-04·4-04·5-002·6-018. 트럼프 게시글 원문은 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-003",
+   "score": 84,
+   "reasons": [
+    "CNBC 라이브 원문에서 선물 수치 확인. 페이지가 갱신돼 엔비디아 낙폭은 2%대 초과로 표시(항목 약 -3%). 대응 COL-2-015"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-004",
+   "score": 98,
+   "reasons": [
+    "중국 상무부 원문 확인. 희토류 언급은 원문에 없고 CNBC 추정(수집 의견)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-005",
+   "score": 82,
+   "reasons": [
+    "뉴스핌 원문 수치 일치. 거래소 원자료 미열람(지수는 한은 PDF와 일치)"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-006",
+   "score": 85,
+   "reasons": [
+    "ABC 원문 확인, WTI 81.19는 CNBC 유가 기사로 확인. 정부 발표 원문 미열람. 대응 COL-3-01·1-016"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-007",
+   "score": 65,
+   "reasons": [
+    "Yahoo에 전재된 GuruFocus 자동성 기사. 크루즈 수치는 링크 없는 타 매체 발췌"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "프리마켓 등락을 확인할 Reuters·CNBC 등 주요 매체 URL 첨부, 크루즈 수치 출처 링크 또는 삭제",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-008",
+   "score": 66,
+   "reasons": [
+    "Longbridge의 Bastille Post 전재(2차), 거래소 자료 인용 불명. 지수·SMIC 수치는 페이지에서 확인"
+   ],
+   "flags": [],
+   "request": "상해거래소 시세 또는 신화·Reuters 마감 기사 URL로 SMIC -5.15% 대조",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-009",
+   "score": 97,
+   "reasons": [
+    "국가통계국 원문에서 11월 +4.9% 확인. 10월 20.1%·총액은 본문 대조 일부 미완. 대응 COL-2-014"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-010",
+   "score": 70,
+   "reasons": [
+    "일본 재경신문(2차)에서 59,947.27·-297.77 확인. 거래소 원자료 미열람, 항셍 수치는 링크 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-011",
+   "score": 55,
+   "reasons": [
+    "경산성 페이지 403으로 미열람, 검색에서는 12-28 08:50 공표 예정만 확인(e-Stat). +0.2%·102.6은 미확인"
+   ],
+   "flags": [],
+   "request": "e-Stat 또는 경산성 2026년 11월 속보 PDF 직접 링크, 또는 수치를 보도한 Reuters·Kyodo 기사 URL 첨부",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-012",
+   "score": 80,
+   "reasons": [
+    "한국경제가 FT를 인용, 수치 확인. FT·지수 원자료 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-013",
+   "score": 58,
+   "reasons": [
+    "집계사 ETFIQ 추정치. SOXX -51억달러는 확인했으나 헬스케어 +6.65억은 페이지에서 확인 못 함(XLV +6.59억만 확인), 발행 시각 추정"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "ETF.com·LSEG Lipper 등 다른 집계로 SOXX 유출 대조, 업종별 수치의 정확한 페이지와 기준 기간 명시",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-014",
+   "score": 96,
+   "reasons": [
+    "BOJ 의견 PDF 원문에서 추가 인상·메모리 가격·인하 언급 확인. 대응 COL-2-012"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-015",
+   "score": 74,
+   "reasons": [
+    "총무성 페이지는 게시일만 확인, 수치는 검색 보도. 11월 근원 2.8%는 다수 매체의 2.9%와 다름(2.8%는 종합). 대응 COL-2-013"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-5-016",
+   "score": 88,
+   "reasons": [
+    "CNBC 원문에서 5.0175%·4.8449%·5.4277%·87% 확인. 재무부 원자료 아님"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-001",
+   "score": 97,
+   "reasons": [
+    "DART 원문 확인. 13.15억달러는 공시 외 언론 수치(명시됨). 수집 기간 이전 공시"
+   ],
+   "flags": [
+    "outdated"
+   ],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-002",
+   "score": 97,
+   "reasons": [
+    "DART 원문에서 2조3154억·5.68% 확인. 수집 기간 이전 공시"
+   ],
+   "flags": [
+    "outdated"
+   ],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-003",
+   "score": 99,
+   "reasons": [
+    "DART 원문 확인. 접수 시각 08:27은 본문에 없음. 대응 COL-4-11"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-004",
+   "score": 99,
+   "reasons": [
+    "DART 원문 확인. 접수 시각 미대조. 대응 COL-4-12"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-005",
+   "score": 96,
+   "reasons": [
+    "브이엠·기가비스 DART 원문 확인. 병기한 다원넥스뷰 38.7억·14.37%는 미대조"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-006",
+   "score": 98,
+   "reasons": [
+    "유한양행 DART 원문 확인. 대응 COL-4-13"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-007",
+   "score": 99,
+   "reasons": [
+    "DART 원문 확인. 모회사 공시는 미열람. 대응 COL-4-18·3-07"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-008",
+   "score": 99,
+   "reasons": [
+    "프리시젼바이오·디케이락 DART 원문 모두 확인. 접수 시각 미대조"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-009",
+   "score": 99,
+   "reasons": [
+    "디오·경동인베스트 DART 원문 모두 확인. 접수 시각 미대조"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-010",
+   "score": 80,
+   "reasons": [
+    "머니투데이(네이트 전재) 수치 확인. 거래소 원자료 미열람, 외국인 금액 매체별 상이"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-011",
+   "score": 74,
+   "reasons": [
+    "한국경제 자동생성 기사로 금액은 본문에 없어 머니투데이 수치를 차용. 종목별 금액의 거래소 원자료 없음"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-012",
+   "score": 68,
+   "reasons": [
+    "위클리오늘(2차 매체). 지수 수치는 한은 PDF와 일치하나 원인 분석의 인용 출처 불명"
+   ],
+   "flags": [],
+   "request": "주요 매체(연합뉴스 등) 마감 기사 URL로 교체, 종목 등락률은 거래소 종가 기준으로 통일",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-013",
+   "score": 84,
+   "reasons": [
+    "이투데이 원문에서 거래소 집계 인용과 수치 확인. 거래소 원자료 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-014",
+   "score": 68,
+   "reasons": [
+    "연합뉴스 전재 사이트(supple)만 확인, 연합 원문 미대조. 금투협 인용과 26조372억은 확인"
+   ],
+   "flags": [],
+   "request": "금융투자협회 freesis 통계 또는 연합뉴스 원문 URL 첨부",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-015",
+   "score": 72,
+   "reasons": [
+    "메트로신문에서 29일 배당락·0.86%·45p 확인, 한국투자증권 인용 명확. 증권사 원문 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-016",
+   "score": 62,
+   "reasons": [
+    "한국경제 단독, IB업계 전언이며 공시·회사 확인 없음"
+   ],
+   "flags": [
+    "rumor",
+    "single_source"
+   ],
+   "request": "DART의 한미약품 지분·교환사채 관련 공시 또는 신동국 회장·한양S&C 측 공식 확인 확보",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-017",
+   "score": 76,
+   "reasons": [
+    "한국경제에서 종가·+14.53%·시총 확인. 애프터마켓 12%대 급락은 수록 기사에 없고 연합 제목만 근거. 대응 COL-4-10"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-018",
+   "score": 80,
+   "reasons": [
+    "데일리안(2차) 원문 확인, 예외 조항은 법안 원문 미대조. 동일 사건(수출통제법 서명 거부) 대응 COL-1-001·3-04·4-04·5-002·6-018. 트럼프 게시글 원문은 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-019",
+   "score": 60,
+   "reasons": [
+    "직썰(인지도 낮은 매체). 93.5% 수치의 원통계 링크 없음"
+   ],
+   "flags": [],
+   "request": "한국무역협회·KOMIS의 영구자석 중국 의존도 통계 링크 또는 주요 매체 보도 첨부",
+   "round": 1
+  },
+  {
+   "item_id": "COL-6-020",
+   "score": 80,
+   "reasons": [
+    "중계 링크 미열람, 피드 제목만 확인. 게시 사실은 디지털타임스(COL-4-08) 보도로 확인. 대응 COL-1-008·3-13"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 1
+  },
+  {
+   "item_id": "COL-1-017",
+   "score": 74,
+   "reasons": [
+    "GMA(로이터) 원문에서 Axios·WSJ 두 매체 보도, 트루스소셜 발언, 백악관 즉답 없음 확인. 의원 대상 발언은 원문 비공개·공식 확인 없음이고 \"트럼프 명의 문자\" 형식은 Axios 원문 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-013",
+   "score": 70,
+   "reasons": [
+    "ETFIQ 페이지에서 SOXX -51억·헬스케어 +6.65억·금융 -13억·에너지 -1.17억·총 709억달러, 기준일 12/24 확인. 단일 집계사 추정치이며 주간 값의 타 집계 대조는 확인 불가"
+   ],
+   "flags": [
+    "single_source"
+   ],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-5-015",
+   "score": 99,
+   "reasons": [
+    "총무성 원문 PDF 표1 확인: 12월 종합·근원 3.1%, 근원-에너지 2.6%, 11월 근원 2.8%(종합도 2.8%). round 1의 \"11월 2.9%\" 지적은 틀려 정정. 시장 예상 3.2%는 보도 인용. 대응 COL-2-013의 11월 2.9%는 원문과 불일치"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-007",
+   "score": 99,
+   "reasons": [
+    "DART 원문(round 1 확인)에 헤럴드경제의 노동부 작업중지 조치 보도 추가 확인. 명령 범위·해제 여부는 확인 불가로 명시됨. 대응 COL-4-18·3-07"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-013",
+   "score": 84,
+   "reasons": [
+    "이투데이 원문에서 거래소 집계 주간 수치 재확인. 거래소 원자료·타 매체 누적치 확인 불가. 12/28 값은 COL-6-010 인용"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-016",
+   "score": 60,
+   "reasons": [
+    "한국경제 원문은 IB업계 익명 전언 단독이며 당사자·주관사 확인 언급 없음. 공시·타 매체 독립 취재 확인 불가(수집팀 답변)"
+   ],
+   "flags": [
+    "rumor",
+    "single_source"
+   ],
+   "request": "DART 교환사채·지분 공시 또는 신동국 회장·한양S&C 측 공식 확인이 나올 때까지 미확정으로 표기",
+   "round": 2
+  },
+  {
+   "item_id": "COL-6-019",
+   "score": 80,
+   "reasons": [
+    "이투데이 원문에서 국회예산정책처 인용 92.8%(2024년 87.4%) 확인, 4625원(+29.92%)은 이투데이 2665974에서 확인. 예산정책처 보고서·HS코드 통계 원문은 미열람"
+   ],
+   "flags": [],
+   "request": "",
+   "round": 2
+  }
+ ]
+}

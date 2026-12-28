@@ -1,0 +1,224 @@
+{
+ "meta": {
+  "agent": "lnk-industrial",
+  "team": "LNK-5",
+  "date": "2026-12-28",
+  "round": 1
+ },
+ "candidates": [
+  {
+   "ticker": "079550",
+   "name": "LIG디펜스&에어로스페이스",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T05",
+    "T04"
+   ],
+   "item_ids": [
+    "COL-3-01",
+    "COL-5-007",
+    "COL-1-016",
+    "COL-3-15",
+    "COL-1-002"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 7,
+    "recognition": 9,
+    "timing": 8,
+    "market": 7,
+    "risk": 5
+   },
+   "rationale": "impact: 쿠바 공습 안보 불안+유럽 영공 미사일+국방개혁, 직접 계약은 없음 6, biz_link: 유도무기·방공 방산 본업(사건과 매출 관계는 없음) 7, recognition: PB-DEFENSE 대표주 9, timing: 공습 보도는 국내 장 마감 후, 12-28 종가 미반영(5일 +10.0%) 8, market: 12-28 -0.35%(코스피 -2.05%), 거래대금 1176억·거래량 2.22배 7, risk: 임시 5",
+   "risks": [
+    "직접 수주 재료 없는 연상",
+    "5일 +10% 선행 상승",
+    "시간외 반응 확인 불가"
+   ],
+   "invalidation": "추가 공습 없음 확인 후 방산주 시초가 상승분 반납 또는 방산 대표주 동반 하락"
+  },
+  {
+   "ticker": "012450",
+   "name": "한화에어로스페이스",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T05",
+    "T04"
+   ],
+   "item_ids": [
+    "COL-3-01",
+    "COL-5-007",
+    "COL-1-016",
+    "COL-1-002"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 7,
+    "recognition": 9,
+    "timing": 7,
+    "market": 6,
+    "risk": 5
+   },
+   "rationale": "impact: 쿠바 공습 안보 불안·국방개혁, 직접 계약 없음 5, biz_link: 방산 본업 사업자(사건과 매출 관계는 없음) 7, recognition: PB-DEFENSE 대표·대장주 9, timing: 12-28 종가 미반영이나 5일 +17.2% 선행 7, market: 12-28 -0.27%로 지수 대비 강세, 거래대금 683억·거래량 0.65배 6, risk: 임시 5",
+   "risks": [
+    "5일 +17% 단기 과열 가능",
+    "자회사 한화오션 중대재해",
+    "직접 수주 재료 없음",
+    "시간외 반응 확인 불가"
+   ],
+   "invalidation": "방산주 시초가 상승분 반납 또는 외국인·기관 동반 순매도"
+  },
+  {
+   "ticker": "064350",
+   "name": "현대로템",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04",
+    "T05"
+   ],
+   "item_ids": [
+    "COL-4-11",
+    "COL-6-003",
+    "COL-1-003",
+    "COL-3-06",
+    "COL-5-007"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 6,
+    "biz_link": 9,
+    "recognition": 8,
+    "timing": 6,
+    "market": 4,
+    "risk": 5
+   },
+   "rationale": "impact: K2 4차 양산 3729억(매출 6.4%, 2030년까지), 예정 물량 성격 6, biz_link: 계약 당사자 9, recognition: PB-DEFENSE 대표주 8, timing: 08:27 공시로 12-28 전 거래시간 노출, 상승 없음(-2.88%, 5일 +4.9%)·쿠바 건은 미반영 6, market: 지수보다 약세, 거래대금 192억·거래량 0.66배 4, risk: 임시 5",
+   "risks": [
+    "수주 공시 당일 약세(재료 반응 약함)",
+    "장기 분할 매출",
+    "쿠바 연상은 직접 근거 아님"
+   ],
+   "invalidation": "12-29에도 방산 대표주 대비 상대 약세 지속"
+  },
+  {
+   "ticker": "047810",
+   "name": "한국항공우주",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T05"
+   ],
+   "item_ids": [
+    "COL-3-01",
+    "COL-5-007",
+    "COL-1-016"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 4,
+    "biz_link": 6,
+    "recognition": 7,
+    "timing": 7,
+    "market": 5,
+    "risk": 5
+   },
+   "rationale": "impact: 안보 불안 연상, 직접 재료 없음 4, biz_link: 군용기 방산 사업자(사건과 매출 관계 없음) 6, recognition: PB-DEFENSE 대표주 7, timing: 12-28 종가 미반영이나 5일 +10.4% 선행 7, market: -1.75%, 거래대금 211억·거래량 0.76배 5, risk: 임시 5",
+   "risks": [
+    "직접 재료 없음",
+    "반응 단발 가능",
+    "시간외 반응 확인 불가"
+   ],
+   "invalidation": "방산 대표주 동반 약세"
+  },
+  {
+   "ticker": "272210",
+   "name": "한화시스템",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T04",
+    "T05"
+   ],
+   "item_ids": [
+    "COL-1-002",
+    "COL-3-01",
+    "COL-5-007"
+   ],
+   "link_type": "간접",
+   "scores": {
+    "impact": 4,
+    "biz_link": 7,
+    "recognition": 6,
+    "timing": 7,
+    "market": 5,
+    "risk": 5
+   },
+   "rationale": "impact: 국방개혁 AI·유무인 복합체계 방향(예산·발주 수치 없음) 4, biz_link: 방산전자·지휘통제 사업(개혁 물량 배정은 미정) 7, recognition: 방산 동반주 6, timing: 국방개혁 13:58 보도, 쿠바 건 미반영 7, market: -0.99%로 지수 대비 선방, 20일 +20.9%, 거래량 0.84배 5, risk: 임시 5",
+   "risks": [
+    "구체 발주 없음",
+    "20일 +21% 선행 상승"
+   ],
+   "invalidation": "방산주 동반 약세"
+  },
+  {
+   "ticker": "100840",
+   "name": "SNT에너지",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T09"
+   ],
+   "item_ids": [
+    "COL-4-12",
+    "COL-6-004"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 8,
+    "biz_link": 9,
+    "recognition": 5,
+    "timing": 6,
+    "market": 3,
+    "risk": 5
+   },
+   "rationale": "impact: LNG 발전설비 1173억(매출 19.36%) 8, biz_link: 계약 당사자 9, recognition: 발전설비 중소형, 대표주 아님 5, timing: 08:53 공시 후 1거래일 -2.11%(지수 수준), 선반영 작음 6, market: 거래대금 13억·거래량 0.72배, 저유동 3, risk: 임시 5",
+   "risks": [
+    "저유동성(거래대금 13억)",
+    "공시 후 첫 거래일 무반응",
+    "2030년까지 분할 매출",
+    "근거 2건은 같은 DART 공시"
+   ],
+   "invalidation": "거래 증가 없이 지수 대비 약세 또는 계약 정정 공시"
+  },
+  {
+   "ticker": "097230",
+   "name": "HJ중공업",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T08"
+   ],
+   "item_ids": [
+    "COL-1-005",
+    "COL-4-06",
+    "COL-3-17"
+   ],
+   "link_type": "직접",
+   "scores": {
+    "impact": 5,
+    "biz_link": 7,
+    "recognition": 5,
+    "timing": 7,
+    "market": 3,
+    "risk": 4
+   },
+   "rationale": "impact: 중소조선 RG 특례보증 7356억→1조원 이상(개별사 배정액 미정) 5, biz_link: 중형 조선사, 과거 RG 한도 제약 보도(2026년 웹 확인, 이번 발표에 사명 언급은 없음) 7, recognition: 중형 조선 동반주 5, timing: 10:38 보도·장 마감 후 공식 게시, 12-28 -2.26%로 미반영 7, market: 거래대금 25억 3, risk: 정정공시 이력·저유동 임시 4",
+   "risks": [
+    "특례보증 대상 적용·배정액 미확인",
+    "저유동성",
+    "2027년 시행으로 중기 재료",
+    "한화오션 사고로 조선 투심 약화"
+   ],
+   "invalidation": "조선주 동반 약세 또는 대상·한도에서 중형사 제외 확인"
+  }
+ ],
+ "note": "다음 거래일 12-29(배당락). 시세는 야후 12-28 종가. 쿠바 공습 관련 12-28 시간외 반응은 웹 검색에서 확인 불가. 제외: 한화오션(중대재해·작업중지, 피해), 삼성물산(P5는 12-24 17:06 공시로 기간 외, 12-28 -2.02% 반응 종료, 근거 1건), DL이앤씨(매출 2.73%, 근거 1건), 두산에너빌리티(SMR 수치 없음, 근거 1건), 풍산(직접 재료 없음·거래대금 25억), 대한조선(RG 수혜 구체성 낮음·거래대금 8억), 희토류 테마(T12)는 급등 선반영·소재 업종. COL-3-14(루머)는 근거에서 제외."
+}

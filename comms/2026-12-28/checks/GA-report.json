@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "agent": "ga-checklist",
+    "team": "GA-1",
+    "date": "2026-12-28",
+    "round": 1
+  },
+  "stage": "report",
+  "score": 100,
+  "checks": [
+    {
+      "id": "R-1",
+      "item": "면책 문구 상단·원문 일치",
+      "result": "pass",
+      "note": "추천보고서 10행 면책 문구가 tools/publish.py DISCLAIMER 및 docs/main/templates 원문과 일치, 상단 위치"
+    },
+    {
+      "id": "R-2",
+      "item": "점수·순위 종목순위.json 일치",
+      "result": "pass",
+      "note": "관심 브이엠 68.71 (세부 가중 합 일치, watch=089970), 제외 종목 점수는 excluded 사유와 일치"
+    },
+    {
+      "id": "R-3",
+      "item": "종목당 검증 통과 근거 2건 이상·링크",
+      "result": "pass",
+      "note": "브이엠 COL-6-005(87.45), COL-4-01(82.0) 모두 action=pass, URL 일치. 단 COL-4-01은 SK하이닉스 업황 보조 근거로 브이엠 계약을 직접 확인하지 않음 (보고서에 명시됨)"
+    },
+    {
+      "id": "R-4",
+      "item": "리스크·무효화 조건 전 종목",
+      "result": "pass",
+      "note": "관심 종목(브이엠) 리스크 5건·무효화 조건 1건 기재. 제외 종목은 대상 아님"
+    },
+    {
+      "id": "R-5",
+      "item": "단정·권유 표현 0건",
+      "result": "pass",
+      "note": "매수·매도·보장 등 단정 표현 없음. '과거 패턴 (기대 수익률)' 제목은 과거 통계 단서와 함께 있어 허용, 문구 완화 권장"
+    },
+    {
+      "id": "R-6",
+      "item": "목업 구조 1~9절",
+      "result": "pass",
+      "note": "1~9절 및 한눈에 보기 존재. 3절에 3.1 없이 3.2만 있는 번호 누락 (구조 결함 아님, 정리 권장)"
+    },
+    {
+      "id": "R-7",
+      "item": "시장 지표·사후검증 수치 일치",
+      "result": "pass",
+      "note": "6절 지표 12개와 raw/market.json, 7절 6건과 06_사후검증 성과.json 일치. 3.2 미 선물(나스닥100 -1.1%)은 CNBC 요약 기준이고 같은 수집 내 COL-2 raw에는 -1.4%(블룸버그) 기재가 있어 출처 간 불일치가 보고서에 미표기"
+    },
+    {
+      "id": "R-8",
+      "item": "운영 메모 (공백·루프·결정)",
+      "result": "pass",
+      "note": "8절에 지연, 수집 공백, 검증 결과, 정정, 도구 오류, 티켓 루프, 메인 결정 기재"
+    },
+    {
+      "id": "R-9",
+      "item": "9절 요약표·4절 과거 패턴 수치 일치, 과거 통계 단서",
+      "result": "pass",
+      "note": "4.1 과거 패턴 6행 및 9절 요약이 pattern.json stocks/themes 와 일치 (T03 1·5·20일, 브이엠 1·5·20일 중앙값·상승확률·n). 과거 통계 단서 포함"
+    }
+  ],
+  "common": [
+    {
+      "id": "CM-1",
+      "result": "pass",
+      "note": "validate 36건 실패 0"
+    },
+    {
+      "id": "CM-2",
+      "result": "pass",
+      "note": "배차 에이전트 전원 start·done 확인"
+    },
+    {
+      "id": "CM-5",
+      "result": "pass",
+      "note": "tickets --status open 0건"
+    },
+    {
+      "id": "CM-6",
+      "result": "pass",
+      "note": "면책 있음, 단정 표현 없음, 매수가·비중 지시 없음"
+    },
+    {
+      "id": "CM-7",
+      "result": "pass",
+      "note": "관심 종목 item_ids 2건 -> URL 확인"
+    },
+    {
+      "id": "CM-8",
+      "result": "na",
+      "note": "보고서는 docs 문서 아님, doclint 미실행"
+    }
+  ],
+  "extra_checks": {
+    "forbidden_cites": "COL-2-013 2.9%, COL-5-013, COL-6-016 인용 없음 (COL-2-013는 정정 설명에만 언급)",
+    "five_day_values": "notes 등락_5거래일_대조.json 기준 일치 (브이엠 -1.25/-7.56 4거래일 병기, 안랩 26.15, 유니온 69.1, LS 34.64, 한화에어로 17.22)",
+    "publish_slot": "발행 칸 대기 문구는 결함 아님 (배차 지시)"
+  },
+  "score_basis": "R-1~R-9 pass 배점 합 (na 없음)"
+}
