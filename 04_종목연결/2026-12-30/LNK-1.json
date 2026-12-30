@@ -1,0 +1,212 @@
+{
+ "meta": {
+  "agent": "lnk-semi-it",
+  "team": "LNK-1",
+  "date": "2026-12-30",
+  "round": 1
+ },
+ "candidates": [
+  {
+   "ticker": "319660",
+   "name": "피에스케이",
+   "market": "KOSDAQ",
+   "theme_ids": [
+    "T03"
+   ],
+   "item_ids": [
+    "COL-4-011",
+    "COL-4-001"
+   ],
+   "link_type": "직접",
+   "rationale": "impact: SK하이닉스향 장비 577억 확정 수주(2025년 매출 12.62%), 고객사 설비투자 9.3조 공시(ASML향, 당사 수혜 금액 아님) / biz_link: 계약 당사자, 전공정 장비 주력 / recognition: 전공정 장비주, T03 당사이나 대장주는 아님 / timing: 12/29 17:27 장 마감 후 공시, 12/30 -1.8%·5일 -4.99%로 미반영. 다만 1/4까지 연휴 공백 / market: 거래대금 112억, 거래량 0.69배, 업종 약세(SOX -1.94%) / risk: 임시값",
+   "risks": [
+    "T02 메모리 둔화·美 수출통제로 업종 동반 약세",
+    "납기 2027-12-31까지 분할 인식",
+    "SK하이닉스 의존",
+    "거래대금 감소"
+   ],
+   "invalidation": "계약 정정·해지 공시 또는 SK하이닉스 설비투자 축소 발표",
+   "scores": {
+    "impact": 7,
+    "biz_link": 9,
+    "recognition": 6,
+    "timing": 8,
+    "market": 4,
+    "risk": 6
+   }
+  },
+  {
+   "ticker": "064400",
+   "name": "LG씨엔에스",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T01"
+   ],
+   "item_ids": [
+    "COL-6-002",
+    "COL-1-002",
+    "COL-4-003"
+   ],
+   "link_type": "간접",
+   "rationale": "impact: GPU 3.3만장 배분·AI 인프라 정책 수혜 기대(당사 발주·계약은 미확인) / biz_link: AI 데이터센터 구축·AI 인프라 공급 사업(언론 보도) / recognition: AI 인프라 SI 대표 종목 중 하나 / timing: 12/30 +3.7%·5일 +8.89%로 일부 반영, GPU 발표 16:00·18:27은 정규장 이후 / market: 거래대금 2233억, 외국인 순매수 상위 보도(COL-6-002, 금액 미확인) / risk: 임시값",
+   "risks": [
+    "정책 물량과 개별 발주는 별개",
+    "5일 +8.9% 선반영",
+    "美 AI 기술주 약세 동조",
+    "1/4까지 연휴 공백"
+   ],
+   "invalidation": "GPU 사업 참여·수주 부재 확인 또는 AI 기술주 급락 지속",
+   "scores": {
+    "impact": 5,
+    "biz_link": 7,
+    "recognition": 7,
+    "timing": 6,
+    "market": 8,
+    "risk": 7
+   }
+  },
+  {
+   "ticker": "181710",
+   "name": "NHN",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T01"
+   ],
+   "item_ids": [
+    "COL-1-002",
+    "COL-4-003"
+   ],
+   "link_type": "간접",
+   "rationale": "impact: 정부 GPU 확대로 자회사 NHN클라우드 사업 기대(2027년 배분은 사용자 지원이며 운영사 선정·매출 규모 미확인) / biz_link: 자회사 NHN클라우드가 2025년 정부 GPU 사업자로 선정(언론 보도) / recognition: GPU 테마 동반주, 2025년 선정 당시 급등 / timing: 12/30 +6.96%·5일 +15.75%로 상당 부분 반영 / market: 거래대금 279억, 거래량 1.92배, 상승 추세 / risk: 임시값",
+   "risks": [
+    "5일 +15.75% 선반영",
+    "자회사 지분 구조상 간접 수혜",
+    "2027년 물량의 NHN 몫 확인 불가"
+   ],
+   "invalidation": "배분 세부에서 NHN클라우드 역할 부재 또는 급등 후 되돌림",
+   "scores": {
+    "impact": 5,
+    "biz_link": 6,
+    "recognition": 6,
+    "timing": 4,
+    "market": 6,
+    "risk": 6
+   }
+  },
+  {
+   "ticker": "053800",
+   "name": "안랩",
+   "market": "KOSDAQ",
+   "theme_ids": [
+    "T12"
+   ],
+   "item_ids": [
+    "COL-5-006",
+    "COL-3-09",
+    "COL-3-10"
+   ],
+   "link_type": "간접",
+   "rationale": "impact: 해킹·유출 사고에 따른 보안 수요 기대(연상, 당사 계약 없음) / biz_link: 국내 보안 소프트웨어 업체 / recognition: PB-SEC 대표주 / timing: 12/30 +0.92%·5일 +7.89%, 12월 급등 이력으로 여지 제한 / market: 거래대금 4775억, 거래량 1.16배, 고점 대비 되밀림(12/30 고가 41만2500원, 언론 인용) / risk: 투자경고 지정 보도(임시값)",
+   "risks": [
+    "투자경고종목(거래정지 예고 보도)",
+    "12월 급등에 따른 조정",
+    "개별 수주 근거 없음"
+   ],
+   "invalidation": "투자경고 관련 거래정지 또는 보안 테마 동반 급락",
+   "scores": {
+    "impact": 4,
+    "biz_link": 6,
+    "recognition": 10,
+    "timing": 4,
+    "market": 5,
+    "risk": 3
+   }
+  },
+  {
+   "ticker": "263860",
+   "name": "지니언스",
+   "market": "KOSDAQ",
+   "theme_ids": [
+    "T12"
+   ],
+   "item_ids": [
+    "COL-5-006",
+    "COL-3-09",
+    "COL-3-10"
+   ],
+   "link_type": "간접",
+   "rationale": "impact: 접근통제 수요 기대(연상, 당사 계약 없음) / biz_link: NAC·EDR 등 보안 소프트웨어 주력 / recognition: PB-SEC 대표주, 12/30 테마 내 최대 상승 / timing: 12/30 +17.94%·5일 +38.91% 급등, 당일 공시·보도 사유 없음(언론) / market: 거래대금 6031억, 거래량 3.71배, 과열 / risk: 투자경고 지정 보도(임시값)",
+   "risks": [
+    "투자경고종목 지정 보도",
+    "5일 +38.9% 급등 되돌림",
+    "개별 계약 근거 없음"
+   ],
+   "invalidation": "거래정지 조치 또는 보안 테마 동반 급락",
+   "scores": {
+    "impact": 4,
+    "biz_link": 7,
+    "recognition": 8,
+    "timing": 1,
+    "market": 6,
+    "risk": 4
+   }
+  },
+  {
+   "ticker": "000660",
+   "name": "SK하이닉스",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T02"
+   ],
+   "item_ids": [
+    "COL-5-003",
+    "COL-4-007",
+    "COL-5-004"
+   ],
+   "link_type": "피해",
+   "rationale": "impact: 음의 재료. 1Q27 D램 상승률 둔화·낸드 -3~8% 전망(강도 점수는 하락 재료 크기) / biz_link: 메모리 당사자 / recognition: 메모리 대장주 / timing: 12/30 -2.85%·5일 -4.5%로 일부 반영 / market: 거래대금 2.0조, 거래량 0.71배, SOX -1.94%·마이크론 7일 연속 하락 / risk: 임시값",
+   "risks": [
+    "하락 테마 참고용, 관심 대상 아님",
+    "서버 D램 상승 유지 전망은 완충 요인"
+   ],
+   "invalidation": "메모리 계약가 전망 상향 또는 美 반도체 반등",
+   "scores": {
+    "impact": 7,
+    "biz_link": 9,
+    "recognition": 9,
+    "timing": 5,
+    "market": 3,
+    "risk": 7
+   }
+  },
+  {
+   "ticker": "005930",
+   "name": "삼성전자",
+   "market": "KOSPI",
+   "theme_ids": [
+    "T02"
+   ],
+   "item_ids": [
+    "COL-5-003",
+    "COL-4-007",
+    "COL-6-002"
+   ],
+   "link_type": "피해",
+   "rationale": "impact: 음의 재료. 메모리 가격 탄력 둔화·낸드 하락 전환 전망 / biz_link: 메모리 당사자, 사업 다각화 / recognition: 메모리 대표주 / timing: 12/30 -2.76%·5일 -2.6%로 일부 반영 / market: 거래대금 2.3조, 거래량 0.79배, 12/30 외국인 순매도 1위 보도 / risk: 임시값",
+   "risks": [
+    "하락 테마 참고용, 관심 대상 아님",
+    "비메모리 사업 분산"
+   ],
+   "invalidation": "메모리 계약가 전망 상향 또는 외국인 순매수 전환",
+   "scores": {
+    "impact": 6,
+    "biz_link": 8,
+    "recognition": 9,
+    "timing": 5,
+    "market": 3,
+    "risk": 7
+   }
+  }
+ ],
+ "note": "다음 거래일 2027-01-04(10시 개장), 12/31 휴장. 시세는 12/30 종가(야후). T02는 피해 유형 참고용. T03은 확정 수주 장비사(피에스케이)만 연결. T06(휴머노이드)은 검증 근거상 담당 섹터 부품 매출 관계를 확인하지 못해 연결 없음. T11은 위험 선별용으로 제외."
+}

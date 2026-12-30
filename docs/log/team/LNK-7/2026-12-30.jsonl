@@ -1,0 +1,2 @@
+{"ts": "2026-12-30T20:19:39+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "LNK-7", "agent": "lnk-screen", "event": "start", "msg": "정밀 선별 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-30T20:22:12+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "LNK-7", "agent": "lnk-screen", "event": "done", "msg": "19종목 정밀 선별 완료", "metrics": {"screened": 19, "pass": 13, "caution": 3, "excluded": 3}, "refs": []}

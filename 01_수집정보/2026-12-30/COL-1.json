@@ -1,0 +1,361 @@
+{
+ "meta": {
+  "agent": "col-politics",
+  "team": "COL-1",
+  "date": "2026-12-30",
+  "round": 1
+ },
+ "items": [
+  {
+   "id": "COL-1-001",
+   "title": "美 수출통제 현대화법(S.6088) 12-21 대통령 송부 공식 확인, 1/1~1/2 무서명 발효 수순",
+   "summary": "美 govinfo: S.6088은 상원(12-20)·하원(12-21, 331-0) 통과 후 12-21 송부, 12-28 갱신본까지 공포번호 없음. 일요일 제외 10일 시한은 1-1(현지)로 계산. 법안상 AI칩 허가요건은 제정일부터, 장비 동맹 합의·통제규정은 150일 내(90일 유예 가능).",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+   "source": {
+    "name": "美 govinfo(GPO 의회 법안 기록)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-29T02:58:38+09:00",
+   "category": "정책",
+   "keywords": [
+    "반도체",
+    "수출통제",
+    "S.6088",
+    "MATCH Act",
+    "삼성전자",
+    "SK하이닉스"
+   ],
+   "collector_opinion": "(-) 반도체·장비: 연휴 중 발효 예상, 1-4 첫 거래일 변수. 장비 통제는 시차 있음. 발효일 1/1 대 1/2는 해석 차(트럼프 서명 거부 게시는 CNBC 12-27), 中 희토류 대응 발표 여부 확인 필요.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-1-002",
+   "title": "정부, 내년 GPU 3만3000장 배분 확정…올해의 3.7배",
+   "summary": "과학기술관계장관회의(12-30)가 배분계획 의결: 총 3만3000장(올해 9000장), 프론티어AI·독자모델 1.3만, 정부사업 1만, 산학연 1만장. 산학연 공모 12-31 개시, 내년 2월 선정.",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOXzk3WjBnRTVJcjJiME45bEtUS29LNV9ZcHF3b2h4NGtSamZpOExaMXdudkY5OGZNd0xGZkRWN1hYRTVmemg4am8wZ3FUVDJVc0NJTHZxYW83dDhSbmI0RjljVDJGcFRkQmRuZUd2Rl9Cb1JVcTNLcHM5Tkl3d3hJUFlXWFZGWGNkaVE?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-30T18:27:31+09:00",
+   "category": "정책",
+   "keywords": [
+    "GPU",
+    "AI",
+    "과기정통부",
+    "데이터센터",
+    "클라우드"
+   ],
+   "collector_opinion": "(+) 국내 AI 인프라·클라우드·서버·전력설비 수요. 배분 물량은 B200 환산 기준이며 신규 발주 금액과 동일하지 않음.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-003",
+   "title": "도수치료 관리급여 기준 완화…새 수술·골절 시 연 최대 48회, 1월 시행",
+   "summary": "복지부가 12-30 발표: 새 수술·골절 시 연간 횟수 재산정(최대 48회), 6세 미만 사경 24→48회, 2027-01-01 적용. 기본 원칙 연 15회는 유지.",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS0tPVEpYREkxZ1RFM2dDYTV5UFFpRFBuSGVpTHo0UGZoZ3hsclBOd1A0VlU0LUFnRGxOUThoQU5JOGtka1h0ZzVGTEN6aVFicTBXTnJES0hpQmVCNy1rdWNIbTBVSHFqcS1kUTZOU2hVaDY5Ymx5bjQ5UFplWHF6b2o3S0VHMi1xX1E?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-30T18:26:29+09:00",
+   "category": "정책",
+   "keywords": [
+    "도수치료",
+    "관리급여",
+    "실손보험",
+    "보건복지부"
+   ],
+   "collector_opinion": "(중립~소폭 -) 손해보험 지급 증가 가능성은 예외 환자에 한정돼 제한적, 정형외과·재활 수요에는 소폭 +.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-004",
+   "title": "담합 조사 개시 후 1순위 자진신고도 과징금 25% 부담…국무회의 의결",
+   "summary": "공정거래법 시행령 개정안 12-29 국무회의 통과: 조사 개시 후 1순위 감면 100%→75%, 5~10년 내 재담합은 감면 절반. 공포 후 신고분부터 적용.",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wTldoLUU5U1hJY1RadGs0U21SVElNLXhUT2RqWl9KT1FvVUxRem85YmpQRXhHdTNKSmpYZXQ3Yjh2WGI1ZEk5eUM4bk9fZ2ZrYnZWaDFQU1lyUDlpRkZrSG5yUzItbUVHTklQNA?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-30T05:26:22+09:00",
+   "category": "정책",
+   "keywords": [
+    "담합",
+    "리니언시",
+    "과징금",
+    "공정위"
+   ],
+   "collector_opinion": "(-) 담합 조사 이력이 잦은 업종(건설·제지·식품·설탕·밀가루 등)의 과징금 부담 상승. 신규 사건에 적용돼 단기 영향은 제한적.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-005",
+   "title": "제5차 국가철도망 계획 확정…10년 230.5조, GTX-D·E·F 반영",
+   "summary": "국토부 제5차 계획(2026~2035) 12-30 확정·고시: 총 230.5조원(4차 119.8조), 신규 49개 사업 103.6조, 2035년까지 실투입 136.4조 추산.",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nSjEwOVRuVWQtNFRhaFZHY3BTUWZ1aE5FMHJMMGhrdDRWejlZcHRyOElJakxEZFltNHFxWTRZR2RzdXBzamRIenZ5aGliWVpObjEza3NXOUNNWHpUcXg5RXRkbHNLVlRHQ0dtNQ?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-29T23:26:15+09:00",
+   "category": "정책",
+   "keywords": [
+    "철도망",
+    "GTX",
+    "SOC",
+    "건설",
+    "철도차량"
+   ],
+   "collector_opinion": "(+) 건설·철도차량·신호·레일 업종 중장기 수주 기대. 신규사업은 예타 등을 거쳐야 해 매출 인식은 장기.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-006",
+   "title": "산업부·재경부 \"15차 석유 최고가격 미정\"…휘발유 단계 해제 검토 보도",
+   "summary": "정부가 12-30 \"1-8 휘발유 최고가격 해제·경유 인상\" 보도를 부인하고 15차는 관계부처 협의 후 결정한다고 설명. 현행 14차(휘발유 1,724원·경유 1,713원)는 1월 초까지.",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wRE93S3Bidnp4cHpGVFVfdnFWVE5VYnkwUXpEWEh3cERqT3JyUHdjUHlTV2gtbVJKSG9rRUhLODk4OGpQdkZpMEhuODNRaDNhUURPS0Q2NHAxelU4S2xuUnBadUpKRGpPaTl3R0ExTQ?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-30T10:26:14+09:00",
+   "category": "정책",
+   "keywords": [
+    "석유 최고가격제",
+    "정유",
+    "휘발유",
+    "경유",
+    "손실보전"
+   ],
+   "collector_opinion": "(+) 정유: 해제 시 마진 정상화 기대, 시점 미확정. 파이낸셜뉴스는 이르면 1월 휘발유부터 검토 보도(9월까지 확정 손실보전 2조752억원).",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-007",
+   "title": "소득세 하위 과표구간 상향·식대 비과세 25만원 추진…연 2.6조 감면",
+   "summary": "정부가 12-29 발표: 6% 상한 1,400만→1,500만원, 15% 상한 5,000만→5,300만원, 식대 비과세 월 20만→25만원. 2027년 소득분부터, 법 개정 필요. 대통령은 30일 감면 2.6조원 언급.",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978926",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-29",
+   "category": "정책",
+   "keywords": [
+    "소득세",
+    "과표구간",
+    "식대 비과세",
+    "소비",
+    "세법"
+   ],
+   "collector_opinion": "(+) 유통·외식 등 내수 소비에 소폭 긍정, 체감은 2028년 정산까지 분산. 국회 처리 전. (게시 시각 미확인, 날짜만 확인)",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-008",
+   "title": "산업부, 제1차 철강산업 기본계획 내년 1분기 발표…5개년 지원",
+   "summary": "산업부가 12-30 철강 기업·협회 간담회를 열고 철강산업법에 따른 첫 5개년 기본계획 착수: 경쟁력 강화·저탄소 전환·공정경쟁 중심. 작년 내수 4,360만t, 美 관세 50%.",
+   "url": "https://www.news1.kr/economy/idustry-trade/6402125",
+   "source": {
+    "name": "뉴스1",
+    "type": "언론"
+   },
+   "published_at": "2026-12-30T06:00:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "철강",
+    "기본계획",
+    "저탄소 전환",
+    "관세",
+    "산업부"
+   ],
+   "collector_opinion": "(+) 철강: 정책 지원 기대이나 예산·설비감축 수치는 1분기 발표 전까지 미정.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-009",
+   "title": "민간 석탄발전 4사, 2040 탈석탄 손실보전 법제화 요구…소송 가능성",
+   "summary": "강릉에코파워·고성그린파워·삼척블루파워·GS동해전력(8기 7.45GW)이 12-30 기후부에 공동 입장문: 조기 폐지·송전 지연 손실 기준 법제화 요청, 보상 없으면 소송 불가피. 기후부는 내년 협의체 구성.",
+   "url": "https://m.sedaily.com/article/20132810",
+   "source": {
+    "name": "서울경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-30",
+   "category": "산업",
+   "keywords": [
+    "석탄발전",
+    "탈석탄",
+    "삼척블루파워",
+    "GS동해전력",
+    "손실보전",
+    "송전망"
+   ],
+   "collector_opinion": "(-) 민자 석탄 지분 보유사(GS 계열 등)의 자산가치·회사채 불확실성. 송전망(HVDC) 투자 확대 요인. (발행 시각 미확인)",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-010",
+   "title": "방미통위, 유진이엔티의 YTN 최대주주 승인 직권취소",
+   "summary": "방미통위가 12-30 2024년 2월 YTN 최대주주 변경승인을 직권취소(법원 2인 의결 위법 판결 근거). 유진이엔티 지분 39.17%는 의결권 제한 통보 예정, 유진은 소송·집행정지 방침.",
+   "url": "https://www.hankyung.com/article/2026123020407",
+   "source": {
+    "name": "한국경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-30T18:15:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "YTN",
+    "유진이엔티",
+    "방미통위",
+    "방송법",
+    "최대주주"
+   ],
+   "collector_opinion": "(-) YTN 경영권 불확실성과 유진 계열의 지분 가치 부담. 장 마감 후 결정이라 1-4 반영 가능, 상장사 지분관계는 공시 확인 필요.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-011",
+   "title": "홈플러스 사태 MBK 부회장 등 7명 불구속 기소, 김병주 회장 불기소",
+   "summary": "서울중앙지방공소청이 12-29 김광일 MBK 부회장 등 7명과 홈플러스 법인을 사기·자본시장법 위반으로 기소(약 1.5조원 단기채권 발행), 김병주 회장은 혐의없음. 피해자는 항고 방침.",
+   "url": "https://seoul.co.kr/news/society/law/2026/12/30/20261230008002",
+   "source": {
+    "name": "서울신문",
+    "type": "언론"
+   },
+   "published_at": "2026-12-29T18:13:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "홈플러스",
+    "MBK",
+    "사모펀드",
+    "전단채",
+    "자본시장법"
+   ],
+   "collector_opinion": "(중립~-) 사모펀드 규제 논의와 단기채 판매 증권사 책임 이슈 지속. 상장 유통사 직접 영향은 제한적. 인원 수는 매체별 7~8명 차이.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-012",
+   "title": "일몰법 3건 통과·지방세법 등 5건 필리버스터…연내 처리 불투명",
+   "summary": "12-29 본회의에서 청년고용촉진법·예금자보호법·지방세특례제한법 연장안 통과. 지방세기본법·지방세법 등 5건은 국민의힘 필리버스터(12-31 자정까지)로 불투명, 통과 3건의 이송·공포 지연 가능성도.",
+   "url": "https://www.fnnews.com/news/202612301817331355",
+   "source": {
+    "name": "파이낸셜뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-30T18:17:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "일몰법",
+    "필리버스터",
+    "지방세",
+    "예금자보호법",
+    "국회"
+   ],
+   "collector_opinion": "(중립) 지방세 감면 일몰 관련 업종(부동산·건설 등)은 1-1 전후 확정 확인 필요. 조항별 내용은 확인 불가.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-013",
+   "title": "2027년 첫 거래일 1-4 정규장 오전 10시 개장, 31일 휴장",
+   "summary": "거래소: 12-30 폐장, 12-31 휴장, 1-4(월) 주식 정규장 10:00~15:30, 파생 09:45 개장, 넥스트레이드 프리마켓 미운영.",
+   "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300035",
+   "source": {
+    "name": "한국경제TV",
+    "type": "언론"
+   },
+   "published_at": "2026-12-30T10:08:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "휴장",
+    "개장시간",
+    "거래소",
+    "넥스트레이드"
+   ],
+   "collector_opinion": "(중립) 4일 연휴 동안의 美 법 발효·中 대응·북한 일정이 1-4 개장에 한꺼번에 반영.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-1-014",
+   "title": "정부, 美에 핵추진잠수함용 저농축 우라늄(고체 잉곳) 공급 필요 입장 전달",
+   "summary": "경향신문 12-29: 정부가 농축도 20% 미만 우라늄 잉곳을 받아 국내에서 연료로 가공하는 방안을 美에 전달, 별도 군사용 협정(원자력법 91조) 협의 계획.",
+   "url": "https://www.khan.co.kr/article/202612292100005/",
+   "source": {
+    "name": "경향신문",
+    "type": "언론"
+   },
+   "published_at": "2026-12-29T21:00:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "핵추진잠수함",
+    "저농축우라늄",
+    "한미 원자력",
+    "조선",
+    "방산"
+   ],
+   "collector_opinion": "(+) 조선·방산·원자로(HD현대·한화오션 등) 장기 테마. 단일 매체 \"알려졌다\" 보도로 확인 필요, 협정 미체결.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-015",
+   "title": "[부담당] 김정은 \"트럼프에 좋은 감정, 韓은 철저히 무시\"…ICBM 부대 1월 전투태세",
+   "summary": "12-28~29 최고인민회의 시정연설(30일 조선중앙통신 보도): 적대정책 철회 시 美와 관계 개선 여지, 핵 포기 불가, 신설 전략미사일 부대 2개 2027년 1월 전투태세.",
+   "url": "https://www.segye.com/newsView/20261230513228",
+   "source": {
+    "name": "세계일보",
+    "type": "언론"
+   },
+   "published_at": "2026-12-30T16:19:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "북한",
+    "김정은",
+    "북미대화",
+    "ICBM",
+    "지정학"
+   ],
+   "collector_opinion": "[부담당] (중립~혼조) 북미회담 기대와 핵무력 강화가 병존. 방산 관심 지속, 남북경협주 재료는 약함.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-1-016",
+   "title": "[부담당] 이란, 韓 청해부대 작전구역 확대에 \"결과 책임져야\"",
+   "summary": "이란 외무부 대변인이 12-29(현지) 파견연장안 통과를 비판. 작전구역은 오만 두큼 남방까지, 인원 320→395명, 2027년 말까지. 외교부는 12-30 전쟁 불개입 원칙 재확인.",
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=504018",
+   "source": {
+    "name": "스페셜타임스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-30T15:17:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "이란",
+    "청해부대",
+    "호르무즈",
+    "해운",
+    "유가"
+   ],
+   "collector_opinion": "[부담당] (-) 호르무즈 통항 한국 선박 위험·유가 변동성. 해운·정유·화학 주의, 방산은 관심 요인.",
+   "self_confidence": 8,
+   "round": 1
+  }
+ ]
+}

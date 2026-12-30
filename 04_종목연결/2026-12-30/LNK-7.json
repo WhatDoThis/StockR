@@ -1,0 +1,978 @@
+{
+ "meta": {
+  "agent": "lnk-screen",
+  "team": "LNK-7",
+  "date": "2026-12-30",
+  "round": 1
+ },
+ "screens": [
+  {
+   "ticker": "319660",
+   "verdict": "통과",
+   "risk_score": 6.5,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "자본잠식·2년 연속 적자·분기 적자전환: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "최근 6개월 증자·CB·BW·전환·보호예수 해제: 확인 불가 (검색 범위에서 해당 사실 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "횡령·배임·대량매도·분쟁·주요 소송: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "3분기 실적은 단일 요약 자료뿐이라 확인 불가. 1분기 영업이익 증가 보도",
+     "url": "https://etfshopping.com/stock/319660/earnings"
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "high·mid 없음. 대부분 항목 확인 불가"
+  },
+  {
+   "ticker": "064400",
+   "verdict": "통과",
+   "risk_score": 6.5,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "3분기 영업이익 1382억(+15.0%) 확인. 자본 상태는 확인 불가",
+     "url": "https://www.topdaily.kr/articles/113639?ref_sec=a_ser"
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "최근 6개월 증자·CB·BW·전환·보호예수 해제: 확인 불가 (검색 범위에서 해당 사실 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "횡령·배임·대량매도·분쟁·주요 소송: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "3분기 증익 확인, 컨센서스 대비·4분기 추정 변화는 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "high·mid 없음. 보호예수·지분 매각은 확인 불가"
+  },
+  {
+   "ticker": "181710",
+   "verdict": "통과",
+   "risk_score": 4.5,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "3분기 영업이익 588억(+112%) 확인. 과거 연간·자본 상태는 확인 불가",
+     "url": "https://news.mtn.co.kr/article/2026111010204997437"
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "최근 6개월 증자·CB·BW·전환·보호예수 해제: 확인 불가 (검색 범위에서 해당 사실 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "횡령·배임·대량매도·분쟁·주요 소송: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "실적 쇼크·가이던스/컨센서스 하향: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S7",
+     "severity": "mid",
+     "note": "실제 5거래일 +19.69%(12-22 대비), 거래대금 279억",
+     "url": ""
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "S7 mid 1개로 통과. 급등 선반영 유의"
+  },
+  {
+   "ticker": "053800",
+   "verdict": "제외",
+   "risk_score": 2.0,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "자본잠식·2년 연속 적자·분기 적자전환: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "최근 6개월 증자·CB·BW·전환·보호예수 해제: 확인 불가 (검색 범위에서 해당 사실 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S3",
+     "severity": "high",
+     "note": "투자경고종목 지정(12-28 적용). 12-30 거래정지 예고는 요건 미충족으로 거래됨. 12-30까지 해제 공시 미발견",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312079"
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "횡령·배임·대량매도·분쟁·주요 소송: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "실적 쇼크·가이던스/컨센서스 하향: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "투자경고(high)로 제외"
+  },
+  {
+   "ticker": "263860",
+   "verdict": "제외",
+   "risk_score": 0.0,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "자본잠식·2년 연속 적자·분기 적자전환: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "최근 6개월 증자·CB·BW·전환·보호예수 해제: 확인 불가 (검색 범위에서 해당 사실 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S3",
+     "severity": "mid",
+     "note": "투자경고 해제, 12-30 하루 투자주의종목 지정(12-29 공시 보도). 12-30 +17.94% 이후 재지정 여부는 확인 불가",
+     "url": "https://www.newstnt.com/news/articleView.html?idxno=736336"
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "횡령·배임·대량매도·분쟁·주요 소송: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "실적 쇼크·가이던스/컨센서스 하향: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S7",
+     "severity": "high",
+     "note": "실제 5거래일 +46.01%(12-22 대비), 거래대금 6031억",
+     "url": ""
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "실제 5거래일 +46.01%(high)로 제외. 12-30 투자경고 상태는 아님"
+  },
+  {
+   "ticker": "000660",
+   "verdict": "통과",
+   "risk_score": 5.0,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "3분기 영업이익 83.3조 확인. 감사 외 재무상태 상세는 확인 불가",
+     "url": "https://news.mtn.co.kr/article/2026102808371480013"
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "최근 6개월 증자·CB·BW·전환·보호예수 해제: 확인 불가 (검색 범위에서 해당 사실 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "mid",
+     "note": "미국 D램 가격담합 집단소송 기각신청이 11-14 기각되어 소송 계속(12-28 확인분)",
+     "url": "https://www.digitaltoday.co.kr/en/view/126420/samsung-electronics-sk-hynix-dram-price-fixing-lawsuit-us-proceeds"
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "실적 쇼크·가이던스/컨센서스 하향: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "S5 mid 1개로 통과. 하락 테마 참고용 종목"
+  },
+  {
+   "ticker": "005930",
+   "verdict": "주의",
+   "risk_score": 3.5,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "3분기 잠정 영업이익 107.4조 확인. 재무상태 상세는 확인 불가",
+     "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2026%EB%85%84-3%EB%B6%84%EA%B8%B0-%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C"
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "최근 6개월 증자·CB·BW·전환·보호예수 해제: 확인 불가 (검색 범위에서 해당 사실 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "mid",
+     "note": "미국 D램 가격담합 집단소송 기각신청이 11-14 기각되어 소송 계속(12-28 확인분)",
+     "url": "https://www.digitaltoday.co.kr/en/view/126420/samsung-electronics-sk-hynix-dram-price-fixing-lawsuit-us-proceeds"
+    },
+    {
+     "id": "S6",
+     "severity": "mid",
+     "note": "12-22 보도: 증권사 4분기 영업이익 추정 하향(134조에서 124·126조), 2027년 컨센서스 4주 연속 감소(12-28 확인분)",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250065.html"
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "mid 2개(집단소송, 컨센서스 하향)로 주의"
+  },
+  {
+   "ticker": "119850",
+   "verdict": "통과",
+   "risk_score": 6.5,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "3분기 영업이익 75억(-41.2%), 당기순손실 114억(적자 전환, 원인 미기재). 영업 기준 흑자라 S1 mid 미적용",
+     "url": "https://www.vegannews.co.kr/news/article.html?no=405881"
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "교환사채 147억(2025-09, 교환가 34,450원)·100억(2025-03) 확인. 6개월 경과, 미교환 잔량은 확인 불가. 2026년 신규 발행 미발견. 저신뢰 블로그 언급은 이 2025년 발행으로는 확인됨",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04316486642298808"
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "횡령·배임·대량매도·분쟁·주요 소송: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "3분기 영업이익 감소 확인, 컨센서스 대비 여부와 발주처 신용은 확인 불가",
+     "url": "https://www.vegannews.co.kr/news/article.html?no=405881"
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "high·mid 없음. 3분기 순손실·교환사채 잔량 유의"
+  },
+  {
+   "ticker": "006400",
+   "verdict": "통과",
+   "risk_score": 6.5,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "3분기 영업이익 4078억 흑자 전환, 누적 4560억 확인. 자본 상태 상세는 확인 불가",
+     "url": "https://www.fnnews.com/news/202610290903117617"
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "SPE 지분 49% 1조821억 현금 인수(자기자본 4.59%) 확인. 조달 방식은 확인 불가. 신규 증자·CB 미발견",
+     "url": "https://news.nate.com/view/20261230n28695"
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "횡령·배임·대량매도·분쟁·주요 소송: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "실적 쇼크·가이던스/컨센서스 하향: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "high·mid 없음. 인수 대금·단독 운영 자금 부담은 유의(조달 방식 확인 불가)"
+  },
+  {
+   "ticker": "247540",
+   "verdict": "주의",
+   "risk_score": 3.0,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "3분기 적자 전환 사실 미발견(양극재 2사 합산에서 역산, 직접 확인 아님). 2년 연속 적자 여부 확인 불가",
+     "url": "https://www.e-focus.co.kr/news/articleView.html?idxno=3003236"
+    },
+    {
+     "id": "S2",
+     "severity": "mid",
+     "note": "2026-07 결정 유상증자 확정 8861억(발행가 89,500원, 990만990주, 11-05 상장 예정). 당초 1.2조. 금액 기준 시총 10% 미만으로 추정(현 시총 약 12조 대비 약 7%, 추정치). 주식 수 기준은 기존의 약 10.1%. 상장 완료 공시는 확인 불가",
+     "url": "https://www.ddaily.co.kr/page/view/2026101314564767574"
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "횡령·배임·대량매도·분쟁·주요 소송: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "실적 쇼크·가이던스/컨센서스 하향: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S7",
+     "severity": "mid",
+     "note": "실제 5거래일 +19.21%(12-22 대비), 거래대금 1123억",
+     "url": ""
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "증자 + 단기 과열 mid 2개로 주의. 증자를 주식 수(10.1%) 기준으로 보면 high 해당 여지"
+  },
+  {
+   "ticker": "066970",
+   "verdict": "제외",
+   "risk_score": 2.0,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "high",
+     "note": "2년 연속 영업적자: 2024년 -5587억, 2025년 -1568억. 2026년 3분기도 -265억 적자 전환(1~3분기 누적은 흑자)",
+     "url": "https://www.etoday.co.kr/news/view/2552541"
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "기발행 CB·BW 존재(2025년 평가손실 2758억). 잔량·행사 일정과 최근 6개월 발행은 확인 불가",
+     "url": "https://www.etoday.co.kr/news/view/2552541"
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "횡령·배임·대량매도·분쟁·주요 소송: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "실적 쇼크·가이던스/컨센서스 하향: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "2024·2025년 연속 영업적자(high)로 제외"
+  },
+  {
+   "ticker": "207940",
+   "verdict": "통과",
+   "risk_score": 5.0,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "3분기 영업이익 6401억 확인. 재무상태 상세는 확인 불가",
+     "url": "https://news.bizwatch.co.kr/article/0113/2026/10/21/0039"
+    },
+    {
+     "id": "S2",
+     "severity": "mid",
+     "note": "2026-08 결정 유상증자 약 2.7조(발행가 117만4000원, 227만주, 11-30 상장 예정). 시총 10% 미만 소규모. 우리사주 보호예수·상장 완료는 확인 불가",
+     "url": "https://biz.sbs.co.kr/amp/article/20000345688"
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "횡령·배임·대량매도·분쟁·주요 소송: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "실적 쇼크·가이던스/컨센서스 하향: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "S2 mid 1개로 통과"
+  },
+  {
+   "ticker": "139130",
+   "verdict": "통과",
+   "risk_score": 6.5,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "3분기 누적 순이익 4163억(-3.6%) 흑자 확인. PF·자본 상세는 확인 불가",
+     "url": "https://byline.network/2026/10/1027-9/"
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "최근 6개월 증자·CB·BW·전환·보호예수 해제: 확인 불가 (검색 범위에서 해당 사실 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "횡령·배임·대량매도·분쟁·주요 소송: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "실적 쇼크·가이던스/컨센서스 하향: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "high·mid 없음. 거래대금 31.97억으로 S7 mid 기준(30억)에 근접"
+  },
+  {
+   "ticker": "047040",
+   "verdict": "통과",
+   "risk_score": 6.5,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "3분기 영업이익 1832억 흑자 확인. 2025년 연간 손익·자본 상태는 확인 불가",
+     "url": "https://economist.co.kr/article/view/ecn202610270020"
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "최근 6개월 증자·CB·BW·전환·보호예수 해제: 확인 불가 (검색 범위에서 해당 사실 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "횡령·배임·대량매도·분쟁·주요 소송: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "실적 쇼크·가이던스/컨센서스 하향: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "high·mid 없음. 소송·증자는 확인 불가"
+  },
+  {
+   "ticker": "267260",
+   "verdict": "통과",
+   "risk_score": 5.0,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "3분기 영업이익 2845억(+15.1%) 확인. 재무상태 상세는 확인 불가",
+     "url": "https://zdnet.co.kr/view?no=20261027135017"
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "최근 6개월 증자·CB·BW·전환·보호예수 해제: 확인 불가 (검색 범위에서 해당 사실 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "mid",
+     "note": "한전 입찰담합 관련 형사재판(법 위반 혐의 기소)·한전 손해배상 소송·입찰제한 처분 불복 보도. 2026년 말 진행 상황은 확인 불가",
+     "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=216810"
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "실적 쇼크·가이던스/컨센서스 하향: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "영덕풍력 건은 텀시트 기준(본계약 전)이며 데이터센터 테마와의 직접성은 확인 불가. 회사의 무관 해명은 미발견",
+     "url": ""
+    }
+   ],
+   "comment": "S5 mid 1개로 통과"
+  },
+  {
+   "ticker": "079550",
+   "verdict": "주의",
+   "risk_score": 3.5,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "3분기 영업이익 676억(-24.6%) 흑자, 당기순손실 82억(잠정). 영업 기준이라 S1 mid 미적용",
+     "url": "https://news.mtn.co.kr/article/2026110616364611170"
+    },
+    {
+     "id": "S2",
+     "severity": "mid",
+     "note": "제3자배정 증자 약 5320억(시총 10% 미만) 납입이 2027-06 말로 연기. 12-28 영구채 5000억 발행",
+     "url": "https://news.bizwatch.co.kr/article/industry/2026/12/28/0029"
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "mid",
+     "note": "방사청 입찰참가제한 처분 관련 취소소송·임원 형사재판(12-28 확인분), 처분이 증자 지연 원인 중 하나로 보도",
+     "url": "https://www.etoday.co.kr/news/view/2649372"
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "실적 쇼크·가이던스/컨센서스 하향: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "증자 + 소송 mid 2개로 주의"
+  },
+  {
+   "ticker": "272210",
+   "verdict": "통과",
+   "risk_score": 6.5,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "3분기 영업이익 991억(+60.5%) 확인, 필리조선소 손실 반영으로 순이익 38억(-97.5%)",
+     "url": "https://zdnet.co.kr/view?no=20261027150719"
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "최근 6개월 증자·CB·BW·전환·보호예수 해제: 확인 불가 (검색 범위에서 해당 사실 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "횡령·배임·대량매도·분쟁·주요 소송: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S6",
+     "severity": "low",
+     "note": "실적 쇼크·가이던스/컨센서스 하향: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "high·mid 없음. 실제 5거래일 +13.55%로 과열 기준 근접"
+  },
+  {
+   "ticker": "064350",
+   "verdict": "통과",
+   "risk_score": 5.0,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "3분기 영업이익 2471억 흑자 확인",
+     "url": "https://news2day.co.kr/article/20261019500206"
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "최근 6개월 증자·CB·BW·전환·보호예수 해제: 확인 불가 (검색 범위에서 해당 사실 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "횡령·배임·대량매도·분쟁·주요 소송: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S6",
+     "severity": "mid",
+     "note": "3분기 영업이익이 컨센서스를 약 10.5% 하회, 목표주가 하향 보도(12-28 확인분)",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=449783"
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "S6 mid 1개로 통과"
+  },
+  {
+   "ticker": "012450",
+   "verdict": "통과",
+   "risk_score": 5.0,
+   "flags": [
+    {
+     "id": "S1",
+     "severity": "low",
+     "note": "3분기 영업이익 4520억(-46%) 흑자, 당기순손익 -367억(요약 자료). 영업 기준이라 S1 mid 미적용",
+     "url": "https://biz.sbs.co.kr/amp/article/20000343061"
+    },
+    {
+     "id": "S2",
+     "severity": "low",
+     "note": "최근 6개월 증자·CB·BW·전환·보호예수 해제: 확인 불가 (검색 범위에서 해당 사실 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S3",
+     "severity": "low",
+     "note": "관리·투자경고·거래정지·불성실공시·투자주의: 확인 불가 (KIND 직접 조회 못 함, 검색에서 미발견)",
+     "url": ""
+    },
+    {
+     "id": "S4",
+     "severity": "low",
+     "note": "감사의견·회계 위반·정정 반복: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S5",
+     "severity": "low",
+     "note": "횡령·배임·대량매도·분쟁·주요 소송: 확인 불가",
+     "url": ""
+    },
+    {
+     "id": "S6",
+     "severity": "mid",
+     "note": "3분기 실적 부진(10-29 '어닝쇼크' 보도, 영업이익 -46%)",
+     "url": "https://zdnet.co.kr/view?no=20261029153450"
+    },
+    {
+     "id": "S8",
+     "severity": "low",
+     "note": "테마 무관 해명·관련 매출 미미 보도: 확인 불가 (검색 범위에서 미발견)",
+     "url": ""
+    }
+   ],
+   "comment": "S6 mid 1개로 통과. 순손실을 S1 mid로 보면 주의 해당"
+  }
+ ]
+}

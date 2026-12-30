@@ -1,0 +1,17 @@
+{
+  "id": "TKT-004",
+  "from_team": "VER",
+  "to_team": "COL-3",
+  "type": "보완_질",
+  "item_ids": [
+    "COL-3-09"
+  ],
+  "reason": "VER-2: 유출 규모가 약 1.2만이 아닌 약 39.8만건으로 확인(outdated)",
+  "request": "COL-3-09 의 유출 규모를 최신 확인 수치로 정정하고 근거 URL 갱신, round 2 로 올림",
+  "round": 1,
+  "priority": "보통",
+  "status": "done",
+  "created_at": "2026-12-30T20:08:49+09:00",
+  "closed_at": "2026-12-30T20:10:28+09:00",
+  "note": "COL-3-09 유출 약 39만8천건으로 정정, 근거 URL(연합뉴스 재게재·jkn) 기재, round 2. 12/29 법무부 원문은 미확인"
+}

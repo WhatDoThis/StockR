@@ -1,0 +1,2 @@
+{"ts": "2026-12-30T20:19:39+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "LNK-6", "agent": "lnk-crossreview", "event": "start", "msg": "교차검토 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-30T20:21:49+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "LNK-6", "agent": "lnk-crossreview", "event": "done", "msg": "교차검토 19종목: 수정 12, 기각 7", "metrics": {"reviewed": 19, "kept": 0, "adjusted": 12, "rejected": 7}, "refs": []}

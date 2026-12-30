@@ -1,0 +1,4 @@
+{"ts": "2026-12-30T20:23:04+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "start", "msg": "보고서 작성 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-30T20:24:40+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "done", "msg": "추천 0, 관심 2 보고서 작성 완료 (지연 발행)", "metrics": {"top": 0, "watch": 2, "links": 13}, "refs": []}
+{"ts": "2026-12-30T20:26:35+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "start", "msg": "보고서 부분 수정 시작 round 2", "metrics": {}, "refs": []}
+{"ts": "2026-12-30T20:26:51+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "ED-1", "agent": "ed-report", "event": "done", "msg": "보고서 부분 수정 round 2, TKT-006 처리", "metrics": {"top": 0, "watch": 2, "links": 13}, "refs": []}

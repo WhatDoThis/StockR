@@ -1,0 +1,2 @@
+{"ts": "2026-12-30T20:24:54+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "GA-1", "agent": "ga-checklist", "event": "start", "msg": "report 단계 점검 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-30T20:26:20+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "GA-1", "agent": "ga-checklist", "event": "done", "msg": "report 단계 점검 완료 score 95 fail 1 (R-8)", "metrics": {"score": 95, "fails": 1}, "refs": []}

@@ -1,0 +1,341 @@
+{
+  "meta": {
+    "agent": "col-breaking",
+    "team": "COL-3",
+    "date": "2026-12-30",
+    "round": 2
+  },
+  "items": [
+    {
+      "id": "COL-3-01",
+      "title": "호르무즈 인근 유조선 피격 지속, 국제유가는 하락 마감",
+      "summary": "12/29(현지) UKMTO가 이라크 알파우 남쪽 약 78km 유조선 인근 발사체 폭발을 발표(전날 오만 카사브 앞바다도 피격). 브렌트 89.37달러(-0.87%), WTI 78.93달러(-1.20%) 마감.",
+      "url": "https://m.news.nate.com/view/20261230n01905",
+      "source": {
+        "name": "뉴스1",
+        "type": "언론"
+      },
+      "published_at": "2026-12-30T05:29:00+09:00",
+      "category": "속보",
+      "keywords": [
+        "호르무즈",
+        "유조선",
+        "유가",
+        "UKMTO",
+        "이란"
+      ],
+      "collector_opinion": "선박 공격은 실제 사건(UKMTO 인용, Baird Maritime 교차 확인)이나 원유 공급 차질 규모는 미확인이고 유가는 하락. (+) 정유·해운 변동성 요인. IRGC의 '유조선 3척 기뢰 충돌' 주장은 독립 확인 없음.",
+      "self_confidence": 8,
+      "round": 1
+    },
+    {
+      "id": "COL-3-02",
+      "title": "후티, 사우디 에너지시설·아브하 공항 공격 주장",
+      "summary": "후티가 12/29(현지) 나지란·지잔 에너지 저장시설, 얀부 동쪽 아람코 펌프장, 아브하 공항 타격을 주장하고 홍해 사우디 항구 대피를 요구. 사우디는 즉시 확인하지 않음.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+      "source": {
+        "name": "Al Jazeera",
+        "type": "해외언론"
+      },
+      "published_at": "2026-12-30T12:00:00+09:00",
+      "category": "속보",
+      "keywords": [
+        "후티",
+        "사우디",
+        "아람코",
+        "홍해",
+        "원유"
+      ],
+      "collector_opinion": "(+) 유가 상방 위험·방공 방산, (-) 홍해 해운·항공유 비용. 피해는 후티 주장 단계라 확인 필요. 발행 시각은 페이지에 없어 정오로 표기.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-3-03",
+      "title": "트럼프, 대이란 대규모 군사작전 재개 여전히 검토",
+      "summary": "액시오스 익명 소식통: 트럼프는 수주 내 대이란 대규모 작전 재개를 계속 검토, 밴스는 12/29(현지) 이스라엘 안보보좌관과 협의 예정. 트럼프는 12/29 '합의 근접' 게시, 12/22~23 '즉각 계획 없다·급하지 않다' 발언.",
+      "url": "https://www.iranintl.com/en/202612290787",
+      "source": {
+        "name": "Iran International",
+        "type": "해외언론"
+      },
+      "published_at": "2026-12-30T00:59:00+09:00",
+      "category": "속보",
+      "keywords": [
+        "이란",
+        "미국",
+        "군사작전",
+        "밴스",
+        "유가"
+      ],
+      "collector_opinion": "(+) 유가·방산, (-) 항공·위험자산. '작전 재개 검토'는 액시오스 단일 원천(https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel, 403으로 본문 미열람), Reuters·AP 독립 취재·백악관 확인은 검색에서 못 찾음. 트럼프 발언 근거: https://www.businesstoday.in/world/story/iran-is-desperate-to-make-a-deal-trump-blames-democrats-for-delay-in-ending-war-576280-2026-12-29 , https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+      "self_confidence": 6,
+      "round": 2
+    },
+    {
+      "id": "COL-3-04",
+      "title": "정부 \"15차 석유 최고가격 결정된 바 없다\", 휘발유 해제 보도 부인",
+      "summary": "산업부·재경부가 12/30 설명자료로 휘발유 최고가격 해제·경유 상한 인상 추진 보도를 부인. 15차 가격(1/8 적용 예정)은 국제유가와 민생부담을 고려해 결정.",
+      "url": "https://www.motir.go.kr/kor/article/ATCLe0854704d/172600/view",
+      "source": {
+        "name": "산업통상부",
+        "type": "공공"
+      },
+      "published_at": "2026-12-30T14:00:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "석유최고가격",
+        "정유",
+        "휘발유",
+        "경유",
+        "산업부"
+      ],
+      "collector_opinion": "(중립) 정유주는 가격 규제 해제 기대가 당일 부인됨. 1월 초 15차 결정이 후속 분기점.",
+      "self_confidence": 9,
+      "round": 1
+    },
+    {
+      "id": "COL-3-05",
+      "title": "자원안보 핵심기관 38곳에서 78곳으로 확대",
+      "summary": "산업부가 12/29 제7차 자원안보협의회에서 석유·가스·광물 핵심공급·수요기관을 38개에서 78개로 확대 의결. 지정 기관은 수급 차질 징후를 즉시 보고해야 함.",
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172596/view",
+      "source": {
+        "name": "산업통상부",
+        "type": "공공"
+      },
+      "published_at": "2026-12-29T14:00:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "자원안보",
+        "공급망",
+        "석유",
+        "가스",
+        "핵심광물"
+      ],
+      "collector_opinion": "(중립~+) 중동 공급 위험에 대한 관리 강화. 대상: 정유·가스·비철·재자원화. 단기 실적 영향은 작음.",
+      "self_confidence": 8,
+      "round": 1
+    },
+    {
+      "id": "COL-3-06",
+      "title": "김정은 \"美 적대정책 철회하면 잘 지낼 수도, 韓은 배척 대상\"",
+      "summary": "김정은이 12/29 최고인민회의 시정연설(조선중앙통신 12/30 보도)에서 미국에 조건부 대화 여지를 남기고 한국은 '무조건 배척' 대상으로 규정. 미국의 무력사용도 비난.",
+      "url": "https://www.mediapen.com/news/view/1147912",
+      "source": {
+        "name": "미디어펜",
+        "type": "언론"
+      },
+      "published_at": "2026-12-30T09:29:50+09:00",
+      "category": "속보",
+      "keywords": [
+        "북한",
+        "김정은",
+        "미국",
+        "남북관계",
+        "방산"
+      ],
+      "collector_opinion": "(+) 방산 투심 소폭, (-) 남북경협 기대. 회의·연설일은 매체별 표기가 엇갈려(전원회의 12/22 보도설 검색 결과 있음) 교차 확인 필요.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-3-07",
+      "title": "美 국방부 중국 군사력 보고서 \"대만 침공용 합동작전 능력 강화\"",
+      "summary": "미 국방부가 12/29(현지) 의회에 낸 2026년 연례 보고서에서 중국군이 지난해 대만 침공에 필요한 공중·해상·지상 합동작전 능력을 강화했다고 평가.",
+      "url": "https://www.yna.co.kr/view/AKR20261230167800009",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-30T18:29:00+09:00",
+      "category": "속보",
+      "keywords": [
+        "중국",
+        "대만",
+        "미국",
+        "국방부",
+        "방산",
+        "지정학"
+      ],
+      "collector_opinion": "(+) 방산·조선(MRO) 중장기, (-) 대만해협 위험의 반도체 공급망 부담. 원문 PDF(media.defense.gov 2026/Dec/29)는 403으로 미열람, 원자료 요약 기준.",
+      "self_confidence": 8,
+      "round": 1
+    },
+    {
+      "id": "COL-3-08",
+      "title": "SK오션플랜트, 3600t급 호위함 '전남함' 해군 인도",
+      "summary": "방위사업청이 12/30 울산급 Batch-III 3번함 전남함(3600t급) 해군 인도를 발표. 건조사는 SK오션플랜트, 4번함 제주함은 2027년 6월 인도 예정(이투데이 등 보도).",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796084",
+      "source": {
+        "name": "방위사업청",
+        "type": "공공"
+      },
+      "published_at": "2026-12-30T00:00:00+09:00",
+      "category": "산업",
+      "keywords": [
+        "방산",
+        "호위함",
+        "SK오션플랜트",
+        "해군",
+        "특수선"
+      ],
+      "collector_opinion": "(+) 특수선·함정 방산 납기 이행. 계약 신규 수주는 아니어서 주가 영향 제한적. 건조사·후속함 정보는 언론 보도(etoday.co.kr/news/view/2666858) 기준, 발행 시각 미표시.",
+      "self_confidence": 8,
+      "round": 1
+    },
+    {
+      "id": "COL-3-09",
+      "title": "법무부, 39만8천건 유출 추정 출입국 홈페이지 통합 재구축(3년 320억원)",
+      "summary": "법무부가 12/30 출입국·이민행정 홈페이지 통합 플랫폼 구축을 발표(2027~2029년 320억원, 2027년 144억원). 12/29 발표한 유출 추정은 약 39만8천건(K-ETA 1.2만, 비자포털 35.2만, 하이코리아 3.4만).",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796101",
+      "source": {
+        "name": "법무부",
+        "type": "공공"
+      },
+      "published_at": "2026-12-30T18:02:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "해킹",
+        "개인정보",
+        "법무부",
+        "정보보안",
+        "공공SI"
+      ],
+      "collector_opinion": "(+) 정보보안·공공 SI(발주 시점·방식은 미정). 예산·일정은 보도자료 첨부(PDF·HWPX, HWPX 본문 열람)로 확인. 유출 건수는 첨부에 없고 12/29 발표를 인용한 연합뉴스(https://m.news.nate.com/view/20261229n29977)·https://news.jkn.co.kr/post/1212587 기준 잠정치. 게시 시각 18:02는 VER-3 확인값.",
+      "self_confidence": 9,
+      "round": 2
+    },
+    {
+      "id": "COL-3-10",
+      "title": "하나은행 인니법인 14억원 비정상 이체, 해킹 가능성",
+      "summary": "하나은행이 12/30 인도네시아 현지법인 뱅킹시스템 관련 14억원의 비정상 자금이체 발생을 공시. 해킹 가능성 제기.",
+      "url": "https://www.yna.co.kr/view/AKR20261230166300002",
+      "source": {
+        "name": "연합뉴스",
+        "type": "언론"
+      },
+      "published_at": "2026-12-30T18:08:00+09:00",
+      "category": "속보",
+      "keywords": [
+        "하나은행",
+        "해킹",
+        "금융보안",
+        "인도네시아",
+        "정보보안"
+      ],
+      "collector_opinion": "(-) 하나금융 평판(금액은 작음), (+) 금융보안 업체 관심. 원인 조사 중이라 정정 가능. 공시 원문은 미확인(원자료 요약 기준).",
+      "self_confidence": 7,
+      "round": 1
+    },
+    {
+      "id": "COL-3-11",
+      "title": "충남 예산 화학물질 공장 폭발·화재, 1명 사망 2명 중상",
+      "summary": "12/29 10:46께 예산군 고덕면 화학물질 제조공장에서 폭발 후 화재, 1명 사망·2명 중상. 약 25분 만에 진화, 원인 조사 중.",
+      "url": "https://www.seoul.co.kr/news/society/2026/12/29/20261229500074",
+      "source": {
+        "name": "서울신문",
+        "type": "언론"
+      },
+      "published_at": "2026-12-29T11:41:00+09:00",
+      "category": "속보",
+      "keywords": [
+        "폭발",
+        "화재",
+        "예산",
+        "화학공장",
+        "산업재해"
+      ],
+      "collector_opinion": "(-) 해당 업체(타 매체는 씨에스아이엠으로 보도, 전자재료·이차전지 소재) 가동 차질 가능. 상장 여부·고객사 영향 확인 불가.",
+      "self_confidence": 7,
+      "round": 1
+    },
+    {
+      "id": "COL-3-12",
+      "title": "트럼프 \"보복 없으면 추가 타격 안 해\", 쿠바는 단교·안보리 소집 요청",
+      "summary": "12/28(현지) 미국의 아바나 공습 후 쿠바가 단교를 선언하고 유엔 안보리 긴급회의를 요청. 트럼프는 보복 시 압도적 대응을 경고하되 즉각 추가 공격은 원치 않는다고 발언.",
+      "url": "https://www.dawn.com/news/2054345/trump-warns-cuba-of-crippling-attack-if-it-responds-to-us-strikes-on-havana",
+      "source": {
+        "name": "Dawn",
+        "type": "해외언론"
+      },
+      "published_at": "2026-12-29T03:37:00+09:00",
+      "category": "해외시장",
+      "keywords": [
+        "쿠바",
+        "미국",
+        "공습",
+        "안보리",
+        "방산"
+      ],
+      "collector_opinion": "이전 회차(12/28) 공습의 후속. 확전 신호가 약해 방산 테마 지속성은 제한적. 발행 시각은 페이지 갱신 시각(시간대 미표시)을 환산한 추정.",
+      "self_confidence": 6,
+      "round": 1
+    },
+    {
+      "id": "COL-3-13",
+      "title": "[정책] 산업부·노동부, 휴머노이드 로봇 안전가이드 마련",
+      "summary": "산업부·노동부가 12/29 국제표준에 앞서 휴머노이드 안전가이드를 발표. 위험성평가·안전조치를 이행하면 안전펜스 없이 협업 가능, 2027년 1월 기업 설명회.",
+      "url": "https://www.motir.go.kr/attach/down/e258a4a9a6760923ac9cd310f7a71e4c/26a7c941c4cdadda36b92b2317e3e63e",
+      "source": {
+        "name": "산업통상부",
+        "type": "공공"
+      },
+      "published_at": "2026-12-29T06:00:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "휴머노이드",
+        "로봇",
+        "안전가이드",
+        "산업부",
+        "상용화"
+      ],
+      "collector_opinion": "[부담당] (+) 로봇 상용화 불확실성 완화. 대상: 휴머노이드·로봇부품·제조 자동화. 자율 지침이라 직접 매출 효과는 없음.",
+      "self_confidence": 9,
+      "round": 1
+    },
+    {
+      "id": "COL-3-14",
+      "title": "[정책] 석유화학 사업재편 점검, 종합지원대책 2027년 1분기 발표",
+      "summary": "산업부가 12/30 화학산업 간담회에서 3개 산단 잔여 기업의 사업재편 계획안 제출을 확인. 여수·대산 2호는 협의 중, 종합지원대책은 2027년 1분기 발표 예정.",
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172602/view",
+      "source": {
+        "name": "산업통상부",
+        "type": "공공"
+      },
+      "published_at": "2026-12-30T13:30:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "석유화학",
+        "사업재편",
+        "여수",
+        "대산",
+        "에틸렌"
+      ],
+      "collector_opinion": "[부담당] (+) 석화 공급과잉 해소 기대. 대상: NCC 보유 화학사. 세부 안 확정 전.",
+      "self_confidence": 8,
+      "round": 1
+    },
+    {
+      "id": "COL-3-15",
+      "title": "[정책] 로봇·반도체·방산 등 28개 기업 사업재편 승인",
+      "summary": "산업부가 12/30 제55차 사업재편계획심의위에서 로봇·반도체·ESS·우주방산 등 28개 기업의 사업재편을 승인. 5년간 약 1,693억원 투자, 약 463명 신규 고용.",
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172598/view",
+      "source": {
+        "name": "산업통상부",
+        "type": "공공"
+      },
+      "published_at": "2026-12-30T00:00:00+09:00",
+      "category": "정책",
+      "keywords": [
+        "사업재편",
+        "로봇",
+        "반도체",
+        "우주방산",
+        "중소기업"
+      ],
+      "collector_opinion": "[부담당] (+) 해당 중소기업의 신사업 지원. 투자 규모가 작고 상장사 여부 확인이 필요해 테마 영향은 제한적. 발행 시각 미표시.",
+      "self_confidence": 8,
+      "round": 1
+    }
+  ]
+}

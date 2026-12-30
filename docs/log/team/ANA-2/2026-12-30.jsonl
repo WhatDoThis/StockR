@@ -1,0 +1,4 @@
+{"ts": "2026-12-30T20:14:59+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "ANA-2", "agent": "ana-keyword", "event": "start", "msg": "키워드 분류 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-30T20:15:43+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "ANA-2", "agent": "ana-keyword", "event": "done", "msg": "ANA-2 키워드 분류 저장: 테마 12, 근거 81/98", "metrics": {"themes": 12, "covered_items": 81}, "refs": []}
+{"ts": "2026-12-30T20:16:00+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "ANA-2", "agent": "ana-impact", "event": "start", "msg": "통합 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-30T20:17:18+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "ANA-2", "agent": "ana-impact", "event": "done", "msg": "ANA-3 확정 테마 12건(연상 1), 커버 93/98", "metrics": {"themes": 12, "inferred": 1, "covered_items": 93, "conflicts": 6}, "refs": []}

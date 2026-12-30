@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-30",
+  "history_days": 2,
+  "rule": "오늘 ≥ 3건, 직전 평균 대비 ≥ 2.0배",
+  "entries": {
+    "PB-SEC": {
+      "issue": "AI 확산·대형 해킹 → 정보보안",
+      "today": 25,
+      "prior_avg": 13.0,
+      "rising": false,
+      "samples": [
+        "COL-1-R104",
+        "COL-2-R019",
+        "COL-2-R115",
+        "COL-3-R117",
+        "COL-3-R124"
+      ]
+    },
+    "PB-PANDEMIC": {
+      "issue": "감염병 확산 → 진단·백신·치료제",
+      "today": 0,
+      "prior_avg": 1.0,
+      "rising": false,
+      "samples": []
+    },
+    "PB-DEFENSE": {
+      "issue": "전쟁·지정학 긴장·자주국방 → 방산",
+      "today": 35,
+      "prior_avg": 25.5,
+      "rising": false,
+      "samples": [
+        "COL-1-R088",
+        "COL-1-R101",
+        "COL-1-R194",
+        "COL-1-R214",
+        "COL-3-R002"
+      ]
+    },
+    "PB-NK-PEACE": {
+      "issue": "남북 화해·경협 기대",
+      "today": 0,
+      "prior_avg": 0.0,
+      "rising": false,
+      "samples": []
+    },
+    "PB-NUKE": {
+      "issue": "원전 정책·수출 → 원전",
+      "today": 0,
+      "prior_avg": 1.5,
+      "rising": false,
+      "samples": []
+    },
+    "PB-POWER": {
+      "issue": "AI 데이터센터·전력 수요 → 전력설비",
+      "today": 9,
+      "prior_avg": 2.0,
+      "rising": true,
+      "samples": [
+        "COL-1-R156",
+        "COL-3-R029",
+        "COL-4-R010",
+        "COL-5-R081",
+        "COL-6-R037"
+      ]
+    },
+    "PB-OIL": {
+      "issue": "유가 급등·중동 공급 차질 → 정유·석유",
+      "today": 3,
+      "prior_avg": 0.0,
+      "rising": true,
+      "samples": [
+        "COL-1-R049",
+        "COL-3-R015",
+        "COL-3-R018"
+      ]
+    },
+    "PB-RATE-CUT": {
+      "issue": "금리 인하 → 증권",
+      "today": 0,
+      "prior_avg": 0.0,
+      "rising": false,
+      "samples": []
+    },
+    "PB-SUPPLY": {
+      "issue": "수출 규제·공급망 차단 → 소부장 국산화",
+      "today": 0,
+      "prior_avg": 2.0,
+      "rising": false,
+      "samples": []
+    },
+    "PB-SPACE": {
+      "issue": "우주 발사·우주항공 정책 → 우주항공",
+      "today": 1,
+      "prior_avg": 0.5,
+      "rising": false,
+      "samples": [
+        "COL-4-R052"
+      ]
+    },
+    "PB-ROBOT": {
+      "issue": "휴머노이드·로봇 → 로봇",
+      "today": 14,
+      "prior_avg": 6.5,
+      "rising": true,
+      "samples": [
+        "COL-1-R021",
+        "COL-4-R017",
+        "COL-4-R034",
+        "COL-4-R045",
+        "COL-4-R054"
+      ]
+    },
+    "PB-OBESITY": {
+      "issue": "비만치료제 흥행 → 비만치료제 개발사",
+      "today": 0,
+      "prior_avg": 0.0,
+      "rising": false,
+      "samples": []
+    },
+    "PB-LIVESTOCK": {
+      "issue": "가축 전염병 → 동물백신·방역",
+      "today": 0,
+      "prior_avg": 0.0,
+      "rising": false,
+      "samples": []
+    },
+    "PB-SHIP": {
+      "issue": "미국 조선 협력·발주 확대 → 조선",
+      "today": 1,
+      "prior_avg": 1.0,
+      "rising": false,
+      "samples": [
+        "COL-1-R023"
+      ]
+    },
+    "PB-CHINA-TOUR": {
+      "issue": "한한령 해제·중국 관광 → 면세·카지노·화장품",
+      "today": 0,
+      "prior_avg": 0.0,
+      "rising": false,
+      "samples": []
+    },
+    "PB-VALUEUP": {
+      "issue": "밸류업·주주환원 정책 → 저PBR 금융지주",
+      "today": 1,
+      "prior_avg": 1.0,
+      "rising": false,
+      "samples": [
+        "COL-4-R131"
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+{"ts": "2026-12-30T20:02:16+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "VER-1", "agent": "ver-source", "event": "start", "msg": "검증 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-30T20:08:32+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "VER-1", "agent": "ver-source", "event": "done", "msg": "round 1 검증 99건 완료(DART 원문 접속 실패)", "metrics": {"verdicts": 99, "avg_score": 81.0, "flags": 3, "requests": 20}, "refs": []}
+{"ts": "2026-12-30T20:12:36+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "VER-1", "agent": "ver-source", "event": "start", "msg": "검증 시작 round 2", "metrics": {}, "refs": []}
+{"ts": "2026-12-30T20:14:40+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "VER-1", "agent": "ver-source", "event": "done", "msg": "round 2 검증 9건 완료", "metrics": {"verdicts": 9, "avg_score": 82.7, "flags": 4, "requests": 2}, "refs": []}

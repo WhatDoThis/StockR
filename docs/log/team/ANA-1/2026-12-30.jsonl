@@ -1,0 +1,2 @@
+{"ts": "2026-12-30T20:15:00+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "ANA-1", "agent": "ana-industry", "event": "start", "msg": "산업 분류 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-30T20:15:49+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "ANA-1", "agent": "ana-industry", "event": "done", "msg": "산업 분류 완료: 12개 테마, 85/98건 연결", "metrics": {"themes": 12, "covered_items": 85}, "refs": []}

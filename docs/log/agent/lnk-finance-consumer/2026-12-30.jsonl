@@ -1,0 +1,2 @@
+{"ts": "2026-12-30T20:17:46+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "LNK-4", "agent": "lnk-finance-consumer", "event": "start", "msg": "연결 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-30T20:18:39+09:00", "date": "2026-12-30", "run_id": "2026-12-30", "level": "info", "team": "LNK-4", "agent": "lnk-finance-consumer", "event": "done", "msg": "후보 1종목(iM금융지주), 강원랜드는 근거 1건으로 제외", "metrics": {"candidates": 1, "themes_used": 1}, "refs": []}
