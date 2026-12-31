@@ -1,0 +1,2 @@
+{"ts": "2026-12-31T09:55:30+09:00", "date": "2026-12-31", "run_id": "2026-12-31", "level": "info", "team": "COL-5", "agent": "col-global", "event": "start", "msg": "수집 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-31T10:00:11+09:00", "date": "2026-12-31", "run_id": "2026-12-31", "level": "info", "team": "COL-5", "agent": "col-global", "event": "done", "msg": "수집 완료 16건 (휴장일 G1)", "metrics": {"items": 16, "sources": 15, "primary_ratio": 0.31, "secondary_items": 3}, "refs": []}

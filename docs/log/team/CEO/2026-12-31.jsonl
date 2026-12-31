@@ -1,0 +1,5 @@
+{"ts": "2026-12-31T09:54:37+09:00", "date": "2026-12-31", "run_id": "2026-12-31", "level": "info", "team": "CEO", "agent": "main", "event": "start", "msg": "일일 실행 시작", "metrics": {}, "refs": []}
+{"ts": "2026-12-31T09:55:22+09:00", "date": "2026-12-31", "run_id": "2026-12-31", "level": "info", "team": "CEO", "agent": "main", "event": "gate", "msg": "G0 → 통과 80점", "metrics": {"selected": "pass", "total": 80.5}, "refs": []}
+{"ts": "2026-12-31T10:00:37+09:00", "date": "2026-12-31", "run_id": "2026-12-31", "level": "info", "team": "CEO", "agent": "main", "event": "gate", "msg": "G1 → 통과 80점", "metrics": {"selected": "pass", "total": 80.5}, "refs": []}
+{"ts": "2026-12-31T10:03:52+09:00", "date": "2026-12-31", "run_id": "2026-12-31", "level": "info", "team": "CEO", "agent": "main", "event": "gate", "msg": "G5 → 통과 82점", "metrics": {"selected": "pass", "total": 82.0}, "refs": []}
+{"ts": "2026-12-31T10:03:53+09:00", "date": "2026-12-31", "run_id": "2026-12-31", "level": "info", "team": "CEO", "agent": "main", "event": "done", "msg": "일일 실행 완료", "metrics": {"top": 0, "watch": 0}, "refs": []}

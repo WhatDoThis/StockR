@@ -1,0 +1,2 @@
+{"ts": "2026-12-31T09:55:30+09:00", "date": "2026-12-31", "run_id": "2026-12-31", "level": "info", "team": "COL-4", "agent": "col-industry", "event": "start", "msg": "수집 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-31T09:59:48+09:00", "date": "2026-12-31", "run_id": "2026-12-31", "level": "info", "team": "COL-4", "agent": "col-industry", "event": "done", "msg": "COL-4 round 1 저장 17건, validate 오류 0", "metrics": {"items": 17, "sources": 10, "primary_ratio": 0.41, "secondary_items": 3}, "refs": []}

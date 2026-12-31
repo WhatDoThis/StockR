@@ -1,0 +1,2 @@
+{"ts": "2026-12-31T09:55:31+09:00", "date": "2026-12-31", "run_id": "2026-12-31", "level": "info", "team": "COL-1", "agent": "col-politics", "event": "start", "msg": "수집 시작 round 1", "metrics": {}, "refs": []}
+{"ts": "2026-12-31T09:58:57+09:00", "date": "2026-12-31", "run_id": "2026-12-31", "level": "info", "team": "COL-1", "agent": "col-politics", "event": "done", "msg": "수집 13건 저장 (휴장일 G1)", "metrics": {"items": 13, "sources": 10, "primary_ratio": 0.31, "secondary_items": 3}, "refs": []}

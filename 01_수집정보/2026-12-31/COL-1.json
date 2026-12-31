@@ -1,0 +1,296 @@
+{
+ "meta": {
+  "agent": "col-politics",
+  "team": "COL-1",
+  "date": "2026-12-31",
+  "round": 1,
+  "note": "휴장일(12-31) G1 한정. 확인 필요 사항: 美 법은 수집 시점 미서명·미공포(001). 제외: 3개월 기상전망·공적주택 등 과거 발표 재게시, 국유재산 임대료 연장(12-29 발표, 기간 밖), GPU 배분(직전 회차 반영), 리얼미터 28.9%(원문 미확인)."
+ },
+ "items": [
+  {
+   "id": "COL-1-001",
+   "title": "美 대중 반도체 수출통제법(S.6088), 서명 없이 1/1 시한 뒤 발효 수순…12-31 현재 미공포",
+   "summary": "美 govinfo(12-31 01:33 KST 갱신): 12-21 대통령 송부 후 서명·거부·공법번호 기록 없음. 트럼프는 12-27(현지) 서명 거부, 거부권 없이 법률화하겠다고 발표(CNBC). 30일 뉴욕 반도체주 동반 하락 보도.",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+   "source": {
+    "name": "美 govinfo(GPO 의회 법안 기록)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-31T01:33:21+09:00",
+   "category": "정책",
+   "keywords": [
+    "반도체",
+    "수출통제",
+    "S.6088",
+    "MATCH Act",
+    "삼성전자",
+    "SK하이닉스"
+   ],
+   "collector_opinion": "(-) 반도체·장비: 1-4 개장 전 발효 예상. 서명 거부 발표 근거 https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html , 증시 반응 https://www.yna.co.kr/view/AKR20261231012500009 (본문 미열람). 발효일 1/1·1/2 해석 차.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-1-002",
+   "title": "블룸버그: 中, 美 반도체통제법에 단계적 보복 전망…장비 규정은 시차",
+   "summary": "중국 자문가·연구자들은 집행 강도를 보며 단계 대응할 것으로 예상(12-30 블룸버그, 헤럴드 인용). MATCH Act 동맹 협의 150일(+90일), 칩 보안 조항 최대 1년. 무역휴전은 1-10에서 7-10으로 연장 합의.",
+   "url": "https://biz.heraldcorp.com/article/10984901",
+   "source": {
+    "name": "헤럴드경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-31T09:21:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "중국",
+    "희토류",
+    "반도체",
+    "MATCH Act",
+    "무역휴전"
+   ],
+   "collector_opinion": "(중립~-) 희토류·이트륨 제한은 검토 관측일 뿐 시행 발표 없음. 반도체 장비 통제의 실제 영향은 2027 하반기 이후 가능성.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-003",
+   "title": "12월 물가 2.9%…재경차관 \"석유 최고가격 질서 있는 해제 필요\", 15차 가격 31일 18시 발표",
+   "summary": "31일 물가관계차관회의에서 권대영 1차관이 해제 추진 필요성 언급. 14차 가격은 1-7까지 적용. 2027년 물가 2.4% 전망 제시. 15차 가격은 수집 시점(09:54) 미발표.",
+   "url": "https://www.news1.kr/economy/trend/6403861",
+   "source": {
+    "name": "뉴스1",
+    "type": "언론"
+   },
+   "published_at": "2026-12-31T08:02:40+09:00",
+   "category": "정책",
+   "keywords": [
+    "석유 최고가격제",
+    "정유",
+    "물가",
+    "유가"
+   ],
+   "collector_opinion": "(+) 정유: 단계 해제 시 마진 규제 완화 기대. (-) 소비·운송: 물가 부담. 18시 발표 확인 필요.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-004",
+   "title": "일몰 법안 필리버스터 사흘째…지방세법 등 5건 연내 처리 불투명",
+   "summary": "대법원장 탄핵소추를 둘러싼 여야 대치로 지방세기본법·지방세법·기금관리기본법·세종시법·지방교육재정교부금법 개정안이 필리버스터 대상. 종결에는 재적 5분의 3 찬성 필요.",
+   "url": "https://view.asiae.co.kr/article/2026123108061672838",
+   "source": {
+    "name": "아시아경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-31T08:06:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "국회",
+    "일몰법안",
+    "필리버스터",
+    "지방세",
+    "탄핵 정국"
+   ],
+   "collector_opinion": "(중립) 직접 업종 영향은 제한적, 정국 대치로 새해 입법 지연 위험. 의장실은 이미 의결된 일몰법도 산회해야 공포 가능하다는 입장(연합 31일 09:16 제목·요약 확인).",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-005",
+   "title": "국토부, 공공기관 174곳 중 140곳 이전지역 관보 고시…한은 등 34곳은 법 개정 후",
+   "summary": "31일 140개 기관 우선 고시. 한은·예보·농협 등 34곳은 법률·시행령 개정 뒤 고시. 2027년 하반기 이전 착수, 종사자 지원·정주여건 방안은 3월까지 마련.",
+   "url": "https://www.news1.kr/realestate/general/6403992",
+   "source": {
+    "name": "뉴스1",
+    "type": "언론"
+   },
+   "published_at": "2026-12-31T09:19:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "공공기관 이전",
+    "혁신도시",
+    "관보 고시",
+    "건설",
+    "부동산"
+   ],
+   "collector_opinion": "(중립) 혁신도시·세종 지역 건설·부동산에 중장기 요인. 174곳 계획은 12-23 발표분으로 신규성은 고시 확정에 한정.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-006",
+   "title": "모두의카드 1월 1일 혜택 확대…새벽 4시부터 추가 환급, 청소년 환급률 30%",
+   "summary": "대광위 31일 발표: 2027 예산 8,720억원(올해보다 1,000억원 이상 증가). 시차 시간대 04~07시로 확대, 청소년 기본 환급률 20→30%, 비수도권 시외·고속버스는 7월부터 적용.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzEtREM4ZDlZOHpWSFl4UUVsWVdYaDF4MFRCWFFGTloxREdkbnlDb25sRkQ5bFZ4eTU0akdneFdDVGZCaUtXZ0xubGhhRXpmU3lqRDhRWm5QVk8zbkFweTVnd3dKaE5ncl9ManVIZTYteTVWOVFtckp1M1plME9RYk9paVgwYUtLbXdJ?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-31T06:00:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "모두의카드",
+    "대중교통",
+    "환급",
+    "교통비"
+   ],
+   "collector_opinion": "(중립) 대중교통 이용·카드 결제에 소폭 긍정, 상장사 실적 영향은 작음. 수치는 http://www.hansbiz.co.kr/news/articleView.html?idxno=900117 로 교차 확인.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-007",
+   "title": "산업부·과기정통부, 외국인 투자자용 「한국 데이터센터 투자 가이드북」 발간",
+   "summary": "31일 KOTRA·데이터센터연합회와 공동 발간(국·영문). 인허가·주민수용성·환경규제, 전력계통영향평가, 2027년 3월 시행 예정 AI데이터센터특별법 안내.",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRlJJNGtNZmNXZE10QVBXazRSODlCVm42UV9GS19nTHFfc00tbm4xZFp6Qk1WNEE2QXFPaUstR3QtT1BjVEdVUTBLTlg3TklocnFJMlJPd095cHBLWFdUVktqdWJTUS15TDhXa1VER0plX3ptMGw0VmM3eU5jX1dfa0VQZ0pjWC1fT3JENW10cTVicFR0?oc=5",
+   "source": {
+    "name": "정책브리핑(korea.kr)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-31T06:00:00+09:00",
+   "category": "산업",
+   "keywords": [
+    "데이터센터",
+    "AI",
+    "외국인투자",
+    "전력",
+    "특별법"
+   ],
+   "collector_opinion": "(+) 데이터센터·전력기기·건설에 우호적이나 안내서 발간 수준. 상세 확인 https://www.dailian.co.kr/news/view/1734209/",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-008",
+   "title": "CDMO 규제지원 특별법 31일 시행…수출 전용 제조업 등록제 도입",
+   "summary": "식약처 31일 보도참고자료. 수출 목적 바이오의약품은 제조업 허가 대신 등록으로 생산 가능, CDMO GMP 적합인증·원료물질 인증 법제화, 원료 수입은 표준통관예정보고로 간소화.",
+   "url": "https://mfds.go.kr/brd/m_99/view.do?seq=50646",
+   "source": {
+    "name": "식품의약품안전처",
+    "type": "공공"
+   },
+   "published_at": "2026-12-31",
+   "category": "산업",
+   "keywords": [
+    "CDMO",
+    "바이오",
+    "특별법",
+    "식약처",
+    "삼성바이오로직스",
+    "셀트리온"
+   ],
+   "collector_opinion": "(+) 바이오 CDMO: 진입·통관 부담 완화. 기존 허가 보유 대형사의 추가 효과는 제한적일 수 있음. 내용은 https://news.jkn.co.kr/post/1213920 로 확인(식약처 첨부 본문 미열람).",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-009",
+   "title": "한화에어로 K9A2 자주포 전투용 적합 판정…2028년 본격 양산",
+   "summary": "31일 회사 발표. 최초 전력화 물량은 2027년 12월까지 납품, 2028년부터 양산. 운용 인원 5→3명, 2027년 관련 예산 약 103억원.",
+   "url": "https://www.ddaily.co.kr/page/view/2026123109380089326",
+   "source": {
+    "name": "디지털데일리",
+    "type": "언론"
+   },
+   "published_at": "2026-12-31T09:38:56+09:00",
+   "category": "산업",
+   "keywords": [
+    "K9A2",
+    "자주포",
+    "한화에어로스페이스",
+    "방산",
+    "수출"
+   ],
+   "collector_opinion": "(+) 방산(한화에어로): 개발 리스크 해소, 수출형 확장 기대. 매출 반영은 2027년 말 이후.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-010",
+   "title": "1월 1일 시행: 최저임금 1만700원·국민연금 10%·월세 세액공제 한도 1,400만원",
+   "summary": "최저임금 380원(3.7%) 인상(월 223만6,300원), 국민연금 보험료율 9.5→10%, 건보료율 7.19% 동결·장기요양 인상, 카드 대중교통 40% 공제 우대 종료, 아동수당 만 10세 미만.",
+   "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=813988",
+   "source": {
+    "name": "일간투데이",
+    "type": "언론"
+   },
+   "published_at": "2026-12-31T08:17:09+09:00",
+   "category": "정책",
+   "keywords": [
+    "최저임금",
+    "국민연금",
+    "세액공제",
+    "새해 제도",
+    "인건비"
+   ],
+   "collector_opinion": "(-) 편의점·외식 등 인건비 비중 높은 업종 부담, 예고된 변화라 주가 신규성은 낮음.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-1-011",
+   "title": "[부담당] 트럼프·푸틴 40분 통화, 1월 아부다비 우크라 평화협상 재개 합의",
+   "summary": "30일(현지) 통화 후 1월 UAE 아부다비 협상 재개, 포로 교환 발표. 러·우는 새해 48시간 휴전 돌입. 직전 양측 공습이 이어졌고 영토 이견은 남음.",
+   "url": "https://www.fnnews.com/news/202612310128415129",
+   "source": {
+    "name": "파이낸셜뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-31T01:31:24+09:00",
+   "category": "속보",
+   "keywords": [
+    "우크라이나",
+    "휴전",
+    "트럼프",
+    "푸틴",
+    "재건"
+   ],
+   "collector_opinion": "[부담당] (중립~+) 종전 기대 시 재건·건설기계 관심, 방산·에너지는 변동 요인. 합의까지 불확실.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-1-012",
+   "title": "[부담당] 트럼프, 플로리다에서 이란 각료회의 소집…군사행동 재개 여부 논의 보도",
+   "summary": "Axios 보도(30일 현지): 부통령·국무·국방장관 등과 이란 대응 논의. 대규모 작전 재개는 미결정. 회의 결과는 수집 시점 확인 불가.",
+   "url": "https://m.sedaily.com/article/20132923",
+   "source": {
+    "name": "서울경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-31T07:24:54+09:00",
+   "category": "속보",
+   "keywords": [
+    "이란",
+    "중동",
+    "유가",
+    "정유",
+    "항공"
+   ],
+   "collector_opinion": "[부담당] (-) 항공·화학, (+) 정유·해운 변동 요인. 휴장 기간 결과 확인 필요.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-1-013",
+   "title": "[부담당] 김정은, 푸틴에 축전 \"가능한 모든 지원\"",
+   "summary": "조선중앙통신 31일 보도: 북러 조약에 따른 정치적 지지와 가능한 모든 지원 결심은 확고부동하다고 표명. 푸틴의 29일 서한에 대한 화답.",
+   "url": "https://view.asiae.co.kr/article/2026123108415917977",
+   "source": {
+    "name": "아시아경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-31T08:42:00+09:00",
+   "category": "속보",
+   "keywords": [
+    "북러",
+    "김정은",
+    "지정학",
+    "안보"
+   ],
+   "collector_opinion": "[부담당] (중립) 시장 직접 영향 제한적, 지정학 위험 배경 요인.",
+   "self_confidence": 7,
+   "round": 1
+  }
+ ]
+}

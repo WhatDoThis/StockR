@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-31",
+  "run": {
+    "duration_min": 9.3,
+    "status": "success"
+  },
+  "teams": {
+    "COL-1": {
+      "collected": 13,
+      "source_diversity": 10,
+      "primary_source_ratio": 0.31,
+      "pass_rate": null,
+      "actions": {},
+      "calibration_error": null
+    },
+    "COL-2": {
+      "collected": 14,
+      "source_diversity": 12,
+      "primary_source_ratio": 0.36,
+      "pass_rate": null,
+      "actions": {},
+      "calibration_error": null
+    },
+    "COL-3": {
+      "collected": 18,
+      "source_diversity": 16,
+      "primary_source_ratio": 0.33,
+      "pass_rate": null,
+      "actions": {},
+      "calibration_error": null
+    },
+    "COL-4": {
+      "collected": 17,
+      "source_diversity": 12,
+      "primary_source_ratio": 0.41,
+      "pass_rate": null,
+      "actions": {},
+      "calibration_error": null
+    },
+    "COL-5": {
+      "collected": 16,
+      "source_diversity": 15,
+      "primary_source_ratio": 0.31,
+      "pass_rate": null,
+      "actions": {},
+      "calibration_error": null
+    },
+    "COL-6": {
+      "collected": 17,
+      "source_diversity": 13,
+      "primary_source_ratio": 0.35,
+      "pass_rate": null,
+      "actions": {},
+      "calibration_error": null
+    }
+  },
+  "agents": {
+    "main": {
+      "start": 1,
+      "gate": 3
+    },
+    "col-disclosure": {
+      "start": 1,
+      "done": 1
+    },
+    "col-industry": {
+      "start": 1,
+      "done": 1
+    },
+    "col-breaking": {
+      "start": 1,
+      "done": 1
+    },
+    "col-global": {
+      "start": 1,
+      "done": 1
+    },
+    "col-politics": {
+      "start": 1,
+      "done": 1
+    },
+    "col-macro": {
+      "start": 1,
+      "done": 1
+    },
+    "ed-report": {
+      "start": 1,
+      "done": 1
+    },
+    "ga-checklist": {
+      "start": 1,
+      "done": 1
+    }
+  },
+  "ga_checks": {
+    "GA-report": 100
+  },
+  "decisions": 3
+}

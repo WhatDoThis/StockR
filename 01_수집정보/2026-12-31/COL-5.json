@@ -1,0 +1,369 @@
+{
+ "meta": {
+  "agent": "col-global",
+  "team": "COL-5",
+  "date": "2026-12-31",
+  "round": 1,
+  "notes": [
+   "gn-us-market 피드 429 실패로 美 증시는 웹 검색으로 보완",
+   "기간 내 해외 주요 기업 실적·가이던스 발표는 검색에서 확인 못함",
+   "기간 내 섹터 ETF 자금흐름 자료 확인 불가",
+   "中·日 업종별 등락표 확인 불가",
+   "中 12월 PMI는 10:30 KST 발표 예정으로 수집 기간 이후"
+  ]
+ },
+ "items": [
+  {
+   "id": "COL-5-001",
+   "title": "美 12/30 마감: 3대 지수 3일 연속 하락, 다우 5만선 하회",
+   "summary": "12/30(수, 현지) 다우 49,962.51(-0.98%), S&P500 7,331.44(-0.84%), 나스닥 24,729.82(-0.83%). 러셀2000 -1.53%, VIX 16.82(+8.17%), 10년물 5.06%. 원인: 매파 FOMC 의사록, AI 투자 지속성 우려.",
+   "url": "https://ajunews.com/view/20261231072725726",
+   "source": {
+    "name": "아주경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-31T07:30:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "미국증시",
+    "다우",
+    "S&P500",
+    "나스닥",
+    "FOMC",
+    "12/30마감"
+   ],
+   "collector_opinion": "부정: 1/4 개장 시 성장주·AI 관련주 부담(그 전에 美 12/31·1/4 현지 거래 남음). market.json 기준일: 美 지수·VIX·10년물·원자재 = 12/30(美) 마감, 한·일·중 = 12/30 마감, 원/달러만 12/31 장중. 지수·VIX 교차확인 https://ceoeconomy.com/article/nyse-market-close-2026-12-30",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-5-002",
+   "title": "美 11개 업종 전부 하락: 소재 -1.70%, 유틸리티 -1.35%, 커뮤니케이션 -1.31%",
+   "summary": "12/30 S&P 11개 업종 모두 하락. 소재 -1.70%, 유틸리티 -1.35%, 커뮤니케이션 -1.31%, 기술 -0.63%, 경기소비재 -0.62%, 헬스케어 -0.56%. 사이버보안은 상대 강세(크라우드스트라이크 +3.41%, 팔로알토 +3.00%).",
+   "url": "https://swingfolio.com/daily/us/2026-12-30/afternoon",
+   "source": {
+    "name": "Swingfolio",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-31T06:00:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "업종등락",
+    "소재",
+    "유틸리티",
+    "사이버보안",
+    "섹터ETF"
+   ],
+   "collector_opinion": "광범위한 위험회피. 국내 사이버보안주 관심 요인(구글 12/29 공지 Gemini 코드 유출 여파, 공지는 기간 밖). 게시 시각 미표기(장 마감 후로 추정). 사이버 종목 수치는 아주경제. 섹터 ETF 일간 자금흐름은 기간 내 자료 확인 불가.",
+   "self_confidence": 6,
+   "round": 1
+  },
+  {
+   "id": "COL-5-003",
+   "title": "美 반도체주 약세: SOX -1.49%, 이틀 누적 -3.4%",
+   "summary": "12/30 필라델피아 반도체 9,491.35(-1.49%, market.json과 일치), 이틀 -3.4%. 엔비디아 -2.46%, 마이크론 -1.98%(이틀 -6.4%), 브로드컴 -1.08%, AMD -0.82%, SK하이닉스 ADR -1.06%(이틀 -4.4%).",
+   "url": "https://www.sidae.com/article/2026123108104427188",
+   "source": {
+    "name": "시대(sidae.com)",
+    "type": "언론"
+   },
+   "published_at": "2026-12-31T08:14:34+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "SOX",
+    "반도체",
+    "마이크론",
+    "엔비디아",
+    "SK하이닉스",
+    "금리"
+   ],
+   "collector_opinion": "부정: 국내 메모리·반도체 장비. 금리 인상 경계와 1/1 발효 대중 수출통제법이 겹침. 매체별 AMD 등락 상이 사례가 있어 개별 종목치는 재확인 권장.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-5-004",
+   "title": "12월 FOMC 의사록: 거의 전원 추가 인상 적절, 일부 50bp 거론",
+   "summary": "12/30 공개된 12/8~9 의사록: 25bp 인상(4.00~4.25%) 12-0. 거의 모든 참석자가 추가 인상 적절 판단, 2명은 물가 진전 부진 시 25bp 초과 인상 가능 언급. 10월 PCE 3.8%, 근원 3.3%.",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+   "source": {
+    "name": "미 연방준비제도",
+    "type": "공공"
+   },
+   "published_at": "2026-12-31T04:00:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "FOMC",
+    "의사록",
+    "금리인상",
+    "물가",
+    "AI투자"
+   ],
+   "collector_opinion": "[부담당] 부정: 고밸류 성장주·바이오·2차전지 할인율 부담, 은행·보험 상대 우위 가능. 의사록은 자금조달비용 상승으로 일부 AI 프로젝트 재검토도 언급.",
+   "self_confidence": 10,
+   "round": 1
+  },
+  {
+   "id": "COL-5-005",
+   "title": "EIA: 美 상업용 원유재고 +500만배럴, 유가 3% 안팎 급락",
+   "summary": "12/25 주간 상업용 원유재고 4억2,830만배럴(+500만), 중간유분 1억1,940만(+440만), SPR 2억5,570만(-370만). WTI 76.36달러(-3.3%), 브렌트 87.03달러(-2.6%) 마감 보도.",
+   "url": "https://ir.eia.gov/wpsr/overview.pdf",
+   "source": {
+    "name": "미 에너지정보청(EIA)",
+    "type": "공공"
+   },
+   "published_at": "2026-12-31T00:30:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "원유재고",
+    "WTI",
+    "브렌트",
+    "EIA",
+    "유가"
+   ],
+   "collector_opinion": "[부담당] 정유 재고평가 부담, 항공·해운·화학 원가 우호. market.json WTI 77.24(-2.14%)는 보도 정산가 76.36(-3.3%)과 불일치. 가격 출처 https://ajunews.com/view/20261231072725726",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-5-006",
+   "title": "블룸버그: 中, 美 반도체 수출통제법에 단계적 보복 전망",
+   "summary": "美 수출통제 현대화법이 1/1 발효 예정(트럼프 서명 거부, 자동 발효). 블룸버그 인용 보도: 中은 전면전보다 단계적 대응에 나설 전망. 12/30 뉴욕 반도체주 일제 약세.",
+   "url": "https://www.yna.co.kr/view/AKR20261231024900009",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-31T08:57:23+09:00",
+   "category": "속보",
+   "keywords": [
+    "수출통제",
+    "반도체",
+    "중국보복",
+    "희토류",
+    "블룸버그"
+   ],
+   "collector_opinion": "부정/혼재: 반도체 장비·소재, 희토류 의존 업종. 삼성·SK 中공장 장비 연간허가 12/31 만료, 2027년 갱신은 12/29까지 미공개(게재 시각 미확인) https://asiatoday.id/read/samsung-sk-hynix-china-fab-licences-expire-dec-31-renewal-unreported",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-5-007",
+   "title": "오라클, 157억달러 차입해 OpenAI 자체 AI칩 구매 추진",
+   "summary": "오라클이 OpenAI 설계 AI칩 구매용으로 최대 157억달러(약 21조원) 공급자 대출 확보 보도. 고정금리 5.5%. 대주는 브로드컴으로 보도(양사 공시는 상대방 미기재).",
+   "url": "https://www.yna.co.kr/view/AKR20261231003700091",
+   "source": {
+    "name": "연합뉴스",
+    "type": "언론"
+   },
+   "published_at": "2026-12-31T03:34:23+09:00",
+   "category": "산업",
+   "keywords": [
+    "오라클",
+    "OpenAI",
+    "브로드컴",
+    "맞춤형칩",
+    "벤더파이낸싱"
+   ],
+   "collector_opinion": "혼재: 맞춤형 칩 확대는 HBM·기판 수요 요인, 공급자 금융 의존은 AI 투자 지속성 우려. 금리·대주는 2차 보도 https://mlq.ai/news/oracle-arranges-157b-broadcom-supplier-loan-for-openai-jalapeno-ai-chips-filings-and-reports-show/",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-5-008",
+   "title": "美 12월 시카고 PMI 53.9, 예상 크게 하회",
+   "summary": "MNI·ISM-시카고 12/30 발표 12월 PMI 53.9(11월 57.4, 예상 56.0). 8월 이후 최저이나 기준선 50 상회.",
+   "url": "https://seekingalpha.com/news/4687573-chicago-pmi-drops-more-than-expected-in-december",
+   "source": {
+    "name": "Seeking Alpha",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-30T23:45:00+09:00",
+   "category": "거시",
+   "keywords": [
+    "시카고PMI",
+    "미국제조업",
+    "경기둔화"
+   ],
+   "collector_opinion": "[부담당] 약한 부정: 수출 제조업(기계·화학·운송) 수요 둔화 신호, 지역지표라 영향 제한적. 예상치는 매체별 56.0~56.6. 게시 시각은 지표 발표(9:45 ET) 기준 추정.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-5-009",
+   "title": "中 시장감독총국, 배달 플랫폼 보조금 규범 10조 발표",
+   "summary": "12/30 발표: 장기·대규모 보조금 경쟁 금지, 가맹점·배달원 비용 전가 금지, 원가 이하 판매 유도 금지, 규칙 7일 전 공개. 베이징·상하이는 메이퇀·타오바오에 각 200만위안 벌금.",
+   "url": "https://www.samr.gov.cn/xw/zj/art/2026/art_351c7447805047c38ab0ac4e529852a0.html",
+   "source": {
+    "name": "中 국가시장감독관리총국",
+    "type": "공공"
+   },
+   "published_at": "2026-12-30T21:00:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "중국",
+    "플랫폼규제",
+    "배달보조금",
+    "메이퇀",
+    "알리바바"
+   ],
+   "collector_opinion": "中 플랫폼 수익성에는 우호, 국내 영향 제한적(국내 배달 플랫폼 규제 논의 참고). 벌금 내용은 https://www.globaltimes.cn/page/202612/1377207.shtml",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-5-010",
+   "title": "中, 2027 이구환신 1차 400억위안 배정, 신에너지차 직접구매도 보조",
+   "summary": "NDRC, 2027년 소비재 교체지원에 400억위안 1차 배정. 신에너지 승용·픽업 구매 시 가격의 6%(최대 1.3만위안), 폐차·교환 없어도 지원. 로봇청소기 대당 500위안. BYD 홍콩 +4.6%.",
+   "url": "https://www.globaltimes.cn/page/202612/1377212.shtml",
+   "source": {
+    "name": "Global Times",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-30T22:52:00+09:00",
+   "category": "정책",
+   "keywords": [
+    "중국",
+    "이구환신",
+    "신에너지차",
+    "BYD",
+    "로봇청소기",
+    "내수부양"
+   ],
+   "collector_opinion": "혼재: 中 전기차·배터리 수요 우호이나 수혜는 中 업체 중심. 국내 2차전지 소재는 간접, 中 노출 가전·화장품은 확인 필요.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-5-011",
+   "title": "12/30 아시아 마감: 닛케이 +0.5% 61,060, 상해종합 +0.6% 3,583",
+   "summary": "12/30 닛케이225 61,060.46(+0.5%, 연간 20% 이상 상승), 상해종합 3,583.57(+0.6%), 항셍 22,723.81(+1.0%). 코스피 5,177.80(-1.2%). 기술주는 美 수출통제·AI 투자 전망 우려로 흔들림.",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html",
+   "source": {
+    "name": "AFP(Yahoo Finance)",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-31T06:24:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "닛케이",
+    "상해종합",
+    "항셍",
+    "아시아증시",
+    "연말"
+   ],
+   "collector_opinion": "중립: 中 내수부양 기대는 우호, 반도체 업종 부담. 상해·닛케이 값은 market.json과 일치. 中·日 업종별 등락표는 확인 불가. 12/31 中 PMI는 수집 기간 이후(10:30 KST) 발표 예정.",
+   "self_confidence": 9,
+   "round": 1
+  },
+  {
+   "id": "COL-5-012",
+   "title": "Snap, 청소년 SNS 중독 소송 주정부들과 합의(약 3.5억달러)",
+   "summary": "12/30 8-K(1.01 중요계약) 제출. 39개 주 법무장관 합의, 약 3.5억달러를 8년 분할(전체 참여 시 최대 5억달러), 미성년자 이용시간 제한 등 적용.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/0001193125-26-514090-index.htm",
+   "source": {
+    "name": "SEC EDGAR (Snap 8-K)",
+    "type": "기업"
+   },
+   "published_at": "2026-12-30T23:00:08+09:00",
+   "category": "공시",
+   "keywords": [
+    "Snap",
+    "SNS규제",
+    "청소년보호",
+    "합의",
+    "빅테크"
+   ],
+   "collector_opinion": "美 SNS 업종 규제비용 확대. 국내 영향 제한적(플랫폼 청소년 규제 참고). 3.5억달러는 보도 기준 https://thehill.com/policy/technology/6307808-snap-snapchat-social-media-addiction-young-users (원문 차단), 상한 5억달러·8회 분할은 SEC 첨부로 확인.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-5-013",
+   "title": "美 빅테크 5곳 내년 자본지출 1.2조달러 전망",
+   "summary": "FT 인용: 아마존·알파벳·메타·MS·오라클의 2027년 자본지출 1.2조달러 추정(비저블알파), S&P500 나머지 합계 상회. S&P500 내 비중 34%→올해 1~9월 45%. 과잉투자 우려 병존.",
+   "url": "https://www.hankyung.com/article/202612312525i",
+   "source": {
+    "name": "한국경제",
+    "type": "언론"
+   },
+   "published_at": "2026-12-31T07:57:30+09:00",
+   "category": "산업",
+   "keywords": [
+    "빅테크",
+    "CAPEX",
+    "AI투자",
+    "데이터센터",
+    "과잉투자"
+   ],
+   "collector_opinion": "중기 우호: 메모리·전력기기·전선 수요. 단기에는 자금조달(증자·차입) 부담이 AI 밸류에이션 압박.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-5-014",
+   "title": "트럼프, 대만 무기이전 신속화법(PORCUPINE) 서명",
+   "summary": "12/30 백악관: 법안 103건 서명·3건 거부. S.1744 PORCUPINE법(대만 방산물자 이전 의회 심사 단축)과 H.R.2480 반도체 공급망 투자유치법 포함.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+   "source": {
+    "name": "백악관",
+    "type": "공공"
+   },
+   "published_at": "2026-12-31T08:59:37+09:00",
+   "category": "정책",
+   "keywords": [
+    "대만",
+    "방산",
+    "PORCUPINE",
+    "미중갈등",
+    "반도체공급망"
+   ],
+   "collector_opinion": "미중 긴장 요인, 방산 관심. 한·일 경유 이전 절차 신속화 보도(https://www.yna.co.kr/view/AKR20261231019500071), 국내 방산 직접 수혜는 확인 필요. 게시 시각은 첫 국내 보도 시각 기준.",
+   "self_confidence": 8,
+   "round": 1
+  },
+  {
+   "id": "COL-5-015",
+   "title": "칠레 11월 구리생산 431,766톤, 전년 대비 -3.8%",
+   "summary": "Cochilco 12/30 발표: 11월 생산 431,766톤(YoY -3.8%), 코델코 96,930톤(-20.7%). 2026년 연간 전망 약 494만톤(-8.4%).",
+   "url": "https://businessupturn.com/usa/markets/chile-copper-production-falls-3-8-in-november-as-codelco-output-plunges-20-7/",
+   "source": {
+    "name": "Business Upturn",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-31T01:43:00+09:00",
+   "category": "산업",
+   "keywords": [
+    "구리",
+    "칠레",
+    "코델코",
+    "원자재",
+    "전선"
+   ],
+   "collector_opinion": "구리 공급 제약: 전선·비철 판가 우호, 원가 부담 업종(전력기기)은 부정. 원기관 발표문은 직접 확인 못함.",
+   "self_confidence": 7,
+   "round": 1
+  },
+  {
+   "id": "COL-5-016",
+   "title": "대만 12/30: TSMC +1.64%, 가권 +0.78% 반등(거래 부진)",
+   "summary": "가권지수 39,075.91(+0.78%), TSMC 2,175대만달러(+1.64%). 저가 매수 유입, 거래대금 연중 두 번째 저치. 中의 美 AI칩 통제법 보복 여부를 경계.",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870357",
+   "source": {
+    "name": "Taipei Times",
+    "type": "해외언론"
+   },
+   "published_at": "2026-12-31T00:00:00+09:00",
+   "category": "해외시장",
+   "keywords": [
+    "대만증시",
+    "TSMC",
+    "반도체",
+    "수출통제"
+   ],
+   "collector_opinion": "중립: 아시아 반도체는 美 마감 전 반등이라 12/30 뉴욕 약세 미반영. 게시 시각 미표기(12/31자 지면).",
+   "self_confidence": 8,
+   "round": 1
+  }
+ ]
+}
