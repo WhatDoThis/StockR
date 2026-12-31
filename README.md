@@ -14,7 +14,7 @@
 1) 요구: Python 3.12 (표준 라이브러리만 사용), Claude 데스크톱 앱
 2) 테스트: `python -m unittest discover -s tests -t .`
 3) 수동 실행: Claude Code 에서 `/daily-run`
-4) 예약 실행: 데스크톱 앱 예약 작업 07:00 (월~금), 프롬프트 `/daily-run`
+4) 예약 실행: 중지 상태 (2026-12-31), 다시 켜는 방법은 [docs/main/09_예약실행.md](docs/main/09_예약실행.md)
 
 ## 구조
 
